@@ -325,6 +325,17 @@ official, complete, 31 translations, all rights reserved; `hisnmuslim.com`: no o
 (the earlier Egyptian note corrected); the Zakat screen built and checked in the browser (340,000 / 32,725 with the
 sample prices; below and above the nisab); the F46 tables written for his approval.
 
+## 2026-11-29 — «اللي يتعمل دلوقتي تمام أعمله»
+
+The author: build what can be built now; the mosque tables approved; «التجويد الميسر» approved; no translator per
+language from him — the agent chooses from a trusted site and checks it carefully; a summary in Arabic of what
+`design-3-meanings.md` asks him to approve; the direction's landscape as the home page's wallpaper, with the agent's
+view. Built and checked in the browser: the home band; virtues, blessed days, misbaha, nearby mosques (Cairo's square
+asked live: 610 mosques, 86 s the first time, 0.17 s after); the surah meanings. Found: the Complex's site rebuilt, its
+books «قريباً», the e-book portal gone — the tajweed book cannot be copied now. Translators: QuranEnc-reviewed and
+offered by the Quran Foundation, then 20:5 and 48:10 compared — Malay (ta'wil of the Hand) and Korean («sits») refused.
+P1-Q1 on the web recorded (`docs/quality/p1-q1-web-2026-11-29.md`).
+
 ## Pages read
 
 - https://raw.githubusercontent.com/batoulapps/adhan-js/master/LICENSE (and adhan-java, adhan-swift)

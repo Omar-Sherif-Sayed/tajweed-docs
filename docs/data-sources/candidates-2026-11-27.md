@@ -17,6 +17,58 @@ confirmed (`AGENTS.md` §6.8, §6.10). ✔ = read on the official page or checke
 | **Hadiths of blessed days (F35), virtues (F29) and of adhkar** | **HadeethEnc** — written permission held (`docs/permissions/answers/09-…`) | ✔ permission; ☐ which of these hadiths HadeethEnc has (its categories) | Read HadeethEnc's categories for fasting, the days, adhkar and virtues; what it has can be built now, with its grade and credit |
 | **Zakat (F42)** — the nisab and the rules | **Both, each under its name — the author's decision (2026-11-27)**: **Egypt — Dar al-Ifta al-Misriyyah**: the nisab of money is the value of **85 g of 21-carat gold**, 2.5 % after a full year — fatwa 6203 (4 Dec 1991, Dr. Muhammad Sayyid Tantawi, `dar-alifta.org/ar/fatwa/details/16827`) and fatwa 8426 (11 Aug 2024, Dr. Shawki Allam, `…/21692`, which explains the choice of 21 carat; it goes back to fatwa 12 of 1984). **Saudi Arabia — the Permanent Committee and the Council of Senior Scholars**: the nisab of paper money is **the lower of the two nisabs**, gold or silver («فتاوى اللجنة الدائمة»، المجموعة الأولى 13/444, as quoted by Dorar's Fiqh Encyclopedia `dorar.net/feqhia/2162`); in grams **85 g of pure gold, 595 g of pure silver** (Ibn Uthaymeen and the seminars on contemporary zakat issues, `dorar.net/feqhia/2153`); Shaykh Ibn Baz gives the gold nisab as **92 g** (`binbaz.org.sa/fatwas/18047`) | ✔ every page read in full on 2026-11-27. ✘ The earlier line here («85 g of pure gold = 97.14 g of 21 carat» as Dar al-Ifta's rule) was wrong: that is the Shafi'i / Hanbali view the fatwa reports, not the view it adopts. All three sites reserve their rights — the app **links** the fatwas and uses only the measures (85 g / 21 carat; the lower of 85 g gold and 595 g silver; 2.5 %), never their text | ✔ **Built on the web (2026-11-27)**: `/zakat` — money and savings only, the visitor types the prices, both bodies side by side, the app does not choose. Gold owned, jewellery, trade goods, debts: in the fatwas (they differ, e.g. on jewellery) |
 
+## 1.1 2026-11-29 — the author's answers, and what followed
+
+**Tajweed («التجويد الميسر»): approved by the author — ⏸ not on the Complex's site now.** The Complex's site was
+rebuilt («إطلاق تجريبي», v0.4.0, read 2026-11-29): its books section says «قريباً», the old book pages answer 404, and
+the e-book portal `epub.qurancomplex.gov.sa` no longer resolves. The Complex's permission of 2026-11-26 covers what it
+publishes **on its official site** — so nothing can be copied until the book is there again, or the Complex sends it
+(a line can be added to the follow-up of letter 01c). Copies on other sites (saaid.org, archive.org) are not the
+official site and are not used.
+
+**Translations of the meanings — the author asked the agent to choose and check («راجع كويس كل شيء بتركيز»).** The
+rule: a translation **reviewed by QuranEnc** (the Islamic Content Service Association with the Rowwad Translation
+Center — its list read 2026-11-29) **and offered by the Quran Foundation** (so the backend syncs it under the terms we
+already follow); then a creed check on the ayahs where translators of other schools differ — 20:5 (الاستواء) and 48:10
+(يد الله), read through our own account on 2026-11-29:
+
+| Language | Chosen (QF id) | QuranEnc | 20:5 / 48:10 |
+| --- | --- | --- | --- |
+| English | Saheeh International (20) | ✔ english_saheeh | ✔ "above the Throne established" / "the hand of Allah" |
+| Russian | Abu Adel (79) | ✔ (§8.9) | ✔ / ✔ |
+| Spanish | Muhammad Isa García (83) | ✔ spanish_garcia | ✔ / ✔ |
+| German | Bubenheim & Elyas (27) | ✔ german_bubenheim | ✔ / ✔ |
+| French | Rashid Maash (779) | ✔ french_rashid | ✔ / ✔ |
+| Urdu | Muhammad Junagarhi (54) | ✔ urdu_junagarhi | ✔ / ✔ |
+| Hindi | Azizul Haq al-Umari (122) | ✔ hindi_omari | ✔ / ✔ |
+| Indonesian | King Fahd Complex / Ministry of Religious Affairs (134) | ✔ indonesian_complex | ✔ («bersemayam») / ✔ |
+| Japanese | Saeed Sato (218) | ✔ japanese_saeedsato | ✔ / ✔ |
+| Chinese | Muhammad Makin (109) | ✔ chinese_makin | ✔ / ✔ |
+| Turkish | Ali Özek and others (124, "Muslim Shahin" at QF) | ✔ turkish_shahin | ✔ («istivâ») / ✔ |
+| Bengali | Abu Bakr Zakaria (213) | ✔ (§8.9) | ✔ / ✔ |
+| Persian | Rowwad / IslamHouse (135) | ✔ persian_ih | ✔ / ✔ |
+| Swahili | Rowwad (1001) | ✔ swahili_rwwad | ✔ / ✔ |
+| Hausa | Abubakar Gumi (115) | ✔ hausa_gummi | ✔ / ✔ |
+| Portuguese | Helmi Nasr (103) | ✔ portuguese_nasr | ✔ / ✔ |
+| Pashto | Rowwad (919) | ✔ pashto_rwwad | ✔ / ✔ |
+| Uzbek | Rowwad (868) | ✔ uzbek_rwwad | ✔ / ✔ |
+| **Malay** | ✘ Basmeih (39) — the only one at QF | — | ✘ 48:10 «Allah mengawasi…» ("Allah watches over them"): the Hand explained away (ta'wil). **Not used**; the Arabic with a note until a QuranEnc Malay translation is offered |
+| **Korean** | ✘ Hamed Choi (219) | ✔ | ✘ 20:5 «권좌에 앉아 계시는» ("sits on the Throne"): adds what the ayah does not say. **Not used**; the Arabic with a note. (QF's other Korean, 36, has no named translator) |
+| **Italian** | ⏸ Piccardo (153) — the only one at QF | ✘ not on QuranEnc (QuranEnc's Italian is Rowwad's, not at QF) | ✔ / ✔ — the author decides: Piccardo, or the Arabic with a note until QuranEnc answers letter 02 |
+
+⚠ What this check is and is not: the translators, their publishers and QuranEnc's review were read; two ayahs were
+compared in all twenty languages. **It is not a reading of 6,236 ayahs in twenty languages** — the review that §6.6
+asks for remains a qualified reviewer's. Users' reports (GitHub) correct the rest.
+
+**Storing them — ☐ the author approves the tables before code (§1):** like the tafsirs, through Content Sync:
+`translation` (pk_id = the Quran Foundation's id, provider, name, translator, language — our code, sort_order, audit)
+and `translation_text` (pk_id, translation_id → translation, source_record_id, ayah_id → ayah, text — as received,
+synced_at, audit; unique (translation_id, source_record_id); index (ayah_id)). Footnotes: kept in the text as received
+for now.
+
+**Surah names:** no new scope — `content.quran.read` covers the chapters (built 2026-11-29: `nameMeaning`, §1 above).
+**Hisn al-Muslim:** the best source found is «رسالة الحرمين» (§2). **F46:** built 2026-11-29 (§3.1).
+
 ## 2. Waiting — no free source found; a letter is the way
 
 | Need | What was found | Next step |

@@ -66,6 +66,17 @@ and `translation_text` (pk_id, translation_id → translation, source_record_id,
 synced_at, audit; unique (translation_id, source_record_id); index (ayah_id)). Footnotes: kept in the text as received
 for now.
 
+**2026-12-01 — the author approved the tables; built and checked.** `translation` / `translation_text` (1.10.0),
+the sync, `GET /v1/surahs/{n}/translation`; the real sync wrote 19 × 6,236 rows. A second creed check on six more
+ayahs — 38:75, 5:64 (the two Hands), 89:22 (the coming), 68:42 (الساق), 42:11, 112:2 — passed in all nineteen
+(68:42 rendered «the severity of the matter» by some: the explanation reported from Ibn Abbas, one of the Sunni views;
+112:2 imprecise but sound in two: Abu Adel «Един», Bubenheim «der Überlegene»). **Italian left out:** the author
+allowed Piccardo until QuranEnc's; the check of the synced text found his commentary merged into the ayah's own text
+in 916 ayahs (e.g. 112:4 carries the notes on the surah's merit and on «as-Samad»), with no reliable way to separate
+them — not shipped (§6); the Arabic with a note until QuranEnc's `italian_rwwad` (letter 02b). The other eighteen were
+checked the same way: their text after a footnote mark is the translation's own continuation. Every text is shown with
+its source: the name, the translator, its QuranEnc page, and the Quran Foundation.
+
 **Surah names:** no new scope — `content.quran.read` covers the chapters (built 2026-11-29: `nameMeaning`, §1 above).
 **Hisn al-Muslim:** the best source found is «رسالة الحرمين» (§2). **F46:** built 2026-11-29 (§3.1).
 

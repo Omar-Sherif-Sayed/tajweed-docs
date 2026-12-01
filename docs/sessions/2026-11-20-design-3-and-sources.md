@@ -362,6 +362,13 @@ others found only as scattered third-party uploads (Islamweb, Midad, Way2Quran, 
 home with every tile of design 3 and the Lives row, `/sections` and `/sections/f<n>`; a list of recommended reciters
 given to the author.
 
+## 2026-12-01, fourth message — the recommended reciters
+
+The author: «تقدر تضيف القراء اللي اقترحتهم كلهم». Done: migration 1.11.3 — 24 reciters, every mp3quran moshaf of each
+(29; the other riwayat listening only; Islam Sobhi's 109 surahs), their EveryAyah folders measured against mp3quran and
+against each other (3 fallbacks, 12 own recitations), 1,938 timing files with four failing surahs excluded. The code
+of 1.11.1 now adds a missing riwayah (al-Duri an al-Kisai) and takes exclusions and extra sources from a subclass.
+
 ## Pages read
 
 - https://raw.githubusercontent.com/batoulapps/adhan-js/master/LICENSE (and adhan-java, adhan-swift)

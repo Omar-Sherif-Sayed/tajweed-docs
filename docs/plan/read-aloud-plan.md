@@ -99,3 +99,56 @@ tafsir) in every male voice of every provider, for him to choose. He can also tr
 2. **Can Claude make the audio itself?** No. Claude writes text and code; it has no voice and cannot produce audio
    files. What it can do: write the code that sends each text to the chosen engine, checks the result and stores it,
    and the page of samples. The pronunciation is the engine's. Checked again 2026-12-01 at the author's request (he has heard Claude's voice in the Claude app): the Claude API's list of features (platform.claude.com/docs/en/build-with-claude/overview) has no speech or audio output — text, images and files only; the voice of the Claude app belongs to the app and cannot be used to make files for another product.
+
+## 10. Open voices, Azure's price and its terms (researched 2026-12-01, the author's request)
+
+### 10.1 Open-source voices that run on our own server
+
+| Model | Licence (read on its own pages) | Our languages | Arabic | Voice | Notes |
+| --- | --- | --- | --- | --- | --- |
+| **SILMA TTS v1** (`silma-ai/silma-tts`, 150M, F5-TTS) | code MIT, **weights Apache-2.0** | Arabic, English | Fusha / MSA; tashkeel supported, added by CATT when missing (☐ CATT's licence) | cloned from a short reference clip (< 8 s); **its demo reference voice is not for commercial use** — a voice of our own is needed | weights 2.6 GB (`model.pt`, pickle — loaded with `weights_only`) |
+| **Chatterbox Multilingual** (Resemble AI, 500M) | **MIT** (code and weights) | 15 of our 22: ar, en, ru, es, de, it, fr, hi, ko, ja, zh, tr, ms, sw, pt — not ur, id, bn, fa, ha, ps, uz | listed; no statement on tashkeel | cloned from a reference clip | ⚠ «retired research, no longer maintained» since August 2026; every output carries an inaudible watermark (Perth) |
+| **Habibi** (`SWivid/Habibi-TTS`, F5-TTS) | code MIT; the **MSA** model **Apache-2.0**; the unified model CC-BY-NC-SA (not usable) | Arabic | MSA, no tashkeel needed | cloned from a reference clip | the specialised MSA model only |
+| Piper «kareem», Meta MMS | — | — | — | — | not usable (§8) |
+
+**All three clone a voice from a short recording**, so the man's voice must be one we have the right to use: the
+author's own voice, or a reader who agrees in writing. That also settles the voice's rights. Pronunciation is
+checked on samples before anything else.
+
+### 10.2 Azure — the price (Azure's own price list, `prices.azure.com`, East US, read 2026-12-01)
+
+| Item | Price |
+| --- | --- |
+| Neural voices | **$15 per 1 million characters** |
+| Neural HD voices | $22 per 1 million characters |
+| Free tier (F0) | 0.5 million characters a month — ⚠ but the right to use the audio is given to **paid-tier** customers only (§10.3), so the published audio is made on the paid tier |
+
+Characters counted: every letter, mark (each tashkeel mark is a code point), space and punctuation; Chinese and
+Japanese characters count twice.
+
+**Our texts** (measured in the local database; HadeethEnc's own count: 4,273 entries in its Arabic root categories,
+about 4,000 hadiths): an Arabic hadith averages **≈ 490 characters** (title, text, narrator, grade) and **≈ 1,135**
+for its explanation, hints and word meanings.
+
+| What is read | Characters | Azure Neural, once |
+| --- | --- | --- |
+| Arabic hadiths, text only (~4,000) | ≈ 2 million | **≈ $30** |
+| Arabic hadiths with their explanations | ≈ 6.5 million | **≈ $100** |
+| Each other language (HadeethEnc's translations, where they exist) | ≈ 1 – 8 million | ≈ $15 – $120 each |
+| The 7 Arabic tafsirs (76 million) and the 18 translations (16 million) | 92 million | ≈ $1,400 — ⚠ and see §10.3 |
+
+Made once and kept; a text that changes is made again.
+
+### 10.3 Azure — may the audio be kept and served by us?
+
+- **Microsoft Product Terms** (Azure, Foundry Tools): «For Customers of the paid tier TTS Service only, Customer may
+  use the audio output of prebuilt neural voices … including for commercial purposes.» Nothing there limits keeping
+  or serving the files, and nothing says they must be deleted when the subscription ends — but it is not stated
+  either way (☐ ask Microsoft in writing before relying on it after the account ends).
+- **Transparency note:** using prebuilt voices needs no registration; **the synthetic voice must be disclosed to the
+  listener** (our screen: «صوت آلي»); Microsoft gives 12 months' notice before removing a prebuilt voice.
+- ⚠ **Our content's own terms:** the tafsirs and translations come from the Quran Foundation, whose terms forbid
+  redistribution and sharing their content outside the app — sending them to Azure and keeping audio made from them
+  needs **their written permission**; until then they are not read by a machine voice. HadeethEnc permitted its
+  content in the app; reading it aloud is a new form — a short letter to them is advised. **This applies to an
+  open-source voice too** (the audio is made from their text either way), only the Microsoft part disappears.

@@ -344,6 +344,14 @@ Built: the translation module (sync, endpoint with the source, the reader's sect
 the home band. Checked: the real sync (19 × 6,236), six more creed ayahs; found: Piccardo's notes merged into 916
 ayahs — Italian left out (§6), the Arabic with a note. Letters 01d, 02b, 12, 13, 14 written; Maspero's address not found.
 
+## 2026-12-01, second message — more reciters
+
+The author: run the CLI analytics command (done by him); keep `--port 4201` out of every commit (saved to memory); the
+new letters with links; Italian left out — approved; more reciters, and every recitation of the old and new ones. Done:
+mp3quran's lists re-read (unchanged since 2026-11-22); 9 reciters, 13 recitations added through migration 1.11.1 with
+the same checks as the first import; the earlier reciters re-checked; Shuaishaa and al-Bahtimi not found; «محمد عامر»
+asked (mp3quran has «أحمد عامر»).
+
 ## Pages read
 
 - https://raw.githubusercontent.com/batoulapps/adhan-js/master/LICENSE (and adhan-java, adhan-swift)

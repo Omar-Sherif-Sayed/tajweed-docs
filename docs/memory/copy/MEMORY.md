@@ -1,1 +1,2 @@
 - [Tajweed working agreement](tajweed-working-agreement.md) — plan-ask-code, accuracy rules, commits as him, memory copy in docs/memory with every commit, design rules
+- [Frontend port 4201](frontend-port-4201.md) — never commit the author's --port 4201 in package.json; strip before, restore after

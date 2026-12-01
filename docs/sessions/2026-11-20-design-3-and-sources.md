@@ -391,6 +391,16 @@ Flyway squash with `R__01_Reciters` / `R__02_Radios`, the merged catalogue files
 the player and mushaf splits, Playwright; the local database rebuilt beside the old one and compared (schema and data
 identical, the new reciters' radio stations linked). The author stopped his IntelliJ backend; the databases were swapped (`tajweed` new, `tajweed_before_squash` old) and the backend checked on it.
 
+## 2026-12-01, ninth message — the hovered ayah, the surah band, reading the screen aloud
+
+The author: the backend runs on the swapped database; hovering an ayah tinted only its line; the surah name touched
+its frame (photos of his printed mushaf, pages 249 and 255); a «listen» button on every screen — the Quran in
+al-Minshawi's murattal, other text in a man's voice, with the time it takes. Done: the hovered ayah tinted whole on
+every line, its number too (a signal, not `:hover`); the name smaller in a cartouche in the middle of the band, raised
+to its middle (`tajweed-frontend` da12b44, checked on pages 1, 5 and 255). The read-aloud plan written for his decision
+(`docs/plan/read-aloud-plan.md`): the device's voice or our server's, a device without a male voice, ayahs quoted
+inside other text, the first screens. The browser pane on this machine has «Microsoft Naayf» (Arabic, male).
+
 ## Pages read
 
 - https://raw.githubusercontent.com/batoulapps/adhan-js/master/LICENSE (and adhan-java, adhan-swift)

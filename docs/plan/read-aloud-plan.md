@@ -147,8 +147,8 @@ Made once and kept; a text that changes is made again.
   either way (☐ ask Microsoft in writing before relying on it after the account ends).
 - **Transparency note:** using prebuilt voices needs no registration; **the synthetic voice must be disclosed to the
   listener** (our screen: «صوت آلي»); Microsoft gives 12 months' notice before removing a prebuilt voice.
-- ⚠ **Our content's own terms:** the tafsirs and translations come from the Quran Foundation, whose terms forbid
-  redistribution and sharing their content outside the app — sending them to Azure and keeping audio made from them
-  needs **their written permission**; until then they are not read by a machine voice. HadeethEnc permitted its
+- ⚠ **Our content's own terms:** the tafsirs and translations come from the Quran Foundation, whose terms allow their content to
+  be shown in the app only and forbid redistribution (§7.1); they do not say whether it may be sent to another
+  service or turned into audio — so that needs **their written permission**; until then they are not read by a machine voice. HadeethEnc permitted its
   content in the app; reading it aloud is a new form — a short letter to them is advised. **This applies to an
   open-source voice too** (the audio is made from their text either way), only the Microsoft part disappears.

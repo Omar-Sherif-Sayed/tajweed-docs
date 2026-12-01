@@ -352,6 +352,16 @@ mp3quran's lists re-read (unchanged since 2026-11-22); 9 reciters, 13 recitation
 the same checks as the first import; the earlier reciters re-checked; Shuaishaa and al-Bahtimi not found; «محمد عامر»
 asked (mp3quran has «أحمد عامر»).
 
+## 2026-12-01, third message — Ahmed Amer, Mustafa Ismail, the home as design 3
+
+The author: «أحمد محمد عامر» is mp3quran's «أحمد عامر»; search again for Shuaishaa and al-Bahtimi and add Hamdi
+al-Zamil, Mustafa Ismail, Abd al-Azim Zahir and Abd al-Fattah al-Shaashai; recommend more reciters; add what the home
+page misses. Asked how the unfinished sections should appear — his choice: like design 3, a page saying what each
+waits for, and «كل الأقسام». Done: migration 1.11.2 (Ahmed Amer; Mustafa Ismail's murattal and mujawwad); the five
+others found only as scattered third-party uploads (Islamweb, Midad, Way2Quran, archive.org) — letter 14; the web's
+home with every tile of design 3 and the Lives row, `/sections` and `/sections/f<n>`; a list of recommended reciters
+given to the author.
+
 ## Pages read
 
 - https://raw.githubusercontent.com/batoulapps/adhan-js/master/LICENSE (and adhan-java, adhan-swift)

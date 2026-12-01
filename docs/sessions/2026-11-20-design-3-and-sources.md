@@ -336,6 +336,14 @@ books «قريباً», the e-book portal gone — the tajweed book cannot be co
 offered by the Quran Foundation, then 20:5 and 48:10 compared — Malay (ta'wil of the Hand) and Korean («sits») refused.
 P1-Q1 on the web recorded (`docs/quality/p1-q1-web-2026-11-29.md`).
 
+## 2026-12-01 — the translations, the search fixes, the letters
+
+The author approved the translation tables and the search fixes, allowed Piccardo for Italian until QuranEnc's, asked
+which letters were meant (new ones — now written), and asked that the home landscape be removed («مش عاجباني خالص»).
+Built: the translation module (sync, endpoint with the source, the reader's section), the two search fixes; removed:
+the home band. Checked: the real sync (19 × 6,236), six more creed ayahs; found: Piccardo's notes merged into 916
+ayahs — Italian left out (§6), the Arabic with a note. Letters 01d, 02b, 12, 13, 14 written; Maspero's address not found.
+
 ## Pages read
 
 - https://raw.githubusercontent.com/batoulapps/adhan-js/master/LICENSE (and adhan-java, adhan-swift)

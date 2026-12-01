@@ -389,7 +389,7 @@ a31eb44); the review and the proposal in `docs/plan/review-2026-12-01.md`, waiti
 The author approved every recommendation and, after the repeatable migrations were explained, «ممكن تبدأ». Done: the
 Flyway squash with `R__01_Reciters` / `R__02_Radios`, the merged catalogue files, the timing zips, one test container,
 the player and mushaf splits, Playwright; the local database rebuilt beside the old one and compared (schema and data
-identical, the new reciters' radio stations linked). Waiting: the author stops his IntelliJ backend for the swap.
+identical, the new reciters' radio stations linked). The author stopped his IntelliJ backend; the databases were swapped (`tajweed` new, `tajweed_before_squash` old) and the backend checked on it.
 
 ## Pages read
 

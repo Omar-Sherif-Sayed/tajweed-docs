@@ -21,6 +21,9 @@ Drafted by the agent; **sent by the author** from his own e-mail or the owner's 
 | 12 | «رسالة الحرمين» — رئاسة الشؤون الدينية بالمسجد الحرام والمسجد النبوي | WhatsApp +966 55 620 3797 (the book page's own button) | [12-risalat-al-haramain.md](12-risalat-al-haramain.md) | ☐ ready 2026-12-01 — Hisn al-Muslim and its translations; the Haram's adhan |
 | 13 | الموقع الرسمي لسماحة الشيخ ابن باز | zad.prog@gmail.com (its privacy page) | [13-ibn-baz-foundation.md](13-ibn-baz-foundation.md) | ☐ ready 2026-12-01 — the guides (F40) |
 | 14 | الهيئة الوطنية للإعلام (ماسبيرو) | ☐ address not found | [14-maspero-adhan.md](14-maspero-adhan.md) | ☐ waiting for an address — the Egyptian reciters' adhans (F9) |
+| 15 | Microsoft Azure (text to speech) | an Azure support request (Billing) | [15-microsoft-azure-tts.md](15-microsoft-azure-tts.md) | ☐ ready 2026-12-02 — may the audio be kept and served after the subscription ends |
+| 16 | موسوعة الأحاديث النبوية HadeethEnc | info@hadeethenc.com (same thread as 09) | [16-hadeethenc-audio.md](16-hadeethenc-audio.md) | ☐ ready 2026-12-02 — reading its texts aloud in a synthetic voice |
+| 17 | Quran Foundation | developers@quran.com | [17-quran-foundation-audio.md](17-quran-foundation-audio.md) | ☐ ready 2026-12-02 — tafsirs and translations read aloud; word timings of al-Minshawi |
 | 11 | Quran Foundation — Content APIs (Quran.com) | developers@quran.com (questions) · registration in the Developer Console | [11-quran-foundation.md](11-quran-foundation.md) | ✔ the author created the app on 2026-11-21 (server app, pre-live and production client IDs, redirect URI set); the secret stays with him — `docs/permissions/README.md` |
 
 **Not drafted yet** — the owner depends on an edition not chosen yet: the tafsir editions not on QuranEnc, the hadith

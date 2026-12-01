@@ -171,3 +171,24 @@ Made once and kept; a text that changes is made again.
   visitor waits. Bandwidth: 1,000 listens a day of 3 minutes ≈ 22 GB a month — within a small server's allowance.
 - **Time to make it with an open model on this laptop (RTX 3050 Ti):** roughly as long as the audio itself or less —
   the Arabic hadiths with explanations ≈ tens of hours of GPU time, run once.
+
+## 12. After the Azure account ends — may we keep using the audio? (Product Terms read 2026-12-02)
+
+Read in full text: Microsoft Product Terms, Microsoft Azure, all programs
+(`microsoft.com/licensing/terms/productoffering/MicrosoftAzure/allprograms`), searched for every clause on output,
+termination, expiration, survival and deletion.
+
+- **The grant:** «TTS Service output use rights: For Customers of the paid tier TTS Service only, Customer may use the
+  audio output of prebuilt neural voices generated using the TTS Service, including for commercial purposes.» It has
+  **no time limit and no condition of staying subscribed**; the only condition is that the audio was made on the
+  paid tier.
+- **The only limit on output:** it may not be used «to create, train, or improve … a similar or competing product or
+  service» (we do not).
+- **On termination:** the terms speak of paying for usage after expiration and of Customer Data *hosted on Azure*
+  («Data Retention after Expiration or Termination») — nothing about files the customer has already downloaded, and
+  **nothing requiring them to be deleted**.
+- **But** the terms do not say in so many words that the output right survives the end of the agreement — the
+  custom-voice paragraph does say «This paragraph will survive termination», the prebuilt-output clause does not.
+- **So:** by the terms as written, audio made on the paid tier and kept on our server may go on being used after the
+  account is closed; to remove the doubt, **ask Microsoft in writing before buying** and keep their answer and a copy
+  of the terms of the purchase date in `docs/permissions/`.

@@ -384,6 +384,13 @@ backend, database and web — is it the best practice?; can the Flyway files be 
 idea: temporary tables) — the last two for discussion before any code. Done: the juz list (`tajweed-frontend`
 a31eb44); the review and the proposal in `docs/plan/review-2026-12-01.md`, waiting for his decisions.
 
+## 2026-12-01, seventh and eighth messages — the review carried out
+
+The author approved every recommendation and, after the repeatable migrations were explained, «ممكن تبدأ». Done: the
+Flyway squash with `R__01_Reciters` / `R__02_Radios`, the merged catalogue files, the timing zips, one test container,
+the player and mushaf splits, Playwright; the local database rebuilt beside the old one and compared (schema and data
+identical, the new reciters' radio stations linked). Waiting: the author stops his IntelliJ backend for the swap.
+
 ## Pages read
 
 - https://raw.githubusercontent.com/batoulapps/adhan-js/master/LICENSE (and adhan-java, adhan-swift)

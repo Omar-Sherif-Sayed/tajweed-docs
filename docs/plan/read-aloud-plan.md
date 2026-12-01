@@ -152,3 +152,22 @@ Made once and kept; a text that changes is made again.
   service or turned into audio — so that needs **their written permission**; until then they are not read by a machine voice. HadeethEnc permitted its
   content in the app; reading it aloud is a new form — a short letter to them is advised. **This applies to an
   open-source voice too** (the audio is made from their text either way), only the Microsoft part disappears.
+
+## 11. Where the audio lives, its size, and the app's speed (proposal, 2026-12-02)
+
+- **Size (estimate):** speech runs about 13 characters a second; compressed for speech (Opus 32 kb/s, mono) a minute
+  is about 240 KB. The Arabic hadiths alone (≈ 2 M characters) ≈ 43 hours ≈ **0.6 GB**; with their explanations
+  (≈ 6.5 M) ≈ 140 hours ≈ **2 GB**; every language that HadeethEnc translates, the same order each — all of them
+  together tens of GB at most. (The samples are uncompressed WAV, ten times larger; the files we keep are not.)
+- **Where:** **not in PostgreSQL** (large binaries make the database and its backups heavy) and **not in GitHub** (size,
+  and the sources' terms). The files sit in a folder or object storage beside the server; the database keeps only a
+  small row per file — the text's id, language, voice, the SHA-256 of the text it was made from (so a changed text
+  is made again), duration, size, path. The name of each file is its hash, so it can be cached for ever.
+- **Serving:** the reverse proxy (or a CDN later) serves the files directly, with HTTP range requests — the Spring
+  backend only returns the address, never the bytes. Same as the recitations: the browser or phone fetches a file only
+  when the listener presses «استمع».
+- **Speed:** pages do not load any audio, so the app is not slowed. The audio is made **once, ahead of time** (a batch
+  job — on a machine with a GPU for an open model, or Azure's batch synthesis), never on the live server while a
+  visitor waits. Bandwidth: 1,000 listens a day of 3 minutes ≈ 22 GB a month — within a small server's allowance.
+- **Time to make it with an open model on this laptop (RTX 3050 Ti):** roughly as long as the audio itself or less —
+  the Arabic hadiths with explanations ≈ tens of hours of GPU time, run once.

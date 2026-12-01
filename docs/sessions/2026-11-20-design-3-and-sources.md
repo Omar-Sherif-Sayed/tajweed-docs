@@ -369,6 +369,14 @@ The author: «تقدر تضيف القراء اللي اقترحتهم كلهم�
 against each other (3 fallbacks, 12 own recitations), 1,938 timing files with four failing surahs excluded. The code
 of 1.11.1 now adds a missing riwayah (al-Duri an al-Kisai) and takes exclusions and extra sources from a subclass.
 
+## 2026-12-01, fifth message — the surah band, searchable lists, the reciters' search
+
+The author, with a photo of page 151: the band shows «الأعراف سورة» instead of «سورة الأعراف»; every drop-down list
+with a search; the reciters' page searchable by the sheikh, the mushaf and the riwayah. Found: in the Quran
+Foundation's surah-names font «surah» and «007» are two ligatures, laid out left to right because the text is Latin.
+Done in `tajweed-frontend`: the band in two pieces right to left; the wrapper `tj-select` with a search box in place of
+the ten native lists; the reciters' search; checked in the browser (pages 151 and 604, the recitation and prayer pages).
+
 ## Pages read
 
 - https://raw.githubusercontent.com/batoulapps/adhan-js/master/LICENSE (and adhan-java, adhan-swift)

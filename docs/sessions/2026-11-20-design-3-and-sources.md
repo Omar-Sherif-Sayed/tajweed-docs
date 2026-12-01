@@ -377,6 +377,13 @@ Foundation's surah-names font «surah» and «007» are two ligatures, laid out 
 Done in `tajweed-frontend`: the band in two pieces right to left; the wrapper `tj-select` with a search box in place of
 the ten native lists; the reciters' search; checked in the browser (pages 151 and 604, the recitation and prayer pages).
 
+## 2026-12-01, sixth message — the juz list, a review, Flyway
+
+The author: `"analytics": false` may be committed; juz 13's list lacks Yusuf (the juz begins at 12:53); a review of the
+backend, database and web — is it the best practice?; can the Flyway files be reorganised without losing the data (his
+idea: temporary tables) — the last two for discussion before any code. Done: the juz list (`tajweed-frontend`
+a31eb44); the review and the proposal in `docs/plan/review-2026-12-01.md`, waiting for his decisions.
+
 ## Pages read
 
 - https://raw.githubusercontent.com/batoulapps/adhan-js/master/LICENSE (and adhan-java, adhan-swift)

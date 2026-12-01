@@ -85,3 +85,17 @@ on keeping and serving the audio are read before the choice.
 **How the author listens:** the cloud voices need an account of his (a card for the free tier); with its key in the
 backend's environment, a page of samples is generated — the same sentence (a hadith from HadeethEnc and a line of a
 tafsir) in every male voice of every provider, for him to choose. He can also try the providers' own demo pages.
+
+## 9. The author's two questions (2026-12-01) and the answers
+
+1. **Does the app depend on Azure while it runs?** No, in this plan: Azure is used once, to *make* each audio file;
+   the file is stored on our own server and served from there, so if Azure stops, every file already made keeps
+   playing. Only a new or changed text waits until Azure is back (or until another provider makes it). ☐ To read
+   before the choice: Microsoft's Product Terms for Text-to-Speech — that the audio of the prebuilt neural voices
+   may be kept and served publicly, and that it stays ours if the account ends (a Microsoft Q&A answer says the paid
+   tier allows using the output; the contract itself not yet read). Azure also sells speech "containers" that run on
+   one's own server, but the disconnected ones need Microsoft's approval and a yearly commitment — not needed if the
+   files are kept.
+2. **Can Claude make the audio itself?** No. Claude writes text and code; it has no voice and cannot produce audio
+   files. What it can do: write the code that sends each text to the chosen engine, checks the result and stores it,
+   and the page of samples. The pronunciation is the engine's.

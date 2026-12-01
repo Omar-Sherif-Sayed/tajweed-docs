@@ -2,7 +2,7 @@
 
 The author asked (2026-12-01): a «listen» button on every screen, as on Medium, that reads the whole screen and says how
 long it takes; **the Quran in Sheikh Muhammad Siddiq al-Minshawi's voice (murattal)**, everything else in **a man's
-voice**, never a woman's. **For discussion — no code until he decides.**
+voice**, never a woman's. **His answers of 2026-12-01 are in §7; the voices wait for §8.**
 
 ## 1. What the visitor sees
 
@@ -53,3 +53,35 @@ declared by the screen — one shared component `tj-listen` and one service).
    voice it has.
 3. Ayahs quoted inside other text: skipped with a pause — or read by the machine.
 4. The screens of §5 first — or others.
+
+## 7. The author's answers (2026-12-01)
+
+1. **Our server's voice** — not the device's. He listens to every available voice and picks one or several; **the
+   visitor chooses among them on the first launch (beside the colour directions) and in Settings**.
+2. Only the voices he allows — never a device voice, so a device without a male voice changes nothing.
+3. **An ayah quoted inside a tafsir or a hadith is found in the mushaf and played in al-Minshawi's voice — only when it
+   is certainly that ayah.** The rule (proposed): the quoted text, tidied by the search function (§8.1 rule 3), must
+   equal **one whole ayah and only one** in the Quran, or the text gives its reference (surah and number) and the words
+   agree with that ayah; otherwise it is skipped with a pause. ⚠ A quote of **part** of an ayah needs the timing of
+   each word: mp3quran gives the ayah's timing only; the Quran Foundation gives word timings for some recitations
+   (☐ whether al-Minshawi murattal is one, and its terms). Until then a part is skipped with a pause — never the whole
+   ayah played for a part.
+4. The six screens of §5 first.
+
+## 8. The voices — what exists (searched 2026-12-01; ☐ each licence read on its own page before use)
+
+| Engine | Male voices | Licence / cost | Verdict |
+| --- | --- | --- | --- |
+| Piper (open source) — Arabic «kareem» (ar_JO) | one Arabic man | ⚠ the voice's dataset has no licence file (questions open on its repository); said to be trained on top of a research-only English voice | **Not usable** until its owner states a licence (§6.8) |
+| Meta MMS-TTS (open source) | one voice per language, its sex not chosen | CC BY-NC 4.0 — non-commercial only (our app is free and has no income) | Possible but weak quality; not a choice of male voices |
+| Microsoft Azure Speech (neural) | Arabic: Hamed (Saudi), Shakir (Egypt) and a male voice for most Arab countries; male voices in all our 22 languages ☐ | Paid per character with a monthly free amount; needs an Azure account | **Best candidate**: improved Arabic diacritics (2024) |
+| Google Cloud Text-to-Speech | Arabic male voices (ar-XA) ☐; most of our languages | Paid with a free amount; needs a Google Cloud account | Candidate |
+| Amazon Polly | Arabic: «Zayd» (Gulf, male, neural); fewer of our languages | Paid with a free amount; needs an AWS account | Candidate |
+
+**How the audio is made:** once per text and language, on our server, kept with the text and served like the
+recitations; re-made only when the text changes — so the cost is paid once, not per visitor. ☐ Each provider's terms
+on keeping and serving the audio are read before the choice.
+
+**How the author listens:** the cloud voices need an account of his (a card for the free tier); with its key in the
+backend's environment, a page of samples is generated — the same sentence (a hadith from HadeethEnc and a line of a
+tafsir) in every male voice of every provider, for him to choose. He can also try the providers' own demo pages.

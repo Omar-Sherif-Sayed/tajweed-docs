@@ -4,7 +4,7 @@
 | --- | --- |
 | **To** | الهيئة الوطنية للإعلام (ماسبيرو) — مكتبة الإذاعة / إذاعة القرآن الكريم من القاهرة |
 | **Address** | ☐ **not found yet** — `maspero.eg` gives no contact address (read 2026-12-01). The author finds the way: the Quran radio's official site or application, an office of the Authority, or someone he knows there |
-| **Why** | **F9 adhan**: the muezzins the author asked for (`AGENTS.md` §7.4) — Sheikh Muhammad Siddiq al-Minshawi, Sheikh Abdul Basit Abdul Samad, Sheikh Mahmoud Khalil al-Husary, Sheikh Muhammad Rifaat. No licensed recording was found; the Egyptian Radio's archive is the likely owner |
+| **Why** | **F9 adhan**: the muezzins the author asked for (`AGENTS.md` §7.4) — Sheikh Muhammad Siddiq al-Minshawi, Sheikh Abdul Basit Abdul Samad, Sheikh Mahmoud Khalil al-Husary, Sheikh Muhammad Rifaat. No licensed recording was found; the Egyptian Radio's archive is the likely owner. **Added 2026-12-01 — F3 recitation**: the reciters the author asked for whose complete recitation exists nowhere with a known source — Sheikh Abu al-Aynayn Shuaishaa, Sheikh Kamil Yusuf al-Bahtimi, and Sheikh Muhammad Rifaat (mp3quran has 31 surahs only) |
 | **Before sending** | The address; the fields in square brackets |
 | **Status** | ☐ waiting for an address |
 
@@ -30,6 +30,9 @@
 لذا نرجو التكرم بالإذن باستعمال تسجيلات الأذان هذه داخل التطبيق — كاملةً، ومقطعًا قصيرًا منها (أقل من ٣٠ ثانية، وهو
 حد أجهزة آيفون لصوت التنبيه) — منسوبةً إلى الإذاعة المصرية، دون أي استعمال تجاري، والإفادة بطريقة الحصول على النسخ
 الرسمية منها.
+
+كما نرجو — إن كان ذلك متاحًا — الإذن باستعمال ما تحتفظ به الإذاعة من تلاوات المصحف (مرتلًا أو مجودًا) لأصحاب الفضيلة:
+الشيخ أبو العينين شعيشع، والشيخ كامل يوسف البهتيمي، والشيخ محمد رفعت رحمهم الله، والإفادة بالسور المتوفرة لكل منهم.
 
 وتفضلوا بقبول وافر الاحترام،
 

@@ -98,4 +98,4 @@ tafsir) in every male voice of every provider, for him to choose. He can also tr
    files are kept.
 2. **Can Claude make the audio itself?** No. Claude writes text and code; it has no voice and cannot produce audio
    files. What it can do: write the code that sends each text to the chosen engine, checks the result and stores it,
-   and the page of samples. The pronunciation is the engine's.
+   and the page of samples. The pronunciation is the engine's. Checked again 2026-12-01 at the author's request (he has heard Claude's voice in the Claude app): the Claude API's list of features (platform.claude.com/docs/en/build-with-claude/overview) has no speech or audio output — text, images and files only; the voice of the Claude app belongs to the app and cannot be used to make files for another product.

@@ -192,3 +192,19 @@ termination, expiration, survival and deletion.
 - **So:** by the terms as written, audio made on the paid tier and kept on our server may go on being used after the
   account is closed; to remove the doubt, **ask Microsoft in writing before buying** and keep their answer and a copy
   of the terms of the purchase date in `docs/permissions/`.
+
+## 13. Decision (the author, 2026-12-02): Microsoft Azure
+
+After hearing the samples of SILMA and Chatterbox (made on his machine, demo voices only, never published) and
+Azure's voices in Edge, **the author chose Microsoft Azure** (prebuilt neural voices, paid tier). The open models are
+set aside: their Docker image is removed; the eight samples are kept in his private folder
+(`ai-agent-workspace/Tajweed/tts-samples/samples/`) in case they are wanted again; Habibi was not run to the end.
+
+**Next, in order:**
+1. The author creates the Azure account (pay-as-you-go) and sends **letter 15** (keeping the audio after the
+   subscription ends); letters **16** (HadeethEnc) and **17** (Quran Foundation) for the texts themselves.
+2. With the Azure key in the backend's environment (never in GitHub): a page of samples — the same hadith and
+   explanation in every Arabic male neural voice, and a male voice in each of our languages — for him to choose the
+   voices the visitor may pick from (§7.1).
+3. The plan of the code (tables, the batch job, the storage folder, the `tj-listen` component) written for his
+   approval before any code (§1: plan, ask, then code); a database change lists its tables and columns first.

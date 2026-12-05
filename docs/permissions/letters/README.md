@@ -17,7 +17,7 @@ Drafted by the agent; **sent by the author** from his own e-mail or the owner's 
 | 7 | موقع mp3quran.net | — contact form only | [07-mp3quran.md](07-mp3quran.md) | ⚠ the form fails (2026-11-20) — optional, the site's terms already allow use |
 | 8 | EveryAyah.com (support through the Quran.com help centre) | — help-centre form | [08-everyayah.md](08-everyayah.md) | ⏸ sent 2026-11-20 — Quran.com help-centre request #20971, open |
 | 9 | موسوعة الأحاديث النبوية HadeethEnc.com | info@hadeethenc.com | [09-hadeethenc.md](09-hadeethenc.md) | ✔ sent by the author 2026-11-21 — **permission given 2026-11-22** ([answer](../answers/09-hadeethenc-2026-11-22.md)) |
-| 10 | Sunnah.com — request for API access | — GitHub issue | [10-sunnah-com.md](10-sunnah-com.md) | ⏸ issue opened by the author 2026-11-21 — https://github.com/sunnah-com/api/issues/4480 (open) |
+| 10 | Sunnah.com — request for API access | — GitHub issue | [10-sunnah-com.md](10-sunnah-com.md) | issue opened by the author 2026-11-21 — https://github.com/sunnah-com/api/issues/4480 — **answered and closed (seen 2026-12-06)**: no key sent, the request had no e-mail address ([answer](../answers/10-sunnah-com-2026-12-01.md)) — follow-up in 19 |
 | 12 | «رسالة الحرمين» — رئاسة الشؤون الدينية بالمسجد الحرام والمسجد النبوي | WhatsApp +966 55 620 3797 (the book page's own button) | [12-risalat-al-haramain.md](12-risalat-al-haramain.md) | ☐ ready 2026-12-01 — Hisn al-Muslim and its translations; the Haram's adhan |
 | 13 | الموقع الرسمي لسماحة الشيخ ابن باز | zad.prog@gmail.com (its privacy page) | [13-ibn-baz-foundation.md](13-ibn-baz-foundation.md) | ☐ ready 2026-12-01 — the guides (F40) |
 | 14 | الهيئة الوطنية للإعلام (ماسبيرو) | ☐ address not found | [14-maspero-adhan.md](14-maspero-adhan.md) | ☐ waiting for an address — the Egyptian reciters' adhans (F9) |
@@ -25,6 +25,7 @@ Drafted by the agent; **sent by the author** from his own e-mail or the owner's 
 | 16 | موسوعة الأحاديث النبوية HadeethEnc | info@hadeethenc.com (same thread as 09) | [16-hadeethenc-audio.md](16-hadeethenc-audio.md) | — **not sent: folded into 18** (2026-12-05) |
 | 17 | Quran Foundation | developers@quran.com | [17-quran-foundation-audio.md](17-quran-foundation-audio.md) | ☐ ready 2026-12-02 — tafsirs and translations read aloud; word timings of al-Minshawi |
 | 18 | IslamHouse.com (QuranEnc, HadeethEnc) — reply | reply in the thread of their message of 2026-12-05 (admin@islamhouse.com) | [18-islamhouse-reply.md](18-islamhouse-reply.md) | ☐ ready 2026-12-05 — the project's state; offline copies and attribution; Italian / Korean / Malay; reading aloud; Hisn al-Muslim's translations |
+| 19 | Sunnah.com — the API key by e-mail | the address given in their comment on issue #4480 | [19-sunnah-com-key-email.md](19-sunnah-com-key-email.md) | ☐ ready 2026-12-06 — the key, offline storage, an offline dump |
 | 11 | Quran Foundation — Content APIs (Quran.com) | developers@quran.com (questions) · registration in the Developer Console | [11-quran-foundation.md](11-quran-foundation.md) | ✔ the author created the app on 2026-11-21 (server app, pre-live and production client IDs, redirect URI set); the secret stays with him — `docs/permissions/README.md` |
 
 **Not drafted yet** — the owner depends on an edition not chosen yet: the tafsir editions not on QuranEnc, the hadith

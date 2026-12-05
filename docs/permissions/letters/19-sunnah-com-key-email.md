@@ -5,7 +5,7 @@
 | **To** | The sunnah.com API team, through the contributor who answered issue #4480 |
 | **Address** | The e-mail address given in his comment on https://github.com/sunnah-com/api/issues/4480 (kept out of this public file; it is on the author's page of letters to send) |
 | **Why** | Their answer (`../answers/10-sunnah-com-2026-12-01.md`): no key was sent because the request had no e-mail address; they asked for an e-mail with a link to the issue. This replaces opening a new public issue |
-| **Status** | ☐ ready — the author sends it from his own e-mail |
+| **Status** | ⏸ sent by the author 2026-12-06 — waiting for the answer |
 
 ---
 

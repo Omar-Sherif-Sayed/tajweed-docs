@@ -6,7 +6,7 @@
 | **Address** | comm@qurancomplex.gov.sa — **as a reply in the same thread** as their answer of 2026-11-26 and letter 01c |
 | **Why** | The author chose «التجويد الميسر» (the Complex's book, under the supervision of Sheikh Dr. Ali al-Hudhaifi) as a tajweed source on 2026-11-29 — **one of several** (the author, 2026-12-06: the tajweed section takes more than one trusted source, explained in more than one way; the letter no longer calls it the only reference). The Complex's permission of 2026-11-26 covers its electronic publications **on its official site** — but on 2026-11-29 the rebuilt site lists its books as «قريباً» and the e-book portal `epub.qurancomplex.gov.sa` no longer answers, so nothing has been copied. |
 | **Before sending** | The author fills in the fields in square brackets (his mobile number is kept out of this public repository on purpose) |
-| **Status** | ☐ ready — the author sends it |
+| **Status** | ⏸ sent by the author 2026-12-06 — a reply to letter 01c in the same thread, under its subject «طلب إذن باستخدام خطوط صفحات مصحف المدينة (١٤٠٥هـ) في تطبيق مجاني — Permission request: Madinah mushaf page fonts in a free app» — waiting for the answer |
 
 ---
 

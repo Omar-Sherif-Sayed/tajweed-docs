@@ -7,7 +7,7 @@
 | **Why** | (1) **F12, F23, F24, F38** — «حصن المسلم» as «رسالة الحرمين» publishes it: the whole book, fully voweled, with its references, and 31 translations (English, Urdu, Persian, Swahili, French, Spanish, Turkish, Russian, Indonesian, Bengali, Chinese, Hindi among them). Its terms of use reserve every text («جميع المحتويات… ملك لنا») and allow links only (`prh.gov.sa/ar/terms-of-use`, read 2026-11-29). (2) **F9** — the adhan of the Haram's muezzins (Sheikh Ali Ahmad Mulla among them): no licensed recording was found (`docs/data-sources/candidates-2026-11-27.md` §2) |
 | **How** | WhatsApp: the short message below, with the full letter attached (as a PDF made from this page) |
 | **Before sending** | The author fills in the fields in square brackets (his mobile number is kept out of this public repository) |
-| **Status** | ◐ the short message sent by the author on WhatsApp 2026-12-06; the full letter follows in the same chat, as a PDF (the short message says «التفاصيل في الخطاب المرفق») |
+| **Status** | ⏸ sent by the author on WhatsApp 2026-12-06 — the short message, then the full letter as a PDF in the same chat (with his e-mail and the Hijri date; no phone line — WhatsApp shows the number) — waiting for the answer |
 
 ---
 

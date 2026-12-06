@@ -64,8 +64,8 @@ declared by the screen — one shared component `tj-listen` and one service).
    equal **one whole ayah and only one** in the Quran, or the text gives its reference (surah and number) and the words
    agree with that ayah; otherwise it is skipped with a pause. ⚠ A quote of **part** of an ayah needs the timing of
    each word: mp3quran gives the ayah's timing only; the Quran Foundation gives word timings for some recitations
-   (☐ whether al-Minshawi murattal is one, and its terms). Until then a part is skipped with a pause — never the whole
-   ayah played for a part.
+   (✔ 2026-12-06: al-Minshawi murattal is one — `chapter_recitations:9`, §14). Until it is built a part is skipped with
+   a pause — never the whole ayah played for a part.
 4. The six screens of §5 first.
 
 ## 8. The voices — what exists (searched 2026-12-01; ☐ each licence read on its own page before use)
@@ -149,7 +149,7 @@ Made once and kept; a text that changes is made again.
   listener** (our screen: «صوت آلي»); Microsoft gives 12 months' notice before removing a prebuilt voice.
 - ⚠ **Our content's own terms:** the tafsirs and translations come from the Quran Foundation, whose terms allow their content to
   be shown in the app only and forbid redistribution (§7.1); they do not say whether it may be sent to another
-  service or turned into audio — so that needs **their written permission**; until then they are not read by a machine voice. HadeethEnc permitted its
+  service or turned into audio — so that needs **their written permission**; until then they are not read by a machine voice. **✔ Given 2026-12-06 — §14.** HadeethEnc permitted its
   content in the app; reading it aloud is a new form — a short letter to them is advised. **This applies to an
   open-source voice too** (the audio is made from their text either way), only the Microsoft part disappears.
 
@@ -167,7 +167,8 @@ Made once and kept; a text that changes is made again.
   backend only returns the address, never the bytes. Same as the recitations: the browser or phone fetches a file only
   when the listener presses «استمع».
 - **Speed:** pages do not load any audio, so the app is not slowed. The audio is made **once, ahead of time** (a batch
-  job — on a machine with a GPU for an open model, or Azure's batch synthesis), never on the live server while a
+  job — on a machine with a GPU for an open model, or Azure's real-time API called by our job; **not** Azure's batch
+  synthesis, which stores the input text — §14), never on the live server while a
   visitor waits. Bandwidth: 1,000 listens a day of 3 minutes ≈ 22 GB a month — within a small server's allowance.
 - **Time to make it with an open model on this laptop (RTX 3050 Ti):** roughly as long as the audio itself or less —
   the Arabic hadiths with explanations ≈ tens of hours of GPU time, run once.
@@ -208,3 +209,25 @@ set aside: their Docker image is removed; the eight samples are kept in his priv
    voices the visitor may pick from (§7.1).
 3. The plan of the code (tables, the batch job, the storage folder, the `tj-listen` component) written for his
    approval before any code (§1: plan, ask, then code); a database change lists its tables and columns first.
+
+## 14. The Quran Foundation's answer (2026-12-06) and what it changes
+
+Letter 17 answered (`docs/permissions/answers/17-quran-foundation-2026-12-06.md`):
+
+1. **Their tafsirs and translations may be read aloud.** The audio is treated like its text: kept on our server only
+   while the text is synced (Content Sync, at least every 7 days), made again when the text changes, **deleted with
+   the text or when our Quran Foundation access ends**. So, unlike the rest of the audio (§12), this audio is never
+   kept after that account ends — the audio table records each file's source so it can be removed with it.
+2. **Conditions:** the voice labelled «صوت آلي»; each tafsir and translation credited by name beside the player; no
+   sample review needed.
+3. **The speech service must not keep the text or train on it.** Microsoft's page «Data, privacy, and security for text
+   to speech» (updated 2026-11-24, read 2026-12-06): the **real-time** API does not retain the text or the audio;
+   **batch synthesis stores the input text** until deleted; nothing explicit about training on prebuilt-voice input.
+   ⇒ **Their texts go to Azure through the real-time API only, never batch synthesis** (our own job calls it, one text
+   after another, ahead of time — the app's speed is unchanged, §11); letter 15 asks Microsoft to confirm in writing
+   (question 5). Until that answer, their texts wait; HadeethEnc's wait for letter 18.
+4. **Al-Minshawi's word timings:** `chapter_recitations:9` in Content Sync, measured on **their** chapter audio files.
+   A part of an ayah quoted inside a tafsir can then be played exactly (§7 point 3). ☐ On our account: that the
+   resource is offered, which recording it is (compared with the one we play from mp3quran), and the terms for
+   streaming their audio in the app.
+

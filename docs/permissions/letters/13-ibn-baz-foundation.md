@@ -6,7 +6,7 @@
 | **Address** | **zad.prog@gmail.com** — the only address the official site gives, on its privacy page (`binbaz.org.sa/privacy-policy`, read 2026-12-01; the site has no contact page — `/contact-us` answers 404) |
 | **Why** | **F40 guides**: the rituals as a named book states them — the Shaykh's «التحقيق والإيضاح لكثير من مسائل الحج والعمرة والزيارة» and «كيفية صلاة النبي ﷺ». The site publishes no terms of reuse (`docs/data-sources/candidates-2026-11-27.md` §2) |
 | **Before sending** | The author fills in the fields in square brackets |
-| **Status** | ☐ ready — the author sends it |
+| **Status** | ⏸ sent by the author 2026-12-06 — waiting for the answer |
 
 ---
 

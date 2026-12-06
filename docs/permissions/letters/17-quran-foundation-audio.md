@@ -5,7 +5,7 @@
 | **To** | Quran Foundation — Content APIs |
 | **Address** | developers@quran.com (the address on api-docs.quran.foundation) |
 | **Why** | The read-aloud feature (`docs/plan/read-aloud-plan.md` §10.3): the tafsirs and translations of the meanings come from the Quran Foundation through Content Sync. Their Developer Terms allow showing the content in the app and forbid redistributing it; they do not say whether the text may be sent to a speech service (Azure, or an open model on our own server) and kept as audio. Until they answer, the tafsirs and translations are not read by a machine voice. Also asked: word-level timings of al-Minshawi's murattal (§7 point 3 — playing a part of an ayah quoted inside a tafsir) |
-| **Status** | ⏸ sent by the author 2026-12-06 — waiting for the answer |
+| **Status** | ✔ sent and answered 2026-12-06 — **yes** to all three, with conditions ([../answers/17-quran-foundation-2026-12-06.md](../answers/17-quran-foundation-2026-12-06.md)) |
 
 ---
 

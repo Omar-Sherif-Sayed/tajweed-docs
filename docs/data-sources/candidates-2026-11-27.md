@@ -26,6 +26,11 @@ publishes **on its official site** — so nothing can be copied until the book i
 (a line can be added to the follow-up of letter 01c). Copies on other sites (saaid.org, archive.org) are not the
 official site and are not used.
 
+**2026-12-06 (the author): «التجويد الميسر» is one tajweed source, not the only one.** The tajweed section (F6) is
+to take more than one trusted source, explained in more than one way (text, audio, examples from recitation), each
+item under its own source; letter 01d now says so and also asks the Complex for its other tajweed publications.
+☐ Research of further tajweed sources and their rights.
+
 **Translations of the meanings — the author asked the agent to choose and check («راجع كويس كل شيء بتركيز»).** The
 rule: a translation **reviewed by QuranEnc** (the Islamic Content Service Association with the Rowwad Translation
 Center — its list read 2026-11-29) **and offered by the Quran Foundation** (so the backend syncs it under the terms we

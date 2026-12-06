@@ -7,7 +7,7 @@
 | **Why** | (1) **F12, F23, F24, F38** — «حصن المسلم» as «رسالة الحرمين» publishes it: the whole book, fully voweled, with its references, and 31 translations (English, Urdu, Persian, Swahili, French, Spanish, Turkish, Russian, Indonesian, Bengali, Chinese, Hindi among them). Its terms of use reserve every text («جميع المحتويات… ملك لنا») and allow links only (`prh.gov.sa/ar/terms-of-use`, read 2026-11-29). (2) **F9** — the adhan of the Haram's muezzins (Sheikh Ali Ahmad Mulla among them): no licensed recording was found (`docs/data-sources/candidates-2026-11-27.md` §2) |
 | **How** | WhatsApp: the short message below, with the full letter attached (as a PDF made from this page) |
 | **Before sending** | The author fills in the fields in square brackets (his mobile number is kept out of this public repository) |
-| **Status** | ⏸ sent by the author on WhatsApp 2026-12-06 — the short message, then the full letter as a PDF in the same chat (with his e-mail and the Hijri date; no phone line — WhatsApp shows the number) — waiting for the answer |
+| **Status** | ⏸ sent by the author on WhatsApp 2026-12-06 — the short message, then the full letter as a PDF in the same chat (with his e-mail and the Hijri date; no phone line — WhatsApp shows the number). **The same day an automatic support message** ([../answers/12-risalat-al-haramain-2026-12-06.md](../answers/12-risalat-al-haramain-2026-12-06.md)) — not an answer; the follow-up below is to be sent in the same chat |
 
 ---
 
@@ -49,3 +49,17 @@
 البريد الإلكتروني: [البريد]
 الجوال: [رقم الجوال]
 التاريخ: [التاريخ الهجري]
+
+---
+
+**Follow-up (2026-12-06), after the automatic reply — in the same WhatsApp chat**
+
+وعليكم السلام ورحمة الله وبركاته، وجزاكم الله خيرًا على الرد.
+طلبي باختصار (والتفاصيل في الخطاب المرفق أعلاه):
+١. الإذن باستعمال كتاب «حصن المسلم» كما تنشره منصة «رسالة الحرمين» — نصه العربي وترجماته — داخل تطبيق «تجويد - القرآن
+الكريم وعلومه» (مجاني بالكامل، بلا إعلانات)، دون أي تعديل، منسوبًا إلى «رسالة الحرمين» مع رابط الصفحة.
+٢. هل للرئاسة تسجيلات رسمية لأذان المسجد الحرام والمسجد النبوي يُؤذن باستعمالها في تنبيه الأذان داخل التطبيق، منسوبةً
+إلى الرئاسة؟
+وإن لم يكن هذا الرقم هو المختص بذلك، فنرجو إحالة الطلب إلى الإدارة المختصة أو إفادتنا بعنوانها (بريد إلكتروني أو نموذج).
+وجزاكم الله خيرًا.
+

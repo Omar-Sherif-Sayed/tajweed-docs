@@ -1,4 +1,9 @@
-# F12 adhkar from «حصن المسلم» — plan for the author's approval (2026-12-08)
+# F12 adhkar from «حصن المسلم» — the plan, approved and built (2026-12-08)
+
+**Status: ✔ approved by the author on 2026-12-08 («Approved, build it» — the five tables, the book's text as a public
+file, the ayahs from Tanzil, the counts from the reviewed list; the Quran passages' columns changed as in §3, «موافق
+(المقترح)») and built the same day: `tajweed-backend` 1a043c4 (migration 1.7.0 / 1.7.1, module `adhkar`),
+`tajweed-frontend` 051286d (`/adhkar`, the virtues page). What was built: §6.**
 
 ## The author's decisions (2026-12-07)
 
@@ -37,7 +42,7 @@ the line) and the **footnote marks** (black, small and raised), and the quote ma
 **The Quran inside the book** (Ayat al-Kursi, the last two ayahs of al-Baqarah, al-Ikhlas and al-Muawwidhatayn, 3:190 –
 200, the ayahs of «فضل الذكر» …): each is marked by its footnote («سورة البقرة، الآية: ٢٥٥»). By §6.1 the
 application shows **the ayahs from the Tanzil text it ships**, by surah and ayah, not the book's copy (which is in
-everyday spelling in places, e.g. «وَاشْكُرُواْ»). ☐ The author confirms (question 3).
+everyday spelling in places, e.g. «وَاشْكُرُواْ»). ✔ The author approved (2026-12-08).
 
 ## 2. The virtues (F29) — 52, each with the book's takhrij
 
@@ -53,7 +58,7 @@ Each is shown verbatim with the book's takhrij as the book gives it (often with 
 times) — the book's takhrij says Ibn al-Sunni has it raised to the Prophet ﷺ and Abu Dawud as a Companion's saying,
 and «صحّح إسناده شعيب وعبدالقادر الأرناؤوط». It is shown with exactly that takhrij.
 
-## 3. The tables — ☐ for the author's approval (migration 1.7.0, module `adhkar`)
+## 3. The tables — ✔ approved 2026-12-08 (migration 1.7.0, module `adhkar`)
 
 | Table | Columns |
 | --- | --- |
@@ -63,10 +68,16 @@ and «صحّح إسناده شعيب وعبدالقادر الأرناؤوط». 
 | `hisn_quran_passage` | `pk_id` serial PK · `footnote_id` integer NOT NULL FK (the footnote that names the ayahs) · `surah_id` smallint NOT NULL FK `surah` · `ayah_from`, `ayah_to` smallint NOT NULL · `created_at`, `updated_at` |
 | `hisn_virtue` | `pk_id` serial PK · `position` smallint NOT NULL UNIQUE · `kind` varchar(20) NOT NULL (`FADL_AL_DHIKR`, `CHAPTER`, `FOOTNOTE`, `ITEM` — named check) · `item_id` smallint NULL FK · `footnote_id` integer NULL FK · `created_at`, `updated_at` |
 
+**Changed with the author's approval (2026-12-08, «موافق (المقترح)»):** `hisn_quran_passage` points at the text that
+holds the passage, not at a footnote — `chapter_id` or `item_id` (one of the two), `occurrence` (the n-th ﴿ ﴾ of that
+text), `surah_id`, `ayah_from`, `ayah_to`, and `word_from` / `word_to` (null = the whole ayah; else where the book
+quotes part of an ayah, counted in Tanzil's words) — because several passages have no footnote of their own and some
+quote part of an ayah. `hisn_chapter` also holds the preface as −1.
+
 The text is never repeated: a virtue points at the dhikr or the footnote it comes from. sunnah.com's own text and
 English stay in the `sunnah_*` tables of 1.6.0 (database only, their terms), joined by `sunnah_hadith_number`.
 
-**Where the book's text is kept (☐ question 2).** Recommended: a content file in `tajweed-backend`
+**Where the book's text is kept (✔ the public file, 2026-12-08).** Recommended: a content file in `tajweed-backend`
 (`src/main/resources/content/hisn-almuslim/`), imported by a Java migration that checks its SHA-256 and its counts
 (132, 267, 314) — as the Quran text is — and a `content_source` row (the book, the official site, «the author's
 printed notice: free to print and distribute, unchanged», the PDF's SHA-256), which also puts it on the Sources page.
@@ -74,7 +85,7 @@ The notice allows the book to be copied unchanged and free, so a public file is 
 private. The alternative: the same file kept privately and loaded into the database only.
 
 `repeat_count` is filled from a reviewed list (`content/reviewed/hisn-repeat-counts.csv`) that quotes the book's own
-words for every count — e.g. 3 for «ثلاث مرات», 100 for «مائة مرة» — for the author to read (☐ question 4).
+words for every count — e.g. 3 for «ثلاث مرات», 100 for «مائة مرة» — for the author to read (✔ approved 2026-12-08).
 
 ## 4. Endpoints and screens (after the tables are approved)
 
@@ -95,3 +106,27 @@ words for every count — e.g. 3 for «ثلاث مرات», 100 for «مائة �
 2. The book's text as a file in the public `tajweed-backend` (recommended), or private and in the database only?
 3. The ayahs inside the book shown from the Tanzil text the application ships (recommended, §6.1)?
 4. The counts from the reviewed list quoting the book's words?
+
+✔ All four answered «Approved, build it» (2026-12-08).
+
+## 6. What was built (2026-12-08)
+
+- **Backend** (`tajweed-backend` 1a043c4): migration 1.7.0 (the five tables) and `V1_7_1__ImportHisnAlMuslim` — the
+  book from `content/hisn-almuslim/hisn-almuslim.json` (134 parts with the preface and «فضل الذكر», 267 adhkar, 314
+  footnotes, 27 Quran passages, 52 virtues) and the 22 counts from `content/reviewed/hisn-repeat-counts.csv`, after both
+  files' SHA-256, the order, every mark, every passage and every count's words are checked; two `content_source` rows;
+  module `adhkar` — `GET /v1/adhkar/chapters`, `/v1/adhkar/chapters/{number}`, `/v1/adhkar/virtues`; the Quran of
+  every passage served from Tanzil's text, cut at the quoted words; each dhikr with its sunnah.com link (`urn` when
+  synced, else `hisn:{n}`) and English when synced. Its integration test checks every part (marks, passages), the
+  ayahs against Tanzil (2:152, part of 33:35, «الم», Ayat al-Kursi, 3:190 – 200, the three surahs of dhikr 76), the
+  counts and the virtues.
+- **Dhikr 76** (found in the browser check): page 57 prints the bracket before al-Falaq the other way and «﴾(ثلاث
+  مرات)» after al-Nas, so the two surahs were not recognised as Quran; both brackets restored as dhikrs 70 and 99
+  print them — now all three surahs come from Tanzil (passages 25 → 27).
+- **Web** (`tajweed-frontend` 051286d): `/adhkar` (the parts, searchable, both sources and the book's notice),
+  `/adhkar/:chapter?d=<number>` (one dhikr at a time, its takhrij, the book's words for its count, its page, its
+  sunnah.com link, a counter at the bottom that counts down with a short vibration and opens the next dhikr); the
+  virtues page's «من «حصن المسلم»» section with the 52 virtues, each linked to its dhikr; the misbaha links to the
+  adhkar; texts in the 22 languages. Checked in the browser against a separate local backend (dhikr 76, the counter
+  3 → 2 → 1 → dhikr 77, the virtues, the English interface).
+- **The author's own backend** gets the tables when it is restarted (Flyway runs 1.7.0 and 1.7.1 at start).

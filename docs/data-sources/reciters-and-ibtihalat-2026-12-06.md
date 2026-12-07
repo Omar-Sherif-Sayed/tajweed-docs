@@ -291,6 +291,9 @@ al-Din Tubar and others — from a source that owns them or allows their use.
 
 1. **Group A** — add all 113 complete Hafs moshafs (each file checked first), or a list you choose? ✔ **The author (2026-12-07): all.**
 2. **Group B** — add the 36 complete moshafs of other riwayat, listening only? ✔ **The author (2026-12-07): all.**
-3. **Group C** — leave them out, or any of them by name?
+3. **Group C** — leave them out, or any of them by name? ✔ **The author (2026-12-07): «ضيفها عادي مافيش مشكلة» — added**,
+   78 of 81 (`tajweed-backend` rows 245 – 322, each with its surahs listed). **Held: rows 73, 74 and 81 of the table (mp3quran 183,
+   184, 185) — recitations by women**; scholars of the Sunnah differ on men listening to a woman's recitation, so they
+   wait for the author's decision.
 4. **The ibtihalat section** — a new feature (F52 «الابتهالات»); it waits for the Egyptian Radio's permission
    (letter 14 + its address). Who checks the words of each ibtihal, and is one with a disputed phrase left out?

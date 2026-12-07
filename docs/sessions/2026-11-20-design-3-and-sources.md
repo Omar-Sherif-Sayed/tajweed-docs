@@ -413,6 +413,16 @@ his approval (`docs/plan/sunnah-com-plan.md`); 149 moshafs added in `tajweed-bac
 to hold the rare recordings, concerts, ibtihalat and adhans — letter 14 rewritten for all of them
 (`docs/data-sources/rare-recordings-2026-12-07.md`).
 
+## 2026-12-07, later — the incomplete moshafs, sunnah.com's collections
+
+The author asked for the PowerShell line that sets `SUNNAH_API_KEY` (given in the chat, reading the key from a prompt so
+that it never appears in the history), told the agent to add the incomplete moshafs, and answered the three questions
+of the sunnah.com plan: every collection, English and the other languages shown with sunnah.com as the source, the
+tables approved. Done: 78 incomplete moshafs added with every file checked (three of women reciters held for his
+decision); migration 1.6.0 and `SunnahComSync` in the backend, tested against a local server (the daily limit, the
+pause, the resume); `/v1/hadith-collections`; the web's «كتب الحديث» tab. Not yet seen with real data: the first sync
+waits for the key; the web page was checked by its tests and build, not in the browser.
+
 ## Pages read
 
 - https://raw.githubusercontent.com/batoulapps/adhan-js/master/LICENSE (and adhan-java, adhan-swift)

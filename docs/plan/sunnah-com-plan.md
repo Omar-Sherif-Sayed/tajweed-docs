@@ -1,6 +1,10 @@
 # Sunnah.com: the hadith collections in the backend (proposal, 2026-12-07)
 
-Status: **⏸ waiting for the author's approval of the tables (§3) and of the questions (§6).** No code has been written.
+Status: **✔ approved by the author and built (2026-12-07)** — «ضيف كل الكتب اللي تقدر تضيفها دلوقتي - الانجليزي منهم عادي
+جيبة ولو لغات تانية مش مشكلة … موافق علي الجداول طالما أنت شايف ان ده ال best practice». Built in `tajweed-backend`
+(migration 1.6.0, `SunnahComSync`, `/v1/hadith-collections`) and `tajweed-frontend` (`/hadith/collections`). The
+answers and the changes from this proposal are in §7. ⏸ The first sync waits for `SUNNAH_API_KEY` in the backend's
+environment (the author).
 
 Why: sunnah.com gave the API key on 2026-12-07 ([`../permissions/answers/19-sunnah-com-2026-12-07.md`](../permissions/answers/19-sunnah-com-2026-12-07.md)).
 Its terms require our own copy, refreshed at least monthly, at no more than 5 requests a second and 5,000 a day. This
@@ -78,3 +82,19 @@ to sunnah.com. Search inside the collections comes later.
 2. **English:** stored, but shown only after each collection's translator is recorded from sunnah.com's pages (§6.10).
    Is that right?
 3. **The tables of §3:** approved as they are?
+
+## 7. The author's answers and what was built (2026-12-07)
+
+1. ✔ **Every collection the API has** — the sync reads `/collections` and takes all of them.
+2. ✔ **English and every other language the API gives are shown**, credited to sunnah.com — the author: sunnah.com is the
+   official, trusted source, and its name is shown with each text. This replaces the rule proposed in §6.2 and in
+   `docs/permissions/answers/19-sunnah-com-2026-12-07.md`. An Arabic interface shows the Arabic text; any other
+   interface shows every language received.
+3. ✔ **The tables approved**, with four changes found while building: a `position` column on collections, books,
+   chapters and hadiths (their order kept); a hadith unique in its **book**, not its collection (Malik's Muwatta numbers
+   every book from 1); `urn` indexed but not unique and `graded_by` nullable (as the API gives them); `content_sync`
+   gains the status `PAUSED` (the day's limit reached). Every column: `tajweed-backend/docs/database/README.md`.
+4. The sync: 4 requests a second, at most 4,500 a UTC day (the count kept in `content_sync`), it pauses and goes on the
+   next hour of the next day from the first book not fetched; a book refreshed after 25 days (their rule: monthly); a
+   404 for a collection without books read as empty; nothing deleted unless the new list holds 90 % of the stored one.
+   Every hadith links to `https://sunnah.com/urn/{urn}` (checked in the browser: it opens the hadith's page).

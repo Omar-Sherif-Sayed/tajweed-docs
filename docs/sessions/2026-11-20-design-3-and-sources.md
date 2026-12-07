@@ -448,6 +448,19 @@ until it ends or reaches 4,500 requests in the UTC day, and more runs add nothin
 all, so one or two days. Then «نزله وأقرأه»: the official PDF of Hisn al-Muslim was downloaded and read page by page
 (kept privately; findings in `docs/permissions/answers/04-hisn-almuslim-printed-notice-2026-12-07.md`).
 
+Then the author decided (2026-12-07, night): no letter about the book — the Sheikh wanted it spread; both sources
+(his official site and sunnah.com) on every dhikr and on the Sources page; the book's text and its fuller tashkeel,
+compared with sunnah.com; every virtue the book states into the virtues section. On 2026-12-08 the text was taken from
+the official PDF without typing: its fonts keep the name of every glyph, and a decoder (kept privately with the PDF)
+turned the names into letters and marks, put each mark on its letter and rebuilt the lines right to left — p. 33's
+unnamed fonts matched by shape. Result: 132 chapters, 267 adhkar, 314 footnotes, every footnote tied to its mark;
+260 of sunnah.com's 268 entries match letter for letter, the other 8 explained (one real wording difference, 133);
+the book has 0.83 marks per letter, sunnah.com 0.59; three marks the decoder had misplaced were corrected against the
+page images. The virtues: 52 entries (4 ayahs and 9 hadiths of «فضل الذكر», 18 adhkar of the three «فضل» chapters,
+19 footnotes, 2 adhkar). The plan and the five tables went to the author (`docs/plan/adhkar-hisn-plan.md`); the
+web's Sources page got the list of the sites the content comes from, the Sheikh's site and sunnah.com first
+(`tajweed-frontend` ea80607).
+
 ## Pages read
 
 - https://raw.githubusercontent.com/batoulapps/adhan-js/master/LICENSE (and adhan-java, adhan-swift)

@@ -65,24 +65,25 @@ machine** (`ai-agent-workspace\Tajweed\sources\hisn-almuslim\`), never in a repo
   each with one or two sources of its takhrij in a footnote. «فضل الذكر» first, then **132 chapters and 267 numbered
   adhkar** (the last: chapter 132 «من أنواع الخير والآداب الجامعة», no. 267), the index, the author's other books and
   the translations of Hisn al-Muslim.
-- **Its text cannot be copied from the PDF:** the fonts' text layer is broken (the letters come out as other
-  scripts' characters). It is a reference to read, not a text to import — and nothing is retyped (§6).
+- **Its text layer is broken** (the letters come out as other scripts' characters) — **but its fonts keep the name
+  of every glyph**: on 2026-12-08 the whole text was rebuilt from those names, nothing typed (below).
 - **sunnah.com's `hisn` compared:** the same 132 chapters and the same numbering (1 – 267; 268 entries). In the items
   compared (1 – 4) the **words are the same**, but **the marks and spelling differ** (sunnah.com writes tatweel and
   fewer marks, e.g. «الحَمْـدُ لِلّهِ … أَحْـيانا» where the book has «الْحَمْدُ للهِ … أَحْيَانَا»), and **the
   takhrij footnotes are missing** from its Arabic. So sunnah.com's copy is not the book unchanged: shown alone it
   would break condition 2.
 
-**Where that leaves F12.** The permission exists (the printed notice, and the author's own wish), but no digital text
-of the book that is exactly the book has been found: the official PDF's text cannot be extracted, «رسالة الحرمين»
-reserves its text, sunnah.com's differs in marks and lacks the takhrij. The clean way is to ask the rights holders
-for the digital text of the official edition (Word or text) together with a confirmation — a new letter, since
-letter 04 has had no answer in 17 days.
+**Where that left F12 (2026-12-07).** No digital text that is exactly the book had been found, and a new letter
+was proposed. The author decided otherwise (below).
 
-## What follows
+## The author's decision (2026-12-07) and the text taken from the PDF (2026-12-08)
 
-- The author decides: whether the printed notice is enough for the application (letter 04 kept open for a
-  confirmation); ✔ the official PDF downloaded and read (2026-12-07, above); and which text F12 uses — a new
-  letter asking for the official digital text (recommended), or sunnah.com's copy with its differences said plainly.
-- Before any code: the plan for F12 (which text, how its references and counts are kept, the tables) goes to the
-  author first (§1).
+> «لا أنا مش مع إرسال إيميلات تخص الكتاب / الشيخ نفسه رحمه الله عليه عاوز كتابه يتنشر هانعتمد علي كده …»
+
+- **No letter.** The permission relied on is the book's printed notice and the Sheikh's wish that it be spread.
+  Letter 04 (2026-11-20) stays as it is; nothing more is sent.
+- **Both sources** on every dhikr and on the Sources page: the official site (binwahaf.com) and sunnah.com.
+- **The text and tashkeel are the book's**, taken from the official PDF by its glyph names — 132 chapters, 267 adhkar,
+  314 footnotes; compared with sunnah.com: 260 of 268 match letter for letter, one real wording difference (133).
+- **Every virtue** the book states goes to F29 — 52 entries.
+- The details, the tables and the author's four questions: `../../plan/adhkar-hisn-plan.md`.

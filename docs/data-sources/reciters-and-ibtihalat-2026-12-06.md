@@ -294,6 +294,7 @@ al-Din Tubar and others — from a source that owns them or allows their use.
 3. **Group C** — leave them out, or any of them by name? ✔ **The author (2026-12-07): «ضيفها عادي مافيش مشكلة» — added**,
    78 of 81 (`tajweed-backend` rows 245 – 322, each with its surahs listed). **Held: rows 73, 74 and 81 of the table (mp3quran 183,
    184, 185) — recitations by women**; scholars of the Sunnah differ on men listening to a woman's recitation, so they
-   wait for the author's decision.
+   wait for the author's decision. ✔ **The author, the same day: «موافق علي ال 3 قارئات عادي ولو في غيرهم تمام» — added**
+   (rows 323 – 325); all 81 of group C are now in. No other moshaf of mp3quran is left out.
 4. **The ibtihalat section** — a new feature (F52 «الابتهالات»); it waits for the Egyptian Radio's permission
    (letter 14 + its address). Who checks the words of each ibtihal, and is one with a disputed phrase left out?

@@ -401,6 +401,18 @@ to its middle (`tajweed-frontend` da12b44, checked on pages 1, 5 and 255). The r
 (`docs/plan/read-aloud-plan.md`): the device's voice or our server's, a device without a male voice, ayahs quoted
 inside other text, the first screens. The browser pane on this machine has «Microsoft Naayf» (Arabic, male).
 
+## 2026-12-07 — sunnah.com's key, every complete moshaf, Maspero's address, rare recordings
+
+The author: delete the 16 GB of voice models if still there; he made his Azure account and listened to several voices;
+two e-mails from sunnah.com; add all of groups A and B; Maspero still has no address, search more; and look for rare
+recordings, concerts and old recitations of al-Minshawi, Abdul Basit and the others. Done: the model cache deleted
+(16 GB; the samples kept); sunnah.com's terms recorded without the key or the staff's name, the import proposed for
+his approval (`docs/plan/sunnah-com-plan.md`); 149 moshafs added in `tajweed-backend` after checking every file
+(176 reciters, 244 recitations; the migration reads four labels and one riwayah name written differently);
+`quran@maspero.eg` found on the radio app's Google Play page, and the radio's official site `misrquran.gov.eg` found
+to hold the rare recordings, concerts, ibtihalat and adhans — letter 14 rewritten for all of them
+(`docs/data-sources/rare-recordings-2026-12-07.md`).
+
 ## Pages read
 
 - https://raw.githubusercontent.com/batoulapps/adhan-js/master/LICENSE (and adhan-java, adhan-swift)

@@ -289,8 +289,8 @@ al-Din Tubar and others — from a source that owns them or allows their use.
 
 ## 3. Questions for the author
 
-1. **Group A** — add all 113 complete Hafs moshafs (each file checked first), or a list you choose?
-2. **Group B** — add the 36 complete moshafs of other riwayat, listening only?
+1. **Group A** — add all 113 complete Hafs moshafs (each file checked first), or a list you choose? ✔ **The author (2026-12-07): all.**
+2. **Group B** — add the 36 complete moshafs of other riwayat, listening only? ✔ **The author (2026-12-07): all.**
 3. **Group C** — leave them out, or any of them by name?
 4. **The ibtihalat section** — a new feature (F52 «الابتهالات»); it waits for the Egyptian Radio's permission
    (letter 14 + its address). Who checks the words of each ibtihal, and is one with a disputed phrase left out?

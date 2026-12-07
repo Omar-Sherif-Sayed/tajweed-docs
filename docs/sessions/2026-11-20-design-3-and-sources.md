@@ -428,6 +428,21 @@ Then the author set the key, restarted IntelliJ and the agent, and approved the 
 that `hasBooks` / `hasChapters` come as «yes» / «no», which the sync had read as booleans (chapters would have been
 skipped); fixed, and the test now uses the real form. His backend was not running, so no sync has run yet.
 
+Then the author asked whether Hisn al-Muslim may be used for the adhkar — «أتأكد إن الكتاب نفسه يسمح بكده» — and said
+his backend and web were running. The book's own rights page (the 42nd printing, 1436H, read in the archive.org scan's
+text layer) lets anyone print and distribute it free of charge, without deletion, addition or change, with «وقف لله
+تعالى» on the cover; recorded in `docs/permissions/answers/04-hisn-almuslim-printed-notice-2026-12-07.md`, with what
+it means for an application (the whole book, unchanged, with its references; translations not covered). The
+Sheikh's official site, binwahaf.com, has the book as a PDF (1.9 MB) — not downloaded: it waits for his OK. sunnah.com's
+`hisn` (132 chapters, 268 items) has the Arabic dhikr without the book's references, so alone it is not the whole book.
+
+The «كتب الحديث» page was checked in the browser (the empty state). The first sync did not run at :15: the laptop
+had slept, and then the job ran but saw no key — IntelliJ had been open since 2026-12-02, before the key was set, and
+every program it starts inherits its old environment. The author closed and reopened IntelliJ; with the cron set to
+every minute for one run (his request; reverted at once, never committed) the sync began at 23:29: 29 collections,
+97 books of al-Bukhari, about 600 hadiths in Arabic and English in the first minute, shown on the web page with their
+grades and links. The rest (about 265,000 hadiths at 4,500 requests a day) fills over several days, by itself.
+
 ## Pages read
 
 - https://raw.githubusercontent.com/batoulapps/adhan-js/master/LICENSE (and adhan-java, adhan-swift)
@@ -445,3 +460,4 @@ skipped); fixed, and the test now uses the real form. His backend was not runnin
 - https://repo1.maven.org/maven2/ (metadata of Spring Boot and each library) · https://www.postgresql.org/versions.json · https://services.gradle.org/versions/current
 - https://api-docs.quran.foundation/legal/developer-privacy/ · https://api-docs.quran.foundation/docs/tutorials/faq/ · https://api-docs.quran.foundation/legal/developer-terms/ · https://api-docs.quran.foundation/docs/quickstart/ · https://www.mp3quran.net/api/v3/radios?language=ar (and language=eng)
 - https://quranenc.com/ar/home/contact_us · https://binothaimeen.net/ · https://al-badr.net/contact · https://www.mp3quran.net/ar/contact-us · https://everyayah.com/ · https://binwahaf.com/ · https://apps.apple.com/app/id1439791907 · https://hisn-almuslim.com/
+- https://archive.org/details/7sn-muslem · https://archive.org/stream/7sn-muslem/7sn_muslem_djvu.txt · https://binwahaf.com/ar/book/854/ · https://binwahaf.com/ar/audio-book-series/897/ · https://sunnah.com/hisn · https://api.sunnah.com/v1/collections/hisn (and its books, chapters, first hadiths — 2026-12-07)

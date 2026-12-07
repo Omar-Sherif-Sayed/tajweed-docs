@@ -49,9 +49,40 @@ publisher (for example sunnah.com's English, which names no translator) and need
 | «رسالة الحرمين» — `risala.prh.gov.sa/ar/content/51` | The whole book, fully voweled, with its references; 31 translations | Its terms reserve every text — letter 12, no answer yet |
 | The 42nd printing (archive.org scan) | The whole book, scanned | The text layer is machine-read and garbled — **never copied from**; only for reading the notice |
 
+## The official PDF, read 2026-12-07 (the author: «نزله وأقرأه»)
+
+Downloaded with the author's permission from `binwahaf.com/ar/book/854/` — 1,922,580 bytes, SHA-256
+`50d539829d29a66215e4bd048aec982cd9a7ab87fcd87f6410765c69f829cbb9`, 161 pages. **Kept privately on the author's
+machine** (`ai-agent-workspace\Tajweed\sources\hisn-almuslim\`), never in a repository: the site says «جميع الحقوق
+محفوظة». Read page by page as images.
+
+- **The edition:** the cover names «دار السلام للطباعة والنشر والتوزيع والترجمة»; the title page «سلسلة مؤلفات سعيد بن
+  علي بن وهف القحطاني (٧٧)». The preface is dated Safar 1409H. **There is no rights page** — page 3 is blank —
+  so this copy neither repeats nor withdraws the printed notice above.
+- **The author's own wish, in his preface:** he asks Allah to benefit with the book whoever reads it, prints it or
+  is a cause of spreading it («مَنْ قَرَأَهُ، أَوْ طَبَعَهُ، أَوْ كَانَ سَبَباً فِي نَشْرِهِ»).
+- **What the book is:** an abridgement of his «الذكر والدعاء والعلاج بالرقى من الكتاب والسنة», the dhikr's text only,
+  each with one or two sources of its takhrij in a footnote. «فضل الذكر» first, then **132 chapters and 267 numbered
+  adhkar** (the last: chapter 132 «من أنواع الخير والآداب الجامعة», no. 267), the index, the author's other books and
+  the translations of Hisn al-Muslim.
+- **Its text cannot be copied from the PDF:** the fonts' text layer is broken (the letters come out as other
+  scripts' characters). It is a reference to read, not a text to import — and nothing is retyped (§6).
+- **sunnah.com's `hisn` compared:** the same 132 chapters and the same numbering (1 – 267; 268 entries). In the items
+  compared (1 – 4) the **words are the same**, but **the marks and spelling differ** (sunnah.com writes tatweel and
+  fewer marks, e.g. «الحَمْـدُ لِلّهِ … أَحْـيانا» where the book has «الْحَمْدُ للهِ … أَحْيَانَا»), and **the
+  takhrij footnotes are missing** from its Arabic. So sunnah.com's copy is not the book unchanged: shown alone it
+  would break condition 2.
+
+**Where that leaves F12.** The permission exists (the printed notice, and the author's own wish), but no digital text
+of the book that is exactly the book has been found: the official PDF's text cannot be extracted, «رسالة الحرمين»
+reserves its text, sunnah.com's differs in marks and lacks the takhrij. The clean way is to ask the rights holders
+for the digital text of the official edition (Word or text) together with a confirmation — a new letter, since
+letter 04 has had no answer in 17 days.
+
 ## What follows
 
 - The author decides: whether the printed notice is enough for the application (letter 04 kept open for a
-  confirmation), and whether the agent downloads the official PDF (1.9 MB) from binwahaf.com.
+  confirmation); ✔ the official PDF downloaded and read (2026-12-07, above); and which text F12 uses — a new
+  letter asking for the official digital text (recommended), or sunnah.com's copy with its differences said plainly.
 - Before any code: the plan for F12 (which text, how its references and counts are kept, the tables) goes to the
   author first (§1).

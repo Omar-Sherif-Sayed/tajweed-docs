@@ -461,6 +461,26 @@ page images. The virtues: 52 entries (4 ayahs and 9 hadiths of «فضل الذك
 web's Sources page got the list of the sites the content comes from, the Sheikh's site and sunnah.com first
 (`tajweed-frontend` ea80607).
 
+## 2026-12-08, sixth message — the adhkar of «حصن المسلم» built
+
+The author approved the plan («Approved, build it»): the five tables, the book's text as a public file in
+`tajweed-backend`, the ayahs from Tanzil, the counts from a reviewed list. Building it showed that a passage of the Quran
+in the book is not always named by a footnote, and is sometimes part of an ayah; the agent proposed that
+`hisn_quran_passage` point at the text that holds it (the n-th ﴿ ﴾) with the first and last word when only part of an
+ayah is quoted — the author first asked for the question again in Arabic and whether the table is for Hisn al-Muslim
+only (yes), then approved it («موافق (المقترح)»).
+
+Built: `tajweed-backend` 1a043c4 — migration 1.7.0, `V1_7_1__ImportHisnAlMuslim` (the book's file and the counts, every
+check before a row), module `adhkar` with three endpoints, its integration test; `tajweed-frontend` 051286d — the
+adhkar list and the chapter page with the counter, the virtues page's Hisn section, the misbaha's link, texts in the 22
+languages. Checked in the browser against a separate backend on a fresh database (port 8090, its own container,
+removed after): the search, Ayat al-Kursi from Tanzil, the footnotes, the counter (3 → 2 → 1, then the next dhikr), the
+52 virtues, the English interface. The check found dhikr 76 showing al-Falaq and al-Nas in the book's own letters: page
+57 prints the bracket before al-Falaq the other way and «﴾(ثلاث مرات)» after al-Nas; the generator restores both as
+dhikrs 70 and 99 print them, and the test now checks the three surahs. Also found: on this machine Gradle needs
+`JAVA_TOOL_OPTIONS=-Djdk.net.unixdomain.tmpdir=C:/tmp` (Java cannot make its AF_UNIX pipe under the user's `%TEMP%`) —
+written in `tajweed-backend/AGENTS.md`. The author's own backend gets the tables when he restarts it.
+
 ## Pages read
 
 - https://raw.githubusercontent.com/batoulapps/adhan-js/master/LICENSE (and adhan-java, adhan-swift)

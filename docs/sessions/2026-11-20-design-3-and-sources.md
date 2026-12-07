@@ -423,6 +423,11 @@ decision); migration 1.6.0 and `SunnahComSync` in the backend, tested against a 
 pause, the resume); `/v1/hadith-collections`; the web's «كتب الحديث» tab. Not yet seen with real data: the first sync
 waits for the key; the web page was checked by its tests and build, not in the browser.
 
+Then the author set the key, restarted IntelliJ and the agent, and approved the three held moshafs. They were added
+(rows 323 – 325). One request to sunnah.com with his key (`/collections`) answered 200 with 29 collections — and showed
+that `hasBooks` / `hasChapters` come as «yes» / «no», which the sync had read as booleans (chapters would have been
+skipped); fixed, and the test now uses the real form. His backend was not running, so no sync has run yet.
+
 ## Pages read
 
 - https://raw.githubusercontent.com/batoulapps/adhan-js/master/LICENSE (and adhan-java, adhan-swift)

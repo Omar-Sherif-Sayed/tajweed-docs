@@ -441,7 +441,12 @@ had slept, and then the job ran but saw no key — IntelliJ had been open since 
 every program it starts inherits its old environment. The author closed and reopened IntelliJ; with the cron set to
 every minute for one run (his request; reverted at once, never committed) the sync began at 23:29: 29 collections,
 97 books of al-Bukhari, about 600 hadiths in Arabic and English in the first minute, shown on the web page with their
-grades and links. The rest (about 265,000 hadiths at 4,500 requests a day) fills over several days, by itself.
+grades and links. The rest (about 200,000 hadiths at 4,500 requests a day) fills over several days, by itself.
+
+The author asked whether the requests were used up and whether every minute would load more: no — one run goes on
+until it ends or reaches 4,500 requests in the UTC day, and more runs add nothing; about 4,000 – 5,000 requests in
+all, so one or two days. Then «نزله وأقرأه»: the official PDF of Hisn al-Muslim was downloaded and read page by page
+(kept privately; findings in `docs/permissions/answers/04-hisn-almuslim-printed-notice-2026-12-07.md`).
 
 ## Pages read
 

@@ -481,6 +481,59 @@ dhikrs 70 and 99 print them, and the test now checks the three surahs. Also foun
 `JAVA_TOOL_OPTIONS=-Djdk.net.unixdomain.tmpdir=C:/tmp` (Java cannot make its AF_UNIX pipe under the user's `%TEMP%`) —
 written in `tajweed-backend/AGENTS.md`. The author's own backend gets the tables when he restarts it.
 
+## 2026-12-08 / 09, seventh and eighth messages — the tashkeel switch, Material themed by design 3
+
+The author's seventh message (2026-12-08, with a picture of HadeethEnc's hadith card: «التشكيل» switch, the size, print,
+download, share, copy) and his answers: the shadda is hidden too; the seek bar of the player (dragging, like SoundCloud
+or YouTube) is left for when the feature is built; Angular Material kept; the tashkeel switch per page and a general
+setting, **shown by default**; best practice in everything. Answered for him the same day:
+
+- **PrimeNG 22's terms, read in full** (primeui.dev, its licence and FAQ): PrimeNG 22 and later are under the PrimeUI
+  licence — the Community licence is free for individuals, a key valid 12 months, renewed free, a 30-day grace, without
+  a valid key the deployed app may show a licence notice; the key may not be published, so a fork of our public MIT
+  repositories could not build without its own; the terms may change. PrimeNG 21 stays MIT but its last release
+  (21.1.10, 2026-09-09) accepts Angular ^21 only. The commercial licence: $599 a developer until the end of 2026, then
+  $799. ⇒ Material stays (the decision of 2026-11-16 holds).
+- **The free libraries that follow Angular** (npm, 2026-12-09): Angular Material 22.3.2 (MIT, peer ^22 || ^23 — made
+  by the Angular team, released with every Angular version), @angular/aria 22.3.2 (MIT, headless), Taiga UI 5.36
+  (Apache-2.0), NG-ZORRO 22.2.1 (MIT), Spartan 1.11 (MIT, < 23), ngx-bootstrap 22 / ng-bootstrap 21. Material is the
+  only one released by Angular itself on Angular's own day.
+- **The seek bar**: four styles shown to him (a YouTube-like bar with a tick at every ayah, SoundCloud's waveform, the
+  ayah chips, buttons); recommended: the first on the web, the buttons on the phones; built as our own `tj-seek-bar`;
+  the duration of EveryAyah's files measured once by the backend (a database change, its columns listed when built).
+
+His eighth message, «موافق، ابدأ», to «Material in design 3's colours first, then the tashkeel?»:
+
+- **Material themed by design 3** (`tajweed-frontend` `styles.scss`): every `--mat-sys-*` role Material reads — the
+  surfaces and their containers, primary and its container, secondary, tertiary, the inverse pair — mapped onto the
+  tokens, so a wrapper follows the 28 directions, day and night. New wrappers: `tj-switch` (slide toggle),
+  `tj-icon-button` (icon button with its tooltip).
+- **The tashkeel switch** — a display layer, never a change of the stored text (`shared/utils/tashkeel.ts`): it hides
+  U+064B – U+0652 and U+0670, never a letter or a hamza seat; **the Quran keeps every mark** — Tanzil's passages in the
+  adhkar, the Quran Foundation's `qpc-hafs` spans, and an ayah quoted in ( ), { } or ﴿ ﴾. sunnah.com's `[quran …]`
+  markup, which was shown raw, is removed. On the adhkar, the hadith (HadeethEnc and the collections), the tafsirs and
+  the virtues: a toolbar like HadeethEnc's — the size, copy and share (the text **as received**, with its source),
+  print (that card only).
+- **The switch is held for the hadith and the tafsirs.** The browser check showed al-Tabari's tafsir of 2:255 losing
+  the marks of the ayah in its heading — its `qpc-hafs` spans hold the footnote numbers, and its ayahs are written fully
+  vocalised with nothing around them. A scan of every stored Arabic text (read-only, compared with Tanzil's Simple
+  Clean text) then found ayahs quoted inside hadiths with no bracket: six Quran words or more in a row, vocalised, in
+  about 23 of HadeethEnc's 2,776 texts and 491 of sunnah.com's 45,173 (e.g. HadeethEnc 3384, 9:31; the story of
+  al-Khidr, 18:63). Short phrases also match (لا إله إلا الله), so a length rule alone cannot tell an ayah from a
+  hadith's own words. So the switch is offered only on the adhkar and the virtues of «حصن المسلم»; the hadith and the
+  tafsirs keep their tashkeel until the backend marks the Quran in them — a design for the author to decide. Settings → «النصوص»: the general
+  switch, which clears every section's own choice. Three new icons in design 3's style (copy, share, print — no cross).
+  Texts in the 22 languages. 88 tests, lint clean, the build passes.
+- **Checked in the browser** on the author's running web, its requests sent to a separate backend (port 8090, a fresh
+  container): the morning-and-evening adhkar with the switch off — the book's words without marks, Ayat al-Kursi with
+  all of them; the size; the virtues; the general switch in Settings; a hadith and two tafsirs with the toolbar and no
+  switch.
+- Found on the way: after Docker restarted (all containers «Up 22 minutes»), the author's backend on 8080 answers
+  `/v1/app-info` but every request that reads the database waits until it times out, and the adhkar answer 500 (its
+  tables come with his next restart) — one restart of his backend fixes both.
+- Also learnt: `node tools/sync-design.mjs` rewrites `src/i18n` from `tools/extra-texts.json`; 32 keys typed only into
+  `src/i18n` in earlier commits were moved into it (no text changed), and the rule is in `tajweed-frontend/AGENTS.md`.
+
 ## Pages read
 
 - https://raw.githubusercontent.com/batoulapps/adhan-js/master/LICENSE (and adhan-java, adhan-swift)
@@ -499,3 +552,4 @@ written in `tajweed-backend/AGENTS.md`. The author's own backend gets the tables
 - https://api-docs.quran.foundation/legal/developer-privacy/ · https://api-docs.quran.foundation/docs/tutorials/faq/ · https://api-docs.quran.foundation/legal/developer-terms/ · https://api-docs.quran.foundation/docs/quickstart/ · https://www.mp3quran.net/api/v3/radios?language=ar (and language=eng)
 - https://quranenc.com/ar/home/contact_us · https://binothaimeen.net/ · https://al-badr.net/contact · https://www.mp3quran.net/ar/contact-us · https://everyayah.com/ · https://binwahaf.com/ · https://apps.apple.com/app/id1439791907 · https://hisn-almuslim.com/
 - https://archive.org/details/7sn-muslem · https://archive.org/stream/7sn-muslem/7sn_muslem_djvu.txt · https://binwahaf.com/ar/book/854/ · https://binwahaf.com/ar/audio-book-series/897/ · https://sunnah.com/hisn · https://api.sunnah.com/v1/collections/hisn (and its books, chapters, first hadiths — 2026-12-07)
+- https://primeui.dev/ (licence, FAQ, «The Next Chapter of PrimeTek») · https://registry.npmjs.org/ (primeng, @angular/material, @angular/aria, @taiga-ui/core, ng-zorro-antd, @spartan-ng/brain, ngx-bootstrap, @ng-bootstrap/ng-bootstrap — 2026-12-09)

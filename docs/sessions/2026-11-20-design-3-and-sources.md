@@ -534,6 +534,34 @@ His eighth message, «موافق، ابدأ», to «Material in design 3's colou
 - Also learnt: `node tools/sync-design.mjs` rewrites `src/i18n` from `tools/extra-texts.json`; 32 keys typed only into
   `src/i18n` in earlier commits were moved into it (no text changed), and the rule is in `tajweed-frontend/AGENTS.md`.
 
+## 2026-12-09, ninth message — when unsure, keep the tashkeel; the seek bar; Material
+
+The author restarted his backend and web, and wrote four points: «لو في شيء مش متأكد فيه تشكل أو لا سيبه بالتشكيل»;
+the seek bar's style 2 (SoundCloud) — why not, and with style 3's per-ayah segments inside it; and whether we use
+Angular Material.
+
+- **His backend** answers again (the adhkar, hadith and tafsir endpoints in well under a second).
+- **The adhkar checked against his rule.** A scan of «حصن المسلم» (every dhikr and footnote, outside ﴿ ﴾, ( ), { },
+  against Tanzil's «Simple (Clean)») found **62 of the 267 adhkar with four Quran words in a row** — the dua of
+  Dhu al-Nun (124 = the words of 21:87), «حسبنا الله ونعم الوكيل» (128), «حسبي الله لا إله إلا هو …» (83, 9:129),
+  «إنا لله وإنا إليه راجعون» (154), al-Ikhlas's last two ayahs inside 63 and 65 … The switch would have hidden their
+  marks. Three words flagged 109 (common phrases such as «الحمد لله الذي»); four is the threshold. The fix:
+  `tajweed-backend` 638a907 — `QuranWording` (built once from `ayah_search_text`) and `DtoAdhkarText.quranWording`, no
+  schema change, the 62 checked by a test against the independent scan; `tajweed-frontend` 1bfa512 —
+  `tj-adhkar-text` keeps every mark of a flagged text and says why («بقي بتشكيله: فيه كلمات من القرآن الكريم», 22
+  languages); a missing flag counts as yes. Checked in the browser on a separate backend (122 – 124 kept, 125
+  hidden). His backend serves the flag after its next restart; until then every dhikr keeps its tashkeel.
+- **The SoundCloud bar.** SoundCloud owns its files and draws the wave once, when a track is uploaded. Our audio is
+  streamed from mp3quran and EveryAyah — both send `Access-Control-Allow-Origin: *` (checked 2026-12-09), so a browser
+  may read the bytes, but the wave needs the whole file decoded: al-Baqarah in al-Minshawi's murattal is 131 MB, about
+  2.5 GB of samples in memory — not on a phone, and every surah downloaded twice. The way: the backend computes each
+  surah's wave once, on its first play, and keeps a few kilobytes for every client (a new table and a decoding library —
+  for his approval when the feature is built). His combined design drawn: one segment per ayah, its width the ayah's
+  duration (mp3quran's timings), the wave inside; where no wave is computed yet, plain segments (never an invented
+  wave); a radio has no bar.
+- **Angular Material**: yes — through `tj-button`, `tj-switch`, `tj-icon-button` (3 files import it, themed by design 3);
+  `tj-select` is our own; 56 plain `<button>` and 12 `<input>` in the pages are not wrapped yet.
+
 ## Pages read
 
 - https://raw.githubusercontent.com/batoulapps/adhan-js/master/LICENSE (and adhan-java, adhan-swift)

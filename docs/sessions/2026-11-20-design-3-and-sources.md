@@ -562,6 +562,32 @@ Angular Material.
 - **Angular Material**: yes — through `tj-button`, `tj-switch`, `tj-icon-button` (3 files import it, themed by design 3);
   `tj-select` is our own; 56 plain `<button>` and 12 `<input>` in the pages are not wrapped yet.
 
+## 2026-12-11, tenth message — everything in the wrappers; the seek bar's table; why the audio is not ours
+
+The author: point 1 (keep the tashkeel of the Quran's words) and point 2 (the seek bar, «موافق علي الجدول الجديد»)
+accepted; «خلي كله في ال wrappers … علشان ماننساش» — Material everywhere, the design refined later; and why the
+recitations are not stored on our server, whether the sources allow it, and what is hard about it.
+
+- **Every control through the wrappers** (`tajweed-frontend` 00a57ac): 63 native buttons and 14 fields in 25 pages and
+  shared blocks replaced; new `tj-choice` (a card or row button — a station, a recitation, a colour direction, a
+  language, the misbaha's ring, the adhkar counter — with Material's ripple, the page's layout in `look`),
+  `tj-toggle-group` (the khatma's days, the misbaha's count, the Hijri adjustment, the recitation mode, the index's
+  tabs), `tj-text-field` (search, numbers, the note), `tj-file-button` (the settings file); `tj-button` gains `text`,
+  `full`, `selected`, `expanded`, `haspopup`, `label`; the night switches are `tj-switch`. Lint now fails on a native
+  control outside `shared/component/general/` (`no-restricted-syntax`, tried with a planted button). Found on the way:
+  the reader's text size showed a «+» — a cross shape — now two letters as on the text toolbar. The language list with
+  its search field is loaded with `@defer`; the first load grew 741 → 808 kB (181 → 192 kB over the network), the
+  warning raised to 850 kB. 96 unit tests (5 new for the wrappers), 8 end-to-end tests, checked in the browser on his
+  web (recitation, misbaha — its count and target restored after the test —, settings, the language list, the reader
+  and the ayah actions).
+- **Why the audio is not ours** (`docs/data-sources/audio-storage-2026-12-11.md`): streaming by design (§5, §15);
+  mp3quran's own words allow using any material, but the recordings belong to the reciters; EveryAyah unanswered, so
+  streaming only; sizes measured with `HEAD` requests only — al-Minshawi's murattal 1.67 GB, mujawwad 4.81 GB, Badr
+  al-Turki 2.16 GB, all mp3quran ≈ 0.7 – 0.9 TB; the cost is the traffic more than the disk; four options, the agent's
+  recommendation: confirm with mp3quran, then our copy as a second source of the most used recitations.
+- **The seek bar** (`docs/plan/seek-bar-plan.md`): the table `audio_waveform` column by column, the endpoint with `202`
+  while computing, ffmpeg as the decoder — the decoder and our server reading each played surah once wait for his OK.
+
 ## Pages read
 
 - https://raw.githubusercontent.com/batoulapps/adhan-js/master/LICENSE (and adhan-java, adhan-swift)

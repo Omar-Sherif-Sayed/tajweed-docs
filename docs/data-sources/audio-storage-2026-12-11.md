@@ -58,4 +58,26 @@ One surah: al-Fatihah 0.84 MB, al-Baqarah 131 MB (al-Minshawi). At about 2 – 3
 | D | Ask mp3quran to confirm mirroring in writing (letter 07, through x.com/mp3quran or facebook.com/MP3Quran since the form fails) | none | his sending it |
 
 The agent's recommendation: **D, then B** — a second source for the recitations most used, the original first; EveryAyah
-stays streaming until it answers.
+stays streaming until it answers. Letter D written: [`07b-mp3quran-mirror.md`](../permissions/letters/07b-mp3quran-mirror.md).
+
+## 6. What a copy would cost (prices read 2026-12-11)
+
+The author asked (2026-12-11) what keeping every recitation would cost. mp3quran only (≈ 0.9 TB); EveryAyah is not
+copied until it answers.
+
+| Where | Price (official page) | 0.9 TB, a month | Traffic to listeners | Note |
+| --- | --- | --- | --- | --- |
+| **Backblaze B2** | $6.95 / TB / month; egress free up to 3× the stored amount each month, then $0.01 / GB | **≈ $6.3** (≈ $75 a year) | ≈ 2.7 TB a month free | **Not on Cloudflare** — mp3quran's own CDN is Cloudflare, so a copy elsewhere still answers when Cloudflare fails |
+| Cloudflare R2 | $0.015 / GB-month, **$0.0185 from 2027-01-01**; egress free; reads (`GetObject`) $0.36 / million after 10 million free | ≈ $16.6 | free, unlimited | the same company as mp3quran's CDN — a Cloudflare outage silences both |
+| Hetzner Storage Box BX11 | €3.20 / month (1 TB, before VAT), traffic unlimited | ≈ €3.2 | unlimited, but **10 connections at a time**, shared speed | a backup of the files only — cannot serve listeners |
+
+Besides the monthly price: copying 0.9 TB out of mp3quran once (to be spread over days, a file at a time — letter 07b
+asks how they prefer it); every file checked after the copy; an account with a payment card in the author's name (the
+author creates it). The most used recitations only (≈ 100 GB): ≈ $0.70 a month on B2.
+
+**The agent's view**: B2 as the second source — the cheapest, outside Cloudflare, and its free traffic (3× the stored
+amount) covers the hours when mp3quran is down; first the requested reciters, then everything if the author wants;
+after mp3quran answers letter 07b.
+
+Pages read: backblaze.com/cloud-storage/pricing, developers.cloudflare.com/r2/pricing (dated 2026-12-08),
+hetzner.com/storage/storage-box/bx11, docs.hetzner.com/storage/storage-box/general.

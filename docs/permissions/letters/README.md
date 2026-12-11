@@ -14,7 +14,8 @@ Drafted by the agent; **sent by the author** from his own e-mail or the owner's 
 | 4 | أصحاب حقوق كتب الشيخ سعيد بن علي بن وهف القحطاني رحمه الله (حصن المسلم) | info@hisn-almuslim.com | [04-hisn-almuslim.md](04-hisn-almuslim.md) | ⏸ sent 2026-11-20 |
 | 5 | موقع الشيخ عبد الرزاق بن عبد المحسن البدر | — contact form only | [05-al-badr.md](05-al-badr.md) | ⏸ sent 2026-11-20 (form confirmed) |
 | 6 | مؤسسة الدرر السنية | support@dorar.net | [06-dorar.md](06-dorar.md) | ⏸ sent 2026-11-20 (question 2 reworded) |
-| 7 | موقع mp3quran.net | — contact form only | [07-mp3quran.md](07-mp3quran.md) | ⚠ the form fails (2026-11-20) — optional, the site's terms already allow use |
+| 7 | موقع mp3quran.net | — contact form only | [07-mp3quran.md](07-mp3quran.md) | ⚠ the form fails (2026-11-20) — optional, the site's terms already allow use; replaced by 07b |
+| 7b | موقع mp3quran.net — a backup copy on our server, offline listening, the seek bar's reading | a private message on x.com/mp3quran or facebook.com/MP3Quran | [07b-mp3quran-mirror.md](07b-mp3quran-mirror.md) | ☐ **written 2026-12-11, ready to send** (a short message and the full letter) |
 | 8 | EveryAyah.com (support through the Quran.com help centre) | — help-centre form | [08-everyayah.md](08-everyayah.md) | ⏸ sent 2026-11-20 — Quran.com help-centre request #20971, open |
 | 9 | موسوعة الأحاديث النبوية HadeethEnc.com | info@hadeethenc.com | [09-hadeethenc.md](09-hadeethenc.md) | ✔ sent by the author 2026-11-21 — **permission given 2026-11-22** ([answer](../answers/09-hadeethenc-2026-11-22.md)) |
 | 10 | Sunnah.com — request for API access | — GitHub issue | [10-sunnah-com.md](10-sunnah-com.md) | issue opened by the author 2026-11-21 — https://github.com/sunnah-com/api/issues/4480 — **answered and closed (seen 2026-12-06)**: no key sent, the request had no e-mail address ([answer](../answers/10-sunnah-com-2026-12-01.md)) — follow-up in 19 |

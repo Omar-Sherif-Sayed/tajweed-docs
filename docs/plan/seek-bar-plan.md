@@ -58,3 +58,22 @@ Unique `uk_audio_waveform_recitation_surah` (`recitation_id`, `surah_id`). Size:
 2. **Our server reads each played surah file once** from mp3quran (within its terms: «يحق لأي زائر أو مطور استخدام اي
    مادة أو رابط من الموقع»); EveryAyah's files are not read until it answers (streaming only, his decision of
    2026-11-22). The file is never kept — only its loudness.
+
+## 6. The author's answer (2026-12-11) and what ffmpeg is
+
+The author: ffmpeg approved («تمام مع أقتراحك باستخدام ffmpeg»), and asked how large it is, how much memory and CPU it
+takes, and what exactly it does.
+
+- **What it is**: a program, not a Java library and not code of ours — the backend runs it as a command (as a person
+  would in a terminal), reads the numbers it prints, and keeps 1 byte per tenth of a second. Its licence (GPL / LGPL)
+  does not touch our code, because it runs as a separate program.
+- **What it reads**: only a surah that a visitor plays, the first time it is played in that recitation — never every
+  moshaf at once (that would pull ≈ 0.9 TB out of mp3quran). The next visitor gets the stored result; the file is
+  read again only if mp3quran changes it.
+- **Size**: on the server, a static Linux build ≈ 80 – 130 MB in the Docker image (a build with the MP3 decoder only is
+  a few MB, to try later); on the author's machine `winget install Gyan.FFmpeg.Essentials` (version 9.0.2, read
+  2026-12-11) — ☐ its exact size measured when installed.
+- **Memory and CPU (estimates, ☐ measured on the first real run)**: tens of MB of memory while it runs, nothing after;
+  MP3 decoding is hundreds of times faster than real time on one core — al-Baqarah (about 2 hours of recitation) a few
+  seconds of CPU; the time is the download itself (131 MB). One file at a time, so the server is never loaded by it.
+- Letter 07b tells mp3quran about this reading.

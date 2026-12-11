@@ -588,6 +588,20 @@ recitations are not stored on our server, whether the sources allow it, and what
 - **The seek bar** (`docs/plan/seek-bar-plan.md`): the table `audio_waveform` column by column, the endpoint with `202`
   while computing, ffmpeg as the decoder — the decoder and our server reading each played surah once wait for his OK.
 
+## 2026-12-11, eleventh message — what a copy costs; letter 07b; what ffmpeg is
+
+The author: point 1 accepted; point 2 — the agent's view, the cost of keeping every recitation, the best way, and
+whether new letters are needed; point 3 — ffmpeg approved, with questions on its size, memory, CPU and what it reads.
+
+- **Prices read on the official pages**: Backblaze B2 $6.95 / TB a month with free egress up to 3× the stored amount;
+  Cloudflare R2 $0.015 / GB-month, $0.0185 from 2027-01-01, egress free; Hetzner's BX11 €3.20 for 1 TB but ten
+  connections at a time. All of mp3quran (≈ 0.9 TB): ≈ $6.3 a month on B2, ≈ $16.6 on R2. The agent's view: B2 as the
+  second source — mp3quran's CDN is Cloudflare, so a copy on R2 would fail with it (`audio-storage-2026-12-11.md` §6).
+- **Letter 07b** (`docs/permissions/letters/07b-mp3quran-mirror.md`): a backup copy, offline listening, the seek bar's
+  reading, and how they prefer the files moved — a short message for X / Facebook and the full letter; it replaces 07.
+- **ffmpeg** (`seek-bar-plan.md` §6): a separate program the backend runs, reading only a surah that is played, once;
+  sizes and load written as estimates, to be measured on the first run.
+
 ## Pages read
 
 - https://raw.githubusercontent.com/batoulapps/adhan-js/master/LICENSE (and adhan-java, adhan-swift)

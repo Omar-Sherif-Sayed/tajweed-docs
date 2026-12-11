@@ -1,0 +1,60 @@
+# The seek bar — a waveform cut by the ayahs (for the author's approval, 2026-12-11)
+
+The author chose (2026-12-09 / 12-11): a bar like SoundCloud's waveform, cut into one segment per ayah, each as long as
+the ayah lasts — «موافق علي الجدول الجديد». This file lists what is built, the exact table and the two points still
+his to approve. Nothing is built yet.
+
+## 1. What the visitor sees
+
+- The bar of the playing surah: one segment per ayah, its width the ayah's duration from the timings
+  (`/v1/recitations/{id}/surahs/{n}/timings`); inside each segment the loudness of the recitation as thin bars; the
+  played part in design 3's dot colour, the rest muted; the ayah under the pointer named on hover; a tap or drag seeks.
+- Until the waveform is ready (and for a recitation without timings): plain segments, or one plain bar — **never a drawn
+  wave that is not the recording's own**.
+- EveryAyah's per-ayah recitations: segments from each file's duration (later step). The radio: no bar (it is live).
+
+## 2. Why the server computes it
+
+The browser cannot: it would have to download and decode the whole file (al-Baqarah: 131 MB, about 2.5 GB once decoded)
+before drawing. The server reads each surah file once, keeps only the loudness — about 10 bytes a second — and serves it
+to every visitor.
+
+## 3. The table (Flyway 1.8.0, `reciter` module)
+
+`audio_waveform` — the loudness of one surah file of one recitation:
+
+| Column | Type | Note |
+| --- | --- | --- |
+| `pk_id` | `bigint` identity | primary key `pk_audio_waveform` |
+| `recitation_id` | `smallint` not null | `fk_audio_waveform_recitation` → `recitation(pk_id)` |
+| `surah_id` | `smallint` not null | `fk_audio_waveform_surah` → `surah(pk_id)` |
+| `source_url` | `varchar(300)` not null | the file it was read from |
+| `source_length` | `bigint` | the file's size then — a change means it is read again |
+| `source_etag` | `varchar(200)` | the file's ETag then, when the CDN gives one |
+| `duration_ms` | `integer` not null | the decoded duration |
+| `step_ms` | `smallint` not null | 100 — one value per tenth of a second |
+| `peaks` | `bytea` not null | one byte per step: the loudest sample in it, 0 – 255 |
+| `computed_at` | `timestamptz` not null | |
+| `created_at`, `updated_at` | `timestamptz` not null | as every table |
+
+Unique `uk_audio_waveform_recitation_surah` (`recitation_id`, `surah_id`). Size: al-Baqarah ≈ 72 kB; a whole moshaf
+≈ 1 MB; only what is played is computed.
+
+## 4. The endpoint
+
+`GET /v1/recitations/{id}/surahs/{n}/waveform` →
+
+- `200` `{ durationMs, stepMs, peaks }` (`peaks` in base64), with a long `Cache-Control` and an `ETag`;
+- `202` `{ status: "COMPUTING" }` the first time — the server queues the file (one at a time, so mp3quran is never
+  flooded) and the client asks again later;
+- `404` for a recitation or surah that does not exist.
+
+## 5. Two points for the author
+
+1. **The decoder**: **ffmpeg** (recommended — LGPL build; it reads the file straight from the CDN and hands back the
+   samples, nothing written to disk), run by the backend as a separate program: it must be installed on the server
+   (one line in the Docker image) and on his machine for development (`winget install ffmpeg`). The alternative, a Java
+   library (JLayer, LGPL), needs no install but has not been released since 2008.
+2. **Our server reads each played surah file once** from mp3quran (within its terms: «يحق لأي زائر أو مطور استخدام اي
+   مادة أو رابط من الموقع»); EveryAyah's files are not read until it answers (streaming only, his decision of
+   2026-11-22). The file is never kept — only its loudness.

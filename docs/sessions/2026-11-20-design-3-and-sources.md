@@ -602,6 +602,24 @@ whether new letters are needed; point 3 — ffmpeg approved, with questions on i
 - **ffmpeg** (`seek-bar-plan.md` §6): a separate program the backend runs, reading only a surah that is played, once;
   sizes and load written as estimates, to be measured on the first run.
 
+## 2026-12-14, twelfth message — no copy on our server; a free second source
+
+The author: keeping the recitations on our server is dropped — too costly; are there other free sources of the same
+mushafs that allow us to use them as a second source when mp3quran is down?
+
+- **Found**: the Quran Foundation's QuranicAudio (`download.quranicaudio.com`, 177 entries from `quranicaudio.com/api/qaris`)
+  — its files are named in our developer terms as Quran Foundation content (credit it and the reciter, never rehost),
+  so no letter is needed; Islamic Network (`cdn.islamic.network`, 157 complete surah editions from its own
+  `info.json`) — free, «for personal and educational use», recordings the reciters' copyright, large apps to get in
+  touch: letter 20. Not used: archive.org, tvquran, assabile, YouTube; the King Fahd Complex's audio pages answer 404.
+- **Compared with `HEAD` only** (surahs 1, 2, 114 of 17 recitations): QuranicAudio the same file as mp3quran for 9
+  (al-Minshawi both, al-Husary murattal, Abdul Basit mujawwad, al-Tablawi, al-Dosari, al-Shuraim, Jibreel, Alafasy);
+  Islamic Network's files are mp3quran's or QuranicAudio's with a cover image added — the same as mp3quran for 5.
+  "Another encoding" to be measured by duration before it is attached.
+- **Proposed**: QuranicAudio second, Islamic Network third, only where the recording is the same; rows in
+  `audio_source`, two new `provider` values; credits on the player and the Sources page
+  (`docs/data-sources/second-audio-sources-2026-12-14.md`). Letter 07b keeps only offline listening and the seek bar.
+
 ## Pages read
 
 - https://raw.githubusercontent.com/batoulapps/adhan-js/master/LICENSE (and adhan-java, adhan-swift)

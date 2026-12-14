@@ -1,17 +1,18 @@
-# موقع mp3quran.net — نسخة احتياطية من التلاوات، وقراءة الملف لرسم شريط التشغيل
+# موقع mp3quran.net — التنزيل للاستماع دون إنترنت، وقراءة الملف لرسم شريط التشغيل
 
 | | |
 | --- | --- |
 | **To** | موقع mp3quran.net |
 | **Address** | the contact form fails (2026-11-20); a private message on https://x.com/mp3quran or https://www.facebook.com/MP3Quran |
 | **How to send** | The short message first; the full letter below if they ask, or pasted after it. Replaces letter 07 (never sent) — it carries 07's question too |
-| **Subject** | طلب تأكيد: نسخة احتياطية من التلاوات على خادمنا، والتنزيل للاستماع دون إنترنت — Confirmation: a backup copy of the recitations on our server, and offline listening |
+| **Subject** | طلب تأكيد: التنزيل للاستماع دون إنترنت، وقراءة ملف السورة لرسم شريط التشغيل — Confirmation: offline listening, and reading a surah file to draw the seek bar |
+| **Changed 2026-12-14** | The backup copy on our server was dropped by the author (too costly) — its questions removed |
 
 ---
 
 ## The short message (for X / Facebook)
 
-السلام عليكم ورحمة الله وبركاته، جزاكم الله خيرًا على موقعكم المبارك. أعمل على تطبيق مجاني بلا إعلانات ولا حسابات اسمه «تجويد - القرآن الكريم وعلومه» (الويب وأندرويد وآيفون، مفتوح المصدر)، يشغّل التلاوات من روابطكم مباشرة مع ذكر موقعكم. نرجو تأكيد ثلاثة أمور: (١) هل يجوز أن نحتفظ بنسخة من ملفات التلاوات على خادمنا تُستخدم احتياطًا فقط حين يتعذّر الوصول إلى خادمكم، مع بقاء روابطكم هي الأولى؟ (٢) هل يجوز للمستخدم تنزيل سورة على جهازه ليستمع إليها دون إنترنت؟ (٣) إن أذنتم بالنسخة، فهل تفضّلون طريقة أو وقتًا معيّنًا لنقل الملفات حتى لا نثقل على خادمكم؟ التفاصيل في الرسالة التالية. وجزاكم الله خيرًا — عمر شريف.
+السلام عليكم ورحمة الله وبركاته، جزاكم الله خيرًا على موقعكم المبارك. أعمل على تطبيق مجاني بلا إعلانات ولا حسابات اسمه «تجويد - القرآن الكريم وعلومه» (الويب وأندرويد وآيفون، مفتوح المصدر)، يشغّل التلاوات من روابطكم مباشرة مع ذكر موقعكم. نرجو تأكيد أمرين: (١) هل يجوز للمستخدم تنزيل سورة على جهازه ليستمع إليها دون إنترنت؟ (٢) يقرأ خادمنا ملف السورة مرة واحدة حين تُشغَّل أول مرة ليرسم شريط التشغيل مقسّمًا على الآيات، ولا يحتفظ بالملف — هل عندكم مانع؟ التفاصيل في الرسالة التالية. وجزاكم الله خيرًا — عمر شريف.
 
 ---
 
@@ -25,13 +26,9 @@
 
 نستخدم واجهتكم البرمجية (القرّاء والسور وتوقيتات الآيات والإذاعات) لتشغيل التلاوات من روابطكم مباشرة، مع ذكر موقعكم واسم القارئ في صفحة المصادر. وقرأنا في موقعكم أن «حقوق الموقع متاحة للجميع» وأنه «يحق لأي زائر أو مطور استخدام اي مادة أو رابط من الموقع»، ونرجو مع ذلك تأكيدكم في الأمور الآتية:
 
-١. **نسخة احتياطية على خادمنا**: هل يجوز أن نحتفظ بنسخة من ملفات التلاوات، كما هي دون أي تعديل، لا تُستخدم إلا حين يتعذّر الوصول إلى خادمكم، وتبقى روابطكم هي المصدر الأول دائمًا؟ ونلتزم بتحديث أي ملف تصحّحونه.
+١. **التنزيل للاستماع دون إنترنت**: هل يجوز للمستخدم تنزيل سورة أو مقطع على جهازه داخل التطبيق ليستمع إليه دون إنترنت؟
 
-٢. **التنزيل للاستماع دون إنترنت**: هل يجوز للمستخدم تنزيل سورة أو مقطع على جهازه داخل التطبيق ليستمع إليه دون إنترنت؟
-
-٣. **شريط التشغيل**: يقرأ خادمنا ملف السورة مرة واحدة حين تُشغَّل أول مرة، ليحسب منه شكل موجة الصوت (ارتفاع الصوت كل عُشر ثانية) فيرسم شريط التشغيل مقسّمًا على الآيات، ولا يحتفظ بالملف نفسه. نذكر هذا لعلمكم، ونقرأ ملفًا واحدًا في كل مرة حتى لا نثقل على خادمكم.
-
-٤. إن أذنتم بالنسخة: هل تفضّلون طريقة أو وقتًا معيّنًا لنقل الملفات؟ وهل عندكم ما يدل على أن حقوق التسجيلات نفسها تسمح بذلك، أو قرّاء تستثنونهم؟
+٢. **شريط التشغيل**: يقرأ خادمنا ملف السورة مرة واحدة حين تُشغَّل أول مرة، ليحسب منه شكل موجة الصوت (ارتفاع الصوت كل عُشر ثانية) فيرسم شريط التشغيل مقسّمًا على الآيات، ولا يحتفظ بالملف نفسه. نذكر هذا لعلمكم، ونقرأ ملفًا واحدًا في كل مرة حتى لا نثقل على خادمكم.
 
 ونرحّب بأي صيغة نسبة أو ملاحظة تريدونها، وأي تصحيح يصلنا منكم يُطبَّق فورًا.
 
@@ -49,10 +46,8 @@ I am building a free application called "Tajweed - The Noble Quran and Its Scien
 
 We use your API (reciters, surahs, ayah timings and radios) to play the recitations directly from your links, with your site and the reciter credited on our sources page. We read on your site that its rights are open to everyone and that any visitor or developer may use any material or link from it; we would still like your confirmation on these points:
 
-1. **A backup copy on our server**: may we keep a copy of the recitation files, unchanged, used only when your server cannot be reached, with your links always the first source? We will update any file you correct.
-2. **Offline listening**: may a user download a surah or a part of it to their device inside the app, to listen without internet?
-3. **The seek bar**: our server reads a surah file once, when it is first played, to compute its loudness (one value every tenth of a second) and draw the seek bar divided by the ayahs; the file itself is not kept. We read one file at a time so as not to burden your server.
-4. If you allow the copy: do you prefer a way or a time for transferring the files? Do you know whether the rights of the recordings themselves allow it, or are there reciters you exclude?
+1. **Offline listening**: may a user download a surah or a part of it to their device inside the app, to listen without internet?
+2. **The seek bar**: our server reads a surah file once, when it is first played, to compute its loudness (one value every tenth of a second) and draw the seek bar divided by the ayahs; the file itself is not kept. We read one file at a time so as not to burden your server.
 
 We welcome any credit line or note you would like, and any correction you send us is applied at once.
 

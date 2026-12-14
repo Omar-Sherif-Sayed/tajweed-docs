@@ -4,6 +4,9 @@ The author asked (2026-12-11): «التلاوات كلها الصوت مش عن�
 كده الدنيا عندنا مش هاتشتغل؟ وهل الموافقات … بتسمح إننا نخزن ملفات الصوت دي عندنا … وأيه الصعوبات». This file gathers what
 is known, for his decision. Nothing has been downloaded.
 
+> **Decided by the author (2026-12-14): no copy on our server — too costly** («بلاش الفكره دي لأنها مكلفة»). Instead, a
+> second free source of the same recordings: [`second-audio-sources-2026-12-14.md`](second-audio-sources-2026-12-14.md).
+
 ## 1. Where the audio is today
 
 - **Streamed from its source, never copied to our server**: the parent `AGENTS.md` §5 ("Audio is streamed from its

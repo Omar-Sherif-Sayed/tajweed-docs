@@ -57,7 +57,7 @@ already follow); then a creed check on the ayahs where translators of other scho
 | Portuguese | Helmi Nasr (103) | ✔ portuguese_nasr | ✔ / ✔ |
 | Pashto | Rowwad (919) | ✔ pashto_rwwad | ✔ / ✔ |
 | Uzbek | Rowwad (868) | ✔ uzbek_rwwad | ✔ / ✔ |
-| **Malay** | ✘ Basmeih (39) — the only one at QF | — | ✘ 48:10 «Allah mengawasi…» ("Allah watches over them"): the Hand explained away (ta'wil). **Not used**; the Arabic with a note until a QuranEnc Malay translation is offered |
+| **Malay** | ✘ Basmeih (39) — the only one at QF | — | ✘ 48:10 «Allah mengawasi…» ("Allah watches over them"): the Hand explained away (ta'wil). **Not used**; the Arabic with a note until a QuranEnc Malay translation is offered — 2026-12-15: QuranEnc's Malay, recommended by IslamHouse, is the same Basmeih, 48:10 unchanged (`permissions/answers/18-islamhouse-2026-12-15.md`) |
 | **Korean** | ✘ Hamed Choi (219) | ✔ | ✘ 20:5 «권좌에 앉아 계시는» ("sits on the Throne"): adds what the ayah does not say. **Not used**; the Arabic with a note. (QF's other Korean, 36, has no named translator) |
 | **Italian** | ⏸ Piccardo (153) — the only one at QF | ✘ not on QuranEnc (QuranEnc's Italian is Rowwad's, not at QF) | ✔ / ✔ — the author decides: Piccardo, or the Arabic with a note until QuranEnc answers letter 02 |
 

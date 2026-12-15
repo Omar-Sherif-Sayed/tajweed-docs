@@ -231,3 +231,9 @@ Letter 17 answered (`docs/permissions/answers/17-quran-foundation-2026-12-06.md`
    resource is offered, which recording it is (compared with the one we play from mp3quran), and the terms for
    streaming their audio in the app.
 
+## 15. IslamHouse's answer (2026-12-15)
+
+HadeethEnc's hadiths and explanations and QuranEnc's translations **may be read aloud** by the synthetic voice, as
+described in letter 18: the text exactly as published, «صوت آلي — النص المكتوب هو المرجع» written beside the button,
+the audio made again when the text changes; the ayahs never read by a synthetic voice
+(`docs/permissions/answers/18-islamhouse-2026-12-15.md`).

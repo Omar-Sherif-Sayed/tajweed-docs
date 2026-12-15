@@ -5,7 +5,7 @@
 | **To** | فريق IslamHouse.com — جمعية خدمة المحتوى الإسلامي باللغات |
 | **Address** | **Reply** to their message «Tajweed» سؤال عن مشروعك (from admin@islamhouse.com, 2026-12-05) — in the same thread |
 | **Why** | Their message (`../answers/02-islamhouse-2026-12-05.md`) asks how far the project has come and invites us to ask again what was left unanswered. It settles the permission of QuranEnc (letter 02) and the permission part of 02b. **This reply replaces letters 02b and 16** — their questions are here; those two are not sent |
-| **Status** | ⏸ sent by the author 2026-12-06 — waiting for the answer |
+| **Status** | ✔ sent by the author 2026-12-06 — **answered 2026-12-15** (`../answers/18-islamhouse-2026-12-15.md`) |
 
 ---
 

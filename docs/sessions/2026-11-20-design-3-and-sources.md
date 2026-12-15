@@ -620,6 +620,15 @@ mushafs that allow us to use them as a second source when mp3quran is down?
   `audio_source`, two new `provider` values; credits on the player and the Sources page
   (`docs/data-sources/second-audio-sources-2026-12-14.md`). Letter 07b keeps only offline listening and the seek bar.
 
+## 2026-12-15, thirteenth message — IslamHouse's answer to letter 18
+
+The author forwarded IslamHouse's answer (photos of the e-mail). Recorded in
+`docs/permissions/answers/18-islamhouse-2026-12-15.md`: offline allowed with refresh at every release; their credit
+line; the translations from QuranEnc's API directly; reading aloud allowed; Hisn al-Muslim's translations on the same
+terms. Checked by reading QuranEnc's API: Malay (Basmeih) 48:10 unchanged — still fails the creed check; Italian Rowwad
+sound; Korean Rowwad sound, 20:5 empty; QuranEnc's list API omits some translations (their version read elsewhere).
+Nothing built: the move of the translations to QuranEnc waits for the author's OK on the tables.
+
 ## Pages read
 
 - https://raw.githubusercontent.com/batoulapps/adhan-js/master/LICENSE (and adhan-java, adhan-swift)

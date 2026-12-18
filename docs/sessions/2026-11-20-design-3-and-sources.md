@@ -645,6 +645,20 @@ meant by the footnotes? Read on QuranEnc's API: the translator's own notes, numb
 1:2 «Lord[4]»); al-Baqarah has none in Bubenheim, 79 in Saheeh, 226 in Junagarhi (long explanations). The plan updated
 (tabs, the decided points); letter 21 written. ☐ His choice for the footnotes, then the build.
 
+## 2026-12-18, sixteenth to eighteenth messages — ChatGPT, the footnotes' looks, the build
+
+The author added ChatGPT to his machine and asked whether that is a problem: no — one agent per repository at a time,
+the same rules (this file) for both. He asked to see the footnotes: the three looks drawn on al-Fatihah 2 with
+QuranEnc's real text (shown, folded, hidden); he chose **folded behind a button**. Built the same day:
+`tajweed-backend` 0539e86 (migration 1.8.0, `QuranEncTranslationSync`, `GET /v1/surahs/{n}/translations`; the
+integration tests green — one only needed the new migration in its list) and `tajweed-frontend` 3c39f1e (tabs, folded
+footnotes, QuranEnc's credit, 22 languages; lint, 97 unit tests). Checked on a separate backend (port 8090) and
+database (a container made for the check and removed after), with one translation of the Quran Foundation copied
+read-only from his database for the tabs: the real QuranEnc sync kept all 20 translations (124,720 rows, 35 minutes);
+in the browser English showed both tabs, the folded footnotes and «Source: QuranEnc.com — … — version 1.1.2»;
+Italian and Korean one source without tabs. Found: **QuranEnc's Korean is empty in surahs 14 – 35** (1,955 ayahs) —
+letter 21 now asks about it; ☐ the author: keep the per-ayah note or show Korean only where translated.
+
 ## Pages read
 
 - https://raw.githubusercontent.com/batoulapps/adhan-js/master/LICENSE (and adhan-java, adhan-swift)

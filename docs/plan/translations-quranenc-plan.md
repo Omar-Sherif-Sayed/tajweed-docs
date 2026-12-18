@@ -5,13 +5,16 @@
 (`../permissions/answers/18-islamhouse-2026-12-15.md`) — QuranEnc's translations from its API directly, each credited
 «المصدر: QuranEnc.com» with its name and version, refreshed at every release; offline copies allowed.
 
-Status: **☐ for the author's approval** — nothing built. Build order after his yes: backend (migration, sync, endpoint,
+Status: **✔ approved by the author (2026-12-18)** — the columns, the sync, the endpoint, the unlisted keys and the reply
+(letter 21); **the two sources as tabs side by side**, neither first (his words: «tabs جمب بعض علشان مايبقاش في الأول التاني كترتيب»);
+☐ the footnotes (§7.2). Nothing built yet. Build order after his yes: backend (migration, sync, endpoint,
 tests) → the web → the phones later.
 
 ## 1. What changes for the visitor
 
-- Under every ayah, **every translation of the visitor's language that we keep**, one after the other, each with a short
-  label of its source («QuranEnc.com» or «Quran Foundation»).
+- **One tab per source** above the translation («QuranEnc.com» · «Quran Foundation») when a language has two — side by
+  side, neither placed first (the author, 2026-12-18); the visitor's last tab is remembered on the device. A language
+  with one source shows no tabs.
 - Under the surah, the full credit of each:
   - QuranEnc: «المصدر: QuranEnc.com — {title} — الإصدار {version}», linked to its page `quranenc.com/{lang}/browse/{key}`
     (their words, 2026-12-15).
@@ -64,7 +67,7 @@ text is compared in full at every check (§4).
 | `source_version` | **new**, NULL | varchar(20) | QuranEnc's `version` (`1.1.2`); null when the source gives none (the Quran Foundation, the four unlisted keys) |
 | `source_updated_at` | **new**, NULL | timestamptz | QuranEnc's `last_update`; null as above |
 | `checked_at` | **new**, NULL | timestamptz | When the sync last compared this translation with its source |
-| `name`, `translator`, `language`, `sort_order`, `created_at`, `updated_at` | unchanged | | `sort_order` stays unique: a language's two rows get two numbers (QuranEnc first, then the Quran Foundation — ☐ the author may reverse it) |
+| `name`, `translator`, `language`, `sort_order`, `created_at`, `updated_at` | unchanged | | `sort_order` stays unique: a language's two rows get two numbers (only to keep the rows in a fixed order; the web shows them as tabs side by side, never as a ranking) |
 
 The migration fills `source_key` (= `pk_id` as text) and `quranenc_key` of the 18 existing rows before setting NOT NULL.
 
@@ -94,22 +97,24 @@ HadeethEnc's — the author's rule of 2026-11-22).
 
 - **New:** `GET /v1/surahs/{n}/translations` (the request's language) → a list, one item per translation:
   `{ source: { id, provider, name, translator, language, version, updatedAt, quranEncUrl, providerUrl },
-  ayahs: [ { ayahNumber, text, footnotes } ] }` — QuranEnc's first.
+  ayahs: [ { ayahNumber, text, footnotes } ] }` — in a fixed order the web does not present as a ranking.
 - The old `GET /v1/surahs/{n}/translation` stays until the web uses the new one, then removed (no client of it is
   released).
 
 ## 6. The web
 
-The surah reader shows every translation under each ayah with its short source label, the credit lines under the
-surah, and the footnotes under the ayah (☐ the author: shown, folded behind a button, or hidden). The 22 languages'
+The surah reader shows the translation of the chosen tab under each ayah, the tab's credit line under the surah, and
+the footnotes as the author decides (§7.2). The 22 languages'
 texts for the new labels.
 
 ## 7. Points for the author
 
-1. **The order** of a language's two translations: QuranEnc first (proposed — it is the newer version, and IslamHouse
-   asked us to take it from them) or the Quran Foundation first.
-2. **QuranEnc's footnotes:** shown under the ayah, folded behind a button (proposed), or not shown.
-3. **The four unlisted keys** (Russian, Italian, Korean, Bengali): ask IslamHouse where their version is read (a line
+1. ✔ **The order:** tabs side by side, neither first (the author, 2026-12-18).
+2. ☐ **QuranEnc's footnotes:** shown under the ayah, folded behind a button (proposed), or not shown. What they are: the
+   translator's notes, numbered in the text as `[4]` — e.g. Saheeh International 1:2 «Lord[4]» with a note on what
+   «rabb» means; some translations have none (Bubenheim: 0 of al-Baqarah's 286 ayahs), others many (Saheeh 79, Junagarhi
+   226 — his are long explanations, close to a short tafsir). Stored in `footnotes` either way.
+3. ✔ **The four unlisted keys** (Russian, Italian, Korean, Bengali): ask IslamHouse where their version is read (a line
    in the reply below).
-4. **A short reply to IslamHouse** (letter 21, drafted after his yes): thanks; the Malay 48:10 wording and whether a
+4. ✔ **A short reply to IslamHouse** — letter 21 (`../permissions/letters/21-islamhouse-follow-up.md`): thanks; the Malay 48:10 wording and whether a
    revised Malay exists; Korean 20:5 empty; the four keys missing from the list API.

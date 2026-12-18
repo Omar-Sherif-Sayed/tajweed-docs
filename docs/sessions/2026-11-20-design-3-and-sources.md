@@ -638,6 +638,13 @@ every column, the sync (daily version check, a whole translation fetched only wh
 counted), `GET /v1/surahs/{n}/translations`, the web, and four points for him. Read on QuranEnc's API page: its list
 filters by language and localises titles; four of our keys are absent from it. Nothing built.
 
+## 2026-12-18, fifteenth message — tabs, and what the footnotes are
+
+The author: the rest of the plan approved; the two sources as tabs side by side so that neither comes first; what is
+meant by the footnotes? Read on QuranEnc's API: the translator's own notes, numbered in the text (Saheeh International
+1:2 «Lord[4]»); al-Baqarah has none in Bubenheim, 79 in Saheeh, 226 in Junagarhi (long explanations). The plan updated
+(tabs, the decided points); letter 21 written. ☐ His choice for the footnotes, then the build.
+
 ## Pages read
 
 - https://raw.githubusercontent.com/batoulapps/adhan-js/master/LICENSE (and adhan-java, adhan-swift)

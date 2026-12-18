@@ -629,6 +629,15 @@ terms. Checked by reading QuranEnc's API: Malay (Basmeih) 48:10 unchanged — st
 sound; Korean Rowwad sound, 20:5 empty; QuranEnc's list API omits some translations (their version read elsewhere).
 Nothing built: the move of the translations to QuranEnc waits for the author's OK on the tables.
 
+## 2026-12-18, fourteenth message — both sources of a translation
+
+The author: where a translation is on both the Quran Foundation and QuranEnc's API, show both, each with its source;
+the new columns approved, to be written in the plan. Written: `docs/plan/translations-quranenc-plan.md` — the 21
+languages and the key of each on QuranEnc (18 get two, Italian and Korean one, Malay none), migration `V1_8_0` with
+every column, the sync (daily version check, a whole translation fetched only when its version changes, 6,236 ayahs
+counted), `GET /v1/surahs/{n}/translations`, the web, and four points for him. Read on QuranEnc's API page: its list
+filters by language and localises titles; four of our keys are absent from it. Nothing built.
+
 ## Pages read
 
 - https://raw.githubusercontent.com/batoulapps/adhan-js/master/LICENSE (and adhan-java, adhan-swift)

@@ -534,7 +534,7 @@ notifies (author, 2026-11-20).
 | --- | --- | --- |
 | RT-01 | Hosting decision and a written guide in `docs/deployment/`: web on a free static host; backend as a Docker image on a small server with PostgreSQL, HTTPS and a daily backup. | (author) account, a small monthly cost |
 | RT-02 | Domain: web, `api.`, privacy policy. | (author) purchase |
-| RT-03 | Staging deployment from CI, then production. | RT-01, RT-02 |
+| RT-03 | Staging deployment from CI, then production. Before every release: QuranEnc's translations refreshed (`QURANENC_SYNC_ON_START=true`, IslamHouse's condition of 2026-12-15 — `translations-quranenc-plan.md` §4). | RT-01, RT-02 |
 | RT-04 | Privacy policy and sources pages, Arabic and English, published on the domain. | RT-02 |
 | RT-05 | Google Play: developer account, closed test with 12 testers for 14 days (☐ re-check the rule on that day), signed bundle, data-safety form, content rating, declarations (exact alarm, playback service, location). | (author) 25 USD, identity check, testers |
 | RT-06 | Apple: developer programme, TestFlight, App Review, privacy labels, background-audio declaration, proof of content rights. | (author) 99 USD / year, the Mac, an iPhone |

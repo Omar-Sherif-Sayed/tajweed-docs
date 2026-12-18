@@ -7,8 +7,9 @@
 
 Status: **✔ approved by the author (2026-12-18)** — the columns, the sync, the endpoint, the unlisted keys and the reply
 (letter 21); **the two sources as tabs side by side**, neither first (his words: «tabs جمب بعض علشان مايبقاش في الأول التاني كترتيب»);
-☐ the footnotes (§7.2). Nothing built yet. Build order after his yes: backend (migration, sync, endpoint,
-tests) → the web → the phones later.
+✔ the footnotes folded behind a button (the author, 2026-12-18, after seeing the three looks). **✔ Built 2026-12-18**
+(`tajweed-backend` 0539e86, `tajweed-frontend` 3c39f1e) and checked on a separate backend with the real QuranEnc API: all
+20 translations kept, 124,720 rows, no failure, 35 minutes at one request a second (§8). The phones later.
 
 ## 1. What changes for the visitor
 
@@ -20,7 +21,7 @@ tests) → the web → the phones later.
     (their words, 2026-12-15).
   - Quran Foundation: «المصدر: Quran Foundation (Quran.com) — {name}, {translator}», as today, with the QuranEnc page that
     reviewed it.
-- A text is shown as received: nothing merged, trimmed or reworded (§6). An ayah a source left empty (Korean 20:5)
+- A text is shown as received: nothing merged, trimmed or reworded (§6). An ayah a source left empty (Korean: surahs 14 – 35, §8)
   says «لا توجد ترجمة لهذه الآية في المصدر» — never filled from the other source.
 
 ## 2. Which translations (checked 2026-12-15 and 2026-12-18 by reading QuranEnc's API)
@@ -35,7 +36,7 @@ tests) → the web → the phones later.
 | fr | Rashid Maash (779) | `french_rashid` | ✔ 1.0.3 |
 | ur | Junagarhi (54) | `urdu_junagarhi` | ✔ 1.1.3 |
 | hi | al-Umari (122) | `hindi_omari` | ✔ 1.1.5 |
-| ko | — (Hamed Choi failed the check) | `korean_rwwad` **new** (20:5 empty) | ✘ not listed — version ☐ |
+| ko | — (Hamed Choi failed the check) | `korean_rwwad` **new** (surahs 14 – 35 empty, §8) | ✘ not listed — version ☐ |
 | id | the Complex's edition (134) | `indonesian_complex` | ✔ 1.0.1 |
 | ja | Saeed Sato (218) | `japanese_saeedsato` | ✔ 1.0.13 |
 | zh | Makin (109) | `chinese_makin` | ✔ 1.0.2 |
@@ -104,17 +105,53 @@ HadeethEnc's — the author's rule of 2026-11-22).
 ## 6. The web
 
 The surah reader shows the translation of the chosen tab under each ayah, the tab's credit line under the surah, and
-the footnotes as the author decides (§7.2). The 22 languages'
+the footnotes folded behind a button «حواشي المترجم (n)» (§7.2). The 22 languages'
 texts for the new labels.
 
 ## 7. Points for the author
 
 1. ✔ **The order:** tabs side by side, neither first (the author, 2026-12-18).
-2. ☐ **QuranEnc's footnotes:** shown under the ayah, folded behind a button (proposed), or not shown. What they are: the
+2. ✔ **QuranEnc's footnotes: folded behind a button** «حواشي المترجم (n)» under the translation (the author, 2026-12-18). What they are: the
    translator's notes, numbered in the text as `[4]` — e.g. Saheeh International 1:2 «Lord[4]» with a note on what
    «rabb» means; some translations have none (Bubenheim: 0 of al-Baqarah's 286 ayahs), others many (Saheeh 79, Junagarhi
    226 — his are long explanations, close to a short tafsir). Stored in `footnotes` either way.
 3. ✔ **The four unlisted keys** (Russian, Italian, Korean, Bengali): ask IslamHouse where their version is read (a line
    in the reply below).
 4. ✔ **A short reply to IslamHouse** — letter 21 (`../permissions/letters/21-islamhouse-follow-up.md`): thanks; the Malay 48:10 wording and whether a
-   revised Malay exists; Korean 20:5 empty; the four keys missing from the list API.
+   revised Malay exists; Korean's empty surahs (14 – 35, found on the first full sync); the four keys missing from the list API.
+
+## 8. The first full sync (2026-12-18, a separate backend and database — the author's untouched)
+
+Every QuranEnc translation of §2 read from the real API, 114 surahs each: **124,720 rows, 0 failed**, 35 minutes.
+
+| Key | Version | Empty ayahs | Ayahs with footnotes |
+| --- | --- | --- | --- |
+| english_saheeh | 1.1.2 | 0 | 1,613 |
+| russian_aboadel | — (not listed) | 0 | 153 |
+| spanish_garcia | 1.0.2 | 0 | 1,011 |
+| german_bubenheim | 1.1.5 | 0 | 0 |
+| italian_rwwad | — (not listed) | 0 | 87 |
+| french_rashid | 1.0.3 | 0 | 1,330 |
+| urdu_junagarhi | 1.1.3 | 0 | 4,813 |
+| hindi_omari | 1.1.5 | 0 | 2,036 |
+| korean_rwwad | — (not listed) | **1,955 — surahs 14 – 35, every ayah** | 0 |
+| indonesian_complex | 1.0.1 | 0 | 1,357 |
+| japanese_saeedsato | 1.0.13 | 0 | 3,484 |
+| chinese_makin | 1.0.2 | 0 | 0 |
+| turkish_shahin | 1.0.1 | 0 | 0 |
+| bengali_zakaria | — (not listed) | 0 | 3,608 |
+| persian_ih | 1.1.3 | 0 | 0 |
+| swahili_rwwad | 1.0.6 | 0 | 55 |
+| hausa_gummi | 1.2.3 | 0 | 1,076 |
+| portuguese_nasr | 1.4.1 | 0 | 1,972 |
+| pashto_rwwad | 1.0.1 | 0 | 29 |
+| uzbek_rwwad | 1.0.5 | 0 | 0 |
+
+⚠ **Korean (Rowwad) is not finished on QuranEnc**: surahs 14 (Ibrahim) to 35 (Fatir) come back empty, not only 20:5 as
+read on 2026-12-15. As built, each of those ayahs says «no translation of this ayah in the source» — never filled from
+another source. ☐ The author: keep it so, or show Korean only in the surahs it covers. Letter 21 asks IslamHouse.
+
+Seen in the browser (English, Italian, Korean): the two tabs, the folded footnotes, QuranEnc's credit with the version
+(none for an unlisted key), Italian and Korean with one source and no tabs. A translation is kept in the browser's cache
+for a day (`Cache-Control: max-age=86400`), so the first sync runs before a release (`QURANENC_SYNC_ON_START=true`).
+

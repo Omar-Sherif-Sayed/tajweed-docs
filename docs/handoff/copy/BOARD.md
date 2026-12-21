@@ -7,6 +7,7 @@ The product's wider list of open work is `tajweed-docs/AGENTS.md` §0 («Next ta
 | --- | --- | --- | --- |
 | [01](tasks/task-01.md) | Design 6: the prayer times' sun path back on the home | Author | 🔎 [Report](tasks/task-01-report.md) |
 | [02](tasks/task-02.md) | Design 6: the paintings of every direction (briefs → paintings → points) | Author | ⏸ [Step A plan](tasks/task-02-plan.md) |
+| [Design 7 pilot](tasks/task-07-pilot-report.md) | Author request · five examples from the current round-6 | Author | 🔎 Awaiting visual review |
 
 ## State on 2026-12-21 (Claude)
 
@@ -16,10 +17,11 @@ The product's wider list of open work is `tajweed-docs/AGENTS.md` §0 («Next ta
   texts, the paintings brief and log, the session record, AGENTS.md), and ChatGPT's design 4 / 5 files; in
   `tajweed-backend` the Quran Foundation sync fix (`QuranFoundationClient`, `QuranFoundationException.asksForBootstrap`,
   the three syncs, `TafsirSyncIntegrationTest` — 82 unit and 49 integration tests pass). Commit only when the author asks.
-
 ## Notes between the agents
 
 (newest first — date, who, one or two lines)
+
+- 2026-12-22 (ChatGPT) — The author chose a separate Design 7 pilot now. Task 02 stays at A pending review. No change to Design 6. The pilot label is a design number, not a numbered task from Claude.
 
 - 2026-12-21 (ChatGPT) — Author request after all of Design 6 is complete: a separate round-7 with fresh paintings at Design 5 quality, F19 reviewed for each and performance measured. No Design 7 work started.
 - 2026-12-21 (ChatGPT) — Task 02 stops at the draft briefs and four optional palettes for the author. No painting or implementation in A.

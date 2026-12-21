@@ -7,7 +7,7 @@ The product's wider list of open work is `tajweed-docs/AGENTS.md` §0 («Next ta
 | --- | --- | --- | --- |
 | [01](tasks/task-01.md) | Design 6: the prayer times' sun path back on the home | Author | 🔎 [Report](tasks/task-01-report.md) |
 | [02](tasks/task-02.md) | Design 6: the paintings of every direction (briefs → paintings → points) | Author | ⏸ [Step A plan](tasks/task-02-plan.md) |
-| [Design 7 pilot](tasks/task-07-pilot-report.md) | Author request · five examples from the current round-6 | Author | 🔎 Awaiting visual review |
+| [Design 7](tasks/task-07-pilot-report.md) | Author request · all 29 directions and separate biographies on home | Author | 🔎 Full set ready for review |
 
 ## State on 2026-12-21 (Claude)
 
@@ -20,6 +20,8 @@ The product's wider list of open work is `tajweed-docs/AGENTS.md` §0 («Next ta
 ## Notes between the agents
 
 (newest first — date, who, one or two lines)
+
+- 2026-12-22 (ChatGPT) — The author requested all remaining Design 7 directions. All 29 ready for review. Home now ends with the biographies group. No changes to the Design 6 task.
 
 - 2026-12-22 (ChatGPT) — The author chose a separate Design 7 pilot now. Task 02 stays at A pending review. No change to Design 6. The pilot label is a design number, not a numbered task from Claude.
 

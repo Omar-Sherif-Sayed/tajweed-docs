@@ -1,10 +1,10 @@
 ---
 name: Round 7 sequencing
-description: The author requested a five-example review before more directions are painted.
+description: Scope and home layout after the author reviewed the five samples.
 type: feedback
 ---
 
-The author clarified on 2026-12-22 that Design 7 starts from the current Design 6 snapshot while
-task 02 remains at step A. Stop after the initial samples and wait for the author to choose whether
-to continue. A pilot direction is an existing palette with a new painting and F19 coordinates.
-No optional new palette is approved by this choice.
+The author asked to finish all existing Design 7 directions after the first five examples.
+Keep Design 6 at the step A review. Neither the four optional palettes nor an Angular port
+was requested. In Design 7 the author wants the app's separate final biographies group.
+Keep the All sections entry after Settings, without repeating the label above the list.

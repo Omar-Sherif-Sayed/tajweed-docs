@@ -1,6 +1,6 @@
 # Design
 
-**2026-12-22** · [Design 7](prototypes/round-7.html) · five original paintings for review, with [art log](elements/design-7/paintings/LOG.md) and [checks and rebuild steps](../sessions/2026-12-22-design-7.md). Design 6 remains available for comparison.
+**2026-12-22** · [Design 7](prototypes/round-7.html) · all 29 day and night paintings for review, with [art log](elements/design-7/paintings/LOG.md) and [checks and rebuild steps](../sessions/2026-12-22-design-7.md). Design 6 remains available for comparison.
 
 **2026-12-19** · [Design 6](prototypes/round-6.html) (first called design 3 v2) — design 3 with the best of design 5, for the author's review before Angular. [What changed and why](design-6.md). [Two watercolour samples](prototypes/round-6-samples.html) («الجنّتان» redrawn, «صِنوان» new) for the author's verdict before every direction is redrawn — rejected (2026-12-20); the landscapes become paintings by ChatGPT from [the briefs](design-6-paintings.md), checked by Claude. Open it through a local server at the workspace folder so that the printed pages find the web's fonts.
 

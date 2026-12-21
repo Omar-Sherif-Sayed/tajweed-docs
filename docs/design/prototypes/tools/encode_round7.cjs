@@ -19,12 +19,15 @@ async function encode(page, name) {
     const results = {};
     const canvas = document.createElement('canvas');
     const ctx = canvas.getContext('2d', {alpha: false});
-    for (const [theme, y] of [['day', 0], ['night', 512]]) {
+    // Some painted transitions stray a few pixels from the nominal midline. Keep those
+    // rows out of both previews, including the unmasked thumbnails. Never modify the PNG.
+    const inset = 4;
+    for (const [theme, y] of [['day', 0], ['night', 512 + inset]]) {
       for (const width of [384, 768, 1536]) {
         canvas.width = width;
         canvas.height = width / 3;
         ctx.imageSmoothingQuality = 'high';
-        ctx.drawImage(image, 0, y, 1536, 512, 0, 0, width, width / 3);
+        ctx.drawImage(image, 0, y, 1536, 512 - inset, 0, 0, width, width / 3);
         const url = canvas.toDataURL('image/webp', 0.89);
         if (!url.startsWith('data:image/webp;base64,')) throw Error('Missing WebP encoder');
         results[theme + '-' + width] = url.split(',')[1];

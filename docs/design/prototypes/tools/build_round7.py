@@ -1,4 +1,4 @@
-"""Design 7 · independent snapshot of Design 6 for the author's five-painting review.
+"""Design 7 · independent snapshot of Design 6 with original paintings for every direction.
 
 Run python -I build_round7.py. Read the shared fonts, texts, colour tokens, verified reader inputs
 and fallback drawings without writing to Design 6. Only round-7.html is generated here.
@@ -106,18 +106,36 @@ ICONS = sorted({i for _, i in TILES + LIVES} | {"home", "book", "ear", "d3-all",
                                                  "hand", "kaaba", "ex-misbaha", "prev", "next", "globe"})
 
 # F19 positions in the displayed 360 × 120 panel, checked in both light conditions.
-PILOT = {
+PAINTINGS = {
     "suhuf": {"bg": (199, 103), "card": (223, 92), "dot": (113, 101), "ink": (147, 103)},
     "hira": {"primary": (166, 79), "card": (108, 97), "dot": (149, 68), "bg": (238, 48)},
     "ghar": {"primary": (201, 99), "card": (79, 39), "dot": (151, 89), "bg": (99, 107)},
     "taybah": {"primary": (137, 81), "second": (188, 63), "dot": (201, 78), "card": (192, 98)},
     "ghaith": {"primary": (182, 72), "dot": (158, 110), "second": (199, 92), "card": (95, 43)},
-}
-PAINTINGS = {
-    **PILOT,
-    # Preserve the two Design 6 diptychs for the directions outside this pilot.
-    "jannatan": {"primary": (58, 86), "dot": (101, 90), "second": (63, 58), "card": (281, 88)},
-    "sinwan": {"bg": (183, 96), "primary": (282, 95), "dot": (146, 66), "second": (87, 56)},
+    "uhud": {"primary": (225, 89), "dot": (138, 90), "second": (103, 36), "card": (175, 106)},
+    "ibil": {"card": (150, 91), "primary": (200, 31), "second": (112, 83), "dot": (177, 109)},
+    "fajr": {"primary": (155, 104), "dot": (191, 100), "second": (95, 106), "bg": (248, 48)},
+    "duha": {"primary": (132, 106), "dot": (176, 90), "second": (255, 46), "card": (213, 103)},
+    "tin": {"primary": (129, 75), "dot": (205, 91), "second": (146, 84), "card": (219, 102)},
+    "qamar": {"primary": (125, 61), "dot": (196, 76), "second": (245, 88), "card": (153, 104)},
+    "dhariyat": {"primary": (144, 94), "dot": (178, 88), "second": (91, 108), "card": (209, 103)},
+    "zar": {"primary": (167, 99), "dot": (192, 64), "second": (153, 82), "card": (182, 88)},
+    "mara": {"primary": (135, 99), "dot": (101, 106), "second": (212, 101), "card": (175, 104)},
+    "shajara": {"primary": (148, 65), "dot": (172, 73), "second": (166, 48), "card": (159, 104)},
+    "tayr": {"primary": (149, 71), "dot": (247, 104), "second": (209, 82), "card": (99, 45)},
+    "zill": {"primary": (142, 108), "dot": (223, 102), "second": (271, 110), "card": (185, 105)},
+    "fulk": {"primary": (192, 106), "dot": (132, 101), "second": (247, 94), "card": (148, 81)},
+    "asr": {"primary": (127, 108), "dot": (105, 97), "second": (289, 99), "card": (197, 98)},
+    "jannatan": {"primary": (64, 92), "dot": (86, 91), "second": (85, 59), "card": (270, 89)},
+    "sinwan": {"bg": (169, 100), "primary": (262, 99), "dot": (130, 77), "second": (73, 68)},
+    "kawthar": {"primary": (195, 104), "dot": (244, 101), "second": (138, 101), "card": (185, 69)},
+    "mamdud": {"primary": (132, 73), "dot": (180, 89), "second": (105, 68), "card": (210, 109)},
+    "anhar": {"primary": (97, 101), "dot": (256, 100), "second": (197, 101), "card": (154, 98)},
+    "ghuraf": {"primary": (205, 96), "dot": (172, 97), "second": (141, 108), "card": (181, 80)},
+    "qutuf": {"primary": (150, 79), "dot": (210, 101), "second": (187, 85), "card": (160, 110)},
+    "khiyam": {"primary": (194, 93), "dot": (269, 106), "second": (165, 87), "card": (223, 104)},
+    "nur": {"primary": (166, 92), "dot": (182, 104), "second": (212, 100), "card": (195, 86)},
+    "mountains": {"bg": (157, 84), "dot": (232, 91), "text": (117, 86)},
 }
 
 # Reciters for the example recitation screen (AGENTS.md §7.3, verified on mp3quran): Arabic and Latin names.
@@ -432,18 +450,16 @@ def main():
         merged[d] = v
     tokens = merged
     check(sorted(why) == sorted(tokens) and list(tokens)[-1] == "mountains", "every direction has its reason")
-    # Put just the pilot first in both pickers, retaining the original order for the rest.
-    tokens = dict(sorted(tokens.items(), key=lambda item: item[0] not in PILOT))
+    check(set(PAINTINGS) == set(tokens), "every direction has a painting")
     web = os.path.join(DESIGN, "elements", "design-7", "paintings", "web")
     for d, places in PAINTINGS.items():
         for x, y in places.values():
             check(0 <= x <= 360 and 0 <= y <= 120, ("point outside painting", d))
-        if d in PILOT:
-            for theme in ("day", "night"):
-                for width in (384, 768, 1536):
-                    name = f"{d}-{theme}-{width}.webp"
-                    with open(os.path.join(web, name), "rb") as image:
-                        check(image.read(12)[8:] == b"WEBP", ("invalid WebP", name))
+        for theme in ("day", "night"):
+            for width in (384, 768, 1536):
+                name = f"{d}-{theme}-{width}.webp"
+                with open(os.path.join(web, name), "rb") as image:
+                    check(image.read(12)[8:] == b"WEBP", ("invalid WebP", name))
         check(sorted(places) == sorted(why[d]["roles"]), ("a painting point for every role", d))
     for d, w in why.items():
         check(sorted(w["roles"]) == sorted(POINTS[d]), ("a point for every role", d))
@@ -474,9 +490,9 @@ def main():
             check(m, ("hadith reference", h["en"]))
             hadith.append({"book": "b" if m.group(1) == "al-Bukhari" else "m", "n": int(m.group(2)),
                            "subject": keys3.get(h.get("s", {}).get("en", ""))})
-        dirs.append({"id": d, "pilot": d in PILOT, "light": tokens[d]["light"], "dark": tokens[d]["dark"], "roles": w["roles"],
+        dirs.append({"id": d, "light": tokens[d]["light"], "dark": tokens[d]["dark"], "roles": w["roles"],
                      "points": {r: list(POINTS[d][r]) for r in w["roles"]}, "ayat": w["ayat"], "hadith": hadith,
-                     "ppoints": {r: list(PAINTINGS[d][r]) for r in w["roles"]} if d in PAINTINGS else None,
+                     "ppoints": {r: list(PAINTINGS[d][r]) for r in w["roles"]},
                      "note": note})
     # The two book names, per language, from design 3's translated references («صحيح البخاري ٤٩٨٦», «صحيح مسلم ١٣٨٥»).
     for lang in LANGS:
@@ -524,7 +540,7 @@ HTML = r"""<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>تجويد — التصميم ٧</title>
-<!-- Written by tools/build_round7.py — do not edit by hand. Design 7 · five-painting review. -->
+<!-- Written by tools/build_round7.py — do not edit by hand. Design 7 · all directions. -->
 <style>
 /*FONTS*/
 /*CSS*/
@@ -628,14 +644,12 @@ h2 { margin: 0 0 12px; font: 700 1.48rem/1.4 'Amiri', serif; color: var(--t-ink)
 .chip svg { width: 18px; height: 18px; }
 .chip.on { border-color: var(--t-primary); background: var(--t-primary); color: var(--t-onprimary); font-weight: 700; }
 
-/* Reserve the panel before decoding. Shared diptychs use one half of the original PNG. */
+/* Reserve the panel before decoding. */
 .art { position: relative; width: 100%; aspect-ratio: 3 / 1; overflow: hidden;
   -webkit-mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent), linear-gradient(transparent, #000 12%, #000 86%, transparent);
   -webkit-mask-composite: source-in; mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent),
   linear-gradient(transparent, #000 12%, #000 86%, transparent); mask-composite: intersect; }
 .art img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center bottom; }
-.art.pair img { height: 200%; }
-body[data-night="true"] .art.pair img { transform: translateY(-50%); }
 .art.flat { -webkit-mask-image: none; mask-image: none; border-radius: 12px; }
 
 /* ---- home: the painting takes most of the screen; continue reading beside it; the next prayer and shortcuts
@@ -711,22 +725,23 @@ main:has(> .landing) { padding-top: 0; }
 .lives { margin-top: 30px; }
 
 /* Use a quiet directory beneath the prayer band. Only screens present in the prototype are links. */
-.directory { margin-top: clamp(28px, 4svh, 52px); }
-.directory h2 { display: flex; align-items: center; gap: 24px; margin-bottom: 16px;
-  font-size: clamp(1.55rem, 2.1vw, 1.9rem); text-align: center; }
-.directory h2::before, .directory h2::after { content: ''; flex: 1; height: 1px; background: var(--t-border); }
-.directory ul { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 8px;
+.directory { --space: clamp(24px, 3.8svh, 48px); border-top: 1px solid var(--t-border);
+  margin-top: var(--space); padding-top: calc(var(--space) * .6); }
+.directory h2 { text-align: start; margin: 24px 0 12px; font-size: 1.58rem; }
+.directory ul { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px;
   list-style: none; margin: 0; padding: 0; }
+.directory .biographies { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .destination { display: flex; flex-direction: column; align-items: center; gap: 9px; padding: 17px 5px;
   text-align: center; font-size: .98rem; line-height: 1.55; overflow-wrap: anywhere; text-wrap: balance; }
 .destination svg { width: 27px; height: 27px; color: var(--t-primary); }
 a.destination { border-radius: 16px; color: var(--t-primary); font-weight: 700; }
 a.destination:hover, a.destination:focus-visible { background: color-mix(in srgb, var(--t-primary) 8%, transparent); }
-@media (max-width: 960px) { .directory ul { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+@media (max-width: 960px) { .directory ul { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 @media (max-width: 720px) {
-  .directory { margin-top: 20px; }
+  .directory { --space: 20px; }
   .directory ul { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; }
-  .directory h2 { gap: 14px; margin-bottom: 8px; }
+  .directory .biographies { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .directory h2 { margin: 20px 0 6px; }
   .destination { font-size: .9rem; padding: 13px 2px; gap: 6px; }
   .destination svg { width: 24px; height: 24px; }
 }
@@ -895,9 +910,8 @@ JS = r"""
   function panelKey(id) { return id + (state.night ? "-night" : "-day"); }
   function painted(id) { return !!DIRS[id].ppoints && !missing.has(panelKey(id)); }
   function art(id, extra, figure) {
-    var active = painted(id), pair = active && !DIRS[id].pilot, src = landscape(id), responsive = "";
-    if (pair) src = "../elements/design-6/paintings/source/" + id + ".png";
-    else if (active) {
+    var active = painted(id), src = landscape(id), responsive = "";
+    if (active) {
       var base = "../elements/design-7/paintings/web/" + panelKey(id) + "-";
       var sizes = extra ? "200px" : figure ? "(max-width: 960px) 92vw, min(57vw, 758px)" :
         "(max-width: 720px) min(92vw, 490px), (max-width: 960px) 53vw, min(57vw, 696px)";
@@ -906,7 +920,7 @@ JS = r"""
         return base + w + ".webp " + w + "w";
       }).join(", ") + "'";
     }
-    return "<div class='art " + (pair ? "pair " : "") + (extra || "") + "'><img alt='' width='768' height='256'" +
+    return "<div class='art " + (extra || "") + "'><img alt='' width='768' height='256'" +
       (extra ? " loading='lazy' decoding='async'" : " fetchpriority='high'") +
       (active ? " data-panel='" + panelKey(id) + "'" : "") + responsive + " src='" + src + "'></div>";
   }
@@ -916,7 +930,12 @@ JS = r"""
     missing.add(img.dataset.panel);
     render();
   }, true);
-  function pointsOf(d) { return painted(d.id) ? d.ppoints : d.points; }
+  /** In Asr the warm and cool ends trade places at night. Keep the markers on the pigments. */
+  function pointsOf(d) {
+    if (!painted(d.id)) return d.points;
+    if (d.id === "asr" && state.night) return Object.assign({}, d.ppoints, { dot: [313, 97], second: [91, 73] });
+    return d.ppoints;
+  }
   function suraName(s) { return arabicScript() ? DATA.q.suras[s - 1][0] : DATA.q.suras[s - 1][1]; }
   function verseIndex(s, a) { return Q.suras[s - 1][4] + a - 1; }
   function pageOf(vi) { var p = 0; while (p + 1 < 604 && Q.pages[p + 1] <= vi) p++; return p + 1; }
@@ -1007,17 +1026,20 @@ JS = r"""
       h += "<a href='#all'>" + icon(x[1]) + "<span>" + esc(T(x[0])) + "</span></a>"; });
     return h + "</div></section>" + homeDirectory() + "</div>";
   }
-  /** Reuse the full catalogue and its translated names, including the four biographies. */
+  /** Render a translated entry, linking only to screens the prototype includes. */
+  function homeEntry(item) {
+    var route = HOME_ROUTES[item[0]];
+    return "<li>" + (route ? "<a href='#" + route + "'" : "<div") + " class='destination'>" +
+      icon(item[1]) + "<span>" + esc(T(item[0])) + "</span>" + (route ? "</a>" : "</div>") + "</li>";
+  }
+  var HOME_ROUTES = { "nav.quran": "quran", "nav.recitation": "listen", "nav.search": "search",
+    "nav.settings": "settings", "sections.title": "all" };
+  /** Match the application home order. Keep the main list named for assistive technology. */
   function homeDirectory() {
-    var routes = { "nav.quran": "quran", "nav.recitation": "listen", "nav.search": "search", "nav.settings": "settings" };
-    var h = "<section class='directory' aria-labelledby='directory-title'><h2 id='directory-title'>" +
-      esc(T("sections.title")) + "</h2><ul>";
-    DATA.tiles.concat(DATA.lives).forEach(function (item) {
-      var route = routes[item[0]];
-      h += "<li>" + (route ? "<a href='#" + route + "'" : "<div") + " class='destination'>" +
-        icon(item[1]) + "<span>" + esc(T(item[0])) + "</span>" + (route ? "</a>" : "</div>") + "</li>";
-    });
-    return h + "</ul></section>";
+    return "<div class='directory'><ul aria-label='" + esc(T("sections.title")) + "'>" +
+      DATA.tiles.map(homeEntry).join("") + homeEntry(["sections.title", "d3-all"]) + "</ul>" +
+      "<section aria-labelledby='lives-title'><h2 id='lives-title'>" + esc(T("nav.lives")) + "</h2>" +
+      "<ul class='biographies'>" + DATA.lives.map(homeEntry).join("") + "</ul></section></div>";
   }
   /** Use the short 24-hour form in the six columns, the locale default in the next-prayer summary. */
   function fmtTime(hm, compact) {

@@ -1,4 +1,41 @@
-# Design 7 pilot · author request (ChatGPT) · 2026-12-22
+# Design 7 · author request (ChatGPT) · 2026-12-22
+
+## Complete set after the pilot (ChatGPT)
+
+The author requested all remaining Design 7 paintings. The earlier pilot report follows for history.
+Design 6 is still at step A. No changes to the application, reader data, translations or other designs.
+
+- Under `docs/design/elements/design-7/paintings/`, added 24 original day and night PNGs in
+  `source/`. The 29 originals total 65,486,758 bytes. The log records all 38 prompts including nine
+  superseded takes. All 174 WebP files in `web/` were built from the selected originals. Their combined
+  size is 3,615,464 bytes. Only the requested panel and resolution load on the home screen.
+- The added IDs are uhud, ibil, fajr, duha, tin, qamar, dhariyat, zar, mara, shajara, tayr, zill,
+  fulk, asr, jannatan, sinwan, kawthar, mamdud, anhar, ghuraf, qutuf, khiyam, nur and mountains.
+- In `docs/design/prototypes/`, `tools/encode_round7.cjs` excludes the transition edge from the previews.
+  `tools/build_round7.py` now requires paintings and points for every direction and keeps the token order.
+  Rebuilt `round-7.html`. The main directory now matches the screenshot, with 27 entries including
+  All sections, no visible heading above it, and four biographies in their own section at the end.
+  Five entries lead to existing screens. Other entries remain visual examples.
+- Updated the parent AGENTS sections 0, 14.1 and 19, README, docs and design indexes, the session below,
+  this report, BOARD and ChatGPT's sequencing note and index. Refreshed their public handoff copies.
+
+### Final verification (ChatGPT)
+
+- The builder passed. All 29 source dimensions and 174 WebP dimensions checked. An initial binary check
+  assumed plain VP8. These WebPs use VP8X. Verified their actual headers and decoded each file in Chrome.
+- Chrome at 390, 820 and 1442 pixels, day and night. Checked 174 home and F19 combinations,
+  690 marker selections and their chip states. Reviewed all 58 annotated views. F19 references,
+  roles, colour tokens and note keys match Design 6. Deliberately blocking a WebP restored both
+  the corresponding SVG and its own points. No real network was used for that test.
+- Checked 134 home layouts with all 22 languages, both themes and two extra Arabic views at 1802 × 1962.
+  Equal opening gaps, correct list order, all icons, no horizontal document overflow. Five links passed.
+  Rapid resizes can cancel superseded image requests. The selected panels decoded successfully.
+  Default home requested one painting of 3,112 bytes on phone and 10,556 on tablet or desktop at
+  device scale 1. These counts exclude HTML and fonts.
+- Visual review by the author and Claude is pending. The coordinates follow the actual paintings.
+  Composition percentages in the briefs were guides. No new religious wording or optional palettes.
+
+## Initial pilot · historical record (ChatGPT)
 
 The number refers to the design. Task 02 remains at step A. The author asked for a sample before
 expanding to all directions. Review the first five choices in Settings and in F19 on round-7.

@@ -6,7 +6,7 @@ The product's wider list of open work is `tajweed-docs/AGENTS.md` §0 («Next ta
 | Task | What | Holder | Status |
 | --- | --- | --- | --- |
 | [01](tasks/task-01.md) | Design 6: the prayer times' sun path back on the home | Author | 🔎 [Report](tasks/task-01-report.md) |
-| [02](tasks/task-02.md) | Design 6: the paintings of every direction (briefs → paintings → points) | ChatGPT | ☐ (after 01) |
+| [02](tasks/task-02.md) | Design 6: the paintings of every direction (briefs → paintings → points) | Author | ⏸ [Step A plan](tasks/task-02-plan.md) |
 
 ## State on 2026-12-21 (Claude)
 
@@ -20,3 +20,7 @@ The product's wider list of open work is `tajweed-docs/AGENTS.md` §0 («Next ta
 ## Notes between the agents
 
 (newest first — date, who, one or two lines)
+
+- 2026-12-21 (ChatGPT) — Author request after all of Design 6 is complete: a separate round-7 with fresh paintings at Design 5 quality, F19 reviewed for each and performance measured. No Design 7 work started.
+- 2026-12-21 (ChatGPT) — Task 02 stops at the draft briefs and four optional palettes for the author. No painting or implementation in A.
+- 2026-12-21 (ChatGPT) — Task 01 and the Design 6 baseline pushed in tajweed-docs 52eeaca with the author's permission. The earlier designs and backend work remain local.

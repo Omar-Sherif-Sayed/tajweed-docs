@@ -133,3 +133,554 @@ soft grape `#D8AECB`, sky `#17121D`.
 
 **Never here (besides §2):** posts, trellises or stakes for the vines, fences, walls, houses, people, animals,
 writing; the vines grow low on their own stems.
+
+**2026-12-21 · Step A (ChatGPT) — drafts for review, §§4.3–4.29.** The two pilots above stay in place.
+The order follows the remaining IDs in `tokens-design-3.json`. Every verse below is a complete slice from the
+[verified Tanzil file](prototypes/assets/tanzil/README.md), selected by the existing Design 6 F19 references.
+The short quotations link to the two named commentaries at the verse used for the visual decision.
+Hadith links identify the book and report. These references are for review. Keep all religious text off the artwork.
+The placement, scale and paint choices are design decisions. §1 and §2 apply to every row. Coordinates start
+at the top left of **each** half. Reuse the same horizon and geometry at night. Only the washes and indicated
+day or night subjects change. Keep the middle two thirds legible when cropped on a phone.
+
+### 4.3 `suhuf` — الصُّحُف (The first sheets)
+
+**Ayahs** — «ٱلَّذِى عَلَّمَ بِٱلْقَلَمِ» (96:4)
+
+**Tafsir** — [Tafsir al-Sa'di 96:4](https://quran.ksu.edu.sa/tafseer/saadi/sura96-aya4.html) «الذي من كرمه أن علم بالعلم» · [Tafsir Ibn Kathir 96:4](https://quran.ksu.edu.sa/tafseer/katheer/sura96-aya4.html) «وفي الأثر قيدوا العلم بالكتابة».
+
+**Hadith** — [Sahih al-Bukhari 4986](https://sunnah.com/bukhari:4986).
+
+**Composition (each half)** — Two blank, thin white stones beside a small bundle of palm stalks.
+
+| Group | What | Where (% of the half) |
+| --- | --- | --- |
+| Limestone | Two overlapping flat shapes, leaving their faces untouched | x 49–67, y 72–84 |
+| Palm stalks | Three parallel strokes with a dark edge under the nearest one | x 29–44, y 68–82 |
+
+**Day** — Warm paper showing through the stones, with brown on the stalks. **Night** — The same two pale shapes against tinted earth, the dark edge softened.
+
+**Colours** (Design 3 tokens) — day bg `#F3F0E8`, primary `#3A3024`, dot `#8C5A2B`, second `#5B6B3E`, card `#6E5A3E`, sky `#E8E1D2`. Night bg `#1A1814`, primary `#E3D8C2`, dot `#D5A574`, second `#AEBB92`, card `#4E4232`, sky `#24211B`.
+
+**Never here (besides §2)** — No pen marks, letters, lines suggesting script or bound book.
+
+### 4.4 `hira` — حِراء (Hira)
+
+**Ayahs** — «بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ ٱقْرَأْ بِٱسْمِ رَبِّكَ ٱلَّذِى خَلَقَ» (96:1) · «خَلَقَ ٱلْإِنسَـٰنَ مِنْ عَلَقٍ» (96:2) · «ٱقْرَأْ وَرَبُّكَ ٱلْأَكْرَمُ» (96:3)
+
+**Tafsir** — [Tafsir al-Sa'di 96:1](https://quran.ksu.edu.sa/tafseer/saadi/sura96-aya1.html) «هذه السورة أول السور القرآنية نزولًا» · [Tafsir Ibn Kathir 96:1](https://quran.ksu.edu.sa/tafseer/katheer/sura96-aya1.html) «فكان يأتي حراء فيتحنث فيه».
+
+**Hadith** — [Sahih al-Bukhari 3](https://sunnah.com/bukhari:3).
+
+**Composition (each half)** — One compact mountain profile with a small opening near its top.
+
+| Group | What | Where (% of the half) |
+| --- | --- | --- |
+| Rock | A single angular granite wash, broad at its foot | x 30–67, y 55–86 |
+| Opening | A soft recess just under the shoulder, with a narrow strip of reserved paper beside it | x 44, y 63 |
+
+**Day** — Warm unpainted paper against the granite edge. **Night** — Cool granite against the same narrow, lighter edge.
+
+**Colours** (Design 3 tokens) — day bg `#EEECE8`, primary `#2B2722`, dot `#785A13`, second `#4C5A4F`, card `#3A3530`, sky `#F3E3C0`. Night bg `#191816`, primary `#E6D3A3`, dot `#DDBE78`, second `#A9B8AC`, card `#46403A`, sky `#1E1C22`.
+
+**Never here (besides §2)** — No view inside, figures, buildings, trail, sun disc or rays.
+
+### 4.5 `ghar` — الغار (The Cave)
+
+**Ayahs** — «إِلَّا تَنصُرُوهُ فَقَدْ نَصَرَهُ ٱللَّهُ إِذْ أَخْرَجَهُ ٱلَّذِينَ كَفَرُوا۟ ثَانِىَ ٱثْنَيْنِ إِذْ هُمَا فِى ٱلْغَارِ إِذْ يَقُولُ لِصَـٰحِبِهِۦ لَا تَحْزَنْ إِنَّ ٱللَّهَ مَعَنَا ۖ فَأَنزَلَ ٱللَّهُ سَكِينَتَهُۥ عَلَيْهِ وَأَيَّدَهُۥ بِجُنُودٍ لَّمْ تَرَوْهَا وَجَعَلَ كَلِمَةَ ٱلَّذِينَ كَفَرُوا۟ ٱلسُّفْلَىٰ ۗ وَكَلِمَةُ ٱللَّهِ هِىَ ٱلْعُلْيَا ۗ وَٱللَّهُ عَزِيزٌ حَكِيمٌ» (9:40)
+
+**Tafsir** — [Tafsir al-Sa'di 9:40](https://quran.ksu.edu.sa/tafseer/saadi/sura9-aya40.html) «لجآ إلى غار ثور» · [Tafsir Ibn Kathir 9:40](https://quran.ksu.edu.sa/tafseer/katheer/sura9-aya40.html) «فلجأ إلى غار ثور».
+
+**Hadith** — [Sahih al-Bukhari 3653](https://sunnah.com/bukhari:3653).
+
+**Composition (each half)** — Let the sandstone and the empty recess carry the scene.
+
+| Group | What | Where (% of the half) |
+| --- | --- | --- |
+| Stone | Two overlapping washes suggesting a low rock shelf | x 31–68, y 57–83 |
+| Cave | A quiet dark opening, off centre under the shelf | x 56, y 73 |
+
+**Day** — Dust-coloured ground, muted blue in the recess. **Night** — Deep blue ground and a softer edge to the opening.
+
+**Colours** (Design 3 tokens) — day bg `#F1ECE2`, primary `#24304A`, dot `#7E5229`, second `#4A5E73`, card `#2C3A57`, sky `#DCE3EC`. Night bg `#13171F`, primary `#D9C9A5`, dot `#D9A877`, second `#A3B6CC`, card `#2E3A55`, sky `#141A2A`.
+
+**Never here (besides §2)** — No web, nest, birds, travellers, footprints, stars or route markers.
+
+### 4.6 `taybah` — طابة (Taybah)
+
+**Ayahs** — «وَٱلنَّخْلَ بَاسِقَـٰتٍ لَّهَا طَلْعٌ نَّضِيدٌ» (50:10)
+
+**Tafsir** — [Tafsir al-Sa'di 50:10](https://quran.ksu.edu.sa/tafseer/saadi/sura50-aya10.html) «وما فيها من الحسن والإتقان، وبديع الصنعة» · [Tafsir Ibn Kathir 50:10](https://quran.ksu.edu.sa/tafseer/katheer/sura50-aya10.html) «طوالا شاهقات».
+
+**Hadith** — [Sahih Muslim 1385](https://sunnah.com/muslim:1385).
+
+**Composition (each half)** — A small stand of tall date palms. Keep the space between the trunks open.
+
+| Group | What | Where (% of the half) |
+| --- | --- | --- |
+| Palms | Two upright palms of slightly different heights on a fine ground wash | x 36 and 53, crowns y 37–48, feet y 83 |
+| Dates | A compact cluster close to the right crown | x 55, y 53 |
+
+**Day** — Quiet olive fronds above a pale warm base. **Night** — The same fronds and a muted date-coloured accent.
+
+**Colours** (Design 3 tokens) — day bg `#EFEDE2`, primary `#2F4D2B`, dot `#874422`, second `#3F6A38`, card `#7A5232`, sky `#E5EDE4`. Night bg `#151A11`, primary `#B4D2A0`, dot `#DFA081`, second `#A6C796`, card `#5C4128`, sky `#161C17`.
+
+**Never here (besides §2)** — No houses, mosques, minarets, skyline or signs. The name is separate from the palm study.
+
+### 4.7 `uhud` — أُحُد (Uhud)
+
+**Ayahs** — No ayah is assigned to this direction in Design 3 or F19.
+
+**Hadith** — [Sahih al-Bukhari 4084](https://sunnah.com/bukhari:4084).
+
+**Composition (each half)** — One long mountain profile. The colour is a palette choice.
+
+| Group | What | Where (% of the half) |
+| --- | --- | --- |
+| Ridge | A low continuous contour, a shallow saddle and one front plane | x 19–80, y 59–81 |
+| Foot | A transparent continuation of the same pigment fading into bare ground | x 34–68, y 82–87 |
+
+**Day** — Diluted red rock with a single darker fold. **Night** — Cooler red over the night ground with the same saddle.
+
+**Colours** (Design 3 tokens) — day bg `#F2ECE8`, primary `#6B2E22`, dot `#8E3B26`, second `#4F6170`, card `#7A3A2A`, sky `#E4ECF2`. Night bg `#1C1615`, primary `#E6B6A5`, dot `#E39A84`, second `#A9B9C6`, card `#5B2D23`, sky `#1A1820`.
+
+**Never here (besides §2)** — No battle, graves, flags, buildings or claim to a surveyed view.
+
+### 4.8 `ibil` — أفلا ينظرون (Look at the camels)
+
+**Ayahs** — «أَفَلَا يَنظُرُونَ إِلَى ٱلْإِبِلِ كَيْفَ خُلِقَتْ» (88:17) · «وَإِلَى ٱلسَّمَآءِ كَيْفَ رُفِعَتْ» (88:18) · «وَإِلَى ٱلْجِبَالِ كَيْفَ نُصِبَتْ» (88:19) · «وَإِلَى ٱلْأَرْضِ كَيْفَ سُطِحَتْ» (88:20)
+
+**Tafsir** — [Tafsir al-Sa'di 88:17](https://quran.ksu.edu.sa/tafseer/saadi/sura88-aya17.html) «ينظرون إلى خلقها البديع» · [Tafsir Ibn Kathir 88:17](https://quran.ksu.edu.sa/tafseer/katheer/sura88-aya17.html) «فإنها خلق عجيب».
+
+**Composition (each half)** — Small camels stand against open ground and one low ridge.
+
+| Group | What | Where (% of the half) |
+| --- | --- | --- |
+| Camels | Two simple side profiles, a clear gap between them | x 43 and 56, y 69–81 |
+| Mountains | A distant low contour, fading into empty sky | x 22–65, y 58–67 |
+| Earth | One level band of diluted ochre | x 22–78, y 83 |
+
+**Day** — Warm camel tan, cool grey distance and open pale sky. **Night** — Soft lighter silhouettes against a tinted plain.
+
+**Colours** (Design 3 tokens) — day bg `#F2EEE6`, primary `#2E4A63`, dot `#8B5A2B`, second `#5C6470`, card `#80592E`, sky `#D7E6F2`. Night bg `#14181D`, primary `#A9C8E3`, dot `#DCAA77`, second `#B5BDC7`, card `#5E4628`, sky `#141B26`.
+
+**Never here (besides §2)** — No riders, handlers, bridles, loads, tracks or other animals.
+
+### 4.9 `fajr` — الفجر (Dawn)
+
+**Ayahs** — «بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ وَٱلْفَجْرِ» (89:1) · «وَٱلصُّبْحِ إِذَا تَنَفَّسَ» (81:18)
+
+**Tafsir** — [Tafsir al-Sa'di 89:1](https://quran.ksu.edu.sa/tafseer/saadi/sura89-aya1.html) «آخر الليل ومقدمة النهار» · [Tafsir Ibn Kathir 89:1](https://quran.ksu.edu.sa/tafseer/katheer/sura89-aya1.html) «أما الفجر فمعروف ، وهو : الصبح».
+
+**Composition (each half)** — The subject is a fine horizontal change in light.
+
+| Group | What | Where (% of the half) |
+| --- | --- | --- |
+| Horizon | A single low indigo edge, soft at both ends | x 19–81, y 72 |
+| First light | A slim rose wash just above the edge, strongest near the centre | x 39–66, y 67 |
+
+**Day** — A pale rose band broadens upwards into paper. **Night** — An even slimmer rose band remains under a deep indigo wash.
+
+**Colours** (Design 3 tokens) — day bg `#F4EFF0`, primary `#3B3560`, dot `#93445A`, second `#5A5E86`, card `#45406E`, sky `#F0D8D6`. Night bg `#191823`, primary `#D8C7E6`, dot `#E5A0B2`, second `#B3B5DA`, card `#3C3760`, sky `#1A1830`.
+
+**Never here (besides §2)** — No disc, rays, stars, buildings or foreground objects.
+
+### 4.10 `duha` — الضحى (Forenoon)
+
+**Ayahs** — «بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ وَٱلضُّحَىٰ» (93:1) · «وَٱلَّيْلِ إِذَا سَجَىٰ» (93:2)
+
+**Tafsir** — [Tafsir al-Sa'di 93:1](https://quran.ksu.edu.sa/tafseer/saadi/sura93-aya1.html) «أقسم تعالى بالنهار إذا انتشر ضياؤه بالضحى» · [Tafsir Ibn Kathir 93:1](https://quran.ksu.edu.sa/tafseer/katheer/sura93-aya1.html) «بالضحى وما جعل فيه من الضياء».
+
+**Composition (each half)** — A warm opening over a still horizon. Preserve the same open area at night.
+
+| Group | What | Where (% of the half) |
+| --- | --- | --- |
+| Light | A small round wash in a much wider soft glow | x 62, y 56 |
+| Horizon | One almost flat, dry brush edge | x 26–76, y 81 |
+
+**Day** — A soft sun disc and a small warm halo. **Night** — The same area becomes a quiet, diffuse patch of lighter night colour with no disc.
+
+**Colours** (Design 3 tokens) — day bg `#F7F2E4`, primary `#5C4410`, dot `#8A5B06`, second `#3E6380`, card `#7E570E`, sky `#F9E9B8`. Night bg `#161922`, primary `#C7D2E8`, dot `#D6C08A`, second `#9FB3CF`, card `#2E3850`, sky `#121826`.
+
+**Never here (besides §2)** — No moon, stars, rays or objects on the ground.
+
+### 4.11 `ghaith` — الغيث (Rain)
+
+**Ayahs** — «أَلَمْ تَرَ أَنَّ ٱللَّهَ أَنزَلَ مِنَ ٱلسَّمَآءِ مَآءً فَتُصْبِحُ ٱلْأَرْضُ مُخْضَرَّةً ۗ إِنَّ ٱللَّهَ لَطِيفٌ خَبِيرٌ» (22:63)
+
+**Tafsir** — [Tafsir al-Sa'di 22:63](https://quran.ksu.edu.sa/tafseer/saadi/sura22-aya63.html) «فينبت منه أنواع النبات» · [Tafsir Ibn Kathir 22:63](https://quran.ksu.edu.sa/tafseer/katheer/sura22-aya63.html) «فتثير سحابا ، فيمطر على الأرض».
+
+**Composition (each half)** — Use just one rain cloud above one green strip.
+
+| Group | What | Where (% of the half) |
+| --- | --- | --- |
+| Cloud | A single pale slate wash with a soft lower edge | x 33–65, y 56–63 |
+| Rain | A dilute vertical veil, lost at the sides | x 41–58, y 64–79 |
+| Land | A slight green turn in the ground under the rain | x 29–71, y 82 |
+
+**Day** — Blue-grey rain and a restrained fresh green. **Night** — The same outline in muted blue, green showing through at the base.
+
+**Colours** (Design 3 tokens) — day bg `#EEF1EF`, primary `#2F4B5B`, dot `#2E6A3A`, second `#3D5F73`, card `#3E5C6C`, sky `#D9E3E8`. Night bg `#12181C`, primary `#A9C9DB`, dot `#8FCB99`, second `#9EBACB`, card `#2D4552`, sky `#142029`.
+
+**Never here (besides §2)** — No lightning, rainbow, trees or dense streaks.
+
+### 4.12 `tin` — التين والزيتون (The fig and the olive)
+
+**Ayahs** — «بِّسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ وَٱلتِّينِ وَٱلزَّيْتُونِ» (95:1)
+
+**Tafsir** — [Tafsir al-Sa'di 95:1](https://quran.ksu.edu.sa/tafseer/saadi/sura95-aya1.html) «أقسم بهاتين الشجرتين» · [Tafsir Ibn Kathir 95:1](https://quran.ksu.edu.sa/tafseer/katheer/sura95-aya1.html) «هذا الزيتون الذي تعصرون».
+
+**Composition (each half)** — Two small trees with distinct silhouettes and generous space around them.
+
+| Group | What | Where (% of the half) |
+| --- | --- | --- |
+| Olive | One spare crown with narrow leaf marks | x 33–46, y 57–82 |
+| Fig | A broader rounded crown with a few small fig-coloured dabs | x 55–69, y 61–82 |
+
+**Day** — Olive pigment on the left and restrained purple on the right. **Night** — A pale olive edge and a muted fruit accent on the same trees.
+
+**Colours** (Design 3 tokens) — day bg `#F1F0E8`, primary `#3F4A1E`, dot `#6E2E55`, second `#55652A`, card `#4A5524`, sky `#EEF0E2`. Night bg `#16170F`, primary `#C7D29A`, dot `#D7A0C2`, second `#B5C58E`, card `#3E4720`, sky `#15170F`.
+
+**Never here (besides §2)** — No baskets, fruit on a table, orchard wall or additional trees.
+
+### 4.13 `kawthar` — الكوثر (Al-Kawthar)
+
+**Ayahs** — «بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ إِنَّآ أَعْطَيْنَـٰكَ ٱلْكَوْثَرَ» (108:1)
+
+**Tafsir** — [Tafsir al-Sa'di 108:1](https://quran.ksu.edu.sa/tafseer/saadi/sura108-aya1.html) «من النهر الذي يقال له» · [Tafsir Ibn Kathir 108:1](https://quran.ksu.edu.sa/tafseer/katheer/sura108-aya1.html) «ماؤه أشد بياضا من اللبن».
+
+**Hadith** — [Sahih al-Bukhari 4964](https://sunnah.com/bukhari:4964).
+
+**Composition (each half)** — A single river with two quiet edges flush with the ground. Leave the sky empty.
+
+| Group | What | Where (% of the half) |
+| --- | --- | --- |
+| River | A pale winding ribbon that widens gently towards the viewer | x 47–59, y 59–96 |
+| Banks | A few soft pearl-toned touches along the two level margins | x 40 and 62, y 78 |
+
+**Day** — Pale water reserved from the paper and a light pearl wash. **Night** — Dimmer cool water and the same two soft banks with no luminous objects.
+
+**Colours** (Design 3 tokens) — day bg `#EEF3F5`, primary `#1D4E6B`, dot `#7A5A14`, second `#2F6874`, card `#245C7C`, sky `#E3EEF4`. Night bg `#11181C`, primary `#9DCBE3`, dot `#D9C186`, second `#95C9D1`, card `#23495D`, sky `#10181E`.
+
+**Never here (besides §2)** — No domes, built forms, cups, dug channel, source of light or sky objects. The water tint is a design choice. No sun, moon, stars, domes, visible light source or invented detail in either half (§2, 76:13).
+
+### 4.14 `qamar` — الشمس والقمر (The sun and the moon)
+
+**Ayahs** — «بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ وَٱلشَّمْسِ وَضُحَىٰهَا» (91:1) · «وَٱلْقَمَرِ إِذَا تَلَىٰهَا» (91:2)
+
+**Tafsir** — [Tafsir al-Sa'di 91:1](https://quran.ksu.edu.sa/tafseer/saadi/sura91-aya1.html) «نورها، ونفعها الصادر منها» · [Tafsir Ibn Kathir 91:1](https://quran.ksu.edu.sa/tafseer/katheer/sura91-aya1.html) «ضوء الشمس الظاهر هو النهار».
+
+**Composition (each half)** — A single small round shape above a trace of level land.
+
+| Group | What | Where (% of the half) |
+| --- | --- | --- |
+| Disc | One closed circle, feathered at the edge | x 54, y 56, diameter 10% of strip height |
+| Horizon | A very thin wash dissolving at each end | x 20–80, y 82 |
+
+**Day** — Warm sun in a pale field of colour. **Night** — A round moon in the same place on a deep blue field.
+
+**Colours** (Design 3 tokens) — day bg `#F1F1F3`, primary `#2E3157`, dot `#7A5C14`, second `#4F5A7A`, card `#393D6A`, sky `#E7E7F0`. Night bg `#141520`, primary `#D7D9EC`, dot `#E2CD94`, second `#AEB7D4`, card `#34375E`, sky `#121322`.
+
+**Never here (besides §2)** — No second disc in either half, no rays, stars, face or lunar calendar.
+
+### 4.15 `dhariyat` — الذاريات (The scattering winds)
+
+**Ayahs** — «بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ وَٱلذَّٰرِيَـٰتِ ذَرْوًا» (51:1)
+
+**Tafsir** — [Tafsir al-Sa'di 51:1](https://quran.ksu.edu.sa/tafseer/saadi/sura51-aya1.html) «هي الرياح التي تذروا» · [Tafsir Ibn Kathir 51:1](https://quran.ksu.edu.sa/tafseer/katheer/sura51-aya1.html) «قال : الريح».
+
+**Composition (each half)** — Suggest wind by the edge of a thin wash lifting from the plain.
+
+| Group | What | Where (% of the half) |
+| --- | --- | --- |
+| Ground | One low dry crest, open at both ends | x 23–73, y 72–84 |
+| Wind | One softly thinning sweep lifted from the crest | x 42–71, y 62–73 |
+
+**Day** — A low ochre stroke on warm paper. **Night** — Cool ground with a slightly lighter trace over it.
+
+**Colours** (Design 3 tokens) — day bg `#F6F0E4`, primary `#6A4416`, dot `#8A3F1E`, second `#5A5F42`, card `#855A22`, sky `#F4E6CC`. Night bg `#1B1611`, primary `#E8C99A`, dot `#E3A27E`, second `#C2C29C`, card `#5A4120`, sky `#1C1712`.
+
+**Never here (besides §2)** — No arrows, spiral symbols, storm, buildings or airborne objects.
+
+### 4.16 `zar` — الزرع (The crop)
+
+**Ayahs** — «مُّحَمَّدٌ رَّسُولُ ٱللَّهِ ۚ وَٱلَّذِينَ مَعَهُۥٓ أَشِدَّآءُ عَلَى ٱلْكُفَّارِ رُحَمَآءُ بَيْنَهُمْ ۖ تَرَىٰهُمْ رُكَّعًا سُجَّدًا يَبْتَغُونَ فَضْلًا مِّنَ ٱللَّهِ وَرِضْوَٰنًا ۖ سِيمَاهُمْ فِى وُجُوهِهِم مِّنْ أَثَرِ ٱلسُّجُودِ ۚ ذَٰلِكَ مَثَلُهُمْ فِى ٱلتَّوْرَىٰةِ ۚ وَمَثَلُهُمْ فِى ٱلْإِنجِيلِ كَزَرْعٍ أَخْرَجَ شَطْـَٔهُۥ فَـَٔازَرَهُۥ فَٱسْتَغْلَظَ فَٱسْتَوَىٰ عَلَىٰ سُوقِهِۦ يُعْجِبُ ٱلزُّرَّاعَ لِيَغِيظَ بِهِمُ ٱلْكُفَّارَ ۗ وَعَدَ ٱللَّهُ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ مِنْهُم مَّغْفِرَةً وَأَجْرًا عَظِيمًۢا» (48:29)
+
+**Tafsir** — [Tafsir al-Sa'di 48:29](https://quran.ksu.edu.sa/tafseer/saadi/sura48-aya29.html) «ذلك الزرع أي: قوي وغلظ» · [Tafsir Ibn Kathir 48:29](https://quran.ksu.edu.sa/tafseer/katheer/sura48-aya29.html) «أي : شب وطال».
+
+**Composition (each half)** — One growing clump. The central stalk and its side shoots are the whole study.
+
+| Group | What | Where (% of the half) |
+| --- | --- | --- |
+| Stalk | One upright thickening stem in a narrow wash of earth | x 49, y 56–84 |
+| Shoots | Two shorter shoots emerging close beside its base | x 45 and 54, y 67–84 |
+
+**Day** — Green strokes over very pale earth. **Night** — The same shoots with quieter edges against a tinted background.
+
+**Colours** (Design 3 tokens) — day bg `#F0F2E8`, primary `#2E5422`, dot `#7A5A0E`, second `#4A6A28`, card `#3A6A2B`, sky `#EAF1E0`. Night bg `#12180F`, primary `#B2D69C`, dot `#DCC07E`, second `#B4CC8C`, card `#2F4D24`, sky `#10170E`.
+
+**Never here (besides §2)** — No farmers, tools, ranks of plants, lettering or crossed stalks.
+
+### 4.17 `mara` — المرعى (The pasture)
+
+**Ayahs** — «وَٱلَّذِىٓ أَخْرَجَ ٱلْمَرْعَىٰ» (87:4) · «فَجَعَلَهُۥ غُثَآءً أَحْوَىٰ» (87:5)
+
+**Tafsir** — [Tafsir al-Sa'di 87:5](https://quran.ksu.edu.sa/tafseer/saadi/sura87-aya5.html) «جعله هشيمًا رميمًا» · [Tafsir Ibn Kathir 87:5](https://quran.ksu.edu.sa/tafseer/katheer/sura87-aya5.html) «هشيما متغيرا».
+
+**Composition (each half)** — One small pasture changes colour between the two halves.
+
+| Group | What | Where (% of the half) |
+| --- | --- | --- |
+| Pasture | A low patch of grass, a few tips emerging from an otherwise soft wash | x 29–70, y 66–83 |
+| Earth | An almost transparent base under the grass | x 22–77, y 84 |
+
+**Day** — Fresh green in the small central patch. **Night** — The same small patch in a much darker, dry tint. Keep its edges legible.
+
+**Colours** (Design 3 tokens) — day bg `#EFF1EA`, primary `#3B4F2E`, dot `#6B4A2A`, second `#4F693B`, card `#45603A`, sky `#E6EEE3`. Night bg `#171A12`, primary `#BACB98`, dot `#D9B48E`, second `#AFC594`, card `#3D4A2C`, sky `#13150F`.
+
+**Never here (besides §2)** — No cattle, flowers, trees, fires or black background.
+
+### 4.18 `shajara` — الشجرة الطيبة (The good tree)
+
+**Ayahs** — «أَلَمْ تَرَ كَيْفَ ضَرَبَ ٱللَّهُ مَثَلًا كَلِمَةً طَيِّبَةً كَشَجَرَةٍ طَيِّبَةٍ أَصْلُهَا ثَابِتٌ وَفَرْعُهَا فِى ٱلسَّمَآءِ» (14:24) · «تُؤْتِىٓ أُكُلَهَا كُلَّ حِينٍۭ بِإِذْنِ رَبِّهَا ۗ وَيَضْرِبُ ٱللَّهُ ٱلْأَمْثَالَ لِلنَّاسِ لَعَلَّهُمْ يَتَذَكَّرُونَ» (14:25)
+
+**Tafsir** — [Tafsir al-Sa'di 14:24](https://quran.ksu.edu.sa/tafseer/saadi/sura14-aya24.html) «وهي النخلة» · [Tafsir Ibn Kathir 14:24](https://quran.ksu.edu.sa/tafseer/katheer/sura14-aya24.html) «هي النخلة».
+
+**Hadith** — [Sahih al-Bukhari 4698](https://sunnah.com/bukhari:4698).
+
+**Composition (each half)** — A single date palm, with empty space above and a visible anchoring root.
+
+| Group | What | Where (% of the half) |
+| --- | --- | --- |
+| Crown | A few separated fronds, with one small cluster of dates tucked underneath | x 43–59, y 36–51 |
+| Trunk | A slender rising stroke, slightly tapered | x 50, y 49–78 |
+| Root | A few diverging strokes in a faint wash below the ground line | x 44–56, y 79–89 |
+
+**Day** — Warm fruit against a fresh green crown. **Night** — A softer green edge and the same warm accent.
+
+**Colours** (Design 3 tokens) — day bg `#EEF1E8`, primary `#2D4A1E`, dot `#7A4E1E`, second `#3C652A`, card `#365524`, sky `#EAF0E4`. Night bg `#13170F`, primary `#B0D29A`, dot `#D8B07A`, second `#9EC58E`, card `#2E4720`, sky `#11160F`.
+
+**Never here (besides §2)** — No other tree, fruit species, diagram labels or crossed lines.
+
+### 4.19 `tayr` — الطير (The birds)
+
+**Ayahs** — «أَوَلَمْ يَرَوْا۟ إِلَى ٱلطَّيْرِ فَوْقَهُمْ صَـٰٓفَّـٰتٍ وَيَقْبِضْنَ ۚ مَا يُمْسِكُهُنَّ إِلَّا ٱلرَّحْمَـٰنُ ۚ إِنَّهُۥ بِكُلِّ شَىْءٍۭ بَصِيرٌ» (67:19)
+
+**Tafsir** — [Tafsir al-Sa'di 67:19](https://quran.ksu.edu.sa/tafseer/saadi/sura67-aya19.html) «تصف فيه أجنحتها للطيران، وتقبضها للوقوع» · [Tafsir Ibn Kathir 67:19](https://quran.ksu.edu.sa/tafseer/katheer/sura67-aya19.html) «تارة يصففن أجنحتهن في الهواء».
+
+**Composition (each half)** — Make two small flight gestures over the faintest ground wash.
+
+| Group | What | Where (% of the half) |
+| --- | --- | --- |
+| Spread wings | A tiny oblique bird profile with wings extended, body seen from the side | x 43, y 57 |
+| Folded wings | A second separated profile, wings partly gathered | x 58, y 65 |
+
+**Day** — Two muted shapes against open pale sky. **Night** — Two lighter shapes on a deep tinted sky.
+
+**Colours** (Design 3 tokens) — day bg `#EEF4F5`, primary `#1D5E6B`, dot `#7A4614`, second `#2A6867`, card `#246E7C`, sky `#E4EEF6`. Night bg `#111A1C`, primary `#9DD9E3`, dot `#D9B086`, second `#95D1CD`, card `#23555D`, sky `#0F161E`.
+
+**Never here (besides §2)** — No cross-shaped frontal bird, flock, feathers in detail, nest or other animals.
+
+### 4.20 `zill` — الظل (The shade)
+
+**Ayahs** — «أَلَمْ تَرَ إِلَىٰ رَبِّكَ كَيْفَ مَدَّ ٱلظِّلَّ وَلَوْ شَآءَ لَجَعَلَهُۥ سَاكِنًا ثُمَّ جَعَلْنَا ٱلشَّمْسَ عَلَيْهِ دَلِيلًا» (25:45)
+
+**Tafsir** — [Tafsir al-Sa'di 25:45](https://quran.ksu.edu.sa/tafseer/saadi/sura25-aya45.html) «وذلك قبل طلوع الشمس» · [Tafsir Ibn Kathir 25:45](https://quran.ksu.edu.sa/tafseer/katheer/sura25-aya45.html) «هو ما بين طلوع الفجر إلى طلوع الشمس».
+
+**Composition (each half)** — A plain in continuous shade, just as the light reaches one edge.
+
+| Group | What | Where (% of the half) |
+| --- | --- | --- |
+| Shade | One continuous translucent wash with no sharply cast shadow | x 22–78, y 71–87 |
+| Sun | The uppermost edge of a small disc touching the low horizon | x 62, y 70 |
+
+**Day** — The first thin edge of sun in soft colour. **Night** — The same low edge barely discernible in the darker wash.
+
+**Colours** (Design 3 tokens) — day bg `#F7F6E4`, primary `#5C5310`, dot `#716005`, second `#3E5680`, card `#7E6D0E`, sky `#F8E7C2`. Night bg `#161722`, primary `#C7CBE8`, dot `#D6CF8A`, second `#9FA9CF`, card `#2E3150`, sky `#15130F`.
+
+**Never here (besides §2)** — No long object shadows, moon, stars, rays, palms or buildings.
+
+### 4.21 `fulk` — الجوار المنشآت (The ships)
+
+**Ayahs** — «وَلَهُ ٱلْجَوَارِ ٱلْمُنشَـَٔاتُ فِى ٱلْبَحْرِ كَٱلْأَعْلَـٰمِ» (55:24)
+
+**Tafsir** — [Tafsir al-Sa'di 55:24](https://quran.ksu.edu.sa/tafseer/saadi/sura55-aya24.html) «السفن الجواري، التي تمخر البحر» · [Tafsir Ibn Kathir 55:24](https://quran.ksu.edu.sa/tafseer/katheer/sura55-aya24.html) «كالجبال في كبرها».
+
+**Composition (each half)** — One prominent sail shape over still water, balanced by a distant low ridge.
+
+| Group | What | Where (% of the half) |
+| --- | --- | --- |
+| Ship | One simple hull with one high slanted triangular sail occupying the local opening | x 34–51, y 55–81 |
+| Ridge | One faint distant profile, far enough from the sail to keep them separate | x 60–76, y 68–75 |
+| Sea | A single level wash under the hull | x 19–81, y 81–88 |
+
+**Day** — A pale sail over a deep blue stroke. **Night** — A subdued lighter sail against the same line of water.
+
+**Colours** (Design 3 tokens) — day bg `#EEF1F5`, primary `#1D376B`, dot `#646310`, second `#2F5374`, card `#24427C`, sky `#E6EEF3`. Night bg `#11171E`, primary `#9DB6E3`, dot `#D8D986`, second `#95B7D1`, card `#23385D`, sky `#0E151C`.
+
+**Never here (besides §2)** — No crossbars, crossing ropes, upright flags, crew, other vessels or extra decoration.
+
+### 4.22 `asr` — العصر (Al-Asr)
+
+**Ayahs** — «بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ وَٱلْعَصْرِ» (103:1)
+
+**Tafsir** — [Tafsir al-Sa'di 103:1](https://quran.ksu.edu.sa/tafseer/saadi/sura103-aya1.html) «الذي هو الليل والنهار» · [Tafsir Ibn Kathir 103:1](https://quran.ksu.edu.sa/tafseer/katheer/sura103-aya1.html) «الزمان الذي يقع فيه حركات بني آدم».
+
+**Composition (each half)** — Suggest passing time through the balance of two washes in the same sky.
+
+| Group | What | Where (% of the half) |
+| --- | --- | --- |
+| Open sky | Two colours meet in a quiet dissolving transition across a single field | x 29–74, y 61–70 |
+| Horizon | A short nearly level stroke holding the transition in place | x 25–76, y 79 |
+
+**Day** — Pale daylight predominates, deepening at one end. **Night** — Deep tint predominates with a trace of warm colour at the other end.
+
+**Colours** (Design 3 tokens) — day bg `#F7EEE4`, primary `#5C3510`, dot `#8A4106`, second `#386573`, card `#7E410E`, sky `#F7DDB0`. Night bg `#161B22`, primary `#C7D9E8`, dot `#D6B18A`, second `#9FBDCF`, card `#2E3F50`, sky `#16110E`.
+
+**Never here (besides §2)** — No clock, numerals, prayer marker, afternoon-only sun, palms or stars.
+
+### 4.23 `mamdud` — ظل ممدود (Extended shade)
+
+**Ayahs** — «فِى سِدْرٍ مَّخْضُودٍ» (56:28) · «وَطَلْحٍ مَّنضُودٍ» (56:29) · «وَظِلٍّ مَّمْدُودٍ» (56:30)
+
+**Tafsir** — [Tafsir al-Sa'di 56:29](https://quran.ksu.edu.sa/tafseer/saadi/sura56-aya29.html) «تنضد أغصانه من الثمر اللذيذ الشهي» · [Tafsir Ibn Kathir 56:30](https://quran.ksu.edu.sa/tafseer/katheer/sura56-aya30.html) «شجرة يسير الراكب في ظلها مائة عام».
+
+**Hadith** — [Sahih al-Bukhari 4881](https://sunnah.com/bukhari:4881).
+
+**Composition (each half)** — One canopy and its extended shade, with fruit clustered under the edge.
+
+| Group | What | Where (% of the half) |
+| --- | --- | --- |
+| Canopy | One broad low unbroken wash, a single supporting stem without thorns | x 25–61, y 55–76 |
+| Fruit | One short row of small rounded fruit under the canopy | x 54, y 67 |
+| Shade | A very thin soft continuation across the plain | x 25–82, y 82 |
+
+**Day** — A broad muted green over a cooler field of shade. **Night** — A dimmer green layer with the same shadow contour and fruit.
+
+**Colours** (Design 3 tokens) — day bg `#EEF1EB`, primary `#144035`, dot `#9A332B`, second `#2F6B50`, card `#1E5240`, sky `#E7EFE6`. Night bg `#101915`, primary `#9CCFBA`, dot `#E59E9A`, second `#8FCCB0`, card `#245A4A`, sky `#0F1612`.
+
+**Never here (besides §2)** — No rider, mount, people, separate grove, sky objects or light source. No sun, moon, stars, domes, visible light source or invented detail in either half (§2, 76:13).
+
+### 4.24 `anhar` — الأنهار (The rivers)
+
+**Ayahs** — «مَّثَلُ ٱلْجَنَّةِ ٱلَّتِى وُعِدَ ٱلْمُتَّقُونَ ۖ فِيهَآ أَنْهَـٰرٌ مِّن مَّآءٍ غَيْرِ ءَاسِنٍ وَأَنْهَـٰرٌ مِّن لَّبَنٍ لَّمْ يَتَغَيَّرْ طَعْمُهُۥ وَأَنْهَـٰرٌ مِّنْ خَمْرٍ لَّذَّةٍ لِّلشَّـٰرِبِينَ وَأَنْهَـٰرٌ مِّنْ عَسَلٍ مُّصَفًّى ۖ وَلَهُمْ فِيهَا مِن كُلِّ ٱلثَّمَرَٰتِ وَمَغْفِرَةٌ مِّن رَّبِّهِمْ ۖ كَمَنْ هُوَ خَـٰلِدٌ فِى ٱلنَّارِ وَسُقُوا۟ مَآءً حَمِيمًا فَقَطَّعَ أَمْعَآءَهُمْ» (47:15)
+
+**Tafsir** — [Tafsir al-Sa'di 47:15](https://saadi.islamenc.com/ar/browse/sura/47) «بل هو أعذب المياه وأصفاها» · [Tafsir Ibn Kathir 47:15](https://quran.ksu.edu.sa/tafseer/katheer/sura47-aya15.html) «يعني غير متغير».
+
+**Hadith** — [Sahih al-Bukhari 2790](https://sunnah.com/bukhari:2790).
+
+**Composition (each half)** — Four narrow streams read as one group, side by side at the surface of a low plain.
+
+| Group | What | Where (% of the half) |
+| --- | --- | --- |
+| Rivers | Four distinct bands of flowing wash, gently widening without crossing | centres x 35, 45, 55 and 65 at y 83, beginning at y 60 |
+| Margins | Bare paper between each band with no banks built up | x 30–70, y 72–90 |
+
+**Day** — Separate the four by a cool, milky, neutral and honey wash. All tints are design choices. **Night** — Keep the same order and use lighter tinted edges against deep ground.
+
+**Colours** (Design 3 tokens) — day bg `#EEF5F5`, primary `#1D626B`, dot `#7A4014`, second `#296560`, card `#24727C`, sky `#EAF2F6`. Night bg `#111B1C`, primary `#9DDCE3`, dot `#D9AC86`, second `#95D1CA`, card `#23575D`, sky `#0E151A`.
+
+**Never here (besides §2)** — No waterfall structure, cut channels, cups, containers, buildings, sky objects or light source. No sun, moon, stars, domes, visible light source or invented detail in either half (§2, 76:13).
+
+### 4.25 `ghuraf` — الغرف (Lofty dwellings)
+
+**Ayahs** — «لَـٰكِنِ ٱلَّذِينَ ٱتَّقَوْا۟ رَبَّهُمْ لَهُمْ غُرَفٌ مِّن فَوْقِهَا غُرَفٌ مَّبْنِيَّةٌ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَـٰرُ ۖ وَعْدَ ٱللَّهِ ۖ لَا يُخْلِفُ ٱللَّهُ ٱلْمِيعَادَ» (39:20)
+
+**Tafsir** — [Tafsir al-Sa'di 39:20](https://quran.ksu.edu.sa/tafseer/saadi/sura39-aya20.html) «منازل عالية مزخرفة» · [Tafsir Ibn Kathir 39:20](https://quran.ksu.edu.sa/tafseer/katheer/sura39-aya20.html) «طباق فوق طباق».
+
+**Hadith** — [Sahih al-Bukhari 3256](https://sunnah.com/bukhari:3256).
+
+**Composition (each half)** — One restrained grouping of rooms one above the other and a water stroke below.
+
+| Group | What | Where (% of the half) |
+| --- | --- | --- |
+| Upper room | A small translucent upper plane with a softly broken edge | x 45–55, y 56–65 |
+| Lower room | A wider translucent plane with an offset edge, no bars | x 41–61, y 66–77 |
+| Water | A slender quiet band beneath | x 33–67, y 84 |
+
+**Day** — Soft alternation of warm and cool washes. **Night** — The same planes remain discernible by value alone.
+
+**Colours** (Design 3 tokens) — day bg `#F5F3EC`, primary `#4A3A12`, dot `#86610E`, second `#4B6175`, card `#5A4718`, sky `#F1EDE0`. Night bg `#181712`, primary `#E4D3A6`, dot `#DCC58E`, second `#ABC0D2`, card `#4E4220`, sky `#14130F`.
+
+**Never here (besides §2)** — No architectural embellishment, domes, windows, lattices, stairs, stars, floating lights or people. No sun, moon, stars, domes, visible light source or invented detail in either half (§2, 76:13).
+
+### 4.26 `qutuf` — قطوفها دانية (Fruit hanging near)
+
+**Ayahs** — «قُطُوفُهَا دَانِيَةٌ» (69:23) · «وَدَانِيَةً عَلَيْهِمْ ظِلَـٰلُهَا وَذُلِّلَتْ قُطُوفُهَا تَذْلِيلًا» (76:14)
+
+**Tafsir** — [Tafsir al-Sa'di 69:23](https://quran.ksu.edu.sa/tafseer/saadi/sura69-aya23.html) «قريبة، سهلة التناول» · [Tafsir Ibn Kathir 69:23](https://quran.ksu.edu.sa/tafseer/katheer/sura69-aya23.html) «قريبة ، يتناولها أحدهم».
+
+**Composition (each half)** — One low bowing branch and a few fruit shapes within easy reach of the ground.
+
+| Group | What | Where (% of the half) |
+| --- | --- | --- |
+| Branch | One soft descending sweep with a short dark underside | x 32–62, y 56–72 |
+| Fruit | One small group of unnamed fruit hanging very low | x 58–63, y 77–82 |
+| Shade | A diffuse stroke beneath, separated by a narrow gap | x 41–68, y 87 |
+
+**Day** — Green wash and a soft fruit-coloured accent. **Night** — Lower the brightness of the same two pigments, preserving the small gap.
+
+**Colours** (Design 3 tokens) — day bg `#EDF1E8`, primary `#254A1E`, dot `#6E2E30`, second `#33652A`, card `#2D5524`, sky `#EEF1E4`. Night bg `#13190F`, primary `#A6D29A`, dot `#D7A0A2`, second `#95C58E`, card `#274720`, sky `#12150D`.
+
+**Never here (besides §2)** — No hands, clothing, seats, named fruit varieties, lights or sky objects. No sun, moon, stars, domes, visible light source or invented detail in either half (§2, 76:13).
+
+### 4.27 `khiyam` — الخيام (The tents)
+
+**Ayahs** — «حُورٌ مَّقْصُورَٰتٌ فِى ٱلْخِيَامِ» (55:72)
+
+**Tafsir** — [Tafsir al-Sa'di 55:72](https://quran.ksu.edu.sa/tafseer/saadi/sura55-aya72.html) «في خيام اللؤلؤ» · [Tafsir Ibn Kathir 55:72](https://quran.ksu.edu.sa/tafseer/katheer/sura55-aya72.html) «خيمة من لؤلؤة مجوفة».
+
+**Hadith** — [Sahih al-Bukhari 4879](https://sunnah.com/bukhari:4879) · [Sahih Muslim 2838a](https://sunnah.com/muslim:2838a).
+
+**Composition (each half)** — One empty tent suggested by a single pearly wash.
+
+| Group | What | Where (% of the half) |
+| --- | --- | --- |
+| Tent | A softly sloping tent outline with one open fold and a hollow centre | x 39–62, y 57–81 |
+| Base | A very light grounding wash at the foot | x 32–69, y 84 |
+
+**Day** — Leave the paper visible through a pale pearl-lilac wash. **Night** — A muted pearl tint against the darker field, with no emitted light.
+
+**Colours** (Design 3 tokens) — day bg `#EEEEF5`, primary `#201D6B`, dot `#4A6A10`, second `#2F3A74`, card `#27247C`, sky `#EEEEF5`. Night bg `#16162A`, primary `#9E9DE3`, dot `#BAD986`, second `#95A1D1`, card `#34336B`, sky `#121220`.
+
+**Never here (besides §2)** — No dome, palace, stakes, crosses, textile pattern, figures, interior objects or sky lights. No sun, moon, stars, domes, visible light source or invented detail in either half (§2, 76:13).
+
+### 4.28 `nur` — النور (Light)
+
+**Ayahs** — «ٱللَّهُ نُورُ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ مَثَلُ نُورِهِۦ كَمِشْكَوٰةٍ فِيهَا مِصْبَاحٌ ۖ ٱلْمِصْبَاحُ فِى زُجَاجَةٍ ۖ ٱلزُّجَاجَةُ كَأَنَّهَا كَوْكَبٌ دُرِّىٌّ يُوقَدُ مِن شَجَرَةٍ مُّبَـٰرَكَةٍ زَيْتُونَةٍ لَّا شَرْقِيَّةٍ وَلَا غَرْبِيَّةٍ يَكَادُ زَيْتُهَا يُضِىٓءُ وَلَوْ لَمْ تَمْسَسْهُ نَارٌ ۚ نُّورٌ عَلَىٰ نُورٍ ۗ يَهْدِى ٱللَّهُ لِنُورِهِۦ مَن يَشَآءُ ۚ وَيَضْرِبُ ٱللَّهُ ٱلْأَمْثَـٰلَ لِلنَّاسِ ۗ وَٱللَّهُ بِكُلِّ شَىْءٍ عَلِيمٌ» (24:35)
+
+**Tafsir** — [Tafsir al-Sa'di 24:35](https://quran.ksu.edu.sa/tafseer/saadi/sura24-aya35.html) «الكوة تجمع نور المصباح» · [Tafsir Ibn Kathir 24:35](https://quran.ksu.edu.sa/tafseer/katheer/sura24-aya35.html) «الكوة التي لا منفذ لها».
+
+**Composition (each half)** — An unadorned shallow recess with a small warm lamp glow. Keep the treatment abstract.
+
+| Group | What | Where (% of the half) |
+| --- | --- | --- |
+| Recess | A simple darkened inset with a soft upper edge and no bars | x 43–57, y 56–84 |
+| Light | One contained amber wash in the recess with a cool edge, no separate container | x 50, y 71 |
+
+**Day** — A small restrained amber centre with a cool boundary. **Night** — The same diffused lamp glow against a tinted recess.
+
+**Colours** (Design 3 tokens) — day bg `#F5F3EC`, primary `#4A3A12`, dot `#86610E`, second `#4B6175`, card `#5A4718`, sky `#F3ECD6`. Night bg `#181712`, primary `#E4D3A6`, dot `#DCC58E`, second `#ABC0D2`, card `#4E4220`, sky `#17160F`.
+
+**Never here (besides §2)** — No glass object, vessel, rays, star shape, writing, place of worship or representation of the unseen. Author review requested before painting. See the plan for the glass restriction.
+
+### 4.29 `mountains` — الجبال — لضعف البصر وعمى الألوان (Mountains — for low vision and colour blindness)
+
+**Ayahs** — «أَلَمْ تَرَ أَنَّ ٱللَّهَ أَنزَلَ مِنَ ٱلسَّمَآءِ مَآءً فَأَخْرَجْنَا بِهِۦ ثَمَرَٰتٍ مُّخْتَلِفًا أَلْوَٰنُهَا ۚ وَمِنَ ٱلْجِبَالِ جُدَدٌۢ بِيضٌ وَحُمْرٌ مُّخْتَلِفٌ أَلْوَٰنُهَا وَغَرَابِيبُ سُودٌ» (35:27)
+
+**Tafsir** — [Tafsir al-Sa'di 35:27](https://quran.ksu.edu.sa/tafseer/saadi/sura35-aya27.html) «شديدة السواد جدا» · [Tafsir Ibn Kathir 35:27](https://quran.ksu.edu.sa/tafseer/katheer/sura35-aya27.html) «مختلفة الألوان أيضا».
+
+**Composition (each half)** — Two low, strong mountain shapes and two uninterrupted contrasting streaks. Keep the silhouette readable without colour.
+
+| Group | What | Where (% of the half) |
+| --- | --- | --- |
+| Ridges | Two unequal contiguous dark masses with separated peaks | x 21–78, peaks at y 55 and 64, feet y 85 |
+| Streaks | One broad white band and one narrower dark-red band separated by a wide gap. Give the red band a light edge | x 39 and 61, y 69–81 |
+
+**Day** — Use a white ground and strong dark ridges, clear white and red bands, no granular texture. **Night** — Keep the dark shapes distinct on a deep tinted sky with a light outer edge. Keep the interface tokens unchanged.
+
+**Colours** (Design 3 tokens) — day bg `#FFFFFF`, primary `#000000`, dot `#8E0016`, second `#000000`, card `#000000`, sky `#FFFFFF`. Night bg `#000000`, primary `#FFFFFF`, dot `#FF9C9C`, second `#FFFFFF`, card `#FFFFFF`, sky `#000000`.
+
+The black token belongs to the interface. Use a deep tinted near-black wash for the painted night mass. Keep the two bands distinguishable by width and value. Preserve the 7:1 interface rule and test all three colour-vision simulations.
+
+**Never here (besides §2)** — No pure black painted sky, texture on the bands, thin red-only cues or incidental symbols.

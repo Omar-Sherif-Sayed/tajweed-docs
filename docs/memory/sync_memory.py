@@ -21,7 +21,19 @@ OUT = os.path.join(HERE, "copy")
 
 # private fact -> what the public copy says instead
 EMAIL = re.compile(r"[A-Za-z0-9._%+-]+@(?!anthropic\.com)[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
-OTHER = re.compile(r"(?!)")  # the private pattern is kept outside the repository
+PRIVATE = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "..",
+                                       "ai-agent-workspace", "Tajweed", "private-redactions.txt"))
+
+
+def private_patterns():
+    """The names that must never reach GitHub, kept outside every repository (the author, 2026-12-21)."""
+    if not os.path.isfile(PRIVATE):
+        sys.exit("private-redactions.txt not found (%s): nothing copied" % PRIVATE)
+    lines = [l.strip() for l in io.open(PRIVATE, encoding="utf-8") if l.strip() and not l.startswith("#")]
+    return re.compile("|".join("(?:%s)" % l for l in lines), re.I)
+
+
+OTHER = private_patterns()
 
 
 def clean(text):

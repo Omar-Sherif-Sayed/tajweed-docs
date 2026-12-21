@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تجويد — التصميم ٦: عيّنتا الرسم المائي</title>
+<!-- Written by tools/watercolour.py — do not edit by hand. -->
+<style>
+@font-face{font-family:'IBM Plex Sans Arabic';src:url(../elements/design-6/fonts/ibm-plex-sans-arabic-arabic-400.woff2) format('woff2')}
+@font-face{font-family:'IBM Plex Sans Arabic';font-weight:700;src:url(../elements/design-6/fonts/ibm-plex-sans-arabic-arabic-700.woff2) format('woff2')}
+@font-face{font-family:'Amiri';src:url(../elements/design-6/fonts/amiri-arabic-400.woff2) format('woff2')}
+@font-face{font-family:'Amiri Quran';src:url(../elements/design-6/fonts/amiri-quran-arabic-400.woff2) format('woff2')}
+body{margin:0;background:#F4F1EA;color:#211C18;font-family:'IBM Plex Sans Arabic',system-ui,sans-serif;line-height:1.7}
+main{max-width:1200px;margin:0 auto;padding:24px 18px 60px}
+h1{font-family:Amiri,serif;font-size:30px;margin:0 0 4px}h2{font-family:Amiri,serif;font-size:24px;margin:34px 0 6px}
+p{margin:6px 0;color:#4C433C}.ayah{font-family:'Amiri Quran',serif;font-size:22px;color:#211C18;line-height:2.1}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;margin-top:12px}
+figure{margin:0;background:#FFF;border:1px solid #DDD5C8;border-radius:16px;overflow:hidden}
+figure img{display:block;width:100%;aspect-ratio:3/1;object-fit:cover}figcaption{padding:8px 12px;font-size:13px;color:#5E554C}
+.hero{border-radius:20px;overflow:hidden;border:1px solid var(--border);background:var(--surface);color:var(--text)}
+.hero img{display:block;width:100%;aspect-ratio:3/1;object-fit:cover;max-height:170px}
+.hero .b{padding:14px 18px}.hero small{color:var(--muted)}.hero h3{margin:2px 0 10px;font-family:Amiri,serif;font-size:22px;color:var(--ink)}
+.btn{display:inline-block;border-radius:999px;padding:7px 16px;font-weight:700;font-size:14px;margin-inline-end:8px}
+.p{background:var(--primary);color:var(--onprimary)}.o{border:1px solid var(--border);color:var(--primary)}
+.sw{display:flex;gap:6px;margin-top:10px}.sw i{width:18px;height:18px;border-radius:50%;border:1px solid var(--border)}
+ul{margin:6px 0;padding-inline-start:22px;color:#4C433C}
+</style></head><body><main>
+<h1>التصميم ٦ — عيّنتا الرسم المائي</h1>
+<p>عيّنتان قبل إعادة رسم كل الاتجاهات: «الجنّتان» (اتجاه موجود، أُعيد رسمه) و«صِنوان» (اتجاه جديد من قائمة التصميم ٥). كل رسمة SVG — ليست صورة — والمظهر المائي من مرشّحات SVG: حافة مبتلّة، حافة أغمق حيث يجفّ اللون، تحبّب الصبغة، وملمس الورق. حجم كل ملف: jannatan-day 93 KB، jannatan-night 93 KB، sinwan-day 97 KB، sinwan-night 97 KB.</p>
+<p>A sample before redrawing every direction: SVG masters with watercolour filters, never painted bitmaps.</p>
+
+<h2>الجنّتان — قبل وبعد</h2>
+<p class="ayah">وَمِن دُونِهِمَا جَنَّتَانِ ﴿٦٢﴾ مُدْهَآمَّتَانِ ﴿٦٤﴾ فِيهِمَا عَيْنَانِ نَضَّاخَتَانِ ﴿٦٦﴾ فِيهِمَا فَـٰكِهَةٌ وَنَخْلٌ وَرُمَّانٌ ﴿٦٨﴾</p>
+<p>الرحمن ٦٢، ٦٤، ٦٦، ٦٨ — من نص Tanzil.</p>
+<div class="grid">
+<figure><img src="../elements/design-3/landscapes/jannatan-day.svg" alt=""><figcaption>التصميم ٣ — نهار</figcaption></figure>
+<figure><img src="../elements/design-6/landscapes/jannatan-day.svg" alt=""><figcaption>التصميم ٦ — نهار</figcaption></figure>
+<figure><img src="../elements/design-3/landscapes/jannatan-night.svg" alt=""><figcaption>التصميم ٣ — ليل</figcaption></figure>
+<figure><img src="../elements/design-6/landscapes/jannatan-night.svg" alt=""><figcaption>التصميم ٦ — ليل</figcaption></figure>
+</div>
+<p>ما تغيّر غير الأسلوب:</p>
+<ul>
+<li><b>القباب الفضية حُذفت:</b> الآيات لا تذكرها، والحديث (صحيح البخاري ٤٨٧٨) يقول «جنتان من فضة آنيتهما وما فيهما» ولم يذكر قبابًا.</li>
+<li><b>لا شمس ولا قمر ولا نجوم في السماء:</b> «لَا يَرَوْنَ فِيهَا شَمْسًا وَلَا زَمْهَرِيرًا» (الإنسان ١٣) — ضوء هادئ بلا مصدر. الليل هنا لون للوضع الليلي في التطبيق فقط.</li>
+<li>كما في الآيات: خضرة داكنة كثيفة (مدهامتان)، عينان تفوران بين الجنتين (نضاختان)، نخل ورمّان وفاكهة.</li>
+</ul>
+
+<h2>صِنوان — اتجاه جديد</h2>
+<p class="ayah">وَفِى ٱلْأَرْضِ قِطَعٌ مُّتَجَـٰوِرَٰتٌ وَجَنَّـٰتٌ مِّنْ أَعْنَـٰبٍ وَزَرْعٌ وَنَخِيلٌ صِنْوَانٌ وَغَيْرُ صِنْوَانٍ يُسْقَىٰ بِمَآءٍ وَٰحِدٍ وَنُفَضِّلُ بَعْضَهَا عَلَىٰ بَعْضٍ فِى ٱلْأُكُلِ ۚ إِنَّ فِى ذَٰلِكَ لَـَٔايَـٰتٍ لِّقَوْمٍ يَعْقِلُونَ</p>
+<p>الرعد ٤ — من نص Tanzil. الرسم من تفسيري السعدي وابن كثير:</p>
+<ul>
+<li><b>قطع متجاورات:</b> أرض طيبة بجانبها سبخة مالحة لا تنبت شيئًا (ابن كثير)، ثم زرع، ثم أعناب.</li>
+<li><b>صنوان وغير صنوان:</b> ثلاث نخلات من أصل واحد، ونخلة وحدها (السعدي: «عدة أشجار في أصل واحد»).</li>
+<li><b>يسقى بماء واحد:</b> قناة واحدة تمرّ أمام القطع كلها.</li>
+<li><b>ونفضل بعضها على بعض في الأكل:</b> تمر أصفر وتمر أحمر، وعنب داكن وعنب فاتح — اختلاف اللون كما عدّه ابن كثير.</li>
+</ul>
+<div class="grid">
+<figure><img src="../elements/design-6/landscapes/sinwan-day.svg" alt=""><figcaption>نهار</figcaption></figure>
+<figure><img src="../elements/design-6/landscapes/sinwan-night.svg" alt=""><figcaption>ليل</figcaption></figure>
+</div>
+<p>ألوانه المقترحة (فُحصت بقواعد التصميم ٣: تباين ٤٫٥ : ١ على الأقل — أقل نسبة 5٫20 : ١ — وقواعد الليل الست): الأزرار بلون العنب، النقاط بلون التمر الأحمر، الصلاة بخضرة النخل.</p>
+
+<h2>في الرئيسية</h2>
+<div class="grid"><section class="hero" style="--bg:#EFF1EB;--surface:#FAFBF7;--surface2:#E3E7DC;--border:#C9D0BF;--rule:#A3AD98;--text:#17221A;--muted:#4A5649;--ink:#111A13;--page:#F7F8F3;--primary:#14402C;--onprimary:#FAFBF7;--dot:#9A2B39;--dotsoft:#F4D9DD;--second:#2F6B44;--secondsoft:#D9EADF;--card:#1E5236;--oncard:#F6FAF6;--sky:#E4EDE2;--far:#6E9A70;--near:#2D5E40;--glow:#F0D9DC;background:#EFF1EB"><img src="../elements/design-6/landscapes/jannatan-day.svg" alt="">
+<div class="b"><small>تابع القراءة</small><h3>سورة البقرة · الآية ٢٥٣</h3><span class="btn p">متابعة</span><span class="btn o">استماع</span>
+<div class="sw"><i style='background:#14402C'></i><i style='background:#9A2B39'></i><i style='background:#2F6B44'></i><i style='background:#1E5236'></i></div><small>الجنّتان — نهار</small></div></section><section class="hero" style="--bg:#101913;--surface:#16221B;--surface2:#1E2C23;--border:#2C4334;--rule:#3E5B48;--text:#E3EDE6;--muted:#A4B8AA;--ink:#E9F1EB;--page:#141F18;--primary:#9CCFB0;--onprimary:#0A2116;--dot:#E59AA5;--dotsoft:#3A1E23;--second:#8FCCA4;--secondsoft:#17301F;--card:#245A3F;--oncard:#F0F7F2;--sky:#0F1A14;--far:#1C3426;--near:#234030;--glow:#7E3A45;background:#101913"><img src="../elements/design-6/landscapes/jannatan-night.svg" alt="">
+<div class="b"><small>تابع القراءة</small><h3>سورة البقرة · الآية ٢٥٣</h3><span class="btn p">متابعة</span><span class="btn o">استماع</span>
+<div class="sw"><i style='background:#9CCFB0'></i><i style='background:#E59AA5'></i><i style='background:#8FCCA4'></i><i style='background:#245A3F'></i></div><small>الجنّتان — ليل</small></div></section><section class="hero" style="--bg:#F4EFE4;--surface:#FCFAF5;--surface2:#EBE4D6;--border:#D6CCBA;--rule:#B3A792;--text:#241C20;--muted:#5E5157;--ink:#1E1619;--page:#FAF6EE;--primary:#5B2B4C;--onprimary:#FCFAF5;--dot:#9A3F25;--dotsoft:#F2DED5;--second:#3F6232;--secondsoft:#E0E8D7;--card:#4A2A42;--oncard:#F8F1F5;--sky:#F3E9DA;--far:#B9A9A3;--near:#6F7D47;--glow:#E9C9A6;background:#F4EFE4"><img src="../elements/design-6/landscapes/sinwan-day.svg" alt="">
+<div class="b"><small>تابع القراءة</small><h3>سورة البقرة · الآية ٢٥٣</h3><span class="btn p">متابعة</span><span class="btn o">استماع</span>
+<div class="sw"><i style='background:#5B2B4C'></i><i style='background:#9A3F25'></i><i style='background:#3F6232'></i><i style='background:#4A2A42'></i></div><small>صِنوان — نهار</small></div></section><section class="hero" style="--bg:#1C1620;--surface:#251E29;--surface2:#2F2734;--border:#403545;--rule:#5A4C60;--text:#ECE4E9;--muted:#B8AAB3;--ink:#F2EBEF;--page:#201A24;--primary:#D8AECB;--onprimary:#2A1424;--dot:#E6A28C;--dotsoft:#3A231D;--second:#ABC79A;--secondsoft:#1F2A1B;--card:#4C3047;--oncard:#F6EEF3;--sky:#17121D;--far:#2B2433;--near:#26301F;--glow:#6B3A55;background:#1C1620"><img src="../elements/design-6/landscapes/sinwan-night.svg" alt="">
+<div class="b"><small>تابع القراءة</small><h3>سورة البقرة · الآية ٢٥٣</h3><span class="btn p">متابعة</span><span class="btn o">استماع</span>
+<div class="sw"><i style='background:#D8AECB'></i><i style='background:#E6A28C'></i><i style='background:#ABC79A'></i><i style='background:#4C3047'></i></div><small>صِنوان — ليل</small></div></section></div>
+</main></body></html>

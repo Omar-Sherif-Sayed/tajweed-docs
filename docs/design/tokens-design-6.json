@@ -1,0 +1,71 @@
+{
+  "_status": "Design 6 (2026-12-20): the directions design 6 adds to design 3's 28 (tokens-design-3.json stays untouched). Each new direction: its tokens, and its F19 data (roles, ayahs, hadith, note key) — the note and the name in the 22 languages in prototypes/i18n/round6/texts.json. Checked by tools/watercolour.py (design 3's contrast and night rules) and by build_round6.py. Inserted before Mountains, which stays last.",
+  "directions": {
+    "sinwan": {
+      "name": {
+        "ar": "صِنوان",
+        "en": "Palms from one root"
+      },
+      "minimum_contrast": 4.5,
+      "light": {
+        "bg": "#F4EFE4",
+        "surface": "#FCFAF5",
+        "surface2": "#EBE4D6",
+        "border": "#D6CCBA",
+        "rule": "#B3A792",
+        "text": "#241C20",
+        "muted": "#5E5157",
+        "ink": "#1E1619",
+        "page": "#FAF6EE",
+        "primary": "#5B2B4C",
+        "onprimary": "#FCFAF5",
+        "dot": "#9A3F25",
+        "dotsoft": "#F2DED5",
+        "second": "#3F6232",
+        "secondsoft": "#E0E8D7",
+        "card": "#4A2A42",
+        "oncard": "#F8F1F5",
+        "sky": "#F3E9DA",
+        "far": "#B9A9A3",
+        "near": "#6F7D47",
+        "glow": "#E9C9A6"
+      },
+      "dark": {
+        "bg": "#1C1620",
+        "surface": "#251E29",
+        "surface2": "#2F2734",
+        "border": "#403545",
+        "rule": "#5A4C60",
+        "text": "#ECE4E9",
+        "muted": "#B8AAB3",
+        "ink": "#F2EBEF",
+        "page": "#201A24",
+        "primary": "#D8AECB",
+        "onprimary": "#2A1424",
+        "dot": "#E6A28C",
+        "dotsoft": "#3A231D",
+        "second": "#ABC79A",
+        "secondsoft": "#1F2A1B",
+        "card": "#4C3047",
+        "oncard": "#F6EEF3",
+        "sky": "#17121D",
+        "far": "#2B2433",
+        "near": "#26301F",
+        "glow": "#6B3A55"
+      },
+      "why": {
+        "roles": [
+          "bg",
+          "primary",
+          "dot",
+          "second"
+        ],
+        "ayat": [
+          "13:4"
+        ],
+        "hadith": [],
+        "note": "d6_note_sinwan"
+      }
+    }
+  }
+}

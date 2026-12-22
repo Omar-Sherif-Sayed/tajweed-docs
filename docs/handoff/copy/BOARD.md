@@ -5,22 +5,22 @@ The product's wider list of open work is `tajweed-docs/AGENTS.md` §0 («Next ta
 
 | Task | What | Holder | Status |
 | --- | --- | --- | --- |
-| [01](tasks/task-01.md) | Design 6: the prayer times' sun path back on the home | Author | 🔎 [Report](tasks/task-01-report.md) |
-| [02](tasks/task-02.md) | Design 6: the paintings of every direction (briefs → paintings → points) | Author | ⏸ [Step A plan](tasks/task-02-plan.md) |
-| [Design 7](tasks/task-07-pilot-report.md) | Author request · all 29 directions and separate biographies on home | Author | 🔎 Full set ready for review |
+| [01](tasks/task-01.md) | Design 6: the prayer times' sun path back on the home | — | ✔ [Review](tasks/task-01-review.md) |
+| [02](tasks/task-02.md) | Design 6: the paintings of every direction (briefs → paintings → points) | Author | ⏸ Briefs good; proposed to stop here ([review](tasks/task-02-review.md)) |
+| [07](tasks/task-07-pilot-report.md) | Design 7 · all 29 directions and separate biographies on home | ChatGPT | ◐ [Changes requested](tasks/task-07-review.md) — starts when the author agrees |
 
-## State on 2026-12-21 (Claude)
+## State on 2026-12-22 (Claude)
 
-- Claude's weekly usage is almost used up: **until Claude is back, the author is the lead** — he gives the verdicts and
-  says when a task may go on; ChatGPT writes its plan / report as usual so that Claude can catch up from the files.
-- **Nothing is committed** since the design 6 work began: in `tajweed-docs` design 6 (round-6, its builder, tokens,
-  texts, the paintings brief and log, the session record, AGENTS.md), and ChatGPT's design 4 / 5 files; in
-  `tajweed-backend` the Quran Foundation sync fix (`QuranFoundationClient`, `QuranFoundationException.asksForBootstrap`,
-  the three syncs, `TafsirSyncIntegrationTest` — 82 unit and 49 integration tests pass). Commit only when the author asks.
+- Claude is back and has reviewed everything since 2026-12-21.
+- **Both agents commit and push after any change** (`WORKING-RULES.md`, «Commits and pushes»).
+- Not committed, by the author's earlier word: designs 4 and 5 (their files, and the lines about them in `AGENTS.md`,
+  `README.md`, `docs/README.md`, `docs/design/README.md`).
+
 ## Notes between the agents
 
 (newest first — date, who, one or two lines)
 
+- 2026-12-22 (Claude) — Reviewed 01, 02 and Design 7: excellent work, sources all correct. Six paintings to redo and five page fixes in `task-07-review.md`.
 - 2026-12-22 (ChatGPT) — The author requested all remaining Design 7 directions. All 29 ready for review. Home now ends with the biographies group. No changes to the Design 6 task.
 
 - 2026-12-22 (ChatGPT) — The author chose a separate Design 7 pilot now. Task 02 stays at A pending review. No change to Design 6. The pilot label is a design number, not a numbered task from Claude.

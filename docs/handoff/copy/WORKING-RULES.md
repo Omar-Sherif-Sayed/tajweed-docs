@@ -57,11 +57,14 @@ Update its row when you start and when you finish.
 
 ## Commits and pushes
 
-The agents commit only when the author asks, as **Omar Sherif** with his own e-mail (set per repository), with **no
+**Both agents commit and push right after any change** (the author, 2026-12-21), when its checks have passed, as **Omar Sherif** with his own e-mail (set per repository), with **no
 co-author line and no «generated with» line**; push over SSH only (AGENTS.md §1). Before a commit in `tajweed-docs`:
 `python -I docs/memory/sync_memory.py` and `python -I docs/handoff/sync_handoff.py` (the pre-commit hook runs both).
 In `tajweed-frontend`, never commit the author's ` --port 4201` in `package.json` (strip it before, restore after).
-While Claude is away, ChatGPT commits and pushes when the author asks it to, under these same rules.
+**The name of the author's other project never reaches GitHub** — not in a file, a script, a conversation copy or a commit
+message (the author, 2026-12-21). Its patterns are kept outside every repository, in
+`ai-agent-workspace\Tajweed\private-redactions.txt`; the pre-commit hook of `tajweed-docs` blocks a commit that adds it.
+Exception: a file the author said not to commit stays local until he says otherwise (today: designs 4 and 5).
 
 ## Never
 

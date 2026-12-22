@@ -13,5 +13,7 @@ memory/chatgpt (ChatGPT's, Claude reads only — never edit it). Backup: tajweed
 
 **Why:** the author wants ChatGPT's tokens used for execution and Claude to stay the lead; he must feel no difference.
 **How to apply:** at the start of a session read BOARD.md and any new report; review, write task-<nn>-review.md; give
-the author a message to paste to ChatGPT. Commits only when the author asks (ChatGPT may commit while Claude is away).
+the author a message to paste to ChatGPT. Both agents commit AND push right after any change
+whose checks passed (the author, 2026-12-21; no co-author line). The other project's name never on GitHub: patterns in
+`ai-agent-workspace\Tajweed\private-redactions.txt`, hook blocks it. Designs 4/5 stay uncommitted (his earlier word).
 Related: [[tajweed-working-agreement]].

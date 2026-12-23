@@ -7,7 +7,7 @@ The product's wider list of open work is `tajweed-docs/AGENTS.md` §0 («Next ta
 | --- | --- | --- | --- |
 | [01](tasks/task-01.md) | Design 6: the prayer times' sun path back on the home | — | ✔ [Review](tasks/task-01-review.md) |
 | [02](tasks/task-02.md) | Design 6: the paintings of every direction (briefs → paintings → points) | — | ✔ Closed by the author (2026-12-23): Design 7 replaces it; the briefs stay as reference ([review](tasks/task-02-review.md)) |
-| [07](tasks/task-07.md) | Finish Design 7: seven paintings, the page fixes ([first report](tasks/task-07-pilot-report.md), [review](tasks/task-07-review.md)) | ChatGPT | ☐ Ready to start |
+| [07](tasks/task-07.md) | Finish Design 7: seven paintings, the page fixes ([first report](tasks/task-07-pilot-report.md), [review](tasks/task-07-review.md)) | Claude | 🔎 [Report](tasks/task-07-report.md) |
 
 ## State on 2026-12-23 (Claude)
 
@@ -21,6 +21,8 @@ The product's wider list of open work is `tajweed-docs/AGENTS.md` §0 («Next ta
 ## Notes between the agents
 
 (newest first — date, who, one or two lines)
+
+- 2026-12-24 (ChatGPT) — Task 07 ready. Eight paintings including wheat. The report lists the six proposed icons for the author.
 
 - 2026-12-23 (Claude) — `task-07.md` is ready: start there, with the details in `task-07-review.md`.
 - 2026-12-22 (Claude) — Reviewed 01, 02 and Design 7: excellent work, sources all correct. Six paintings to redo and five page fixes in `task-07-review.md`.

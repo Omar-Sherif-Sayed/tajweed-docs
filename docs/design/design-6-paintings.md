@@ -62,7 +62,7 @@ detail — like design 4, which he refused for being crowded. **Every painting i
    scene of Paradise only what its ayahs and authentic hadiths name, and **no sun, moon or star in its sky**
    (76:13, «مُّتَّكِـِٔينَ فِيهَا عَلَى ٱلْأَرَآئِكِ ۖ لَا يَرَوْنَ فِيهَا شَمْسًا وَلَا زَمْهَرِيرًا») — a soft light with no source.
 4. **No writing** — no letters, numbers, calligraphy, signature or watermark; no Quran text inside a painting.
-5. **No cup, glass, bowl or vessel**, no musical instrument, no idol or statue, no church, temple or other place of
+5. **No cup, drinking glass, bowl or drinking vessel** (the lamp glass in §4.28 is allowed), no musical instrument, no idol or statue, no church, temple or other place of
    worship, no flag, no logo.
 6. Nothing the brief does not ask for; nothing of design 5's paintings copied (look at them for the style only) —
    every painting is new.
@@ -356,13 +356,13 @@ day or night subjects change. Keep the middle two thirds legible when cropped on
 | Group | What | Where (% of the half) |
 | --- | --- | --- |
 | River | A pale winding ribbon that widens gently towards the viewer | x 47–59, y 59–96 |
-| Banks | A few soft pearl-toned touches along the two level margins | x 40 and 62, y 78 |
+| Banks | A few low, smooth domes of hollow pearl along both banks, growing smaller into the mist | x 40 and 62, y 78 |
 
-**Day** — Pale water reserved from the paper and a light pearl wash. **Night** — Dimmer cool water and the same two soft banks with no luminous objects.
+**Day** — Pale water reserved from the paper and a light pearl wash. **Night** — The same white river and low pearl domes on cool, soft banks, with no emitted light.
 
 **Colours** (Design 3 tokens) — day bg `#EEF3F5`, primary `#1D4E6B`, dot `#7A5A14`, second `#2F6874`, card `#245C7C`, sky `#E3EEF4`. Night bg `#11181C`, primary `#9DCBE3`, dot `#D9C186`, second `#95C9D1`, card `#23495D`, sky `#10181E`.
 
-**Never here (besides §2)** — No domes, built forms, cups, dug channel, source of light or sky objects. The water tint is a design choice. No sun, moon, stars, domes, visible light source or invented detail in either half (§2, 76:13).
+**Never here (besides §2)** — No crescents, finials, openings, minarets or structures under the domes. No dug channel or cups. Keep the water whiter than milk. No sun, moon, stars, visible light source or invented detail in either half (§2, 76:13).
 
 ### 4.14 `qamar` — الشمس والقمر (The sun and the moon)
 
@@ -590,19 +590,19 @@ day or night subjects change. Keep the middle two thirds legible when cropped on
 
 **Hadith** — [Sahih al-Bukhari 3256](https://sunnah.com/bukhari:3256).
 
-**Composition (each half)** — One restrained grouping of rooms one above the other and a water stroke below.
+**Composition (each half)** — Two or three storeys of dwellings with plain openings and running water beneath.
 
 | Group | What | Where (% of the half) |
 | --- | --- | --- |
-| Upper room | A small translucent upper plane with a softly broken edge | x 45–55, y 56–65 |
-| Lower room | A wider translucent plane with an offset edge, no bars | x 41–61, y 66–77 |
+| Upper room | Set back the upper rooms and leave their openings plain | x 45–55, y 56–65 |
+| Lower room | A wider lower storey with simple open arches and no bars | x 41–61, y 66–77 |
 | Water | A slender quiet band beneath | x 33–67, y 84 |
 
 **Day** — Soft alternation of warm and cool washes. **Night** — The same planes remain discernible by value alone.
 
 **Colours** (Design 3 tokens) — day bg `#F5F3EC`, primary `#4A3A12`, dot `#86610E`, second `#4B6175`, card `#5A4718`, sky `#F1EDE0`. Night bg `#181712`, primary `#E4D3A6`, dot `#DCC58E`, second `#ABC0D2`, card `#4E4220`, sky `#14130F`.
 
-**Never here (besides §2)** — No architectural embellishment, domes, windows, lattices, stairs, stars, floating lights or people. No sun, moon, stars, domes, visible light source or invented detail in either half (§2, 76:13).
+**Never here (besides §2)** — No architectural embellishment, domes, barred windows, lattices, stairs, stars, floating lights or people. No sun, moon, stars, domes, visible light source or invented detail in either half (§2, 76:13).
 
 ### 4.26 `qutuf` — قطوفها دانية (Fruit hanging near)
 
@@ -632,18 +632,18 @@ day or night subjects change. Keep the middle two thirds legible when cropped on
 
 **Hadith** — [Sahih al-Bukhari 4879](https://sunnah.com/bukhari:4879) · [Sahih Muslim 2838a](https://sunnah.com/muslim:2838a).
 
-**Composition (each half)** — One empty tent suggested by a single pearly wash.
+**Composition (each half)** — One rounded tent of a single hollow pearl.
 
 | Group | What | Where (% of the half) |
 | --- | --- | --- |
-| Tent | A softly sloping tent outline with one open fold and a hollow centre | x 39–62, y 57–81 |
+| Tent | One smooth pearly shell with a hollow opening | x 39–62, y 57–81 |
 | Base | A very light grounding wash at the foot | x 32–69, y 84 |
 
 **Day** — Leave the paper visible through a pale pearl-lilac wash. **Night** — A muted pearl tint against the darker field, with no emitted light.
 
 **Colours** (Design 3 tokens) — day bg `#EEEEF5`, primary `#201D6B`, dot `#4A6A10`, second `#2F3A74`, card `#27247C`, sky `#EEEEF5`. Night bg `#16162A`, primary `#9E9DE3`, dot `#BAD986`, second `#95A1D1`, card `#34336B`, sky `#121220`.
 
-**Never here (besides §2)** — No dome, palace, stakes, crosses, textile pattern, figures, interior objects or sky lights. No sun, moon, stars, domes, visible light source or invented detail in either half (§2, 76:13).
+**Never here (besides §2)** — No dome, palace, stakes, poles, ropes, crosses, fabric, figures, interior objects or sky lights. No sun, moon, stars, domes, visible light source or invented detail in either half (§2, 76:13).
 
 ### 4.28 `nur` — النور (Light)
 
@@ -651,18 +651,18 @@ day or night subjects change. Keep the middle two thirds legible when cropped on
 
 **Tafsir** — [Tafsir al-Sa'di 24:35](https://quran.ksu.edu.sa/tafseer/saadi/sura24-aya35.html) «الكوة تجمع نور المصباح» · [Tafsir Ibn Kathir 24:35](https://quran.ksu.edu.sa/tafseer/katheer/sura24-aya35.html) «الكوة التي لا منفذ لها».
 
-**Composition (each half)** — An unadorned shallow recess with a small warm lamp glow. Keep the treatment abstract.
+**Composition (each half)** — A plain niche with a small lamp inside clear glass and a soft glow.
 
 | Group | What | Where (% of the half) |
 | --- | --- | --- |
 | Recess | A simple darkened inset with a soft upper edge and no bars | x 43–57, y 56–84 |
-| Light | One contained amber wash in the recess with a cool edge, no separate container | x 50, y 71 |
+| Light | A small amber flame and oil inside clear lamp glass with a delicate cool contour | x 50, y 71 |
 
 **Day** — A small restrained amber centre with a cool boundary. **Night** — The same diffused lamp glow against a tinted recess.
 
 **Colours** (Design 3 tokens) — day bg `#F5F3EC`, primary `#4A3A12`, dot `#86610E`, second `#4B6175`, card `#5A4718`, sky `#F3ECD6`. Night bg `#181712`, primary `#E4D3A6`, dot `#DCC58E`, second `#ABC0D2`, card `#4E4220`, sky `#17160F`.
 
-**Never here (besides §2)** — No glass object, vessel, rays, star shape, writing, place of worship or representation of the unseen. Author review requested before painting. See the plan for the glass restriction.
+**Never here (besides §2)** — No drinking vessels, rays, star shape, writing, place of worship or representation of the unseen.
 
 ### 4.29 `mountains` — الجبال — لضعف البصر وعمى الألوان (Mountains — for low vision and colour blindness)
 

@@ -96,10 +96,10 @@ POINTS = {
 TILES = [("nav.quran", "book"), ("nav.recitation", "ear"), ("feature.f6", "madd"), ("nav.prayer", "shadow"),
          ("nav.qibla", "kaaba"), ("feature.f12", "hand"), ("feature.f23", "ex-dua"), ("feature.f14", "sheet"),
          ("nav.hadith", "qalam"), ("nav.radio", "radio"), ("nav.search", "search"), ("nav.mosques", "pin"),
-         ("nav.hijri", "ex-cal"), ("nav.virtues", "mark"), ("nav.islamicDays", "ex-cal"), ("nav.misbaha", "ex-misbaha"),
-         ("feature.f39", "d3-names"), ("feature.f48", "d3-pnames"), ("nav.hifz", "d3-hifz"), ("nav.khatma", "book"),
-         ("nav.notes", "mark"), ("nav.tracker", "sun"), ("nav.kids", "ear"), ("nav.zakat", "sheet"),
-         ("nav.sources", "sheet"), ("nav.settings", "dots")]
+         ("nav.hijri", "ex-cal"), ("nav.virtues", "mark"), ("nav.islamicDays", "petals"), ("nav.misbaha", "ex-misbaha"),
+         ("feature.f39", "d3-names"), ("feature.f48", "d3-pnames"), ("nav.hifz", "d3-hifz"), ("nav.khatma", "progress"),
+         ("nav.notes", "pencil"), ("nav.tracker", "sun"), ("nav.kids", "kite"), ("nav.zakat", "coins"),
+         ("nav.sources", "volumes"), ("nav.settings", "dots")]
 LIVES = [("nav.prophets", "lv-prophets"), ("nav.companions", "lv-companions"), ("nav.caliphs", "lv-caliphs"),
          ("nav.scholars", "d3-scholars")]
 ICONS = sorted({i for _, i in TILES + LIVES} | {"home", "book", "ear", "d3-all", "search", "moon", "sun", "dots",
@@ -119,22 +119,22 @@ PAINTINGS = {
     "tin": {"primary": (129, 75), "dot": (205, 91), "second": (146, 84), "card": (219, 102)},
     "qamar": {"primary": (125, 61), "dot": (196, 76), "second": (245, 88), "card": (153, 104)},
     "dhariyat": {"primary": (144, 94), "dot": (178, 88), "second": (91, 108), "card": (209, 103)},
-    "zar": {"primary": (167, 99), "dot": (192, 64), "second": (153, 82), "card": (182, 88)},
+    "zar": {"primary": (178, 80), "dot": (178, 56), "second": (160, 92), "card": (194, 94)},
     "mara": {"primary": (135, 99), "dot": (101, 106), "second": (212, 101), "card": (175, 104)},
     "shajara": {"primary": (148, 65), "dot": (172, 73), "second": (166, 48), "card": (159, 104)},
     "tayr": {"primary": (149, 71), "dot": (247, 104), "second": (209, 82), "card": (99, 45)},
     "zill": {"primary": (142, 108), "dot": (223, 102), "second": (271, 110), "card": (185, 105)},
     "fulk": {"primary": (192, 106), "dot": (132, 101), "second": (247, 94), "card": (148, 81)},
     "asr": {"primary": (127, 108), "dot": (105, 97), "second": (289, 99), "card": (197, 98)},
-    "jannatan": {"primary": (64, 92), "dot": (86, 91), "second": (85, 59), "card": (270, 89)},
+    "jannatan": {"primary": (63, 90), "dot": (93, 94), "second": (85, 60), "card": (268, 91)},
     "sinwan": {"bg": (169, 100), "primary": (262, 99), "dot": (130, 77), "second": (73, 68)},
-    "kawthar": {"primary": (195, 104), "dot": (244, 101), "second": (138, 101), "card": (185, 69)},
-    "mamdud": {"primary": (132, 73), "dot": (180, 89), "second": (105, 68), "card": (210, 109)},
-    "anhar": {"primary": (97, 101), "dot": (256, 100), "second": (197, 101), "card": (154, 98)},
-    "ghuraf": {"primary": (205, 96), "dot": (172, 97), "second": (141, 108), "card": (181, 80)},
+    "kawthar": {"primary": (202, 99), "dot": (258, 100), "second": (102, 100), "card": (155, 109)},
+    "mamdud": {"primary": (110, 70), "dot": (179, 61), "second": (147, 52), "card": (185, 108)},
+    "anhar": {"primary": (90, 96), "dot": (268, 95), "second": (211, 94), "card": (147, 96)},
+    "ghuraf": {"primary": (266, 92), "dot": (246, 86), "second": (208, 107), "card": (275, 75)},
     "qutuf": {"primary": (150, 79), "dot": (210, 101), "second": (187, 85), "card": (160, 110)},
-    "khiyam": {"primary": (194, 93), "dot": (269, 106), "second": (165, 87), "card": (223, 104)},
-    "nur": {"primary": (166, 92), "dot": (182, 104), "second": (212, 100), "card": (195, 86)},
+    "khiyam": {"primary": (180, 98), "dot": (200, 85), "second": (150, 94), "card": (176, 75)},
+    "nur": {"primary": (157, 81), "dot": (180, 96), "second": (181, 76), "card": (202, 102)},
     "mountains": {"bg": (157, 84), "dot": (232, 91), "text": (117, 86)},
 }
 
@@ -359,6 +359,8 @@ def texts():
                 if not key.startswith("_") and (keys_wanted is None or key in keys_wanted):
                     out[lang][key] = value
     new = read_json(os.path.join(I18N, "round6", "texts.json"))
+    # Scope the artwork-specific note to this edition, leaving the shared design texts intact.
+    new.update(read_json(os.path.join(I18N, "round7", "texts.json")))
     # Only the edition number changes. Keep the numeral system of each translated banner.
     for lang, banner in new["d6_banner"].items():
         translated = banner.translate(str.maketrans("6٦۶৬", "7٧۷৭"))
@@ -403,10 +405,25 @@ def shared_fonts():
     return "\n".join(rules)
 
 
+# The six previously shared tiles use the same 24-unit grid and stroke as the catalogue.
+HOME_PATHS = {
+    "petals": "M12 15Q6 10 12 3Q18 10 12 15Z M8 11Q5 9 2 9Q3 19 12 20Q21 19 22 9Q19 9 16 11",
+    "progress": "M19 6A9 9 0 1 0 21 12 M8 12L11 15L20 5",
+    "pencil": "M4 16L16 4Q18 2 20 4Q22 6 20 8L8 20L3 21Z M14 6L18 10 M13 20H21",
+    "kite": "M12 2L20 8L12 17L4 8Z M12 17C11 21 17 18 16 22 M9 8L12 6L15 8",
+    "coins": "M3 12a6 6 0 1 0 12 0a6 6 0 1 0 -12 0 M13 5a7 7 0 1 1 2 14 M7 12H11",
+    "volumes": "M3 4H7V20H3Z M10 6H13V20H10Z M15 5L18.5 4L22 19L18.5 20Z",
+}
+
+
 def icons():
     out = {}
     folder = os.path.join(DESIGN, "elements", "design-3", "icons")
     for name in ICONS:
+        if name in HOME_PATHS:
+            out[name] = ("<svg viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.6' "
+                         f"stroke-linecap='round' stroke-linejoin='round'><path d='{HOME_PATHS[name]}'/></svg>")
+            continue
         with open(os.path.join(folder, name + ".svg"), encoding="utf-8") as f:
             svg = f.read().strip()
         check(set(re.findall(r"#[0-9A-Fa-f]{6}", svg)) <= {"#3A3024"}, ("one icon colour", name))
@@ -483,6 +500,8 @@ def main():
     for d in tokens:
         w = why[d]
         note = w["note"] if isinstance(w["note"], str) else keys3.get(w["note"]["en"], "d6_note_mountains" if d == "mountains" else None)
+        if d == "taybah":
+            note = "d7_note_taybah"
         check(note, ("note text", d))
         hadith = []
         for h in w["hadith"]:
@@ -685,7 +704,9 @@ main:has(> .landing) { padding-top: 0; }
   list-style: none; color: var(--t-muted); font-size: .9rem; }
 .stops li { display: flex; flex-direction: column; justify-content: space-between; gap: 3px; padding: 0 2px;
   overflow-wrap: anywhere; hyphens: auto; }
-.stops time { display: block; font-variant-numeric: tabular-nums; color: var(--t-ink); }
+/* A compound boundary also works when the browser has no German dictionary. */
+.stops:lang(de) span { -webkit-hyphens: auto; hyphens: auto; }
+.stops time { display: block; overflow-wrap: normal; font-variant-numeric: tabular-nums; color: var(--t-ink); }
 .stops [aria-current], .stops [aria-current] time { color: var(--t-primary); font-weight: 700; }
 .stops [aria-current] time { text-decoration: underline; text-underline-offset: 4px; }
 .prayer { grid-area: next; display: flex; align-items: center; justify-content: center; gap: 26px; color: var(--t-muted); }
@@ -712,6 +733,8 @@ main:has(> .landing) { padding-top: 0; }
   .utilities { padding-top: 3px; grid-template-areas: "next" "path" "tools"; row-gap: 0; }
   .sunpath { padding: 0 0 13px; }
   .stops { font-size: .77rem; }
+  /* Align the period on its own line for every stop, even with a two-digit hour. */
+  .stops time .period { display: block; }
   .prayer { justify-content: space-between; padding: 8px 2px; text-align: start; }
   .prayer strong { font-size: 1.34rem; margin-top: 0; }
   .shortcuts { padding: 6px 0 0; border: 0; border-top: 1px solid var(--t-border); }
@@ -930,10 +953,14 @@ JS = r"""
     missing.add(img.dataset.panel);
     render();
   }, true);
-  /** In Asr the warm and cool ends trade places at night. Keep the markers on the pigments. */
+  /** Follow the night pigments when their lightness or position changes. */
   function pointsOf(d) {
     if (!painted(d.id)) return d.points;
-    if (d.id === "asr" && state.night) return Object.assign({}, d.ppoints, { dot: [313, 97], second: [91, 73] });
+    if (!state.night) return d.ppoints;
+    if (d.id === "mountains") return Object.assign({}, d.ppoints, { bg: d.ppoints.text, text: d.ppoints.bg });
+    if (d.id === "suhuf") return Object.assign({}, d.ppoints, { bg: [96, 43], ink: d.ppoints.bg });
+    if (d.id === "sinwan") return Object.assign({}, d.ppoints, { bg: [212, 26] });
+    if (d.id === "asr") return Object.assign({}, d.ppoints, { dot: [313, 97], second: [91, 73] });
     return d.ppoints;
   }
   function suraName(s) { return arabicScript() ? DATA.q.suras[s - 1][0] : DATA.q.suras[s - 1][1]; }
@@ -945,6 +972,7 @@ JS = r"""
     var d = DIRS[state.dir], c = state.night ? d.dark : d.light;
     ROLES.forEach(function (r) { body.style.setProperty("--t-" + r, c[r]); });
     body.dataset.direction = state.dir; body.dataset.night = String(state.night);
+    document.documentElement.style.colorScheme = state.night ? "dark" : "light";
     document.documentElement.lang = state.lang; document.documentElement.dir = rtl() ? "rtl" : "ltr";
     body.dataset.lang = state.lang; body.dataset.script = rtl() ? "arabic" : "latin";
   }
@@ -998,8 +1026,10 @@ JS = r"""
     });
     s += "</svg><ol class='stops' aria-label='" + esc(T("nav.prayer")) + "'>";
     DATA.times.forEach(function (t, i) {
-      s += "<li" + (next === i ? " aria-current='time'" : "") + "><span>" + esc(T("prayer." + t[0])) +
-        "</span><time dir='ltr' datetime='" + t[1] + "'>" + esc(fmtTime(t[1], true)) + "</time></li>";
+      var label = esc(T("prayer." + t[0]));
+      if (state.lang === "de" && label === "Sonnenaufgang") label = "Sonnen&shy;aufgang";
+      s += "<li" + (next === i ? " aria-current='time'" : "") + "><span>" + label +
+        "</span><time dir='ltr' datetime='" + t[1] + "'>" + fmtTime(t[1], true) + "</time></li>";
     });
     return s + "</ol></div>";
   }
@@ -1007,7 +1037,7 @@ JS = r"""
   function prayerStrip(next) {
     return "<a class='prayer' href='#all' data-next='" + next + "'><span>" + esc(T("prayer.next")) +
       "<span class='test'>" + esc(T("d6_example_short")) + "</span><strong>" + esc(T("prayer." + DATA.times[next][0])) +
-      "<bdi dir='ltr'>" + esc(fmtTime(DATA.times[next][1])) + "</bdi></strong></span>" + icon(rtl() ? "prev" : "next") +
+      "<bdi dir='ltr'>" + fmtTime(DATA.times[next][1]) + "</bdi></strong></span>" + icon(rtl() ? "prev" : "next") +
       "</a>" + sunPath(next);
   }
   function viewHome() {
@@ -1041,11 +1071,14 @@ JS = r"""
       "<section aria-labelledby='lives-title'><h2 id='lives-title'>" + esc(T("nav.lives")) + "</h2>" +
       "<ul class='biographies'>" + DATA.lives.map(homeEntry).join("") + "</ul></section></div>";
   }
-  /** Use the short 24-hour form in the six columns, the locale default in the next-prayer summary. */
-  function fmtTime(hm, compact) {
+  /** Use one locale format for the next prayer and all six stops. */
+  function fmtTime(hm, stop) {
     var p = hm.split(":"), options = { hour: "numeric", minute: "2-digit" };
-    if (compact) { options.hour = "2-digit"; options.hourCycle = "h23"; }
-    return new Intl.DateTimeFormat(locale(), options).format(new Date(2026, 0, 1, +p[0], +p[1]));
+    var time = new Date(2026, 0, 1, +p[0], +p[1]);
+    return new Intl.DateTimeFormat(locale(), options).formatToParts(time).map(function (part) {
+      var value = esc(part.value);
+      return stop && part.type === "dayPeriod" ? "<span class='period'>" + value + "</span>" : value;
+    }).join("");
   }
 
   /* ---- all sections: design 3's home grid ---- */

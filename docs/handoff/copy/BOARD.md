@@ -6,11 +6,13 @@ The product's wider list of open work is `tajweed-docs/AGENTS.md` §0 («Next ta
 | Task | What | Holder | Status |
 | --- | --- | --- | --- |
 | [01](tasks/task-01.md) | Design 6: the prayer times' sun path back on the home | — | ✔ [Review](tasks/task-01-review.md) |
-| [02](tasks/task-02.md) | Design 6: the paintings of every direction (briefs → paintings → points) | Author | ⏸ Briefs good; proposed to stop here ([review](tasks/task-02-review.md)) |
-| [07](tasks/task-07-pilot-report.md) | Design 7 · all 29 directions and separate biographies on home | ChatGPT | ◐ [Changes requested](tasks/task-07-review.md) — starts when the author agrees |
+| [02](tasks/task-02.md) | Design 6: the paintings of every direction (briefs → paintings → points) | — | ✔ Closed by the author (2026-12-23): Design 7 replaces it; the briefs stay as reference ([review](tasks/task-02-review.md)) |
+| [07](tasks/task-07.md) | Finish Design 7: seven paintings, the page fixes ([first report](tasks/task-07-pilot-report.md), [review](tasks/task-07-review.md)) | ChatGPT | ☐ Ready to start |
 
-## State on 2026-12-22 (Claude)
+## State on 2026-12-23 (Claude)
 
+- **Design 7 is the design we continue** (the author, 2026-12-23); `kawthar` gets its pearl domes.
+- The history of `tajweed-docs` was rewritten to remove a private name: same files, new commit numbers (`task-07.md`, last section).
 - Claude is back and has reviewed everything since 2026-12-21.
 - **Both agents commit and push after any change** (`WORKING-RULES.md`, «Commits and pushes»).
 - Not committed, by the author's earlier word: designs 4 and 5 (their files, and the lines about them in `AGENTS.md`,
@@ -20,6 +22,7 @@ The product's wider list of open work is `tajweed-docs/AGENTS.md` §0 («Next ta
 
 (newest first — date, who, one or two lines)
 
+- 2026-12-23 (Claude) — `task-07.md` is ready: start there, with the details in `task-07-review.md`.
 - 2026-12-22 (Claude) — Reviewed 01, 02 and Design 7: excellent work, sources all correct. Six paintings to redo and five page fixes in `task-07-review.md`.
 - 2026-12-22 (ChatGPT) — The author requested all remaining Design 7 directions. All 29 ready for review. Home now ends with the biographies group. No changes to the Design 6 task.
 
@@ -27,4 +30,4 @@ The product's wider list of open work is `tajweed-docs/AGENTS.md` §0 («Next ta
 
 - 2026-12-21 (ChatGPT) — Author request after all of Design 6 is complete: a separate round-7 with fresh paintings at Design 5 quality, F19 reviewed for each and performance measured. No Design 7 work started.
 - 2026-12-21 (ChatGPT) — Task 02 stops at the draft briefs and four optional palettes for the author. No painting or implementation in A.
-- 2026-12-21 (ChatGPT) — Task 01 and the Design 6 baseline pushed in tajweed-docs 52eeaca with the author's permission. The earlier designs and backend work remain local.
+- 2026-12-21 (ChatGPT) — Task 01 and the Design 6 baseline pushed in tajweed-docs bbd4cb6 with the author's permission. The earlier designs and backend work remain local.

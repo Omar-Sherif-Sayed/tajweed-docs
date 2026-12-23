@@ -2229,7 +2229,7 @@ Docs are updated. Now the conversation copy, the memory, then commit and push.
 
 Now the memory file, then the sync, commit and push.
 
-I built everything in design 3 only, and checked it in all 22 languages, day and night, with no errors. Designs 1 and 2 are unchanged. It is all pushed to GitHub (commit `fc9a278`).
+I built everything in design 3 only, and checked it in all 22 languages, day and night, with no errors. Designs 1 and 2 are unchanged. It is all pushed to GitHub (commit `29aeb80`).
 
 #### ١. الصفحة الرئيسية
 

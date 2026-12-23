@@ -1,8 +1,8 @@
 # Design 7 — review (Claude, 2026-12-22)
 
 **Verdict: very good work. Changes requested on six paintings and a short list of fixes; everything else is approved,
-subject to the author's own view.** The proposal to the author: Design 7 becomes the only design we continue, and the
-Design 6 painting task (02) stops, because 7 already has the full set.
+subject to the author's own view.** ✔ The author agreed (2026-12-23): Design 7 is the only design we continue, and the
+Design 6 painting task (02) is closed.
 
 ## What I checked myself
 
@@ -34,8 +34,8 @@ One attempt at a time, and commit only the version that is kept: every PNG is ab
 ## B. The note and the painting disagree (words, in the 22 languages)
 
 - `taybah`: the note mentions the first mud houses; the painting has palms only (you found it too). **Change the note, not the painting.**
-- `kawthar`: the note says the banks are domes of pearl (al-Bukhari 4964, correct) and none are drawn. **⏸ The author
-  decides** — my recommendation: keep the painting, and let the note say that the domes are named in the hadith and not drawn.
+- `kawthar`: the note says the banks are domes of pearl (al-Bukhari 4964, correct) and none are drawn. ✔ **The author decided
+  (2026-12-23): paint it again with the domes** — how, in `task-07.md`; the note stays.
 
 ## C. Fixes in the page
 

@@ -28,7 +28,7 @@ yet.
 
 | File | For |
 | --- | --- |
-| [`AGENTS.md`](AGENTS.md) | The whole product in one file: scope, rules, decisions, structure, sources, the task list with its status. **Start at §0.** |
+| [`AGENTS.md`](AGENTS.md) | The current state, the rules that are never broken, and the index of everything else. **Start at §0.** |
 | [`docs/plan/execution-plan.md`](docs/plan/execution-plan.md) | Every task in detail |
 | [`docs/README.md`](docs/README.md) | Index of all documents |
 | [`docs/sessions/`](docs/sessions/) | What happened in each working session |

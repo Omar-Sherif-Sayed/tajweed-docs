@@ -1,6 +1,7 @@
 # Execution plan — detailed tasks
 
-The detail behind `AGENTS.md` §14. **The status of every task is kept in one place only: `AGENTS.md` §14.1.**
+The detail behind [`task-status.md`](task-status.md), **the only place where the status of a task is kept** (`AGENTS.md` §14.1).
+The index in `AGENTS.md` says which file holds each § named here.
 This file says, for each task: what to do, where, what must exist at the end, and what it waits for.
 
 Legend: **✔ verified** · **☐ to verify before it is relied on** · **⚠ limitation or risk** · **(author)** = needs the
@@ -19,7 +20,8 @@ author: a decision, an account, money, a device, or sending a message.
 5. Finish the task:
    - tests / build / lint green — paste the real output in the session record, never "should pass";
    - update the repository's `AGENTS.md` and `README.md`;
-   - update the parent `AGENTS.md`: §0 (state, next task), §14.1 (status), §19 (change log);
+   - update the parent `AGENTS.md` §0 (state, next task — one or two lines a row), `task-status.md` (§14.1) and
+     `docs/history/change-log.md` (§19);
    - add or extend the session record in `docs/sessions/`;
    - commit as the author (`AGENTS.md` §1). Push only when the author has said so.
 

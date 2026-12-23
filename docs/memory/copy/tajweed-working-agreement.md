@@ -47,7 +47,7 @@ wiped, restore it from `docs/memory/` (then put back the two removed facts from 
 Design rules (2026-11-19, 2026-11-20): no cross shape anywhere (no plus sign, no four-armed star) — a symbol of Christianity;
 no pictures of prophets or Companions; only the Mountains direction is for low vision / colour blindness. Prototype
 files: round N = design N (`round-1.html` design 1 … `round-3.html` design 3), i18n in `i18n/round<N>/`. New screens go into all three designs while he has not chosen one (his answer, 2026-11-20).
-**Design 3 (`round-3.html`) is the chosen design (2026-11-20)** — all work goes there; designs 1 and 2 are
+**Since 2026-12-23 Design 7 (`round-7.html`) is the only design we continue; approved with its icons 2026-12-24. Before it:** **Design 3 (`round-3.html`) is the chosen design (2026-11-20)** — all work goes there; designs 1 and 2 are
 kept, never deleted, never changed. Sources are tracked in `docs/permissions/README.md` (read licence / letter drafted
 by me and sent by him / content check); Dorar now has API terms (server-side key, ≤48 h cache, review before
 publishing). Design 3 has 28 directions (2026-11-20); design sources are the Quran and authentic Sunnah only, and every
@@ -98,3 +98,8 @@ partial version.
 
 `~/.claude` on this machine may be wiped by the administrator; private durable notes for this product live in
 `C:\Programming\WorkSpaces\ai-agent-workspace\Tajweed\` (`session-notes.md`, `transcripts\`, `mushaf-photos\`).
+
+**`AGENTS.md` was split on 2026-12-24 (the author's yes) and stays under 30 KB:** state, rules and an index only;
+§ numbers unchanged, e.g. §14.1 = `docs/plan/task-status.md`, §19 = `docs/history/change-log.md`, §8 =
+`docs/product/feature-notes.md`. **Why:** it is loaded in every session and ate his usage. **How to apply:** details go to
+those files, one or two lines a row in §0.

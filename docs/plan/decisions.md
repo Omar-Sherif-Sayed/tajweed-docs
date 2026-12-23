@@ -1,0 +1,70 @@
+# The author's decisions and open points
+
+What the author decided, and the questions it answers.
+Section numbers are those of the parent [`AGENTS.md`](../../AGENTS.md), where this text stood until 2026-12-24. A path in
+`code` is relative to the repository.
+
+---
+
+## 18. Decisions and open points
+
+### 18.1 The author's answers (2026-11-16) — numbers refer to the original questions in §18.3
+
+| # | Topic | Decision / status |
+| --- | --- | --- |
+| Q1 | Name | ✔ **تجويد - القرآن الكريم وعلومه**, short «تجويد» / "Tajweed" (accepted 2026-11-17; ☐ English wording and store check, §2). |
+| Q2 | GitHub | ✔ Public repositories; only the author writes. ✔ Account `Omar-Sherif-Sayed` (2026-11-17). ☐ Creation, push and code licence — R1. |
+| Q3 | Fifth repository `tajweed-docs` | ✔ Yes (2026-11-17): the workspace folder itself (§3) — since 2026-11-26 its own folder `tajweed-docs/` beside the other four. Local commit done; GitHub in P0-03. |
+| Q4 | Commits and notes | ✔ The agent commits as Omar Sherif (§1). ☐ Push — R1. ✔ Session records in `docs/sessions/`; raw transcripts stay private in `ai-agent-workspace\Tajweed\` (§3). |
+| Q5 | UI library | ✔ Angular 22 + Angular Material 22 + Tailwind CSS (§4.2). |
+| Q6 | Mobile | ✔ Two native repositories; no Mac / iPhone, a friend's Mac for testing (§4.3, §11–12). |
+| Q7 | Database, package, domain | ✔ PostgreSQL. ☐ Base package / application id and domain — R3. |
+| Q8 | Figma | ✔ Account exists (Chrome session). HTML prototypes first, Figma after approval (§13). |
+| Q9 | Red colouring | ✔ **Withdrawn** (author, 2026-11-17: "if there is no good example, don't do it") → a standard one-colour mushaf with full tashkeel, and Quran search (F16, §8.1). |
+| Q10 | Reciters | ✔ "الحذيفي" = علي الحذيفي. ✔ محمد رفعت and البهتيمي left out until a complete mushaf is found (searched again, §7.3). ☐ Sheikh Noreen — R5. |
+| Q11 | Hadith and books | ✔ Hadith: الأربعون النووية, then صحيح البخاري and صحيح مسلم. Books: الأم، صحيح البخاري، صحيح مسلم; more recommended later. ☐ The tafsir list is fixed when the licences are checked (§7.2). |
+| Q12 | Reviewer | ✔ None for now → rule §6.10; the application is for أهل السنة والجماعة. |
+| Q13 | Adhan limits and muezzin recordings | ☐ R6. |
+| Q14 | Order of work | ☐ R7. |
+| Q15 | Recommendations in §17 | ☐ R8. |
+
+### 18.2 Remaining points (the agent's default is applied unless the author says otherwise)
+
+The author read these on 2026-11-16 and did not object in his next message; the defaults are in effect. **R1 still needs an
+explicit yes** (it is public); R3 (permanent) and R10 (public) need the author's confirmation. R2 and R4 are settled.
+**Update 2026-11-17: the author answered R1 (yes), R3 (confirmed) and R10 (his personal address) — see the rows.**
+
+| # | Point | Default |
+| --- | --- | --- |
+| R1 | May the agent create the five public repositories under `Omar-Sherif-Sayed` through the author's Chrome session and push? Code licence? | ✔ **Yes** (author, 2026-11-17: "Create and push: Okay"). The five repositories are created; pushing is allowed for this product from now on. Licence: MIT for the code; content keeps its own licences. |
+| R2 | A fifth public repository `tajweed-docs`. | ✔ Settled 2026-11-17 — the workspace folder itself (§3); since 2026-11-26 its own folder `tajweed-docs/`. |
+| R3 | Base Java package and the Android / iPhone application id. ⚠ **It can never be changed after the first store release.** | **`io.github.omarsherifsayed.tajweed`** — one identical value for the Java base package, the Android application id and the iPhone bundle id. It is the GitHub user name `Omar-Sherif-Sayed` in lower case **with the hyphens removed**: a Java / Android name cannot contain `-`, and an Apple bundle id cannot contain `_` (✔ Apple: only letters, digits, `-` and `.`, checked 2026-11-17), so plain letters are the only form valid everywhere. ✔ **Confirmed by the author, 2026-11-17 — final.** |
+| R4 | Red colouring. | ✔ Closed 2026-11-17 — no coloured words (§8.1). |
+| R5 | Sheikh Noreen (riwayah الدوري عن أبي عمرو). | Listening only, labelled with his riwayah, without showing or highlighting the Hafs text (§6.7). |
+| R6 | Adhan: accept the iPhone and web limits (§8.6)? Sources for the six muezzins' recordings? | Limits accepted; a muezzin is added only when a clean recording with a known origin and permission is found. |
+| R7 | Order: backend + web + Android first, iPhone after each feature is stable on Android? | Yes (§11–12). |
+| R8 | Recommendations in §17. | All accepted except the "later" items. |
+| R9 | A qualified reviewer before phases 5–7 (tajweed, adhkar, hadith) are published. | Those phases are built, but published only inside the limits of §6.10. |
+| R10 | Which e-mail do the commits carry? The author asked for his personal address; his GitHub account hides his address ("Keep my email addresses private" is on), and a pushed commit would show it to everyone, for ever. | ✔ **Decided by the author, 2026-11-17: his personal address** — the one his GitHub account is registered with — in every commit of this product. (The agent had recommended the account's "noreply" address; the author chose otherwise, knowing the address is public in the history.) |
+| R11 | The Seerah of the Prophet ﷺ: the last story of F20, or a fourth section of its own? | ✔ **Decided by the author, 2026-11-21: the last story of the stories of the prophets (F20)** — «شايف ان ده مكانها الصحيح». |
+| R12 | How far F21 goes. | ✔ **The author, 2026-11-21: all the Companions, with all their stories** — every Companion the chosen books document. Order of work: the ten promised Paradise, the Mothers of the Believers, the people of Badr, then all the others; each entry verbatim from its source. («الإصابة» in the agent's earlier note is the name of Ibn Hajar's book of the Companions, «الإصابة في تمييز الصحابة».) |
+
+### 18.3 Original questions (2026-11-16, kept for reference)
+
+| # | Question |
+| --- | --- |
+| Q1 | The application's name (Arabic and English) — "Tajweed" is only the folder name. |
+| Q2 | GitHub: account or organisation name, repository names (§3), public or private, and the code licence. The GitHub CLI is not installed: install it and sign in (`gh auth login`), or create the repositories through Chrome? |
+| Q3 | A fifth repository `tajweed-docs` for this file and shared documents? |
+| Q4 | Does the agent commit and push, or only the author? Where do the session notes go? |
+| Q5 | PrimeNG: option A, B or C (§4.2)? |
+| Q6 | Mobile: Kotlin Multiplatform in one repository, or two native repositories (§4.3)? Is a Mac and an iPhone available? |
+| Q7 | Database PostgreSQL? Base Java package (e.g. from a domain you own)? Is there a domain name? |
+| Q8 | Figma: is there an account (which plan)? Agree to HTML prototypes first, Figma after approval (§13)? |
+| Q9 | Red colouring: which printed mushaf is the model (publisher / photo)? Start with «الله» only (level 1) and add level 2 after a scholar's review? |
+| Q10 | Reciters (§7.3): accept incomplete mushafs for محمد رفعت / البهتيمي? How to treat Sheikh Noreen (Duri)? Is "الحذيفي" Sheikh علي الحذيفي? Any muallim mushaf wanted beyond الحصري، المنشاوي، أيمن سويد? |
+| Q11 | Hadith scope for the first release (§8.8)? Which tafsirs (§7.2)? Which books first? |
+| Q12 | Is there a qualified reviewer for tajweed, hadith and adhkar content (§6.6)? |
+| Q13 | Adhan: accept the iPhone and web limits (§8.6)? Any known source for the six muezzins' recordings? |
+| Q14 | Order of work: the phases in §14 as written, or another priority? Web + Android first, iPhone after? |
+| Q15 | Which recommendations in §17 are accepted? |

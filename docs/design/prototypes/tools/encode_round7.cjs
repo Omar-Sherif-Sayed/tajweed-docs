@@ -1,5 +1,6 @@
 /** Encode the two panels of Design 7's original PNGs using the browser already used for preview tests.
  * From the workspace root run node tajweed-docs/docs/design/prototypes/tools/encode_round7.cjs.
+ * Add painting names (mamdud nur) to encode only those and leave the other files as they are.
  * Sources stay untouched. No network requests or extra image dependencies.
  */
 const fs = require('node:fs');
@@ -40,13 +41,14 @@ async function encode(page, name) {
   }
 }
 
-/** Rebuild the complete preview asset set offline. */
+/** Rebuild the preview assets offline: the paintings named on the command line, or all of them. */
 async function main() {
+  const only = process.argv.slice(2);
   fs.mkdirSync(out, { recursive: true });
   const browser = await chromium.launch({ channel: 'chrome', headless: true });
   try {
     const page = await browser.newPage({ offline: true });
-    for (const name of fs.readdirSync(path.join(root, 'source')).filter(n => n.endsWith('.png'))) {
+    for (const name of fs.readdirSync(path.join(root, 'source')).filter(n => n.endsWith('.png') && (!only.length || only.includes(path.basename(n, '.png'))))) {
       await encode(page, name);
       console.log(name);
     }

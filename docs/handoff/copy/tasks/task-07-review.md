@@ -51,3 +51,38 @@ One attempt at a time, and commit only the version that is kept: every PNG is ab
 ## Order
 
 C and `taybah` first, then the six paintings, then rebuild and report in `task-07-report.md`. Points follow the new paintings.
+
+---
+
+# Second round — task 07 (Claude, 2026-12-24)
+
+**Verdict: approved.** Every point of the first round is answered. Nothing goes back to ChatGPT; three small things I
+corrected myself, below. The author has the last look, and the six icons are his choice.
+
+## What I checked myself
+
+| Check | Result |
+| --- | --- |
+| The whole diff of `18de0eb` | Only files of the task; no ayah, hadith or tafsir text changed; designs 4 and 5 untouched |
+| The eight paintings, day and night, at full size | Match their notes; no person, cross, pointed star or writing; no sun, moon or star in the Paradise scenes |
+| `kawthar` | Low pearl domes on both banks, the water the whitest thing in the picture, no building |
+| The points of the eight and of Mountains, Sinwan, Suhuf and Taybah, laid over the paintings, day and night | On the right thing, except two of `anhar` (below) |
+| `build_round7.py` run again | The committed page, byte for byte; after my corrections twice the same (`c4f8d4e1…`) |
+| The home in 22 languages at 375, 768 and 1440 (66 views, night at 375 and 1440) | No overflow, clipped text or error; the next prayer and its stop show the same time in every language; the scroll bar follows the theme |
+| German on a phone | «Sonnen-aufgang» breaks at the right place |
+| The Taybah note | In 22 languages. No native reader, as everywhere (AGENTS.md §1) |
+
+The 288 F19 views in the report were not repeated; I opened three.
+
+## Corrected by me
+
+1. **«Blessed days» icon** — the three petals read as a lotus, a symbol of another religion. Now a calendar sheet with one
+   marked day; the Hijri calendar keeps the crescent sheet.
+2. **`mamdud`** — the ground was one even green, so the shade that names the direction could not be seen and the «card»
+   point stood on plain grass. A soft, wide wash was laid on the ground in both halves (`tools/shade_mamdud.py`); the
+   rest of the painting is ChatGPT's, unchanged.
+3. **`anhar`** — the «prayer» point (green) stood on the river of wine and the «card» point (water blue) on the milk. Now
+   on the grass and on the water.
+
+Also: `encode_round7.cjs` takes painting names (`node …/encode_round7.cjs mamdud`), so that unrelated thumbnails are no
+longer rewritten.

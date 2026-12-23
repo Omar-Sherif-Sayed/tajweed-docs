@@ -96,7 +96,7 @@ POINTS = {
 TILES = [("nav.quran", "book"), ("nav.recitation", "ear"), ("feature.f6", "madd"), ("nav.prayer", "shadow"),
          ("nav.qibla", "kaaba"), ("feature.f12", "hand"), ("feature.f23", "ex-dua"), ("feature.f14", "sheet"),
          ("nav.hadith", "qalam"), ("nav.radio", "radio"), ("nav.search", "search"), ("nav.mosques", "pin"),
-         ("nav.hijri", "ex-cal"), ("nav.virtues", "mark"), ("nav.islamicDays", "petals"), ("nav.misbaha", "ex-misbaha"),
+         ("nav.hijri", "ex-cal"), ("nav.virtues", "mark"), ("nav.islamicDays", "marked-day"), ("nav.misbaha", "ex-misbaha"),
          ("feature.f39", "d3-names"), ("feature.f48", "d3-pnames"), ("nav.hifz", "d3-hifz"), ("nav.khatma", "progress"),
          ("nav.notes", "pencil"), ("nav.tracker", "sun"), ("nav.kids", "kite"), ("nav.zakat", "coins"),
          ("nav.sources", "volumes"), ("nav.settings", "dots")]
@@ -130,7 +130,7 @@ PAINTINGS = {
     "sinwan": {"bg": (169, 100), "primary": (262, 99), "dot": (130, 77), "second": (73, 68)},
     "kawthar": {"primary": (202, 99), "dot": (258, 100), "second": (102, 100), "card": (155, 109)},
     "mamdud": {"primary": (110, 70), "dot": (179, 61), "second": (147, 52), "card": (185, 108)},
-    "anhar": {"primary": (90, 96), "dot": (268, 95), "second": (211, 94), "card": (147, 96)},
+    "anhar": {"primary": (90, 96), "dot": (268, 95), "second": (176, 94), "card": (115, 76)},
     "ghuraf": {"primary": (266, 92), "dot": (246, 86), "second": (208, 107), "card": (275, 75)},
     "qutuf": {"primary": (150, 79), "dot": (210, 101), "second": (187, 85), "card": (160, 110)},
     "khiyam": {"primary": (180, 98), "dot": (200, 85), "second": (150, 94), "card": (176, 75)},
@@ -407,7 +407,7 @@ def shared_fonts():
 
 # The six previously shared tiles use the same 24-unit grid and stroke as the catalogue.
 HOME_PATHS = {
-    "petals": "M12 15Q6 10 12 3Q18 10 12 15Z M8 11Q5 9 2 9Q3 19 12 20Q21 19 22 9Q19 9 16 11",
+    "marked-day": "M4 6H20V20H4Z M8 3V7 M16 3V7 M4 10H20 M12 15m-1.6 0a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0",
     "progress": "M19 6A9 9 0 1 0 21 12 M8 12L11 15L20 5",
     "pencil": "M4 16L16 4Q18 2 20 4Q22 6 20 8L8 20L3 21Z M14 6L18 10 M13 20H21",
     "kite": "M12 2L20 8L12 17L4 8Z M12 17C11 21 17 18 16 22 M9 8L12 6L15 8",

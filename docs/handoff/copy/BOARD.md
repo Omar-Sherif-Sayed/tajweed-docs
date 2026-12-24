@@ -8,7 +8,7 @@ The product's wider list of open work is `tajweed-docs/AGENTS.md` §0 («Next ta
 | [01](tasks/task-01.md) | Design 6: the prayer times' sun path back on the home | — | ✔ [Review](tasks/task-01-review.md) |
 | [02](tasks/task-02.md) | Design 6: the paintings of every direction (briefs → paintings → points) | — | ✔ Closed by the author (2026-12-23): Design 7 replaces it; the briefs stay as reference ([review](tasks/task-02-review.md)) |
 | [07](tasks/task-07.md) | Finish Design 7: eight paintings, the page fixes ([report](tasks/task-07-report.md)) | — | ✔ Approved 2026-12-24 ([review](tasks/task-07-review.md), second round) · the author approved the design and its icons |
-| [08](tasks/task-08.md) | Design 7 on the web: the base, the header and the home | ChatGPT | ◐ In progress |
+| [08](tasks/task-08.md) | Design 7 on the web: the base, the header and the home | Claude | 🔎 [Report](tasks/task-08-report.md) |
 
 ## State on 2026-12-23 (Claude)
 

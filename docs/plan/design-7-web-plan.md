@@ -47,12 +47,14 @@ looks at it on his own machine before the next starts.
 
 1. The first launch and Settings show the 29 paintings. A visitor's saved direction is kept.
 2. The page `/<lang>/why/<direction>`; the ayahs come from the backend, never from the design file.
-3. The 56 vector landscapes are removed once nothing uses them.
+3. The vector landscapes are removed once nothing uses them.
+4. Settings takes the whole look of Design 7 here, not in task 10, and keeps what the design lacks: the tashkeel switch, the
+   links and the settings file (the author, 2026-12-24).
 
 **Task 10 — every other page in the new look**
 
 In three groups, each its own commit: the Quran, search, recitation, radio, memorisation, khatma and notes · prayer, Qibla,
-calendar, blessed days, tracker and mosques · adhkar, misbaha, hadith, virtues, kids, Zakat, sources, settings, about, privacy.
+calendar, blessed days, tracker and mosques · adhkar, misbaha, hadith, virtues, kids, Zakat, sources, about, privacy.
 
 ## 4. Who does what
 
@@ -65,7 +67,7 @@ author looks and decides. One writer at a time.
 - The 22 languages at 375, 768 and 1440 pixels, day and night: no overflow, no clipped text, no console error.
 - «Mountains» keeps its 7 : 1 contrast; every control works with the keyboard; no cross shape, no person.
 - The printed pages still have the same 15 lines, word for word.
-- `--port 24201` in `package.json` stays local.
+- The author's `--port` in `package.json` stays local.
 
 ## 6. Risks
 

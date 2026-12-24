@@ -62,7 +62,7 @@ Update its row when you start and when you finish.
 **Both agents commit and push right after any change** (the author, 2026-12-21), when its checks have passed, as **Omar Sherif** with his own e-mail (set per repository), with **no
 co-author line and no «generated with» line**; push over SSH only (AGENTS.md §1). Before a commit in `tajweed-docs`:
 `python -I docs/memory/sync_memory.py` and `python -I docs/handoff/sync_handoff.py` (the pre-commit hook runs both).
-In `tajweed-frontend`, never commit the author's ` --port 24201` in `package.json` (strip it before, restore after).
+In `tajweed-frontend`, never commit the author's ` --port 4201` (or any other `--port`) in `package.json` (strip it before, restore after).
 **The name of the author's other project never reaches GitHub** — not in a file, a script, a conversation copy or a commit
 message (the author, 2026-12-21). Its patterns are kept outside every repository, in
 `ai-agent-workspace\Tajweed\private-redactions.txt`; the pre-commit hook of `tajweed-docs` blocks a commit that adds it.
@@ -70,6 +70,6 @@ Exception: a file the author said not to commit stays local until he says otherw
 
 ## Never
 
-Print, log or commit a key; touch the author's running backend (8080), web (24201; 4201 before 2026-12-24) or the `tajweed-postgres` database
+Print, log or commit a key; touch the author's running backend (8080), web (4201; 24201 when Windows has reserved 4201) or the `tajweed-postgres` database
 (read-only queries only); stop a program you did not start; download without the author's yes; disable certificate
 checks; draw a person, a cross shape or the unseen (§8.10); type the Quran.

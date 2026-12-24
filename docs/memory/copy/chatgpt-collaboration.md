@@ -16,7 +16,7 @@ memory/chatgpt (ChatGPT's, Claude reads only — never edit it). Backup: tajweed
 the author a message to paste to ChatGPT. Both agents commit AND push right after any change
 whose checks passed (the author, 2026-12-21; no co-author line). The other project's name never on GitHub: patterns in
 `ai-agent-workspace\Tajweed\private-redactions.txt`, hook blocks it. Designs 4/5 stay uncommitted (his earlier word).
-Design 7 is the only design we continue (the author, 2026-12-23): ChatGPT finishes it in task 07, then his last review, then Angular.
+Design 7 is the only design we continue (the author, 2026-12-23): approved 2026-12-24 with its icons and the web plan; Angular in tasks 08 – 10, ChatGPT codes, Claude reviews.
 The history of tajweed-docs was rewritten 2026-12-23 (private name removed): never bring back a commit from the old one;
 a private bundle of it is in `ai-agent-workspace\Tajweed\git-backups\`.
 Related: [[tajweed-working-agreement]].

@@ -1,6 +1,6 @@
 # Design 7 on the web — the plan
 
-Written by Claude on 2026-12-24 for the author's approval. **⏸ No code before his yes.** The design:
+Written by Claude on 2026-12-24 and **approved by the author the same day**, with «all sections» in groups. The design:
 [`round-7.html`](../design/prototypes/round-7.html), approved by him the same day. The web runs design 3 until this is done.
 
 ## 1. What the visitor will see
@@ -8,7 +8,7 @@ Written by Claude on 2026-12-24 for the author's approval. **⏸ No code before 
 | | Now (design 3) | After (design 7) |
 | --- | --- | --- |
 | Top of every page | A row of 13 links that scrolls sideways | Four links — home, Quran, recitation, all sections — with the Hijri date, the time, search, day / night and settings; on a phone the four links are a bar at the bottom |
-| Home | The logo, a «continue» card, then boxes | The painting of the chosen direction beside «continue reading», the prayer times on the path of the sun, then the sections without boxes, the Lives last |
+| Home | The logo, a «continue» card, then boxes | The painting of the chosen direction beside «continue reading», the prayer times on the path of the sun, then the sections in groups without boxes, the Lives last |
 | Colour directions | 28, with vector landscapes | 29 (Ṣinwān is new), each with its watercolour for day and night |
 | «Why this design?» (F19) | «Not ready yet» | A page for every direction: the painting with its points, the ayah, the hadith's number, the reason |
 | The other pages | Boxes with borders | The same content and behaviour in the calmer look: thin lines and space instead of boxes |
@@ -16,14 +16,15 @@ Written by Claude on 2026-12-24 for the author's approval. **⏸ No code before 
 Nothing changes in the Quran text, the printed pages, the player, the search or any content; nothing in the backend or
 the database.
 
-## 2. Decisions for the author
+## 2. The author's decisions (2026-12-24)
 
-1. **Adhkar, Qibla and Misbaha beside the next prayer: remove them.** The same three stand in the sections directly
-   below. In their place, the time left until the next prayer. The sections then start with what is used every day:
-   Quran, recitation, prayer times, adhkar, Qibla, misbaha; «Tajweed», which is not ready yet, moves after them.
-2. **Show «Why this design?» on the web now.** It waits for a reviewer today. §8.10 allows it before that if it stays
-   inside the rules: the ayah from our own text, the hadith by its number, and «a design choice, not an interpretation»
-   on every card. Recommended: yes.
+1. **Adhkar, Qibla and Misbaha beside the next prayer are removed.** The same three stand in the sections directly
+   below. In their place, the time left until the next prayer.
+2. **«Why this design?» is shown on the web now**, inside the rules of §8.10: the ayah from our own text, the hadith by its
+   number, and «a design choice, not an interpretation» on every card.
+3. **«All sections» is in groups**, on its page and on the home: the nine groups of the web's `sections.ts`, in the look of
+   Design 7. Daily use first: Quran, listening, prayer, dhikr, memorising, knowledge, guides, the app, the Lives. In a group
+   what is ready comes first.
 
 ## 3. The steps
 
@@ -63,7 +64,7 @@ author looks and decides. One writer at a time.
 - The 22 languages at 375, 768 and 1440 pixels, day and night: no overflow, no clipped text, no console error.
 - «Mountains» keeps its 7 : 1 contrast; every control works with the keyboard; no cross shape, no person.
 - The printed pages still have the same 15 lines, word for word.
-- `--port 4201` in `package.json` stays local.
+- `--port 24201` in `package.json` stays local.
 
 ## 6. Risks
 

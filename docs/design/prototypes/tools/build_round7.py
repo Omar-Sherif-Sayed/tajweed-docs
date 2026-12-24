@@ -92,17 +92,27 @@ POINTS = {
     "mountains": {"bg": (60, 20), "dot": (190, 96), "text": (100, 102)},
 }
 
-# Design 3's home tiles (tajweed-frontend/src/app/component/home/home.ts), in its order: «كل الأقسام» shows them all.
-TILES = [("nav.quran", "book"), ("nav.recitation", "ear"), ("feature.f6", "madd"), ("nav.prayer", "shadow"),
-         ("nav.qibla", "kaaba"), ("feature.f12", "hand"), ("feature.f23", "ex-dua"), ("feature.f14", "sheet"),
-         ("nav.hadith", "qalam"), ("nav.radio", "radio"), ("nav.search", "search"), ("nav.mosques", "pin"),
-         ("nav.hijri", "ex-cal"), ("nav.virtues", "mark"), ("nav.islamicDays", "marked-day"), ("nav.misbaha", "ex-misbaha"),
-         ("feature.f39", "d3-names"), ("feature.f48", "d3-pnames"), ("nav.hifz", "d3-hifz"), ("nav.khatma", "progress"),
-         ("nav.notes", "pencil"), ("nav.tracker", "sun"), ("nav.kids", "kite"), ("nav.zakat", "coins"),
-         ("nav.sources", "volumes"), ("nav.settings", "dots")]
-LIVES = [("nav.prophets", "lv-prophets"), ("nav.companions", "lv-companions"), ("nav.caliphs", "lv-caliphs"),
-         ("nav.scholars", "d3-scholars")]
-ICONS = sorted({i for _, i in TILES + LIVES} | {"home", "book", "ear", "d3-all", "search", "moon", "sun", "dots",
+# The home's sections in groups (the author, 2026-12-24): the groups are the web's own (tajweed-frontend sections.ts), what
+# is used every day comes first, and in a group what is ready comes before what is not. The Lives stay last.
+HOME_GROUPS = [
+    ("quran", [("nav.quran", "book", "f2"), ("nav.search", "search", "f16"), ("feature.f6", "madd", "f6")]),
+    ("listen", [("nav.recitation", "ear", "f3"), ("nav.radio", "radio", "f7")]),
+    ("prayer", [("nav.prayer", "shadow", "f8"), ("nav.qibla", "kaaba", "f10"), ("nav.hijri", "ex-cal", "f27"),
+                ("nav.islamicDays", "marked-day", "f35"),
+                ("nav.tracker", "sun", "f37"), ("nav.mosques", "pin", "f46")]),
+    ("dhikr", [("feature.f12", "hand", "f12"), ("nav.misbaha", "ex-misbaha", "f24"), ("feature.f23", "ex-dua", "f23")]),
+    ("hifz", [("nav.hifz", "d3-hifz", "f30"), ("nav.khatma", "progress", "f31"), ("nav.notes", "pencil", "f32")]),
+    ("know", [("nav.hadith", "qalam", "f13"), ("nav.virtues", "mark", "f29"), ("feature.f14", "sheet", "f14"),
+              ("feature.f39", "d3-names", "f39"),
+              ("feature.f48", "d3-pnames", "f48")]),
+    ("guides", [("nav.kids", "kite", "f41"), ("nav.zakat", "coins", "f42")]),
+    ("app", [("nav.sources", "volumes", "f17"), ("nav.settings", "dots", "f18")]),
+    ("lives", [("nav.prophets", "lv-prophets", "f20"), ("nav.companions", "lv-companions", "f21"),
+               ("nav.caliphs", "lv-caliphs", "f22"),
+               ("nav.scholars", "d3-scholars", "f51")]),
+]
+HOME_ITEMS = [item for _, items in HOME_GROUPS for item in items]
+ICONS = sorted({i for _, i, _ in HOME_ITEMS} | {"home", "book", "ear", "d3-all", "search", "moon", "sun", "dots",
                                                  "hand", "kaaba", "ex-misbaha", "prev", "next", "globe"})
 
 # F19 positions in the displayed 360 × 120 panel, checked in both light conditions.
@@ -149,7 +159,7 @@ EXAMPLE_TIMES = [("fajr", "05:12"), ("sunrise", "06:41"), ("dhuhr", "11:52"), ("
                  ("isha", "18:23")]
 
 # Texts the script names through a variable (the regex over `T("…")` cannot see them).
-EXTRA_KEYS = {"nav.home", "nav.quran", "nav.recitation", "sections.title", "feature.f12", "nav.qibla", "nav.misbaha",
+EXTRA_KEYS = {"nav.home", "nav.quran", "nav.recitation", "sections.title", "sections.waiting", "sections.phones",
               "quran.makki", "quran.madani"}
 
 
@@ -416,6 +426,26 @@ HOME_PATHS = {
 }
 
 
+def section_groups():
+    """Every feature in the web's own groups, read from tajweed-frontend, in the home's order: [group, [[feature, state]]]."""
+    path = os.path.join(FRONTEND, "src", "app", "shared", "constants", "sections.ts")
+    with open(path, encoding="utf-8") as f:
+        source = f.read()
+    found = {}
+    for block in re.finditer(r"id: '([a-z]+)',\s*sections: \[(.*?)\n    \]", source, flags=re.S):
+        found[block.group(1)] = [list(m) for m in re.findall(r"id: '(f\d+)', state: '(\w+)'", block.group(2))]
+    check(sorted(found) == sorted(g for g, _ in HOME_GROUPS), ("the same groups as the web", sorted(found)))
+    ids = [f for items in found.values() for f, _ in items]
+    check(sorted(ids, key=lambda f: int(f[1:])) == ["f%d" % n for n in range(1, 52)], "every feature F1 - F51 once")
+    for items in found.values():
+        for item in items:
+            # The author, 2026-12-24: «Why this design?» is shown with design 7.
+            item[1] = "ready" if item[1] in ("ready", "inside") or item[0] == "f19" else item[1]
+            check(item[1] in ("ready", "waiting", "phones"), ("a known state", item))
+        items.sort(key=lambda item: item[1] != "ready")
+    return [[g, found[g]] for g, _ in HOME_GROUPS]
+
+
 def icons():
     out = {}
     folder = os.path.join(DESIGN, "elements", "design-3", "icons")
@@ -524,7 +554,10 @@ def main():
     no_cross(ic)
     fonts_css = shared_fonts()
 
-    used = {k for k in re.findall(r"""T\(['"]([A-Za-z0-9_.]+)['"]""", JS) if k[-1] not in "._"} | {t for t, _ in TILES + LIVES} | \
+    groups = section_groups()
+    state = {f: s for _, items in groups for f, s in items}
+    used = {k for k in re.findall(r"""T\(['"]([A-Za-z0-9_.]+)['"]""", JS) if k[-1] not in "._"} | {t for t, _, _ in HOME_ITEMS} | \
+        {"sections.group." + g for g, _ in HOME_GROUPS} | {"feature." + f for _, fs in groups for f, _ in fs} | \
         {"prayer." + p for p, _ in EXAMPLE_TIMES} | EXTRA_KEYS | {"directions." + d for d in tokens} | \
         {"role_" + r for d in dirs for r in d["roles"]} | {d["note"] for d in dirs} | \
         {h["subject"] for d in dirs for h in d["hadith"] if h["subject"]} | {"player." + s for r in RECITERS for s in r[2]}
@@ -543,7 +576,8 @@ def main():
                 break
         check(d in svgdir, ("a drawing for every direction", d))
     data = {"q": q, "dirs": dirs, "svgdir": svgdir, "texts": slim, "langs": [[l, NATIVE[l], l in RTL] for l in LANGS],
-            "tiles": TILES, "lives": LIVES, "icons": ic, "reciters": RECITERS, "times": EXAMPLE_TIMES}
+            "home": [[g, [[key, picture, state[f]] for key, picture, f in items]] for g, items in HOME_GROUPS],
+            "groups": groups, "icons": ic, "reciters": RECITERS, "times": EXAMPLE_TIMES}
     blob = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     page = HTML.replace("/*FONTS*/", fonts_css).replace("/*CSS*/", CSS).replace("/*JS*/", JS) \
         .replace("/*DATA*/", blob)
@@ -619,7 +653,7 @@ button { font: inherit; color: inherit; }
 .brand svg { width: 34px; height: 34px; margin-bottom: 2px; }
 .links { display: flex; gap: 2px; }
 .links a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 13px; border-radius: 24px; color: var(--t-text); }
-.links a:hover, .ib:hover, .shortcuts a:hover, .caption a:hover { background: color-mix(in srgb, var(--t-primary) 9%, transparent); }
+.links a:hover, .ib:hover, .caption a:hover { background: color-mix(in srgb, var(--t-primary) 9%, transparent); }
 .links a.on { color: var(--t-primary); font-weight: 700; }
 .links a.on::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: var(--t-dot); }
 .tools { display: flex; align-items: center; gap: 5px; margin-inline-start: auto; }
@@ -671,8 +705,8 @@ h2 { margin: 0 0 12px; font: 700 1.48rem/1.4 'Amiri', serif; color: var(--t-ink)
 .art img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center bottom; }
 .art.flat { -webkit-mask-image: none; mask-image: none; border-radius: 12px; }
 
-/* ---- home: the painting takes most of the screen; continue reading beside it; the next prayer and shortcuts
-   beside the illustrative sun path ---- */
+/* ---- home: the painting takes most of the screen; continue reading beside it; the next prayer and the
+   time left until it, beside the illustrative sun path ---- */
 /* The opening has the same air from the header above and the prayer rule below, even on tall screens. */
 main:has(> .landing) { padding-top: 0; }
 .landing { max-width: 1140px; margin-inline: auto; }
@@ -693,7 +727,7 @@ main:has(> .landing) { padding-top: 0; }
 .caption svg { width: 16px; height: 16px; transform: rotate(90deg); }
 /* Keep the path below the painting. Its six columns run in the language's reading direction. */
 .utilities { border-top: 1px solid var(--t-border); padding-top: clamp(18px, 4vh, 52px);
-  grid-template-areas: "next path" "tools path"; row-gap: 12px; }
+  grid-template-areas: "next path"; }
 .sunpath { grid-area: path; min-width: 0; padding-inline: 3%; }
 .sunpath > svg { display: block; width: 100%; height: clamp(60px, 7vw, 88px); }
 [dir="rtl"] .sunpath > svg { transform: scaleX(-1); }
@@ -711,15 +745,13 @@ main:has(> .landing) { padding-top: 0; }
 .stops [aria-current] time { text-decoration: underline; text-underline-offset: 4px; }
 .prayer { grid-area: next; display: flex; align-items: center; justify-content: center; gap: 26px; color: var(--t-muted); }
 .prayer strong { display: block; margin-top: 5px; color: var(--t-ink); font: 700 1.8rem/1.3 'Amiri', serif; }
+.prayer .left { display: block; margin-top: 4px; font-size: 1rem; }
 .prayer bdi { display: inline-block; margin: 0 9px; font: 400 1.45rem/1 var(--ui); }
 .prayer svg { width: 22px; height: 22px; color: var(--t-muted); }
 .test { margin-inline-start: 6px; padding: 1px 6px; border: 1px solid currentColor; border-radius: 5px; font-size: .76rem; vertical-align: middle; }
-.shortcuts { grid-area: tools; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); padding-inline: 4%; overflow-wrap: anywhere; }
-.shortcuts a { display: grid; justify-items: center; align-content: start; gap: 5px; padding: 6px 4px; border-radius: 20px; color: var(--t-primary); }
-.shortcuts svg { width: 25px; height: 25px; }
 .note { margin: 10px 0 0; color: var(--t-muted); font-size: .85rem; }
 @media (max-width: 960px) { .stops { font-size: .8rem; } .sunpath { padding-inline: 0; } }
-@media (max-width: 960px) { .opening, .utilities { grid-template-columns: 43% 57%; } .details h1 { font-size: 2.8rem; } .shortcuts { padding-inline: 2%; } }
+@media (max-width: 960px) { .opening, .utilities { grid-template-columns: 43% 57%; } .details h1 { font-size: 2.8rem; } }
 @media (max-width: 720px) {
   .landing { max-width: 490px; }
   .opening { padding-block: 16px; }
@@ -730,43 +762,40 @@ main:has(> .landing) { padding-top: 0; }
   .details .acts { margin-top: 11px; }
   .details .btn { min-height: 46px; padding: 0 22px; }
   .caption { margin: 3px 0 8px; font-size: .84rem; }
-  .utilities { padding-top: 3px; grid-template-areas: "next" "path" "tools"; row-gap: 0; }
+  .utilities { padding-top: 3px; grid-template-areas: "next" "path"; }
   .sunpath { padding: 0 0 13px; }
   .stops { font-size: .77rem; }
   /* Align the period on its own line for every stop, even with a two-digit hour. */
   .stops time .period { display: block; }
   .prayer { justify-content: space-between; padding: 8px 2px; text-align: start; }
   .prayer strong { font-size: 1.34rem; margin-top: 0; }
-  .shortcuts { padding: 6px 0 0; border: 0; border-top: 1px solid var(--t-border); }
 }
 
-/* ---- all sections ---- */
-.tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 12px; }
-.tile { display: grid; justify-items: center; gap: 10px; padding: 18px 8px; border: 1px solid var(--t-border); border-radius: 18px;
-  background: var(--t-surface); color: var(--t-text); text-align: center; font-size: .92rem; }
-.tile svg { width: 28px; height: 28px; color: var(--t-primary); }
-.lives { margin-top: 30px; }
-
-/* Use a quiet directory beneath the prayer band. Only screens present in the prototype are links. */
+/* ---- the sections in groups: a heading over a thin line, then quiet rows; no boxes. The home shows its entries with
+   icons, and «all sections» every feature by name ---- */
 .directory { --space: clamp(24px, 3.8svh, 48px); border-top: 1px solid var(--t-border);
-  margin-top: var(--space); padding-top: calc(var(--space) * .6); }
-.directory h2 { text-align: start; margin: 24px 0 12px; font-size: 1.58rem; }
-.directory ul { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px;
-  list-style: none; margin: 0; padding: 0; }
-.directory .biographies { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-.destination { display: flex; flex-direction: column; align-items: center; gap: 9px; padding: 17px 5px;
-  text-align: center; font-size: .98rem; line-height: 1.55; overflow-wrap: anywhere; text-wrap: balance; }
-.destination svg { width: 27px; height: 27px; color: var(--t-primary); }
-a.destination { border-radius: 16px; color: var(--t-primary); font-weight: 700; }
-a.destination:hover, a.destination:focus-visible { background: color-mix(in srgb, var(--t-primary) 8%, transparent); }
-@media (max-width: 960px) { .directory ul { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+  margin-top: var(--space); padding-top: var(--space); }
+.groups { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(28px, 4.5svh, 52px) clamp(28px, 5vw, 72px); }
+.group h2 { overflow-wrap: anywhere; hyphens: auto; margin: 0 0 8px; padding-bottom: 8px; border-bottom: 1px solid var(--t-border); font-size: 1.5rem; text-align: start; }
+.group ul { list-style: none; margin: 0; padding: 0; }
+.entry { display: flex; align-items: center; gap: 14px; min-height: 46px; padding: 7px 10px; margin-inline: -10px; border-radius: 14px;
+  color: var(--t-ink); font-size: 1.02rem; line-height: 1.5; }
+.entry > span { min-width: 0; overflow-wrap: anywhere; }
+.entry svg { width: 24px; height: 24px; flex: none; color: var(--t-primary); }
+.entry small { display: block; font-size: .82rem; font-weight: 400; }
+.entry.off { color: var(--t-muted); }
+.entry.off svg { color: var(--t-muted); }
+a.entry:hover, a.entry:focus-visible { background: color-mix(in srgb, var(--t-primary) 8%, transparent); }
+.more { display: flex; justify-content: center; margin-top: 30px; }
+.sections { max-width: 1140px; margin-inline: auto; }
+.sections h1 { margin-bottom: 26px; }
+@media (max-width: 960px) { .groups { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 720px) {
-  .directory { --space: 20px; }
-  .directory ul { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; }
-  .directory .biographies { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .directory h2 { margin: 20px 0 6px; }
-  .destination { font-size: .9rem; padding: 13px 2px; gap: 6px; }
-  .destination svg { width: 24px; height: 24px; }
+  .directory { --space: 22px; }
+  .groups { gap: 26px 20px; }
+  .group h2 { font-size: 1.22rem; margin-bottom: 4px; padding-bottom: 5px; }
+  .entry { gap: 9px; padding: 6px; margin-inline: -6px; font-size: .94rem; min-height: 44px; }
+  .entry svg { width: 21px; height: 21px; }
 }
 
 /* ---- index ---- */
@@ -1010,6 +1039,12 @@ JS = r"""
     }
     return 0;
   }
+  /** The hours and minutes until the next prayer, after midnight too. */
+  function timeLeft(next) {
+    var now = new Date(), p = DATA.times[next][1].split(":");
+    var m = (+p[0] * 60 + +p[1] - now.getHours() * 60 - now.getMinutes() + 1440) % 1440;
+    return T("prayer.in", { h: num(Math.floor(m / 60)), m: num(m % 60) });
+  }
   /** Illustrate design 3 §5. Sunrise and sunset meet the horizon. The arc is not a time calculation.
    * Path coordinates use twelfths of the width. The circles live outside the stretched viewBox to stay round. */
   function sunPath(next) {
@@ -1037,7 +1072,7 @@ JS = r"""
   function prayerStrip(next) {
     return "<a class='prayer' href='#all' data-next='" + next + "'><span>" + esc(T("prayer.next")) +
       "<span class='test'>" + esc(T("d6_example_short")) + "</span><strong>" + esc(T("prayer." + DATA.times[next][0])) +
-      "<bdi dir='ltr'>" + fmtTime(DATA.times[next][1]) + "</bdi></strong></span>" + icon(rtl() ? "prev" : "next") +
+      "<bdi dir='ltr'>" + fmtTime(DATA.times[next][1]) + "</bdi></strong><span class='left'>" + esc(timeLeft(next)) + "</span></span>" + icon(rtl() ? "prev" : "next") +
       "</a>" + sunPath(next);
   }
   function viewHome() {
@@ -1051,25 +1086,27 @@ JS = r"""
     h += "<div class='painting'>" + art(state.dir) + "<div class='caption'><a href='#settings'><i></i>" + esc(T("directions." + state.dir)) + icon("next") +
       "</a><span class='sep'></span><a href='#why/" + state.dir + "'>" + esc(T("f19")) + "</a></div></div></section>";
     h += "<section class='utilities'>" + prayerStrip(next);
-    h += "<div class='shortcuts'>";
-    [["feature.f12", "hand"], ["nav.qibla", "kaaba"], ["nav.misbaha", "ex-misbaha"]].forEach(function (x) {
-      h += "<a href='#all'>" + icon(x[1]) + "<span>" + esc(T(x[0])) + "</span></a>"; });
-    return h + "</div></section>" + homeDirectory() + "</div>";
+    return h + "</section>" + homeDirectory() + "</div>";
   }
-  /** Render a translated entry, linking only to screens the prototype includes. */
-  function homeEntry(item) {
-    var route = HOME_ROUTES[item[0]];
-    return "<li>" + (route ? "<a href='#" + route + "'" : "<div") + " class='destination'>" +
-      icon(item[1]) + "<span>" + esc(T(item[0])) + "</span>" + (route ? "</a>" : "</div>") + "</li>";
+  /** One entry of a group: a link only for the screens the prototype includes; what is not ready says so. */
+  function entry(key, route, state, picture) {
+    var off = state !== "ready";
+    return "<li>" + (route ? "<a href='#" + route + "'" : "<div") + " class='entry" + (off ? " off" : "") + "'>" +
+      (picture ? icon(picture) : "") + "<span>" + esc(T(key)) +
+      (off ? "<small>" + esc(T(state === "phones" ? "sections.phones" : "sections.waiting")) + "</small>" : "") +
+      "</span>" + (route ? "</a>" : "</div>") + "</li>";
+  }
+  function group(id, rows) {
+    return "<section class='group' aria-labelledby='g-" + id + "'><h2 id='g-" + id + "'>" + esc(T("sections.group." + id)) +
+      "</h2><ul>" + rows + "</ul></section>";
   }
   var HOME_ROUTES = { "nav.quran": "quran", "nav.recitation": "listen", "nav.search": "search",
-    "nav.settings": "settings", "sections.title": "all" };
-  /** Match the application home order. Keep the main list named for assistive technology. */
+    "nav.settings": "settings" };
+  /** The home's groups, then the way to every section. */
   function homeDirectory() {
-    return "<div class='directory'><ul aria-label='" + esc(T("sections.title")) + "'>" +
-      DATA.tiles.map(homeEntry).join("") + homeEntry(["sections.title", "d3-all"]) + "</ul>" +
-      "<section aria-labelledby='lives-title'><h2 id='lives-title'>" + esc(T("nav.lives")) + "</h2>" +
-      "<ul class='biographies'>" + DATA.lives.map(homeEntry).join("") + "</ul></section></div>";
+    return "<div class='directory'><div class='groups'>" + DATA.home.map(function (g) {
+      return group(g[0], g[1].map(function (i) { return entry(i[0], HOME_ROUTES[i[0]], i[2], i[1]); }).join(""));
+    }).join("") + "</div><p class='more'><a class='btn ghost' href='#all'>" + icon("d3-all") + esc(T("sections.title")) + "</a></p></div>";
   }
   /** Use one locale format for the next prayer and all six stops. */
   function fmtTime(hm, stop) {
@@ -1081,13 +1118,12 @@ JS = r"""
     }).join("");
   }
 
-  /* ---- all sections: design 3's home grid ---- */
+  /* ---- all sections: every feature in the web's groups ---- */
+  var FEATURE_ROUTES = { f1: "settings", f2: "quran", f3: "listen", f16: "search", f18: "settings", f19: "why" };
   function viewAll() {
-    var h = "<h1>" + esc(T("sections.title")) + "</h1><div class='tiles' style='margin-top:16px'>";
-    DATA.tiles.forEach(function (t) { h += "<div class='tile'>" + icon(t[1]) + "<span>" + esc(T(t[0])) + "</span></div>"; });
-    h += "</div><h2 class='lives'>" + esc(T("nav.lives")) + "</h2><div class='tiles'>";
-    DATA.lives.forEach(function (t) { h += "<div class='tile'>" + icon(t[1]) + "<span>" + esc(T(t[0])) + "</span></div>"; });
-    return h + "</div>";
+    return "<div class='sections'><h1>" + esc(T("sections.title")) + "</h1><div class='groups'>" + DATA.groups.map(function (g) {
+      return group(g[0], g[1].map(function (f) { return entry("feature." + f[0], FEATURE_ROUTES[f[0]], f[1]); }).join(""));
+    }).join("") + "</div></div>";
   }
 
   /* ---- the index ---- */

@@ -201,7 +201,8 @@ means, and the conditions that keep it correct:
 
 - The interface works in every language: its texts, its direction (right to left for Arabic, Urdu, Persian, Pashto),
   its font, and numbers and times in its own format (the platform's locale functions; Persian, Pashto and Bengali
-  use their own digits).
+  use their own digits). **Arabic: «١٢٣» for every number, date, time and number field, like the mushaf (author, 2026-12-25)**, in
+  every client. Texts of the sources, licence names, versions of a source, links and codes stay as they are.
 - **Interface texts:** the agent wrote drafts of all 20 languages for the prototype (`docs/design/prototypes/i18n/`,
   153 texts each with round 4, checked by the build: every key present, every number slot kept). **No native
   readers** (author, 2026-11-19): the screen says "Interface translation by the project. Found a mistake? Report it

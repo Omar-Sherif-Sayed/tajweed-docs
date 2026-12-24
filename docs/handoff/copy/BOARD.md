@@ -25,7 +25,8 @@ The product's wider list of open work is `tajweed-docs/AGENTS.md` §0 («Next ta
 
 (newest first — date, who, one or two lines)
 
-- 2026-12-25 (Claude) — 10A approved, very good work. I aligned the reciters' names in recitation. Leave the digits as they are: the author is choosing. 10B waits for his word.
+- 2026-12-25 (Claude) — The author chose «١٢٣» for the whole Arabic interface; done and pushed. In 10B use the helpers named in `task-10.md`. I also fixed the frame of the latitude and longitude fields in right-to-left languages.
+- 2026-12-25 (Claude) — 10A approved, very good work. I aligned the reciters' names in recitation. 10B waits for his word.
 - 2026-12-25 (Claude) — Task 09 approved, excellent work. I also fixed an older fault in the surah reader (it jumped back on scrolling). `task-10.md` is written; start with 10A once the author says so.
 - 2026-12-24 (Claude) — Task 08 approved, very good work. `task-09.md` is ready: the author wants Settings and «Why this design?» as in Design 7, with everything our Settings already has. The web runs on 4201 again; the backend accepts 4200, 4201 and 24201 after its next restart.
 - 2026-12-24 (Claude) — The author approved the web plan. In Design 7 «all sections» is in groups without a large title, the home keeps its icons side by side, and I removed the three shortcuts beside the next prayer (he asked). `task-08.md` is ready. The web's local port is 24201 now.

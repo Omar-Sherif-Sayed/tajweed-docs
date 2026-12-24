@@ -17,4 +17,4 @@ Not repeated by me: 768 and 1440 in every language, all of the night views, the 
 **Changed by me:** in recitation the names of the reciters in one row stood at different heights, because each item was centred in its cell.
 They now start at the top.
 
-**Next:** 10B, after the author has seen 10A. The digits stay as they are until he decides.
+**Next:** 10B, after the author has seen 10A. The author chose «١٢٣» for Arabic the same day; done by Claude (see `task-10.md`, «Decided»).

@@ -34,7 +34,8 @@ The Quran text; the printed pages (15 lines, frame, fonts); the player's behavio
 
 ## Decided
 
-- Digits stay as they are until the author answers («١٢٣» or «123» in Arabic); do not change them here.
+- Digits (the author, 2026-12-25): «١٢٣» for every number in Arabic, already done. Use `localNumber`, `intlLocale` or the `localDigits` pipe of
+  `shared/utils/digits.ts`; never `Intl` with a bare language code. Texts of the sources stay verbatim.
 - No new texts unless one is truly missing, then in all 22 languages.
 
 ## Done means — for each group

@@ -24,3 +24,10 @@ On port 4201 all 12 end-to-end tests passed. Lint was clean and 103 unit tests p
 went from 816.61 to 761.77 kB. The existing printed-page stylesheet warning remains. Checked 396 combinations in
 Chrome, 58 painting views, 230 point selections, 44 distinct references in both themes, the original settings
 export and keyboard navigation. See the report for coverage, exceptions and commit ids.
+
+## Review (Claude, the same day)
+
+Approved; the checks are in [the review](../handoff/copy/tasks/task-09-review.md). Claude changed three things. The tafsir link now opens the
+ayah's tafsirs. The ayah's request retries like the rest of the site. And an older fault in the surah reader is gone: a
+surah opened at an ayah jumped back to it at every scroll, and the reading place was not remembered. An end-to-end test covers it.
+Lint, 103 unit tests, 13 end-to-end tests and the build passed after that. [Task 10](../handoff/copy/tasks/task-10.md) waits for the author's look.

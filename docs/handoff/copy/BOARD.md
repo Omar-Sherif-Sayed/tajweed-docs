@@ -23,7 +23,7 @@ The product's wider list of open work is `tajweed-docs/AGENTS.md` §0 («Next ta
 
 (newest first — date, who, one or two lines)
 
-- 2026-12-24 (Claude) — The author approved the web plan. In Design 7 I grouped the home and «all sections» and removed the three shortcuts beside the next prayer (he asked). `task-08.md` is ready. The web's local port is 24201 now.
+- 2026-12-24 (Claude) — The author approved the web plan. In Design 7 «all sections» is in groups without a large title, the home keeps its icons side by side, and I removed the three shortcuts beside the next prayer (he asked). `task-08.md` is ready. The web's local port is 24201 now.
 - 2026-12-24 (Claude) — Task 07 approved, excellent work. Three small corrections made by me (review, second round). No open task for ChatGPT until the author decides on Angular.
 - 2026-12-24 (ChatGPT) — Task 07 ready. Eight paintings including wheat. The report lists the six proposed icons for the author.
 

@@ -5,7 +5,7 @@ Owner: ChatGPT   Plan first: a short one (`task-08-plan.md`, one page) only if s
 ## Goal
 
 A visitor who opens the site sees Design 7: the painting of the chosen direction, continue reading, the real prayer times
-and the sections in groups, under a calm header with four links. The other pages keep working as they are until task 10.
+and the sections as icons side by side, under a calm header with four links. The other pages keep working as they are until task 10.
 The whole plan, approved by the author on 2026-12-24: `tajweed-docs/docs/plan/design-7-web-plan.md`.
 
 ## Now / after
@@ -17,20 +17,22 @@ workspace folder (`workspace-files` in `.claude/launch.json`, port 8766) so that
 ## Decided by the author (2026-12-24)
 
 - No Adhkar / Qibla / Misbaha shortcuts beside the next prayer; the time left (`prayer.in`) is there instead.
-- «All sections» and the home's sections are **in groups**, as the web's `/sections` page already does; the look is Design 7's:
+- **The home shows its sections as icons side by side, not in groups** (his second word, the same day): the 26 icons of the
+  prototype in its order, then «all sections», then the Lives under their heading.
+- **Only «all sections» is in groups**, as the web's `/sections` page already does; the look is Design 7's:
   a heading over a thin line, quiet rows, no boxes. The order: quran, listen, prayer, dhikr, hifz, know, guides, app, lives.
   In a group what is ready comes first; what is not says so (`sections.waiting`, `sections.phones`).
+- **No large title on «all sections»**: the header already names the page. The `h1` stays for screen readers only.
 - «Why this design?» will be shown (its page is task 09). The language button leaves the header (Settings and first launch keep it).
 
 ## What to do, in this order — a commit after each step whose checks passed
 
 1. **The data.** `build_round7.py` also writes `docs/design/design-7.json`: the 29 directions (names' keys, colours by day and
-   night, painting ids, points, notes' keys, ayah references, hadith numbers — **no ayah text**), the home's groups and the
-   icons' names. `tools/sync-design.mjs` reads it: `directions.ts`, `_directions.scss`, icons, the texts Design 7 adds (22
+   night, painting ids, points, notes' keys, ayah references, hadith numbers — **no ayah text**), the home's icons in
+   their order. `tools/sync-design.mjs` reads it: `directions.ts`, `_directions.scss`, icons, the texts Design 7 adds (22
    languages), and `design-7/paintings/web/*.webp` → `public/paintings/`. Ṣinwān is new; a saved direction stays valid.
-2. **`sections.ts` is the one source of the groups.** Change its group order to the one above. The home reads its entries
-   from it too (an optional `home: true` + icon on a section), so that the home and the page cannot differ. `f19` stays `waiting` until task 09.
-   Then make the builder read the home's list from there as well, if it stays simple.
+2. **`sections.ts` is the one source of the groups.** Change its group order to the one above. The home keeps its own
+   flat list in `home.ts` (order and icons from `design-7.json`). `f19` stays `waiting` until task 09.
 3. **The painting component** (`shared/component/business/painting`): `<img>` with `srcset` 384 / 768 / 1536 and `sizes`, day or
    night from the preferences, width and height set (no jump), drawn by the server, `alt=""` (the name stands beside it),
    high priority on the home only.
@@ -38,10 +40,10 @@ workspace folder (`workspace-files` in `.claude/launch.json`, port 8766) so that
    search, day / night, settings), the bottom bar at 720 px and below, the player bar above it with nothing hidden behind.
    The date and time are drawn in the browser only, so the server's page and the browser's agree.
 5. **The home** (`component/home`): continue reading (first visit: start with Al-Fatihah, as now), the painting with its
-   direction's name (→ Settings), the next prayer with the time left and the sun path, the groups, the button to every section.
+   direction's name (→ Settings), the next prayer with the time left and the sun path, the icons, the Lives.
    Times come from `prayer-calc.ts` exactly as `prayer.ts` uses it — move the shared part to one service, do not copy it.
    **No place chosen → «choose your place» linking to `/prayer`; never an example time.** The time left updates every minute.
-6. **`/sections`** in the same look: names only, no icons, no F numbers; every group and all 51 features.
+6. **`/sections`** in the same look: no visible title or subtitle, names only, no icons, no F numbers; every group and all 51 features.
 7. The tests: unit tests for the new pieces; the home test of `e2e/main-paths.e2e.ts` rewritten (its first test says «design 3»).
 
 ## Files

@@ -8,7 +8,7 @@ Written by Claude on 2026-12-24 and **approved by the author the same day**, wit
 | | Now (design 3) | After (design 7) |
 | --- | --- | --- |
 | Top of every page | A row of 13 links that scrolls sideways | Four links — home, Quran, recitation, all sections — with the Hijri date, the time, search, day / night and settings; on a phone the four links are a bar at the bottom |
-| Home | The logo, a «continue» card, then boxes | The painting of the chosen direction beside «continue reading», the prayer times on the path of the sun, then the sections in groups without boxes, the Lives last |
+| Home | The logo, a «continue» card, then boxes | The painting of the chosen direction beside «continue reading», the prayer times on the path of the sun, then the sections as icons side by side without boxes, the Lives last |
 | Colour directions | 28, with vector landscapes | 29 (Ṣinwān is new), each with its watercolour for day and night |
 | «Why this design?» (F19) | «Not ready yet» | A page for every direction: the painting with its points, the ayah, the hadith's number, the reason |
 | The other pages | Boxes with borders | The same content and behaviour in the calmer look: thin lines and space instead of boxes |
@@ -19,12 +19,13 @@ the database.
 ## 2. The author's decisions (2026-12-24)
 
 1. **Adhkar, Qibla and Misbaha beside the next prayer are removed.** The same three stand in the sections directly
-   below. In their place, the time left until the next prayer.
+   below. In their place, the time left until the next prayer. The icons start with daily use: Quran, recitation, prayer
+   times, adhkar, Qibla, misbaha.
 2. **«Why this design?» is shown on the web now**, inside the rules of §8.10: the ayah from our own text, the hadith by its
    number, and «a design choice, not an interpretation» on every card.
-3. **«All sections» is in groups**, on its page and on the home: the nine groups of the web's `sections.ts`, in the look of
+3. **«All sections» is in groups; the home is not** (it keeps its icons side by side): the nine groups of the web's `sections.ts`, in the look of
    Design 7. Daily use first: Quran, listening, prayer, dhikr, memorising, knowledge, guides, the app, the Lives. In a group
-   what is ready comes first.
+   what is ready comes first. The page has no large title, because the header already names it.
 
 ## 3. The steps
 

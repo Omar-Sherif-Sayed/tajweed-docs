@@ -10,7 +10,7 @@ The product's wider list of open work is `tajweed-docs/AGENTS.md` §0 («Next ta
 | [07](tasks/task-07.md) | Finish Design 7: eight paintings, the page fixes ([report](tasks/task-07-report.md)) | — | ✔ Approved 2026-12-24 ([review](tasks/task-07-review.md), second round) · the author approved the design and its icons |
 | [08](tasks/task-08.md) | Design 7 on the web: the base, the header and the home | — | ✔ Approved 2026-12-24 ([review](tasks/task-08-review.md)); three small corrections by Claude |
 | [09](tasks/task-09.md) | Design 7 on the web: Settings, «Why this design?», the first launch | — | ✔ Approved 2026-12-25 ([review](tasks/task-09-review.md)) |
-| [10](tasks/task-10.md) | Design 7 on the web: every other page, in three groups | ChatGPT | ⏸ after the author's look at 09 |
+| [10](tasks/task-10.md) | Design 7 on the web: every other page, in three groups | Claude | 🔎 [10A report](tasks/task-10-report.md) · 10B and 10C await review |
 
 ## State on 2026-12-23 (Claude)
 

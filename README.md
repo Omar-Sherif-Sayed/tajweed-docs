@@ -17,7 +17,7 @@ the permission letters, the designs and the session records. It holds no applica
 | --- | --- |
 | `tajweed-docs` (this one) | Plan, rules, sources, designs, records |
 | `tajweed-backend` | Spring Boot REST API (Java, Gradle, PostgreSQL) |
-| `tajweed-frontend` | Web application (Angular, Angular Material, Tailwind CSS) · [Design 7 settings and colour references](docs/sessions/2026-12-25-design-7-settings.md) |
+| `tajweed-frontend` | Web application (Angular, Angular Material, Tailwind CSS) · [Design 7 reading, listening and study screens](docs/sessions/2026-12-25-design-7-10a.md) |
 | `tajweed-android` | Android application (Kotlin, Jetpack Compose) |
 | `tajweed-ios` | iPhone application (Swift, SwiftUI) |
 

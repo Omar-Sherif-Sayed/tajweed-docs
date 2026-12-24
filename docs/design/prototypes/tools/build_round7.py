@@ -474,6 +474,36 @@ def no_cross(svg_texts):
 # The page
 # ---------------------------------------------------------------------------------------------------------------
 
+def export_web(directions, text, artwork):
+    """Publish only design data. Quran text, demo times and reader data stay out of the web manifest."""
+    keys = {"directions.sinwan", "listen", "d6_surah", "f19", "book_b", "book_m",
+            "d6_from_quran", "d6_from_sunnah", "d6_points", "d6_logo", "d6_logo_note", "d6_why_sub", "d6_open_tafsir"}
+    records = {}
+    for entry in directions:
+        name = entry["id"]
+        day = entry["ppoints"]
+        night = day.copy()
+        if name == "mountains":
+            night.update(bg=day["text"], text=day["bg"])
+        elif name == "suhuf":
+            night.update(bg=[96, 43], ink=day["bg"])
+        elif name == "sinwan":
+            night.update(bg=[212, 26])
+        elif name == "asr":
+            night.update(dot=[313, 97], second=[91, 73])
+        keys.add(entry["note"])
+        keys.update("role_" + role for role in entry["roles"])
+        keys.update(h["subject"] for h in entry["hadith"] if h["subject"])
+        records[name] = {key: entry[key] for key in ("light", "dark", "roles", "note", "ayat", "hadith")}
+        records[name].update(name="directions." + name, painting=name, points={"day": day, "night": night})
+    data = {"directions": records, "tiles": TILES + [("sections.title", "d3-all")], "lives": LIVES,
+            "icons": {key: artwork[key] for key in HOME_PATHS},
+            "texts": {lang: {key: text[lang][key] for key in sorted(keys)} for lang in LANGS}}
+    with open(os.path.join(DESIGN, "design-7.json"), "w", encoding="utf-8", newline="\n") as output:
+        json.dump(data, output, ensure_ascii=False, indent=2)
+        output.write("\n")
+
+
 def main():
     tokens = read_json(os.path.join(DESIGN, "tokens-design-3.json"))["directions"]
     check(len(tokens) == 28, "28 directions")
@@ -542,9 +572,12 @@ def main():
             pattern = re.sub(r"[0-9٠-٩۰-۹০-৯०-९]+", "{{n}}", text[lang][key])
             check(pattern.count("{{n}}") == 1, (lang, key))
             text[lang][book] = pattern
-    q = quran()
     ic = icons()
     no_cross(ic)
+    export_web(dirs, text, ic)
+    if "--data-only" in sys.argv:
+        return
+    q = quran()
     fonts_css = shared_fonts()
 
     groups = section_groups()

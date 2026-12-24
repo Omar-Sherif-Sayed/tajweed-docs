@@ -1,0 +1,4287 @@
+{
+  "directions": {
+    "suhuf": {
+      "light": {
+        "bg": "#F3F0E8",
+        "surface": "#FBFAF6",
+        "surface2": "#E9E4D8",
+        "border": "#D6CDBB",
+        "rule": "#B5A88E",
+        "text": "#26211A",
+        "muted": "#5E5546",
+        "ink": "#1D1913",
+        "page": "#F8F6F0",
+        "primary": "#3A3024",
+        "onprimary": "#FBFAF6",
+        "dot": "#8C5A2B",
+        "dotsoft": "#F1E3D0",
+        "second": "#5B6B3E",
+        "secondsoft": "#E2E7D3",
+        "card": "#6E5A3E",
+        "oncard": "#FBF7EE",
+        "sky": "#E8E1D2",
+        "far": "#CFC2A8",
+        "near": "#B39E7C",
+        "glow": "#F7EBD0"
+      },
+      "dark": {
+        "bg": "#1A1814",
+        "surface": "#232019",
+        "surface2": "#2D2920",
+        "border": "#45403A",
+        "rule": "#615848",
+        "text": "#E9E3D6",
+        "muted": "#B3A994",
+        "ink": "#EDE7DA",
+        "page": "#1F1C17",
+        "primary": "#E3D8C2",
+        "onprimary": "#1D1913",
+        "dot": "#D5A574",
+        "dotsoft": "#3A2A1A",
+        "second": "#AEBB92",
+        "secondsoft": "#2A3020",
+        "card": "#4E4232",
+        "oncard": "#F1EBDD",
+        "sky": "#24211B",
+        "far": "#3A342A",
+        "near": "#4B4335",
+        "glow": "#6A5A3E"
+      },
+      "roles": [
+        "bg",
+        "card",
+        "dot",
+        "ink"
+      ],
+      "note": "r4_suhuf",
+      "ayat": [
+        "96:4"
+      ],
+      "hadith": [
+        {
+          "book": "b",
+          "n": 4986,
+          "subject": "r4_b4986t"
+        }
+      ],
+      "name": "directions.suhuf",
+      "painting": "suhuf",
+      "points": {
+        "day": {
+          "bg": [
+            199,
+            103
+          ],
+          "card": [
+            223,
+            92
+          ],
+          "dot": [
+            113,
+            101
+          ],
+          "ink": [
+            147,
+            103
+          ]
+        },
+        "night": {
+          "bg": [
+            96,
+            43
+          ],
+          "card": [
+            223,
+            92
+          ],
+          "dot": [
+            113,
+            101
+          ],
+          "ink": [
+            199,
+            103
+          ]
+        }
+      }
+    },
+    "hira": {
+      "light": {
+        "bg": "#EEECE8",
+        "surface": "#FAF9F7",
+        "surface2": "#E3E0DA",
+        "border": "#CCC7BE",
+        "rule": "#A49D90",
+        "text": "#1F1D1A",
+        "muted": "#57524A",
+        "ink": "#181613",
+        "page": "#F6F5F2",
+        "primary": "#2B2722",
+        "onprimary": "#FAF9F7",
+        "dot": "#785A13",
+        "dotsoft": "#F2E7C9",
+        "second": "#4C5A4F",
+        "secondsoft": "#DFE5E0",
+        "card": "#3A3530",
+        "oncard": "#F7F2E6",
+        "sky": "#F3E3C0",
+        "far": "#7A7268",
+        "near": "#4A443D",
+        "glow": "#F6D88A"
+      },
+      "dark": {
+        "bg": "#191816",
+        "surface": "#22201E",
+        "surface2": "#2C2926",
+        "border": "#423E39",
+        "rule": "#5D5750",
+        "text": "#E8E4DC",
+        "muted": "#B0A99D",
+        "ink": "#ECE7DE",
+        "page": "#1E1C1A",
+        "primary": "#E6D3A3",
+        "onprimary": "#201A0C",
+        "dot": "#DDBE78",
+        "dotsoft": "#3A3018",
+        "second": "#A9B8AC",
+        "secondsoft": "#263028",
+        "card": "#46403A",
+        "oncard": "#F3EDE1",
+        "sky": "#1E1C22",
+        "far": "#2E2B28",
+        "near": "#3B3733",
+        "glow": "#C9A458"
+      },
+      "roles": [
+        "primary",
+        "card",
+        "dot",
+        "bg"
+      ],
+      "note": "r4_hira",
+      "ayat": [
+        "96:1",
+        "96:2",
+        "96:3"
+      ],
+      "hadith": [
+        {
+          "book": "b",
+          "n": 3,
+          "subject": "r4_b3t"
+        }
+      ],
+      "name": "directions.hira",
+      "painting": "hira",
+      "points": {
+        "day": {
+          "primary": [
+            166,
+            79
+          ],
+          "card": [
+            108,
+            97
+          ],
+          "dot": [
+            149,
+            68
+          ],
+          "bg": [
+            238,
+            48
+          ]
+        },
+        "night": {
+          "primary": [
+            166,
+            79
+          ],
+          "card": [
+            108,
+            97
+          ],
+          "dot": [
+            149,
+            68
+          ],
+          "bg": [
+            238,
+            48
+          ]
+        }
+      }
+    },
+    "ghar": {
+      "light": {
+        "bg": "#F1ECE2",
+        "surface": "#FBF8F2",
+        "surface2": "#E7DFD0",
+        "border": "#D2C6AF",
+        "rule": "#B0A184",
+        "text": "#22201C",
+        "muted": "#5D5547",
+        "ink": "#1B1915",
+        "page": "#F7F3EA",
+        "primary": "#24304A",
+        "onprimary": "#FBF8F2",
+        "dot": "#7E5229",
+        "dotsoft": "#F0DFCC",
+        "second": "#4A5E73",
+        "secondsoft": "#DDE4EB",
+        "card": "#2C3A57",
+        "oncard": "#F4F1EA",
+        "sky": "#DCE3EC",
+        "far": "#C9B79A",
+        "near": "#A88F6B",
+        "glow": "#F3E6C8"
+      },
+      "dark": {
+        "bg": "#13171F",
+        "surface": "#1A1F29",
+        "surface2": "#222833",
+        "border": "#353C4A",
+        "rule": "#4C5566",
+        "text": "#E5E7EC",
+        "muted": "#A9AFBC",
+        "ink": "#ECEDF0",
+        "page": "#171B24",
+        "primary": "#D9C9A5",
+        "onprimary": "#1A1408",
+        "dot": "#D9A877",
+        "dotsoft": "#352718",
+        "second": "#A3B6CC",
+        "secondsoft": "#1D2836",
+        "card": "#2E3A55",
+        "oncard": "#EEF0F5",
+        "sky": "#141A2A",
+        "far": "#2A2C33",
+        "near": "#3A3631",
+        "glow": "#C7B48A"
+      },
+      "roles": [
+        "primary",
+        "card",
+        "dot",
+        "bg"
+      ],
+      "note": "r4_ghar",
+      "ayat": [
+        "9:40"
+      ],
+      "hadith": [],
+      "name": "directions.ghar",
+      "painting": "ghar",
+      "points": {
+        "day": {
+          "primary": [
+            201,
+            99
+          ],
+          "card": [
+            79,
+            39
+          ],
+          "dot": [
+            151,
+            89
+          ],
+          "bg": [
+            99,
+            107
+          ]
+        },
+        "night": {
+          "primary": [
+            201,
+            99
+          ],
+          "card": [
+            79,
+            39
+          ],
+          "dot": [
+            151,
+            89
+          ],
+          "bg": [
+            99,
+            107
+          ]
+        }
+      }
+    },
+    "taybah": {
+      "light": {
+        "bg": "#EFEDE2",
+        "surface": "#FAF9F2",
+        "surface2": "#E4E2D3",
+        "border": "#CDC9B3",
+        "rule": "#A8A388",
+        "text": "#1F241A",
+        "muted": "#535A45",
+        "ink": "#181D13",
+        "page": "#F7F6EE",
+        "primary": "#2F4D2B",
+        "onprimary": "#FAF9F2",
+        "dot": "#874422",
+        "dotsoft": "#F1DCCE",
+        "second": "#3F6A38",
+        "secondsoft": "#DDE8D6",
+        "card": "#7A5232",
+        "oncard": "#FDF7EC",
+        "sky": "#E5EDE4",
+        "far": "#9DB08A",
+        "near": "#5E7A4D",
+        "glow": "#F2E4BD"
+      },
+      "dark": {
+        "bg": "#151A11",
+        "surface": "#1D2318",
+        "surface2": "#262C20",
+        "border": "#3A4230",
+        "rule": "#556047",
+        "text": "#E6EADF",
+        "muted": "#AEB7A2",
+        "ink": "#EBEEE5",
+        "page": "#191F15",
+        "primary": "#B4D2A0",
+        "onprimary": "#142010",
+        "dot": "#DFA081",
+        "dotsoft": "#3A2418",
+        "second": "#A6C796",
+        "secondsoft": "#233021",
+        "card": "#5C4128",
+        "oncard": "#F4EBDD",
+        "sky": "#161C17",
+        "far": "#24301F",
+        "near": "#2F3D27",
+        "glow": "#8C7A4E"
+      },
+      "roles": [
+        "primary",
+        "second",
+        "dot",
+        "card"
+      ],
+      "note": "d7_note_taybah",
+      "ayat": [
+        "50:10"
+      ],
+      "hadith": [
+        {
+          "book": "m",
+          "n": 1385,
+          "subject": "r4_m1385t"
+        }
+      ],
+      "name": "directions.taybah",
+      "painting": "taybah",
+      "points": {
+        "day": {
+          "primary": [
+            137,
+            81
+          ],
+          "second": [
+            188,
+            63
+          ],
+          "dot": [
+            201,
+            78
+          ],
+          "card": [
+            192,
+            98
+          ]
+        },
+        "night": {
+          "primary": [
+            137,
+            81
+          ],
+          "second": [
+            188,
+            63
+          ],
+          "dot": [
+            201,
+            78
+          ],
+          "card": [
+            192,
+            98
+          ]
+        }
+      }
+    },
+    "uhud": {
+      "light": {
+        "bg": "#F2ECE8",
+        "surface": "#FBF8F6",
+        "surface2": "#E8DED8",
+        "border": "#D4C4BB",
+        "rule": "#B39B8E",
+        "text": "#241C19",
+        "muted": "#5E4E47",
+        "ink": "#1C1512",
+        "page": "#F8F3F0",
+        "primary": "#6B2E22",
+        "onprimary": "#FBF8F6",
+        "dot": "#8E3B26",
+        "dotsoft": "#F4DDD5",
+        "second": "#4F6170",
+        "secondsoft": "#DFE5EA",
+        "card": "#7A3A2A",
+        "oncard": "#FCF4EF",
+        "sky": "#E4ECF2",
+        "far": "#C79A86",
+        "near": "#9A5B45",
+        "glow": "#F3D9C3"
+      },
+      "dark": {
+        "bg": "#1C1615",
+        "surface": "#251D1B",
+        "surface2": "#2F2522",
+        "border": "#463733",
+        "rule": "#634E47",
+        "text": "#EEE4E0",
+        "muted": "#BCA9A2",
+        "ink": "#F1E8E4",
+        "page": "#211A18",
+        "primary": "#E6B6A5",
+        "onprimary": "#2A0F09",
+        "dot": "#E39A84",
+        "dotsoft": "#3E221B",
+        "second": "#A9B9C6",
+        "secondsoft": "#222C34",
+        "card": "#5B2D23",
+        "oncard": "#F7ECE8",
+        "sky": "#1A1820",
+        "far": "#3A2622",
+        "near": "#4E2F27",
+        "glow": "#A55E45"
+      },
+      "roles": [
+        "primary",
+        "card",
+        "dot",
+        "second"
+      ],
+      "note": "r4_uhud",
+      "ayat": [],
+      "hadith": [
+        {
+          "book": "b",
+          "n": 4084,
+          "subject": "r4_b4084t"
+        }
+      ],
+      "name": "directions.uhud",
+      "painting": "uhud",
+      "points": {
+        "day": {
+          "primary": [
+            225,
+            89
+          ],
+          "card": [
+            175,
+            106
+          ],
+          "dot": [
+            138,
+            90
+          ],
+          "second": [
+            103,
+            36
+          ]
+        },
+        "night": {
+          "primary": [
+            225,
+            89
+          ],
+          "card": [
+            175,
+            106
+          ],
+          "dot": [
+            138,
+            90
+          ],
+          "second": [
+            103,
+            36
+          ]
+        }
+      }
+    },
+    "ibil": {
+      "light": {
+        "bg": "#F2EEE6",
+        "surface": "#FBF9F4",
+        "surface2": "#E8E1D5",
+        "border": "#D3C8B5",
+        "rule": "#B1A389",
+        "text": "#23201B",
+        "muted": "#5B5446",
+        "ink": "#1B1814",
+        "page": "#F8F5EF",
+        "primary": "#2E4A63",
+        "onprimary": "#FBF9F4",
+        "dot": "#8B5A2B",
+        "dotsoft": "#F1E1CD",
+        "second": "#5C6470",
+        "secondsoft": "#E2E5E9",
+        "card": "#80592E",
+        "oncard": "#FDF8EF",
+        "sky": "#D7E6F2",
+        "far": "#9AA3AE",
+        "near": "#C8A574",
+        "glow": "#F5E9CF"
+      },
+      "dark": {
+        "bg": "#14181D",
+        "surface": "#1C2127",
+        "surface2": "#252B32",
+        "border": "#384049",
+        "rule": "#4F5A66",
+        "text": "#E6E9EC",
+        "muted": "#ABB3BC",
+        "ink": "#ECEEF0",
+        "page": "#181D22",
+        "primary": "#A9C8E3",
+        "onprimary": "#0D1C2A",
+        "dot": "#DCAA77",
+        "dotsoft": "#352717",
+        "second": "#B5BDC7",
+        "secondsoft": "#222930",
+        "card": "#5E4628",
+        "oncard": "#F6EEE2",
+        "sky": "#141B26",
+        "far": "#2C333C",
+        "near": "#4A3B28",
+        "glow": "#8A7550"
+      },
+      "roles": [
+        "card",
+        "primary",
+        "second",
+        "dot"
+      ],
+      "note": "r4_ibil",
+      "ayat": [
+        "88:17",
+        "88:18",
+        "88:19",
+        "88:20"
+      ],
+      "hadith": [],
+      "name": "directions.ibil",
+      "painting": "ibil",
+      "points": {
+        "day": {
+          "card": [
+            150,
+            91
+          ],
+          "primary": [
+            200,
+            31
+          ],
+          "second": [
+            112,
+            83
+          ],
+          "dot": [
+            177,
+            109
+          ]
+        },
+        "night": {
+          "card": [
+            150,
+            91
+          ],
+          "primary": [
+            200,
+            31
+          ],
+          "second": [
+            112,
+            83
+          ],
+          "dot": [
+            177,
+            109
+          ]
+        }
+      }
+    },
+    "fajr": {
+      "light": {
+        "bg": "#F4EFF0",
+        "surface": "#FCFAFA",
+        "surface2": "#EAE2E4",
+        "border": "#D6CACD",
+        "rule": "#B3A2A7",
+        "text": "#221D22",
+        "muted": "#5A5059",
+        "ink": "#1A161A",
+        "page": "#F9F5F6",
+        "primary": "#3B3560",
+        "onprimary": "#FCFAFA",
+        "dot": "#93445A",
+        "dotsoft": "#F4DCE2",
+        "second": "#5A5E86",
+        "secondsoft": "#E3E3EE",
+        "card": "#45406E",
+        "oncard": "#F8F4F6",
+        "sky": "#F0D8D6",
+        "far": "#B9A6C2",
+        "near": "#6E6890",
+        "glow": "#F7CFB4"
+      },
+      "dark": {
+        "bg": "#191823",
+        "surface": "#21202D",
+        "surface2": "#2A2837",
+        "border": "#3B384C",
+        "rule": "#534F67",
+        "text": "#E9E6EE",
+        "muted": "#B1ACBE",
+        "ink": "#EEEBF1",
+        "page": "#191824",
+        "primary": "#D8C7E6",
+        "onprimary": "#1C1428",
+        "dot": "#E5A0B2",
+        "dotsoft": "#3B2129",
+        "second": "#B3B5DA",
+        "secondsoft": "#24253A",
+        "card": "#3C3760",
+        "oncard": "#F2EFF7",
+        "sky": "#1A1830",
+        "far": "#2C2840",
+        "near": "#3A3452",
+        "glow": "#B7798B"
+      },
+      "roles": [
+        "primary",
+        "dot",
+        "second",
+        "bg"
+      ],
+      "note": "r4_fajr",
+      "ayat": [
+        "89:1",
+        "81:18"
+      ],
+      "hadith": [],
+      "name": "directions.fajr",
+      "painting": "fajr",
+      "points": {
+        "day": {
+          "primary": [
+            155,
+            104
+          ],
+          "dot": [
+            191,
+            100
+          ],
+          "second": [
+            95,
+            106
+          ],
+          "bg": [
+            248,
+            48
+          ]
+        },
+        "night": {
+          "primary": [
+            155,
+            104
+          ],
+          "dot": [
+            191,
+            100
+          ],
+          "second": [
+            95,
+            106
+          ],
+          "bg": [
+            248,
+            48
+          ]
+        }
+      }
+    },
+    "duha": {
+      "light": {
+        "bg": "#F7F2E4",
+        "surface": "#FFFCF4",
+        "surface2": "#EFE7D2",
+        "border": "#DCCFAE",
+        "rule": "#BBA97F",
+        "text": "#25200F",
+        "muted": "#5F5536",
+        "ink": "#1D190B",
+        "page": "#FCF8EC",
+        "primary": "#5C4410",
+        "onprimary": "#FFFCF4",
+        "dot": "#8A5B06",
+        "dotsoft": "#F6E6BF",
+        "second": "#3E6380",
+        "secondsoft": "#DCE7F0",
+        "card": "#7E570E",
+        "oncard": "#FFFCF4",
+        "sky": "#F9E9B8",
+        "far": "#E6CF92",
+        "near": "#CFAE62",
+        "glow": "#FFE6A0"
+      },
+      "dark": {
+        "bg": "#161922",
+        "surface": "#1D212B",
+        "surface2": "#262B36",
+        "border": "#343A48",
+        "rule": "#4A5262",
+        "text": "#E4E7ED",
+        "muted": "#A8AEBA",
+        "ink": "#EAECF1",
+        "page": "#161A23",
+        "primary": "#C7D2E8",
+        "onprimary": "#121A2A",
+        "dot": "#D6C08A",
+        "dotsoft": "#332D1A",
+        "second": "#9FB3CF",
+        "secondsoft": "#1D2738",
+        "card": "#2E3850",
+        "oncard": "#EEF1F7",
+        "sky": "#121826",
+        "far": "#1E2533",
+        "near": "#283041",
+        "glow": "#6F7DA0"
+      },
+      "roles": [
+        "primary",
+        "dot",
+        "second",
+        "card"
+      ],
+      "note": "r4_duha",
+      "ayat": [
+        "93:1",
+        "93:2"
+      ],
+      "hadith": [],
+      "name": "directions.duha",
+      "painting": "duha",
+      "points": {
+        "day": {
+          "primary": [
+            132,
+            106
+          ],
+          "dot": [
+            176,
+            90
+          ],
+          "second": [
+            255,
+            46
+          ],
+          "card": [
+            213,
+            103
+          ]
+        },
+        "night": {
+          "primary": [
+            132,
+            106
+          ],
+          "dot": [
+            176,
+            90
+          ],
+          "second": [
+            255,
+            46
+          ],
+          "card": [
+            213,
+            103
+          ]
+        }
+      }
+    },
+    "ghaith": {
+      "light": {
+        "bg": "#EEF1EF",
+        "surface": "#FAFBFA",
+        "surface2": "#E2E7E4",
+        "border": "#C8D0CB",
+        "rule": "#A0ACA5",
+        "text": "#1C2320",
+        "muted": "#4F5A54",
+        "ink": "#151B18",
+        "page": "#F6F8F7",
+        "primary": "#2F4B5B",
+        "onprimary": "#FAFBFA",
+        "dot": "#2E6A3A",
+        "dotsoft": "#DCEBDF",
+        "second": "#3D5F73",
+        "secondsoft": "#DCE6EC",
+        "card": "#3E5C6C",
+        "oncard": "#F4F8F9",
+        "sky": "#D9E3E8",
+        "far": "#A7B7BF",
+        "near": "#6E9A6A",
+        "glow": "#E5F0E2"
+      },
+      "dark": {
+        "bg": "#12181C",
+        "surface": "#192228",
+        "surface2": "#212B32",
+        "border": "#314049",
+        "rule": "#475A65",
+        "text": "#E3EAEE",
+        "muted": "#A6B4BC",
+        "ink": "#E9EFF2",
+        "page": "#161D22",
+        "primary": "#A9C9DB",
+        "onprimary": "#0E1D27",
+        "dot": "#8FCB99",
+        "dotsoft": "#1C3022",
+        "second": "#9EBACB",
+        "secondsoft": "#1C2A34",
+        "card": "#2D4552",
+        "oncard": "#EEF4F7",
+        "sky": "#142029",
+        "far": "#233139",
+        "near": "#2A3F2D",
+        "glow": "#5E7F6A"
+      },
+      "roles": [
+        "primary",
+        "dot",
+        "second",
+        "card"
+      ],
+      "note": "r4_ghaith",
+      "ayat": [
+        "22:63"
+      ],
+      "hadith": [],
+      "name": "directions.ghaith",
+      "painting": "ghaith",
+      "points": {
+        "day": {
+          "primary": [
+            182,
+            72
+          ],
+          "dot": [
+            158,
+            110
+          ],
+          "second": [
+            199,
+            92
+          ],
+          "card": [
+            95,
+            43
+          ]
+        },
+        "night": {
+          "primary": [
+            182,
+            72
+          ],
+          "dot": [
+            158,
+            110
+          ],
+          "second": [
+            199,
+            92
+          ],
+          "card": [
+            95,
+            43
+          ]
+        }
+      }
+    },
+    "jannatan": {
+      "light": {
+        "bg": "#EFF1EB",
+        "surface": "#FAFBF7",
+        "surface2": "#E3E7DC",
+        "border": "#C9D0BF",
+        "rule": "#A3AD98",
+        "text": "#17221A",
+        "muted": "#4A5649",
+        "ink": "#111A13",
+        "page": "#F7F8F3",
+        "primary": "#14402C",
+        "onprimary": "#FAFBF7",
+        "dot": "#9A2B39",
+        "dotsoft": "#F4D9DD",
+        "second": "#2F6B44",
+        "secondsoft": "#D9EADF",
+        "card": "#1E5236",
+        "oncard": "#F6FAF6",
+        "sky": "#E4EDE2",
+        "far": "#6E9A70",
+        "near": "#2D5E40",
+        "glow": "#F0D9DC"
+      },
+      "dark": {
+        "bg": "#101913",
+        "surface": "#16221B",
+        "surface2": "#1E2C23",
+        "border": "#2C4334",
+        "rule": "#3E5B48",
+        "text": "#E3EDE6",
+        "muted": "#A4B8AA",
+        "ink": "#E9F1EB",
+        "page": "#141F18",
+        "primary": "#9CCFB0",
+        "onprimary": "#0A2116",
+        "dot": "#E59AA5",
+        "dotsoft": "#3A1E23",
+        "second": "#8FCCA4",
+        "secondsoft": "#17301F",
+        "card": "#245A3F",
+        "oncard": "#F0F7F2",
+        "sky": "#0F1A14",
+        "far": "#1C3426",
+        "near": "#234030",
+        "glow": "#7E3A45"
+      },
+      "roles": [
+        "primary",
+        "dot",
+        "second",
+        "card"
+      ],
+      "note": "r4_jannatan",
+      "ayat": [
+        "55:62",
+        "55:64",
+        "55:66",
+        "55:68"
+      ],
+      "hadith": [
+        {
+          "book": "b",
+          "n": 4878,
+          "subject": null
+        }
+      ],
+      "name": "directions.jannatan",
+      "painting": "jannatan",
+      "points": {
+        "day": {
+          "primary": [
+            63,
+            90
+          ],
+          "dot": [
+            93,
+            94
+          ],
+          "second": [
+            85,
+            60
+          ],
+          "card": [
+            268,
+            91
+          ]
+        },
+        "night": {
+          "primary": [
+            63,
+            90
+          ],
+          "dot": [
+            93,
+            94
+          ],
+          "second": [
+            85,
+            60
+          ],
+          "card": [
+            268,
+            91
+          ]
+        }
+      }
+    },
+    "tin": {
+      "light": {
+        "bg": "#F1F0E8",
+        "surface": "#FBFBF6",
+        "surface2": "#E6E5D8",
+        "border": "#CECDB8",
+        "rule": "#A9A88E",
+        "text": "#1F2118",
+        "muted": "#545645",
+        "ink": "#181A12",
+        "page": "#F8F8F1",
+        "primary": "#3F4A1E",
+        "onprimary": "#FBFBF6",
+        "dot": "#6E2E55",
+        "dotsoft": "#EEDCE6",
+        "second": "#55652A",
+        "secondsoft": "#E2E8D2",
+        "card": "#4A5524",
+        "oncard": "#F8F8EE",
+        "sky": "#EEF0E2",
+        "far": "#A9B07E",
+        "near": "#5F6B34",
+        "glow": "#D9C2D2"
+      },
+      "dark": {
+        "bg": "#16170F",
+        "surface": "#1E2017",
+        "surface2": "#272A1F",
+        "border": "#3B3F2F",
+        "rule": "#545944",
+        "text": "#E7E8DF",
+        "muted": "#B0B3A0",
+        "ink": "#ECEDE4",
+        "page": "#1A1C13",
+        "primary": "#C7D29A",
+        "onprimary": "#1A200A",
+        "dot": "#D7A0C2",
+        "dotsoft": "#3A2232",
+        "second": "#B5C58E",
+        "secondsoft": "#252D18",
+        "card": "#3E4720",
+        "oncard": "#F2F3E8",
+        "sky": "#15170F",
+        "far": "#2A2F1B",
+        "near": "#374025",
+        "glow": "#6E4A63"
+      },
+      "roles": [
+        "primary",
+        "dot",
+        "second",
+        "card"
+      ],
+      "note": "r4_tin",
+      "ayat": [
+        "95:1"
+      ],
+      "hadith": [],
+      "name": "directions.tin",
+      "painting": "tin",
+      "points": {
+        "day": {
+          "primary": [
+            129,
+            75
+          ],
+          "dot": [
+            205,
+            91
+          ],
+          "second": [
+            146,
+            84
+          ],
+          "card": [
+            219,
+            102
+          ]
+        },
+        "night": {
+          "primary": [
+            129,
+            75
+          ],
+          "dot": [
+            205,
+            91
+          ],
+          "second": [
+            146,
+            84
+          ],
+          "card": [
+            219,
+            102
+          ]
+        }
+      }
+    },
+    "kawthar": {
+      "light": {
+        "bg": "#EEF3F5",
+        "surface": "#FAFCFD",
+        "surface2": "#E1E9ED",
+        "border": "#C6D3DA",
+        "rule": "#9FB1BB",
+        "text": "#18232A",
+        "muted": "#4B5A63",
+        "ink": "#121B21",
+        "page": "#F6F9FA",
+        "primary": "#1D4E6B",
+        "onprimary": "#FAFCFD",
+        "dot": "#7A5A14",
+        "dotsoft": "#F2E6C8",
+        "second": "#2F6874",
+        "secondsoft": "#D9EAED",
+        "card": "#245C7C",
+        "oncard": "#F4F9FB",
+        "sky": "#E3EEF4",
+        "far": "#9CC2D2",
+        "near": "#3E7E96",
+        "glow": "#F2F7F9"
+      },
+      "dark": {
+        "bg": "#11181C",
+        "surface": "#182127",
+        "surface2": "#202A31",
+        "border": "#304049",
+        "rule": "#465963",
+        "text": "#E3ECF0",
+        "muted": "#A5B6BE",
+        "ink": "#E9F0F3",
+        "page": "#151D22",
+        "primary": "#9DCBE3",
+        "onprimary": "#0B1C26",
+        "dot": "#D9C186",
+        "dotsoft": "#332B17",
+        "second": "#95C9D1",
+        "secondsoft": "#192C30",
+        "card": "#23495D",
+        "oncard": "#EEF5F8",
+        "sky": "#10181E",
+        "far": "#1E3540",
+        "near": "#295065",
+        "glow": "#6FA0B4"
+      },
+      "roles": [
+        "primary",
+        "second",
+        "dot",
+        "card"
+      ],
+      "note": "r4_kawthar",
+      "ayat": [
+        "108:1"
+      ],
+      "hadith": [
+        {
+          "book": "b",
+          "n": 4964,
+          "subject": null
+        }
+      ],
+      "name": "directions.kawthar",
+      "painting": "kawthar",
+      "points": {
+        "day": {
+          "primary": [
+            202,
+            99
+          ],
+          "second": [
+            102,
+            100
+          ],
+          "dot": [
+            258,
+            100
+          ],
+          "card": [
+            155,
+            109
+          ]
+        },
+        "night": {
+          "primary": [
+            202,
+            99
+          ],
+          "second": [
+            102,
+            100
+          ],
+          "dot": [
+            258,
+            100
+          ],
+          "card": [
+            155,
+            109
+          ]
+        }
+      }
+    },
+    "qamar": {
+      "light": {
+        "bg": "#F1F1F3",
+        "surface": "#FBFBFC",
+        "surface2": "#E5E5EA",
+        "border": "#CCCCD5",
+        "rule": "#A7A7B3",
+        "text": "#1D1E25",
+        "muted": "#50515C",
+        "ink": "#16171C",
+        "page": "#F7F7F9",
+        "primary": "#2E3157",
+        "onprimary": "#FBFBFC",
+        "dot": "#7A5C14",
+        "dotsoft": "#F1E6C6",
+        "second": "#4F5A7A",
+        "secondsoft": "#E0E3EC",
+        "card": "#393D6A",
+        "oncard": "#F5F5FA",
+        "sky": "#E7E7F0",
+        "far": "#B6B7C9",
+        "near": "#6D7093",
+        "glow": "#F6E2A6"
+      },
+      "dark": {
+        "bg": "#141520",
+        "surface": "#1B1C29",
+        "surface2": "#242534",
+        "border": "#363849",
+        "rule": "#4D5065",
+        "text": "#E8E8EE",
+        "muted": "#ADAEBD",
+        "ink": "#EDEDF2",
+        "page": "#181926",
+        "primary": "#D7D9EC",
+        "onprimary": "#15172A",
+        "dot": "#E2CD94",
+        "dotsoft": "#352E1A",
+        "second": "#AEB7D4",
+        "secondsoft": "#22263A",
+        "card": "#34375E",
+        "oncard": "#F1F1F8",
+        "sky": "#121322",
+        "far": "#22243A",
+        "near": "#2E3150",
+        "glow": "#D9DCEB"
+      },
+      "roles": [
+        "primary",
+        "dot",
+        "second",
+        "card"
+      ],
+      "note": "r4_qamar",
+      "ayat": [
+        "91:1",
+        "91:2"
+      ],
+      "hadith": [],
+      "name": "directions.qamar",
+      "painting": "qamar",
+      "points": {
+        "day": {
+          "primary": [
+            125,
+            61
+          ],
+          "dot": [
+            196,
+            76
+          ],
+          "second": [
+            245,
+            88
+          ],
+          "card": [
+            153,
+            104
+          ]
+        },
+        "night": {
+          "primary": [
+            125,
+            61
+          ],
+          "dot": [
+            196,
+            76
+          ],
+          "second": [
+            245,
+            88
+          ],
+          "card": [
+            153,
+            104
+          ]
+        }
+      }
+    },
+    "dhariyat": {
+      "light": {
+        "bg": "#F6F0E4",
+        "surface": "#FDFAF4",
+        "surface2": "#EEE4D2",
+        "border": "#DBCCB0",
+        "rule": "#BBA885",
+        "text": "#2A2015",
+        "muted": "#625340",
+        "ink": "#20180F",
+        "page": "#FBF6EC",
+        "primary": "#6A4416",
+        "onprimary": "#FDFAF4",
+        "dot": "#8A3F1E",
+        "dotsoft": "#F4DCCF",
+        "second": "#5A5F42",
+        "secondsoft": "#E8E6D8",
+        "card": "#855A22",
+        "oncard": "#FFF9EF",
+        "sky": "#F4E6CC",
+        "far": "#E2C08A",
+        "near": "#C2904E",
+        "glow": "#FAEBD0"
+      },
+      "dark": {
+        "bg": "#1B1611",
+        "surface": "#241E17",
+        "surface2": "#2E271E",
+        "border": "#463C2F",
+        "rule": "#625544",
+        "text": "#EEE6D9",
+        "muted": "#BBAE98",
+        "ink": "#F2EBDF",
+        "page": "#201A13",
+        "primary": "#E8C99A",
+        "onprimary": "#2A1A06",
+        "dot": "#E3A27E",
+        "dotsoft": "#3D2419",
+        "second": "#C2C29C",
+        "secondsoft": "#2A2A1C",
+        "card": "#5A4120",
+        "oncard": "#F8EFE2",
+        "sky": "#1C1712",
+        "far": "#3A2E1E",
+        "near": "#4E3C25",
+        "glow": "#8E6A3C"
+      },
+      "roles": [
+        "primary",
+        "dot",
+        "second",
+        "card"
+      ],
+      "note": "r4_dhariyat",
+      "ayat": [
+        "51:1"
+      ],
+      "hadith": [],
+      "name": "directions.dhariyat",
+      "painting": "dhariyat",
+      "points": {
+        "day": {
+          "primary": [
+            144,
+            94
+          ],
+          "dot": [
+            178,
+            88
+          ],
+          "second": [
+            91,
+            108
+          ],
+          "card": [
+            209,
+            103
+          ]
+        },
+        "night": {
+          "primary": [
+            144,
+            94
+          ],
+          "dot": [
+            178,
+            88
+          ],
+          "second": [
+            91,
+            108
+          ],
+          "card": [
+            209,
+            103
+          ]
+        }
+      }
+    },
+    "zar": {
+      "light": {
+        "bg": "#F0F2E8",
+        "surface": "#FBFCF6",
+        "surface2": "#E4E8D7",
+        "border": "#CBD1B6",
+        "rule": "#A6AE8D",
+        "text": "#1B2216",
+        "muted": "#4E5844",
+        "ink": "#141B10",
+        "page": "#F7F9F0",
+        "primary": "#2E5422",
+        "onprimary": "#FBFCF6",
+        "dot": "#7A5A0E",
+        "dotsoft": "#F2E5C2",
+        "second": "#4A6A28",
+        "secondsoft": "#E0EAD2",
+        "card": "#3A6A2B",
+        "oncard": "#F7FBF1",
+        "sky": "#EAF1E0",
+        "far": "#B9CC8A",
+        "near": "#6F9440",
+        "glow": "#EED9A0"
+      },
+      "dark": {
+        "bg": "#12180F",
+        "surface": "#1A2116",
+        "surface2": "#222B1D",
+        "border": "#33402C",
+        "rule": "#4A5A40",
+        "text": "#E5EBDF",
+        "muted": "#AAB6A0",
+        "ink": "#EAF0E4",
+        "page": "#161D12",
+        "primary": "#B2D69C",
+        "onprimary": "#10200A",
+        "dot": "#DCC07E",
+        "dotsoft": "#352D16",
+        "second": "#B4CC8C",
+        "secondsoft": "#223019",
+        "card": "#2F4D24",
+        "oncard": "#EFF5EA",
+        "sky": "#10170E",
+        "far": "#22311A",
+        "near": "#2E4422",
+        "glow": "#8C7A40"
+      },
+      "roles": [
+        "primary",
+        "dot",
+        "second",
+        "card"
+      ],
+      "note": "r4_zar",
+      "ayat": [
+        "48:29"
+      ],
+      "hadith": [],
+      "name": "directions.zar",
+      "painting": "zar",
+      "points": {
+        "day": {
+          "primary": [
+            178,
+            80
+          ],
+          "dot": [
+            178,
+            56
+          ],
+          "second": [
+            160,
+            92
+          ],
+          "card": [
+            194,
+            94
+          ]
+        },
+        "night": {
+          "primary": [
+            178,
+            80
+          ],
+          "dot": [
+            178,
+            56
+          ],
+          "second": [
+            160,
+            92
+          ],
+          "card": [
+            194,
+            94
+          ]
+        }
+      }
+    },
+    "mara": {
+      "light": {
+        "bg": "#EFF1EA",
+        "surface": "#FAFBF7",
+        "surface2": "#E2E6DA",
+        "border": "#C8CEBC",
+        "rule": "#A1AA93",
+        "text": "#1C211A",
+        "muted": "#4D5547",
+        "ink": "#151A13",
+        "page": "#F6F8F2",
+        "primary": "#3B4F2E",
+        "onprimary": "#FAFBF7",
+        "dot": "#6B4A2A",
+        "dotsoft": "#EEE0D2",
+        "second": "#4F693B",
+        "secondsoft": "#E0E9D8",
+        "card": "#45603A",
+        "oncard": "#F6FAF2",
+        "sky": "#E6EEE3",
+        "far": "#9DBB82",
+        "near": "#5C7D45",
+        "glow": "#DCCDB0"
+      },
+      "dark": {
+        "bg": "#171A12",
+        "surface": "#1F2218",
+        "surface2": "#25291E",
+        "border": "#383E2E",
+        "rule": "#505845",
+        "text": "#E6E9DF",
+        "muted": "#AEB4A2",
+        "ink": "#EBEEE4",
+        "page": "#181B13",
+        "primary": "#BACB98",
+        "onprimary": "#161E0A",
+        "dot": "#D9B48E",
+        "dotsoft": "#362719",
+        "second": "#AFC594",
+        "secondsoft": "#232C1B",
+        "card": "#3D4A2C",
+        "oncard": "#F1F4EA",
+        "sky": "#13150F",
+        "far": "#2A2D1C",
+        "near": "#3A3A22",
+        "glow": "#5E5236"
+      },
+      "roles": [
+        "primary",
+        "dot",
+        "second",
+        "card"
+      ],
+      "note": "r4_mara",
+      "ayat": [
+        "87:4",
+        "87:5"
+      ],
+      "hadith": [],
+      "name": "directions.mara",
+      "painting": "mara",
+      "points": {
+        "day": {
+          "primary": [
+            135,
+            99
+          ],
+          "dot": [
+            101,
+            106
+          ],
+          "second": [
+            212,
+            101
+          ],
+          "card": [
+            175,
+            104
+          ]
+        },
+        "night": {
+          "primary": [
+            135,
+            99
+          ],
+          "dot": [
+            101,
+            106
+          ],
+          "second": [
+            212,
+            101
+          ],
+          "card": [
+            175,
+            104
+          ]
+        }
+      }
+    },
+    "shajara": {
+      "light": {
+        "bg": "#EEF1E8",
+        "surface": "#F9FBF6",
+        "surface2": "#E1E6D8",
+        "border": "#C6CEB8",
+        "rule": "#9FA98E",
+        "text": "#1B2118",
+        "muted": "#4D5645",
+        "ink": "#151A12",
+        "page": "#F5F8F1",
+        "primary": "#2D4A1E",
+        "onprimary": "#F9FBF6",
+        "dot": "#7A4E1E",
+        "dotsoft": "#F1E3CF",
+        "second": "#3C652A",
+        "secondsoft": "#D9E8D2",
+        "card": "#365524",
+        "oncard": "#F4F8EE",
+        "sky": "#EAF0E4",
+        "far": "#A3BC8C",
+        "near": "#3F6A36",
+        "glow": "#D8C49A"
+      },
+      "dark": {
+        "bg": "#13170F",
+        "surface": "#1A2017",
+        "surface2": "#222A1F",
+        "border": "#343F2F",
+        "rule": "#4B5944",
+        "text": "#E3E8DF",
+        "muted": "#A8B3A0",
+        "ink": "#E8EDE4",
+        "page": "#161C13",
+        "primary": "#B0D29A",
+        "onprimary": "#11200A",
+        "dot": "#D8B07A",
+        "dotsoft": "#36291A",
+        "second": "#9EC58E",
+        "secondsoft": "#1C2D18",
+        "card": "#2E4720",
+        "oncard": "#EDF3E8",
+        "sky": "#11160F",
+        "far": "#22301C",
+        "near": "#2F4427",
+        "glow": "#7A6A44"
+      },
+      "roles": [
+        "primary",
+        "dot",
+        "second",
+        "card"
+      ],
+      "note": "r4_shajara",
+      "ayat": [
+        "14:24",
+        "14:25"
+      ],
+      "hadith": [
+        {
+          "book": "b",
+          "n": 4698,
+          "subject": null
+        }
+      ],
+      "name": "directions.shajara",
+      "painting": "shajara",
+      "points": {
+        "day": {
+          "primary": [
+            148,
+            65
+          ],
+          "dot": [
+            172,
+            73
+          ],
+          "second": [
+            166,
+            48
+          ],
+          "card": [
+            159,
+            104
+          ]
+        },
+        "night": {
+          "primary": [
+            148,
+            65
+          ],
+          "dot": [
+            172,
+            73
+          ],
+          "second": [
+            166,
+            48
+          ],
+          "card": [
+            159,
+            104
+          ]
+        }
+      }
+    },
+    "tayr": {
+      "light": {
+        "bg": "#EEF4F5",
+        "surface": "#FAFDFD",
+        "surface2": "#E1EBED",
+        "border": "#C6D7DA",
+        "rule": "#9FB7BB",
+        "text": "#18272A",
+        "muted": "#4B5F63",
+        "ink": "#121E21",
+        "page": "#F6FAFA",
+        "primary": "#1D5E6B",
+        "onprimary": "#FAFDFD",
+        "dot": "#7A4614",
+        "dotsoft": "#F2DEC8",
+        "second": "#2A6867",
+        "secondsoft": "#D9EDEC",
+        "card": "#246E7C",
+        "oncard": "#F4FAFB",
+        "sky": "#E4EEF6",
+        "far": "#B8C9A4",
+        "near": "#5D7A4C",
+        "glow": "#FFF6DE"
+      },
+      "dark": {
+        "bg": "#111A1C",
+        "surface": "#182427",
+        "surface2": "#202D31",
+        "border": "#304549",
+        "rule": "#465F63",
+        "text": "#E3EFF0",
+        "muted": "#A5BBBE",
+        "ink": "#E9F2F3",
+        "page": "#152022",
+        "primary": "#9DD9E3",
+        "onprimary": "#0B2126",
+        "dot": "#D9B086",
+        "dotsoft": "#332517",
+        "second": "#95D1CD",
+        "secondsoft": "#19302F",
+        "card": "#23555D",
+        "oncard": "#EEF7F8",
+        "sky": "#0F161E",
+        "far": "#1F2B26",
+        "near": "#2A3B33",
+        "glow": "#7FA2BE"
+      },
+      "roles": [
+        "primary",
+        "dot",
+        "second",
+        "card"
+      ],
+      "note": "r4_tayr",
+      "ayat": [
+        "67:19"
+      ],
+      "hadith": [],
+      "name": "directions.tayr",
+      "painting": "tayr",
+      "points": {
+        "day": {
+          "primary": [
+            149,
+            71
+          ],
+          "dot": [
+            247,
+            104
+          ],
+          "second": [
+            209,
+            82
+          ],
+          "card": [
+            99,
+            45
+          ]
+        },
+        "night": {
+          "primary": [
+            149,
+            71
+          ],
+          "dot": [
+            247,
+            104
+          ],
+          "second": [
+            209,
+            82
+          ],
+          "card": [
+            99,
+            45
+          ]
+        }
+      }
+    },
+    "zill": {
+      "light": {
+        "bg": "#F7F6E4",
+        "surface": "#FFFEF4",
+        "surface2": "#EFEDD2",
+        "border": "#DCD8AE",
+        "rule": "#BBB57F",
+        "text": "#25240F",
+        "muted": "#5F5D36",
+        "ink": "#1D1D0B",
+        "page": "#FCFBEC",
+        "primary": "#5C5310",
+        "onprimary": "#FFFEF4",
+        "dot": "#716005",
+        "dotsoft": "#F6F1BF",
+        "second": "#3E5680",
+        "secondsoft": "#DCE3F0",
+        "card": "#7E6D0E",
+        "oncard": "#FFFEF4",
+        "sky": "#F8E7C2",
+        "far": "#DDBF86",
+        "near": "#8E6B33",
+        "glow": "#FFE2A2"
+      },
+      "dark": {
+        "bg": "#161722",
+        "surface": "#1D1E2B",
+        "surface2": "#262836",
+        "border": "#343648",
+        "rule": "#4A4D62",
+        "text": "#E4E5ED",
+        "muted": "#A8AABA",
+        "ink": "#EAEBF1",
+        "page": "#161723",
+        "primary": "#C7CBE8",
+        "onprimary": "#12152A",
+        "dot": "#D6CF8A",
+        "dotsoft": "#33321A",
+        "second": "#9FA9CF",
+        "secondsoft": "#1D2238",
+        "card": "#2E3150",
+        "oncard": "#EEEFF7",
+        "sky": "#15130F",
+        "far": "#2A241A",
+        "near": "#3A3122",
+        "glow": "#A88A52"
+      },
+      "roles": [
+        "primary",
+        "dot",
+        "second",
+        "card"
+      ],
+      "note": "r4_zill",
+      "ayat": [
+        "25:45"
+      ],
+      "hadith": [],
+      "name": "directions.zill",
+      "painting": "zill",
+      "points": {
+        "day": {
+          "primary": [
+            142,
+            108
+          ],
+          "dot": [
+            223,
+            102
+          ],
+          "second": [
+            271,
+            110
+          ],
+          "card": [
+            185,
+            105
+          ]
+        },
+        "night": {
+          "primary": [
+            142,
+            108
+          ],
+          "dot": [
+            223,
+            102
+          ],
+          "second": [
+            271,
+            110
+          ],
+          "card": [
+            185,
+            105
+          ]
+        }
+      }
+    },
+    "fulk": {
+      "light": {
+        "bg": "#EEF1F5",
+        "surface": "#FAFBFD",
+        "surface2": "#E1E5ED",
+        "border": "#C6CDDA",
+        "rule": "#9FA9BB",
+        "text": "#181E2A",
+        "muted": "#4B5363",
+        "ink": "#121621",
+        "page": "#F6F8FA",
+        "primary": "#1D376B",
+        "onprimary": "#FAFBFD",
+        "dot": "#646310",
+        "dotsoft": "#F1F2C8",
+        "second": "#2F5374",
+        "secondsoft": "#D9E4ED",
+        "card": "#24427C",
+        "oncard": "#F4F7FB",
+        "sky": "#E6EEF3",
+        "far": "#8FB3C4",
+        "near": "#2C5C74",
+        "glow": "#F7EBD0"
+      },
+      "dark": {
+        "bg": "#11171E",
+        "surface": "#181C27",
+        "surface2": "#202531",
+        "border": "#303849",
+        "rule": "#465063",
+        "text": "#E3E8F0",
+        "muted": "#A5AEBE",
+        "ink": "#E9EDF3",
+        "page": "#151922",
+        "primary": "#9DB6E3",
+        "onprimary": "#0B1426",
+        "dot": "#D8D986",
+        "dotsoft": "#333317",
+        "second": "#95B7D1",
+        "secondsoft": "#192530",
+        "card": "#23385D",
+        "oncard": "#EEF2F8",
+        "sky": "#0E151C",
+        "far": "#1B2E3B",
+        "near": "#24425A",
+        "glow": "#8FA9BC"
+      },
+      "roles": [
+        "primary",
+        "dot",
+        "second",
+        "card"
+      ],
+      "note": "r4_fulk",
+      "ayat": [
+        "55:24"
+      ],
+      "hadith": [],
+      "name": "directions.fulk",
+      "painting": "fulk",
+      "points": {
+        "day": {
+          "primary": [
+            192,
+            106
+          ],
+          "dot": [
+            132,
+            101
+          ],
+          "second": [
+            247,
+            94
+          ],
+          "card": [
+            148,
+            81
+          ]
+        },
+        "night": {
+          "primary": [
+            192,
+            106
+          ],
+          "dot": [
+            132,
+            101
+          ],
+          "second": [
+            247,
+            94
+          ],
+          "card": [
+            148,
+            81
+          ]
+        }
+      }
+    },
+    "asr": {
+      "light": {
+        "bg": "#F7EEE4",
+        "surface": "#FFFAF4",
+        "surface2": "#EFE1D2",
+        "border": "#DCC6AE",
+        "rule": "#BB9D7F",
+        "text": "#251C0F",
+        "muted": "#5F4D36",
+        "ink": "#1D150B",
+        "page": "#FCF5EC",
+        "primary": "#5C3510",
+        "onprimary": "#FFFAF4",
+        "dot": "#8A4106",
+        "dotsoft": "#F6DBBF",
+        "second": "#386573",
+        "secondsoft": "#DCEBF0",
+        "card": "#7E410E",
+        "oncard": "#FFFAF4",
+        "sky": "#F7DDB0",
+        "far": "#E2B57A",
+        "near": "#9A5E2E",
+        "glow": "#FFD48A"
+      },
+      "dark": {
+        "bg": "#161B22",
+        "surface": "#1D242B",
+        "surface2": "#262E36",
+        "border": "#343E48",
+        "rule": "#4A5762",
+        "text": "#E4E9ED",
+        "muted": "#A8B2BA",
+        "ink": "#EAEDF1",
+        "page": "#161D23",
+        "primary": "#C7D9E8",
+        "onprimary": "#121F2A",
+        "dot": "#D6B18A",
+        "dotsoft": "#33281A",
+        "second": "#9FBDCF",
+        "secondsoft": "#1D2C38",
+        "card": "#2E3F50",
+        "oncard": "#EEF3F7",
+        "sky": "#16110E",
+        "far": "#2C2119",
+        "near": "#3D2C20",
+        "glow": "#B07A48"
+      },
+      "roles": [
+        "primary",
+        "dot",
+        "second",
+        "card"
+      ],
+      "note": "r4_asr",
+      "ayat": [
+        "103:1"
+      ],
+      "hadith": [],
+      "name": "directions.asr",
+      "painting": "asr",
+      "points": {
+        "day": {
+          "primary": [
+            127,
+            108
+          ],
+          "dot": [
+            105,
+            97
+          ],
+          "second": [
+            289,
+            99
+          ],
+          "card": [
+            197,
+            98
+          ]
+        },
+        "night": {
+          "primary": [
+            127,
+            108
+          ],
+          "dot": [
+            313,
+            97
+          ],
+          "second": [
+            91,
+            73
+          ],
+          "card": [
+            197,
+            98
+          ]
+        }
+      }
+    },
+    "mamdud": {
+      "light": {
+        "bg": "#EEF1EB",
+        "surface": "#F9FBF7",
+        "surface2": "#E1E7DC",
+        "border": "#C6D0BF",
+        "rule": "#9FAD98",
+        "text": "#17221C",
+        "muted": "#49564B",
+        "ink": "#111A15",
+        "page": "#F6F8F3",
+        "primary": "#144035",
+        "onprimary": "#F9FBF7",
+        "dot": "#9A332B",
+        "dotsoft": "#F4DAD9",
+        "second": "#2F6B50",
+        "secondsoft": "#D9EAE2",
+        "card": "#1E5240",
+        "oncard": "#F6FAF7",
+        "sky": "#E7EFE6",
+        "far": "#A9C3A0",
+        "near": "#2F5B3C",
+        "glow": "#F3EBC8"
+      },
+      "dark": {
+        "bg": "#101915",
+        "surface": "#16221D",
+        "surface2": "#1E2C26",
+        "border": "#2C4339",
+        "rule": "#3E5B4E",
+        "text": "#E3EDE8",
+        "muted": "#A4B8AE",
+        "ink": "#E9F1ED",
+        "page": "#141F1A",
+        "primary": "#9CCFBA",
+        "onprimary": "#0A211B",
+        "dot": "#E59E9A",
+        "dotsoft": "#3A1F1E",
+        "second": "#8FCCB0",
+        "secondsoft": "#173024",
+        "card": "#245A4A",
+        "oncard": "#F0F7F3",
+        "sky": "#0F1612",
+        "far": "#1E2C22",
+        "near": "#28402F",
+        "glow": "#8EA684"
+      },
+      "roles": [
+        "primary",
+        "dot",
+        "second",
+        "card"
+      ],
+      "note": "r4_mamdud",
+      "ayat": [
+        "56:28",
+        "56:29",
+        "56:30"
+      ],
+      "hadith": [
+        {
+          "book": "b",
+          "n": 4881,
+          "subject": null
+        }
+      ],
+      "name": "directions.mamdud",
+      "painting": "mamdud",
+      "points": {
+        "day": {
+          "primary": [
+            110,
+            70
+          ],
+          "dot": [
+            179,
+            61
+          ],
+          "second": [
+            147,
+            52
+          ],
+          "card": [
+            185,
+            108
+          ]
+        },
+        "night": {
+          "primary": [
+            110,
+            70
+          ],
+          "dot": [
+            179,
+            61
+          ],
+          "second": [
+            147,
+            52
+          ],
+          "card": [
+            185,
+            108
+          ]
+        }
+      }
+    },
+    "anhar": {
+      "light": {
+        "bg": "#EEF5F5",
+        "surface": "#FAFDFD",
+        "surface2": "#E1ECED",
+        "border": "#C6D8DA",
+        "rule": "#9FB8BB",
+        "text": "#18272A",
+        "muted": "#4B6063",
+        "ink": "#121F21",
+        "page": "#F6FAFA",
+        "primary": "#1D626B",
+        "onprimary": "#FAFDFD",
+        "dot": "#7A4014",
+        "dotsoft": "#F2DCC8",
+        "second": "#296560",
+        "secondsoft": "#D9EDEB",
+        "card": "#24727C",
+        "oncard": "#F4FBFB",
+        "sky": "#EAF2F6",
+        "far": "#B7CFB0",
+        "near": "#5D7E62",
+        "glow": "#FFF5DA"
+      },
+      "dark": {
+        "bg": "#111B1C",
+        "surface": "#182527",
+        "surface2": "#202E31",
+        "border": "#304649",
+        "rule": "#466063",
+        "text": "#E3EFF0",
+        "muted": "#A5BCBE",
+        "ink": "#E9F2F3",
+        "page": "#152022",
+        "primary": "#9DDCE3",
+        "onprimary": "#0B2326",
+        "dot": "#D9AC86",
+        "dotsoft": "#332417",
+        "second": "#95D1CA",
+        "secondsoft": "#19302E",
+        "card": "#23575D",
+        "oncard": "#EEF7F8",
+        "sky": "#0E151A",
+        "far": "#1C2A2A",
+        "near": "#284038",
+        "glow": "#8FB3C2"
+      },
+      "roles": [
+        "primary",
+        "dot",
+        "second",
+        "card"
+      ],
+      "note": "r4_anhar",
+      "ayat": [
+        "47:15"
+      ],
+      "hadith": [],
+      "name": "directions.anhar",
+      "painting": "anhar",
+      "points": {
+        "day": {
+          "primary": [
+            90,
+            96
+          ],
+          "dot": [
+            268,
+            95
+          ],
+          "second": [
+            176,
+            94
+          ],
+          "card": [
+            115,
+            76
+          ]
+        },
+        "night": {
+          "primary": [
+            90,
+            96
+          ],
+          "dot": [
+            268,
+            95
+          ],
+          "second": [
+            176,
+            94
+          ],
+          "card": [
+            115,
+            76
+          ]
+        }
+      }
+    },
+    "ghuraf": {
+      "light": {
+        "bg": "#F5F3EC",
+        "surface": "#FDFCF8",
+        "surface2": "#EBE7DC",
+        "border": "#D7D0BF",
+        "rule": "#B4AA94",
+        "text": "#222019",
+        "muted": "#59544A",
+        "ink": "#1A1813",
+        "page": "#FAF8F2",
+        "primary": "#4A3A12",
+        "onprimary": "#FDFCF8",
+        "dot": "#86610E",
+        "dotsoft": "#F4E7C3",
+        "second": "#4B6175",
+        "secondsoft": "#DFE7EE",
+        "card": "#5A4718",
+        "oncard": "#FBF6E8",
+        "sky": "#F1EDE0",
+        "far": "#D8CDAE",
+        "near": "#8A7340",
+        "glow": "#FFF2CC"
+      },
+      "dark": {
+        "bg": "#181712",
+        "surface": "#201F19",
+        "surface2": "#2A2820",
+        "border": "#3E3C33",
+        "rule": "#565246",
+        "text": "#EDEAE0",
+        "muted": "#B4AE9F",
+        "ink": "#F1EEE4",
+        "page": "#1D1C16",
+        "primary": "#E4D3A6",
+        "onprimary": "#221A06",
+        "dot": "#DCC58E",
+        "dotsoft": "#3A3016",
+        "second": "#ABC0D2",
+        "secondsoft": "#222C35",
+        "card": "#4E4220",
+        "oncard": "#F7F1E1",
+        "sky": "#14130F",
+        "far": "#26231A",
+        "near": "#3A3424",
+        "glow": "#C9A65A"
+      },
+      "roles": [
+        "primary",
+        "dot",
+        "second",
+        "card"
+      ],
+      "note": "r4_ghuraf",
+      "ayat": [
+        "39:20"
+      ],
+      "hadith": [],
+      "name": "directions.ghuraf",
+      "painting": "ghuraf",
+      "points": {
+        "day": {
+          "primary": [
+            266,
+            92
+          ],
+          "dot": [
+            246,
+            86
+          ],
+          "second": [
+            208,
+            107
+          ],
+          "card": [
+            275,
+            75
+          ]
+        },
+        "night": {
+          "primary": [
+            266,
+            92
+          ],
+          "dot": [
+            246,
+            86
+          ],
+          "second": [
+            208,
+            107
+          ],
+          "card": [
+            275,
+            75
+          ]
+        }
+      }
+    },
+    "qutuf": {
+      "light": {
+        "bg": "#EDF1E8",
+        "surface": "#F8FBF6",
+        "surface2": "#DFE6D8",
+        "border": "#C2CEB8",
+        "rule": "#9AA98E",
+        "text": "#1A2118",
+        "muted": "#4A5645",
+        "ink": "#131A12",
+        "page": "#F4F8F1",
+        "primary": "#254A1E",
+        "onprimary": "#F8FBF6",
+        "dot": "#6E2E30",
+        "dotsoft": "#EEDDDC",
+        "second": "#33652A",
+        "secondsoft": "#D5E8D2",
+        "card": "#2D5524",
+        "oncard": "#F2F8EE",
+        "sky": "#EEF1E4",
+        "far": "#B9C78F",
+        "near": "#4F6A2C",
+        "glow": "#F6E2B4"
+      },
+      "dark": {
+        "bg": "#13190F",
+        "surface": "#192017",
+        "surface2": "#212A1F",
+        "border": "#323F2F",
+        "rule": "#485944",
+        "text": "#E2E8DF",
+        "muted": "#A5B3A0",
+        "ink": "#E7EDE4",
+        "page": "#151C13",
+        "primary": "#A6D29A",
+        "onprimary": "#0D200A",
+        "dot": "#D7A0A2",
+        "dotsoft": "#3A2224",
+        "second": "#95C58E",
+        "secondsoft": "#192D18",
+        "card": "#274720",
+        "oncard": "#ECF3E8",
+        "sky": "#12150D",
+        "far": "#232C18",
+        "near": "#334122",
+        "glow": "#9C8A5A"
+      },
+      "roles": [
+        "primary",
+        "dot",
+        "second",
+        "card"
+      ],
+      "note": "r4_qutuf",
+      "ayat": [
+        "69:23",
+        "76:14"
+      ],
+      "hadith": [],
+      "name": "directions.qutuf",
+      "painting": "qutuf",
+      "points": {
+        "day": {
+          "primary": [
+            150,
+            79
+          ],
+          "dot": [
+            210,
+            101
+          ],
+          "second": [
+            187,
+            85
+          ],
+          "card": [
+            160,
+            110
+          ]
+        },
+        "night": {
+          "primary": [
+            150,
+            79
+          ],
+          "dot": [
+            210,
+            101
+          ],
+          "second": [
+            187,
+            85
+          ],
+          "card": [
+            160,
+            110
+          ]
+        }
+      }
+    },
+    "khiyam": {
+      "light": {
+        "bg": "#EEEEF5",
+        "surface": "#FAFAFD",
+        "surface2": "#E1E1ED",
+        "border": "#C6C6DA",
+        "rule": "#A09FBB",
+        "text": "#19182A",
+        "muted": "#4C4B63",
+        "ink": "#131221",
+        "page": "#F6F6FA",
+        "primary": "#201D6B",
+        "onprimary": "#FAFAFD",
+        "dot": "#4A6A10",
+        "dotsoft": "#E2F2C8",
+        "second": "#2F3A74",
+        "secondsoft": "#D9DDED",
+        "card": "#27247C",
+        "oncard": "#F4F4FB",
+        "sky": "#EEEEF5",
+        "far": "#C4C3D8",
+        "near": "#5E5C86",
+        "glow": "#FBF6EA"
+      },
+      "dark": {
+        "bg": "#16162A",
+        "surface": "#1E1D33",
+        "surface2": "#27263F",
+        "border": "#313049",
+        "rule": "#464663",
+        "text": "#E3E3F0",
+        "muted": "#A5A5BE",
+        "ink": "#E9E9F3",
+        "page": "#1A1930",
+        "primary": "#9E9DE3",
+        "onprimary": "#0C0B26",
+        "dot": "#BAD986",
+        "dotsoft": "#283317",
+        "second": "#95A1D1",
+        "secondsoft": "#191D30",
+        "card": "#34336B",
+        "oncard": "#EEEEF8",
+        "sky": "#121220",
+        "far": "#22223A",
+        "near": "#2E2E4C",
+        "glow": "#A9A6C8"
+      },
+      "roles": [
+        "primary",
+        "dot",
+        "second",
+        "card"
+      ],
+      "note": "r4_khiyam",
+      "ayat": [
+        "55:72"
+      ],
+      "hadith": [
+        {
+          "book": "b",
+          "n": 4879,
+          "subject": null
+        },
+        {
+          "book": "m",
+          "n": 2838,
+          "subject": null
+        }
+      ],
+      "name": "directions.khiyam",
+      "painting": "khiyam",
+      "points": {
+        "day": {
+          "primary": [
+            180,
+            98
+          ],
+          "dot": [
+            200,
+            85
+          ],
+          "second": [
+            150,
+            94
+          ],
+          "card": [
+            176,
+            75
+          ]
+        },
+        "night": {
+          "primary": [
+            180,
+            98
+          ],
+          "dot": [
+            200,
+            85
+          ],
+          "second": [
+            150,
+            94
+          ],
+          "card": [
+            176,
+            75
+          ]
+        }
+      }
+    },
+    "nur": {
+      "light": {
+        "bg": "#F5F3EC",
+        "surface": "#FDFCF8",
+        "surface2": "#EBE7DC",
+        "border": "#D7D0BF",
+        "rule": "#B4AA94",
+        "text": "#222019",
+        "muted": "#59544A",
+        "ink": "#1A1813",
+        "page": "#FAF8F2",
+        "primary": "#4A3A12",
+        "onprimary": "#FDFCF8",
+        "dot": "#86610E",
+        "dotsoft": "#F4E7C3",
+        "second": "#4B6175",
+        "secondsoft": "#DFE7EE",
+        "card": "#5A4718",
+        "oncard": "#FBF6E8",
+        "sky": "#F3ECD6",
+        "far": "#E2D3A8",
+        "near": "#C9AE6A",
+        "glow": "#FFF1C4"
+      },
+      "dark": {
+        "bg": "#181712",
+        "surface": "#201F19",
+        "surface2": "#2A2820",
+        "border": "#3E3C33",
+        "rule": "#565246",
+        "text": "#EDEAE0",
+        "muted": "#B4AE9F",
+        "ink": "#F1EEE4",
+        "page": "#1D1C16",
+        "primary": "#E4D3A6",
+        "onprimary": "#221A06",
+        "dot": "#DCC58E",
+        "dotsoft": "#3A3016",
+        "second": "#ABC0D2",
+        "secondsoft": "#222C35",
+        "card": "#4E4220",
+        "oncard": "#F7F1E1",
+        "sky": "#17160F",
+        "far": "#2A271C",
+        "near": "#3A3420",
+        "glow": "#C9A24A"
+      },
+      "roles": [
+        "primary",
+        "dot",
+        "second",
+        "card"
+      ],
+      "note": "r4_nur",
+      "ayat": [
+        "24:35"
+      ],
+      "hadith": [],
+      "name": "directions.nur",
+      "painting": "nur",
+      "points": {
+        "day": {
+          "primary": [
+            157,
+            81
+          ],
+          "dot": [
+            180,
+            96
+          ],
+          "second": [
+            181,
+            76
+          ],
+          "card": [
+            202,
+            102
+          ]
+        },
+        "night": {
+          "primary": [
+            157,
+            81
+          ],
+          "dot": [
+            180,
+            96
+          ],
+          "second": [
+            181,
+            76
+          ],
+          "card": [
+            202,
+            102
+          ]
+        }
+      }
+    },
+    "sinwan": {
+      "light": {
+        "bg": "#F4EFE4",
+        "surface": "#FCFAF5",
+        "surface2": "#EBE4D6",
+        "border": "#D6CCBA",
+        "rule": "#B3A792",
+        "text": "#241C20",
+        "muted": "#5E5157",
+        "ink": "#1E1619",
+        "page": "#FAF6EE",
+        "primary": "#5B2B4C",
+        "onprimary": "#FCFAF5",
+        "dot": "#9A3F25",
+        "dotsoft": "#F2DED5",
+        "second": "#3F6232",
+        "secondsoft": "#E0E8D7",
+        "card": "#4A2A42",
+        "oncard": "#F8F1F5",
+        "sky": "#F3E9DA",
+        "far": "#B9A9A3",
+        "near": "#6F7D47",
+        "glow": "#E9C9A6"
+      },
+      "dark": {
+        "bg": "#1C1620",
+        "surface": "#251E29",
+        "surface2": "#2F2734",
+        "border": "#403545",
+        "rule": "#5A4C60",
+        "text": "#ECE4E9",
+        "muted": "#B8AAB3",
+        "ink": "#F2EBEF",
+        "page": "#201A24",
+        "primary": "#D8AECB",
+        "onprimary": "#2A1424",
+        "dot": "#E6A28C",
+        "dotsoft": "#3A231D",
+        "second": "#ABC79A",
+        "secondsoft": "#1F2A1B",
+        "card": "#4C3047",
+        "oncard": "#F6EEF3",
+        "sky": "#17121D",
+        "far": "#2B2433",
+        "near": "#26301F",
+        "glow": "#6B3A55"
+      },
+      "roles": [
+        "bg",
+        "primary",
+        "dot",
+        "second"
+      ],
+      "note": "d6_note_sinwan",
+      "ayat": [
+        "13:4"
+      ],
+      "hadith": [],
+      "name": "directions.sinwan",
+      "painting": "sinwan",
+      "points": {
+        "day": {
+          "bg": [
+            169,
+            100
+          ],
+          "primary": [
+            262,
+            99
+          ],
+          "dot": [
+            130,
+            77
+          ],
+          "second": [
+            73,
+            68
+          ]
+        },
+        "night": {
+          "bg": [
+            212,
+            26
+          ],
+          "primary": [
+            262,
+            99
+          ],
+          "dot": [
+            130,
+            77
+          ],
+          "second": [
+            73,
+            68
+          ]
+        }
+      }
+    },
+    "mountains": {
+      "light": {
+        "bg": "#FFFFFF",
+        "surface": "#FFFFFF",
+        "surface2": "#F0F0F0",
+        "border": "#767676",
+        "rule": "#3D3D3D",
+        "text": "#000000",
+        "muted": "#333333",
+        "ink": "#000000",
+        "page": "#FFFFFF",
+        "primary": "#000000",
+        "onprimary": "#FFFFFF",
+        "dot": "#8E0016",
+        "dotsoft": "#FFFFFF",
+        "second": "#000000",
+        "secondsoft": "#F0F0F0",
+        "card": "#000000",
+        "oncard": "#FFFFFF",
+        "sky": "#FFFFFF",
+        "far": "#9A9A9A",
+        "near": "#000000",
+        "glow": "#FFFFFF"
+      },
+      "dark": {
+        "bg": "#000000",
+        "surface": "#000000",
+        "surface2": "#1A1A1A",
+        "border": "#8A8A8A",
+        "rule": "#C8C8C8",
+        "text": "#FFFFFF",
+        "muted": "#D6D6D6",
+        "ink": "#FFFFFF",
+        "page": "#000000",
+        "primary": "#FFFFFF",
+        "onprimary": "#000000",
+        "dot": "#FF9C9C",
+        "dotsoft": "#000000",
+        "second": "#FFFFFF",
+        "secondsoft": "#1A1A1A",
+        "card": "#FFFFFF",
+        "oncard": "#000000",
+        "sky": "#000000",
+        "far": "#6A6A6A",
+        "near": "#FFFFFF",
+        "glow": "#000000"
+      },
+      "roles": [
+        "bg",
+        "dot",
+        "text"
+      ],
+      "note": "d6_note_mountains",
+      "ayat": [
+        "35:27"
+      ],
+      "hadith": [],
+      "name": "directions.mountains",
+      "painting": "mountains",
+      "points": {
+        "day": {
+          "bg": [
+            157,
+            84
+          ],
+          "dot": [
+            232,
+            91
+          ],
+          "text": [
+            117,
+            86
+          ]
+        },
+        "night": {
+          "bg": [
+            117,
+            86
+          ],
+          "dot": [
+            232,
+            91
+          ],
+          "text": [
+            157,
+            84
+          ]
+        }
+      }
+    }
+  },
+  "tiles": [
+    [
+      "nav.quran",
+      "book"
+    ],
+    [
+      "nav.recitation",
+      "ear"
+    ],
+    [
+      "nav.prayer",
+      "shadow"
+    ],
+    [
+      "feature.f12",
+      "hand"
+    ],
+    [
+      "nav.qibla",
+      "kaaba"
+    ],
+    [
+      "nav.misbaha",
+      "ex-misbaha"
+    ],
+    [
+      "feature.f6",
+      "madd"
+    ],
+    [
+      "feature.f23",
+      "ex-dua"
+    ],
+    [
+      "feature.f14",
+      "sheet"
+    ],
+    [
+      "nav.hadith",
+      "qalam"
+    ],
+    [
+      "nav.radio",
+      "radio"
+    ],
+    [
+      "nav.search",
+      "search"
+    ],
+    [
+      "nav.mosques",
+      "pin"
+    ],
+    [
+      "nav.hijri",
+      "ex-cal"
+    ],
+    [
+      "nav.virtues",
+      "mark"
+    ],
+    [
+      "nav.islamicDays",
+      "marked-day"
+    ],
+    [
+      "feature.f39",
+      "d3-names"
+    ],
+    [
+      "feature.f48",
+      "d3-pnames"
+    ],
+    [
+      "nav.hifz",
+      "d3-hifz"
+    ],
+    [
+      "nav.khatma",
+      "progress"
+    ],
+    [
+      "nav.notes",
+      "pencil"
+    ],
+    [
+      "nav.tracker",
+      "sun"
+    ],
+    [
+      "nav.kids",
+      "kite"
+    ],
+    [
+      "nav.zakat",
+      "coins"
+    ],
+    [
+      "nav.sources",
+      "volumes"
+    ],
+    [
+      "nav.settings",
+      "dots"
+    ],
+    [
+      "sections.title",
+      "d3-all"
+    ]
+  ],
+  "lives": [
+    [
+      "nav.prophets",
+      "lv-prophets"
+    ],
+    [
+      "nav.companions",
+      "lv-companions"
+    ],
+    [
+      "nav.caliphs",
+      "lv-caliphs"
+    ],
+    [
+      "nav.scholars",
+      "d3-scholars"
+    ]
+  ],
+  "icons": {
+    "marked-day": "<svg viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'><path d='M4 6H20V20H4Z M8 3V7 M16 3V7 M4 10H20 M12 15m-1.6 0a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0'/></svg>",
+    "progress": "<svg viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'><path d='M19 6A9 9 0 1 0 21 12 M8 12L11 15L20 5'/></svg>",
+    "pencil": "<svg viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'><path d='M4 16L16 4Q18 2 20 4Q22 6 20 8L8 20L3 21Z M14 6L18 10 M13 20H21'/></svg>",
+    "kite": "<svg viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'><path d='M12 2L20 8L12 17L4 8Z M12 17C11 21 17 18 16 22 M9 8L12 6L15 8'/></svg>",
+    "coins": "<svg viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'><path d='M3 12a6 6 0 1 0 12 0a6 6 0 1 0 -12 0 M13 5a7 7 0 1 1 2 14 M7 12H11'/></svg>",
+    "volumes": "<svg viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'><path d='M3 4H7V20H3Z M10 6H13V20H10Z M15 5L18.5 4L22 19L18.5 20Z'/></svg>"
+  },
+  "texts": {
+    "ar": {
+      "book_b": "صحيح البخاري {{n}}",
+      "book_m": "صحيح مسلم {{n}}",
+      "d6_from_quran": "من القرآن",
+      "d6_from_sunnah": "من السنة",
+      "d6_logo": "الشعار",
+      "d6_logo_note": "قوس من الضوء يطلع فوق الأفق، بخمسة أشعة قصيرة: يذكّر بالفجر (٨٩:١، ٨١:١٨) وبأول نور الوحي في غار حراء (صحيح البخاري ٣). ليس فيه كلمة من القرآن ولا اسم من أسماء الله.",
+      "d6_note_mountains": "أبيض وأحمر وأسود شديد السواد — ثلاثة ألوان من آية واحدة، بأعلى تباين للقراءة في الشمس ولضعاف البصر.",
+      "d6_note_sinwan": "قطع متجاورات يسقيها ماء واحد: نخل من أصل واحد ونخلة وحدها، وسبخة لا تنبت، وزرع وأعناب. الخلفية بلون السبخة، والأزرار بلون العنب، والنقاط بلون التمر الأحمر، والصلاة بخضرة النخل.",
+      "d6_open_tafsir": "تفسيرها في التطبيق",
+      "d6_points": "المس نقطة على الرسم لترى اللون المأخوذ منها.",
+      "d6_surah": "سورة {{name}}",
+      "d6_why_sub": "كل لون مسمّى بكلمة من القرآن أو من حديث صحيح.",
+      "d7_note_taybah": "طابة من أسماء المدينة. استوحينا الألوان من نخيلها الباسق وتمرها.",
+      "directions.sinwan": "صِنوان",
+      "f19": "لماذا هذا التصميم؟",
+      "listen": "استماع",
+      "r4_anhar": "الأنهار الأربعة في سورة محمد ١٥: الماء واللبن والخمر والعسل، تجري من عُلوّ.",
+      "r4_asr": "العصر: الزمان — الليل والنهار (السعدي، ابن كثير): النهار يمضي إلى الليل.",
+      "r4_b3t": "بدء الوحي في غار حراء",
+      "r4_b4084t": "جبل أحد",
+      "r4_b4986t": "جمع القرآن في عهد أبي بكر رضي الله عنه",
+      "r4_dhariyat": "كثبان الرمل وخطوط الريح — من أول آية في سورة الذاريات.",
+      "r4_duha": "اتجاه بقسَمين: الوضع النهاري من الآية الأولى، والليلي من الآية الثانية.",
+      "r4_fajr": "ساعة الفجر: نيلي آخر الليل، ووردي أول الضوء.",
+      "r4_fulk": "الجوار المنشآت في البحر كالأعلام — من سورة الرحمن: زرقة البحر وأشرعة عالية كالجبال.",
+      "r4_ghaith": "المطر والأرض الخضراء بعده: رمادي الغيم المائل للزرقة، وخضرة العشب.",
+      "r4_ghar": "ليل الهجرة في الصحراء: صخر ورمل، وسماء ليل عميقة الزرقة فوق الغار.",
+      "r4_ghuraf": "غرف من فوقها غرف مبنية تجري من تحتها الأنهار (الزمر ٢٠).",
+      "r4_hira": "صخر الجبل الداكن، وأول ضوء الصبح عند الغار الذي بدأ فيه الوحي.",
+      "r4_ibil": "أربعة ألوان من أربع آيات متتالية: الإبل، والسماء، والجبال، والأرض.",
+      "r4_jannatan": "جنتان من فضة آنيتهما وما فيهما (صحيح البخاري ٤٨٧٨): خضرة داكنة، وعينان فوّارتان، ونخل ورمان.",
+      "r4_kawthar": "نهر حافتاه قباب اللؤلؤ المجوّف (صحيح البخاري ٤٩٦٤)، ماؤه أشد بياضًا من اللبن.",
+      "r4_khiyam": "خيمة من لؤلؤة واحدة مجوّفة (صحيح البخاري ٤٨٧٩، صحيح مسلم ٢٨٣٨)، وكلمة «الخيام» (الرحمن ٧٢).",
+      "r4_m1385t": "تسمية المدينة طابة",
+      "r4_mamdud": "سدر مخضود وطلح منضود وظل ممدود (الواقعة ٢٨–٣٠)، وشجرة يسير الراكب في ظلها مائة عام (صحيح البخاري ٤٨٨١).",
+      "r4_mara": "كلمتان من الألوان في سورة الأعلى: المرعى الأخضر نهارًا، واللون الداكن ليلًا.",
+      "r4_nur": "ضوء المصباح في زجاجته، وزيته، ونجم لامع — كلمات من آية النور.",
+      "r4_qamar": "قسَمان: الوضع النهاري من الشمس، والليلي من القمر — الآيتان الأوليان من سورة الشمس.",
+      "r4_qutuf": "قطوفها دانية (الحاقة ٢٣؛ الإنسان ١٤).",
+      "r4_shajara": "الشجرة الطيبة هي النخلة (صحيح البخاري ٤٦٩٨؛ السعدي، ابن كثير): أصلها ثابت وفرعها في السماء، وثمرها كل حين.",
+      "r4_suhuf": "ألوان ما جُمع عليه القرآن أول مرة: العُسُب — جريد النخل — واللِّخاف — الحجارة البيض الرقيقة — بحبرٍ داكن. أهدأ اتجاه للقراءة الطويلة.",
+      "r4_tayr": "الطير فوقهم — من سورة الملك: زرقة السماء فوق الأرض المفتوحة.",
+      "r4_tin": "خضرة الزيتون وأرجوانية التين — من أول آية في سورة التين.",
+      "r4_uhud": "حُمرة صخر جبل أحد تحت سماء المدينة.",
+      "r4_zar": "خضرة النبت الصغير وذهب السنابل — من آخر آية في سورة الفتح.",
+      "r4_zill": "مدّ الظل: ما بين طلوع الفجر وطلوع الشمس (ابن كثير، السعدي)، والشمس عليه دليل.",
+      "role_bg": "الخلفية",
+      "role_card": "البطاقة",
+      "role_dot": "النقاط",
+      "role_ink": "الحبر",
+      "role_primary": "الأزرار",
+      "role_second": "الصلاة",
+      "role_text": "النص"
+    },
+    "en": {
+      "book_b": "Sahih al-Bukhari {{n}}",
+      "book_m": "Sahih Muslim {{n}}",
+      "d6_from_quran": "From the Quran",
+      "d6_from_sunnah": "From the Sunnah",
+      "d6_logo": "The logo",
+      "d6_logo_note": "An arc of light rising over the horizon, with five short rays: it recalls the dawn (89:1, 81:18) and the first light of the revelation at Hira (Sahih al-Bukhari 3). It contains no word of the Quran and no name of Allah.",
+      "d6_note_mountains": "White, red and intense black — three colours from one ayah, at the highest contrast, for sunlight and weak eyesight.",
+      "d6_note_sinwan": "Neighbouring plots watered by one water: palms from one root and a palm on its own, a salt flat that grows nothing, crops and vines. The background takes the salt flat's colour, the buttons the grape's, the dots the red date's, the prayer the palm's green.",
+      "d6_open_tafsir": "Its tafsir in the app",
+      "d6_points": "Tap a point on the drawing to see the colour taken from it.",
+      "d6_surah": "Surah {{name}}",
+      "d6_why_sub": "Every colour is named after a word of the Quran or of an authentic hadith.",
+      "d7_note_taybah": "Taybah is a name for Madinah. Its tall date palms and their fruit inspired these colours.",
+      "directions.sinwan": "Palms from one root",
+      "f19": "Why this design?",
+      "listen": "Listen",
+      "r4_anhar": "The four rivers of 47:15: water, milk, drink and honey, flowing from on high.",
+      "r4_asr": "Al-Asr: time — the night and the day (al-Sa'di, Ibn Kathir): the day passing into night.",
+      "r4_b3t": "the beginning of the revelation in the cave of Hira",
+      "r4_b4084t": "Mount Uhud",
+      "r4_b4986t": "the gathering of the Quran in the time of Abu Bakr",
+      "r4_dhariyat": "Sand dunes and the lines of the wind — from the first ayah of Surah al-Dhariyat.",
+      "r4_duha": "Two oaths, two themes: the day theme from the first ayah, the night theme from the second.",
+      "r4_fajr": "The hour of dawn: the indigo of the last of the night, and the rose of the first light.",
+      "r4_fulk": "The ships raised up in the sea like mountains — Surah al-Rahman: the blue of the sea, sails tall as mountains.",
+      "r4_ghaith": "Rain and the green earth after it: the blue-grey of the clouds, the green of the grass.",
+      "r4_ghar": "The night of the Hijrah in the desert: rock and sand, and a deep blue night sky above the cave.",
+      "r4_ghuraf": "Dwellings built one above another, rivers flowing beneath (39:20).",
+      "r4_hira": "The dark rock of the mountain, and the first light of morning at the cave where the revelation began.",
+      "r4_ibil": "Four colours from four consecutive ayahs: the camels, the sky, the mountains, the earth.",
+      "r4_jannatan": "Two gardens of silver, their vessels and all in them (Sahih al-Bukhari 4878): deep green, two gushing springs, palms and pomegranates.",
+      "r4_kawthar": "A river whose banks are domes of hollow pearl (Sahih al-Bukhari 4964), its water whiter than milk.",
+      "r4_khiyam": "A tent of a single hollow pearl (Sahih al-Bukhari 4879, Muslim 2838); the word al-khiyam (55:72).",
+      "r4_m1385t": "Madinah named Taba",
+      "r4_mamdud": "Thornless lote trees, layered talh, an extended shade (56:28–30); a tree whose shade a rider crosses in a hundred years (Sahih al-Bukhari 4881).",
+      "r4_mara": "Two colour words in Surah al-A'la: the green pasture by day, the dark colour by night.",
+      "r4_nur": "A lamp's light in its glass, its oil, and a shining star — words from the ayah of light.",
+      "r4_qamar": "Two oaths: the day theme from the sun, the night theme from the moon — the first two ayahs of Surah al-Shams.",
+      "r4_qutuf": "Clusters of fruit hanging near (69:23, 76:14).",
+      "r4_shajara": "The good tree is the palm (Sahih al-Bukhari 4698; al-Sa'di, Ibn Kathir): its root firm, its branches in the sky, its fruit in every season.",
+      "r4_suhuf": "The colours of what the Quran was first gathered from: palm stalks and thin white stones, with dark ink. The calmest direction for long reading.",
+      "r4_tayr": "The birds above them, in Surah al-Mulk: the blue of the sky over open land.",
+      "r4_tin": "The green of the olive and the purple of the fig — from the first ayah of Surah al-Tin.",
+      "r4_uhud": "The red rock of Mount Uhud under the sky of Madinah.",
+      "r4_zar": "The green of young shoots and the gold of the ears — from the last ayah of Surah al-Fath.",
+      "r4_zill": "The extended shade: the time between dawn and sunrise (Ibn Kathir, al-Sa'di), with the sun as its guide.",
+      "role_bg": "background",
+      "role_card": "card",
+      "role_dot": "dots",
+      "role_ink": "ink",
+      "role_primary": "buttons",
+      "role_second": "prayer",
+      "role_text": "text"
+    },
+    "ru": {
+      "book_b": "Сахих аль-Бухари {{n}}",
+      "book_m": "Сахих Муслим {{n}}",
+      "d6_from_quran": "Из Корана",
+      "d6_from_sunnah": "Из Сунны",
+      "d6_logo": "Эмблема",
+      "d6_logo_note": "Дуга света, восходящая над горизонтом, с пятью короткими лучами: она напоминает о рассвете (89:1, 81:18) и о первом свете откровения в Хира (Сахих аль-Бухари 3). В ней нет ни слова Корана, ни имени Аллаха.",
+      "d6_note_mountains": "Белый, красный и густо-чёрный — три цвета из одного аята, с наибольшим контрастом: для чтения на солнце и для слабого зрения.",
+      "d6_note_sinwan": "Соседние участки, орошаемые одной водой: пальмы от одного корня и пальма отдельно, солончак, на котором ничего не растёт, посевы и виноград. Фон — цвета солончака, кнопки — цвета винограда, точки — цвета красных фиников, молитва — зелень пальмы.",
+      "d6_open_tafsir": "Её тафсир в приложении",
+      "d6_points": "Нажмите на точку на рисунке, чтобы увидеть взятый из неё цвет.",
+      "d6_surah": "Сура {{name}}",
+      "d6_why_sub": "Каждый цвет назван по слову из Корана или из достоверного хадиса.",
+      "d7_note_taybah": "Тайба — одно из названий Медины. Палитра вдохновлена её высокими финиковыми пальмами и их плодами.",
+      "directions.sinwan": "Пальмы от одного корня",
+      "f19": "Почему такой дизайн?",
+      "listen": "Слушать",
+      "r4_anhar": "Четыре реки из 47:15: вода, молоко, напиток и мёд, текущие с высоты.",
+      "r4_asr": "Аль-Аср — время, ночь и день (ас-Саади, Ибн Касир): день переходит в ночь.",
+      "r4_b3t": "начало откровения в пещере Хира",
+      "r4_b4084t": "Гора Ухуд",
+      "r4_b4986t": "собирание Корана во времена Абу Бакра",
+      "r4_dhariyat": "Песчаные дюны и линии ветра — из первого аята суры «Рассеивающие».",
+      "r4_duha": "Две клятвы, две темы: дневная тема — из первого аята, ночная — из второго.",
+      "r4_fajr": "Час рассвета: индиго последних мгновений ночи и розовый первого света.",
+      "r4_fulk": "Корабли, воздвигнутые в море, подобно горам: сура «Милостивый»; синева моря и паруса высотой с горы.",
+      "r4_ghaith": "Дождь и зелёная земля после него: серо-голубой цвет облаков, зелень травы.",
+      "r4_ghar": "Ночь хиджры в пустыне: скалы и песок и глубокое синее ночное небо над пещерой.",
+      "r4_ghuraf": "Горницы, построенные одна над другой, под ними текут реки (39:20).",
+      "r4_hira": "Тёмная скала горы и первый утренний свет у пещеры, где началось откровение.",
+      "r4_ibil": "Четыре цвета из четырёх аятов подряд: верблюды, небо, горы, земля.",
+      "r4_jannatan": "Два сада из серебра — их сосуды и всё в них (Сахих аль-Бухари 4878): густая зелень, два бьющих источника, пальмы и гранаты.",
+      "r4_kawthar": "Река, берега которой — купола из полого жемчуга (Сахих аль-Бухари 4964), а вода белее молока.",
+      "r4_khiyam": "Шатёр из цельной полой жемчужины (Сахих аль-Бухари 4879, Муслим 2838); слово «аль-хиям» (55:72).",
+      "r4_m1385t": "Медина названа Таба",
+      "r4_mamdud": "Лотосы без шипов, акации с плодами рядами, простёртая тень (56:28–30); дерево, в тени которого всадник едет сто лет (Сахих аль-Бухари 4881).",
+      "r4_mara": "Два слова о цвете в суре «Высочайший»: зелёное пастбище днём, тёмный цвет ночью.",
+      "r4_nur": "Свет светильника в его стекле, его масло и сияющая звезда — слова из аята о свете.",
+      "r4_qamar": "Две клятвы: дневная тема — от солнца, ночная — от луны; первые два аята суры «Солнце».",
+      "r4_qutuf": "Гроздья плодов, свисающие близко (69:23, 76:14).",
+      "r4_shajara": "Благое дерево — это пальма (Сахих аль-Бухари 4698; ас-Саади, Ибн Касир): корни прочны, ветви в небе, плоды во всякое время.",
+      "r4_suhuf": "Цвета того, на чём Коран был впервые собран: черенки пальмовых ветвей и тонкие белые камни, и тёмные чернила. Самое спокойное направление для долгого чтения.",
+      "r4_tayr": "Птицы над ними — из суры «Власть»: синева неба над открытой землёй.",
+      "r4_tin": "Зелень оливы и пурпур инжира — из первого аята суры «Смоковница».",
+      "r4_uhud": "Красная скала горы Ухуд под небом Медины.",
+      "r4_zar": "Зелень молодых всходов и золото колосьев — из последнего аята суры «Победа».",
+      "r4_zill": "Простёртая тень — время между рассветом и восходом солнца (Ибн Касир, ас-Саади), и солнце — указатель на неё.",
+      "role_bg": "фон",
+      "role_card": "карточка",
+      "role_dot": "точки",
+      "role_ink": "чернила",
+      "role_primary": "кнопки",
+      "role_second": "молитва",
+      "role_text": "текст"
+    },
+    "es": {
+      "book_b": "Sahih al-Bujari {{n}}",
+      "book_m": "Sahih Muslim {{n}}",
+      "d6_from_quran": "Del Corán",
+      "d6_from_sunnah": "De la Sunna",
+      "d6_logo": "El logotipo",
+      "d6_logo_note": "Un arco de luz que se eleva sobre el horizonte, con cinco rayos cortos: recuerda el alba (89:1, 81:18) y la primera luz de la revelación en Hira (Sahih al-Bujari 3). No contiene ninguna palabra del Corán ni ningún nombre de Al-lah.",
+      "d6_note_mountains": "Blanco, rojo y negro intenso — tres colores de una sola aleya, con el mayor contraste, para la luz del sol y la vista débil.",
+      "d6_note_sinwan": "Parcelas vecinas regadas con una misma agua: palmeras de una sola raíz y una palmera sola, un salitral donde nada crece, cultivos y vides. El fondo toma el color del salitral, los botones el de la uva, los puntos el del dátil rojo y la oración el verde de la palmera.",
+      "d6_open_tafsir": "Su tafsir en la aplicación",
+      "d6_points": "Toca un punto del dibujo para ver el color tomado de él.",
+      "d6_surah": "Sura {{name}}",
+      "d6_why_sub": "Cada color lleva el nombre de una palabra del Corán o de un hadiz auténtico.",
+      "d7_note_taybah": "Taiba es uno de los nombres de Medina. Sus altas palmeras y sus dátiles inspiraron estos colores.",
+      "directions.sinwan": "Palmeras de una sola raíz",
+      "f19": "¿Por qué este diseño?",
+      "listen": "Escuchar",
+      "r4_anhar": "Los cuatro ríos de 47:15: agua, leche, bebida y miel, que fluyen desde lo alto.",
+      "r4_asr": "Al-Asr: el tiempo, la noche y el día (al-Saadi, Ibn Kazir): el día que pasa a la noche.",
+      "r4_b3t": "el comienzo de la revelación en la cueva de Hira",
+      "r4_b4084t": "El monte Uhud",
+      "r4_b4986t": "la recopilación del Corán en tiempos de Abu Bakr",
+      "r4_dhariyat": "Dunas de arena y las líneas del viento — de la primera aleya de la sura de los que Esparcen.",
+      "r4_duha": "Dos juramentos, dos temas: el tema de día viene de la primera aleya; el de noche, de la segunda.",
+      "r4_fajr": "La hora del alba: el añil del final de la noche y el rosa de la primera luz.",
+      "r4_fulk": "Las naves alzadas en el mar como montañas — sura del Misericordioso: el azul del mar y velas altas como montañas.",
+      "r4_ghaith": "La lluvia y la tierra verde tras ella: el gris azulado de las nubes, el verde de la hierba.",
+      "r4_ghar": "La noche de la Hégira en el desierto: roca y arena, y un cielo nocturno azul profundo sobre la cueva.",
+      "r4_ghuraf": "Moradas construidas unas sobre otras, con ríos que corren por debajo (39:20).",
+      "r4_hira": "La roca oscura del monte y la primera luz de la mañana en la cueva donde comenzó la revelación.",
+      "r4_ibil": "Cuatro colores de cuatro aleyas seguidas: los camellos, el cielo, las montañas, la tierra.",
+      "r4_jannatan": "Dos jardines de plata, sus vasijas y cuanto hay en ellos (Sahih al-Bujari 4878): verde intenso, dos manantiales que brotan, palmeras y granados.",
+      "r4_kawthar": "Un río cuyas orillas son cúpulas de perla hueca (Sahih al-Bujari 4964), su agua más blanca que la leche.",
+      "r4_khiyam": "Una tienda de una sola perla hueca (Sahih al-Bujari 4879, Muslim 2838); la palabra al-jiyam (55:72).",
+      "r4_m1385t": "Medina llamada Taba",
+      "r4_mamdud": "Azufaifos sin espinas, acacias de frutos en hileras, una sombra extendida (56:28–30); un árbol bajo cuya sombra un jinete cabalga cien años (Sahih al-Bujari 4881).",
+      "r4_mara": "Dos palabras de color en la sura del Altísimo: el pasto verde de día y el color oscuro de noche.",
+      "r4_nur": "La luz de una lámpara en su cristal, su aceite y una estrella brillante — palabras de la aleya de la luz.",
+      "r4_qamar": "Dos juramentos: el tema de día viene del sol y el de noche de la luna — las dos primeras aleyas de la sura del Sol.",
+      "r4_qutuf": "Racimos de fruta al alcance (69:23, 76:14).",
+      "r4_shajara": "El árbol bueno es la palmera (Sahih al-Bujari 4698; al-Saadi, Ibn Kazir): raíz firme, ramas en el cielo, fruto en todo tiempo.",
+      "r4_suhuf": "Los colores de aquello en lo que se reunió el Corán por primera vez: tallos de palmera y finas piedras blancas, con tinta oscura. La dirección más tranquila para leer largo rato.",
+      "r4_tayr": "Las aves sobre ellos, en la sura del Dominio: el azul del cielo sobre la tierra abierta.",
+      "r4_tin": "El verde del olivo y el púrpura del higo — de la primera aleya de la sura del Higo.",
+      "r4_uhud": "La roca roja del monte Uhud bajo el cielo de Medina.",
+      "r4_zar": "El verde de los brotes y el oro de las espigas — de la última aleya de la sura de la Victoria.",
+      "r4_zill": "La sombra extendida: el tiempo entre el alba y la salida del sol (Ibn Kazir, al-Saadi), con el sol como su guía.",
+      "role_bg": "fondo",
+      "role_card": "tarjeta",
+      "role_dot": "puntos",
+      "role_ink": "tinta",
+      "role_primary": "botones",
+      "role_second": "oración",
+      "role_text": "texto"
+    },
+    "de": {
+      "book_b": "Sahih al-Buchari {{n}}",
+      "book_m": "Sahih Muslim {{n}}",
+      "d6_from_quran": "Aus dem Koran",
+      "d6_from_sunnah": "Aus der Sunna",
+      "d6_logo": "Das Logo",
+      "d6_logo_note": "Ein Lichtbogen, der über dem Horizont aufsteigt, mit fünf kurzen Strahlen: Er erinnert an die Morgendämmerung (89:1, 81:18) und an das erste Licht der Offenbarung in Hira (Sahih al-Buchari 3). Er enthält kein Wort des Korans und keinen Namen Allahs.",
+      "d6_note_mountains": "Weiß, Rot und tiefes Schwarz — drei Farben aus einem Vers, mit dem höchsten Kontrast, für Sonnenlicht und schwache Augen.",
+      "d6_note_sinwan": "Benachbarte Felder, mit einem Wasser getränkt: Palmen aus einer Wurzel und eine Palme für sich, eine Salzfläche, auf der nichts wächst, Saaten und Reben. Der Hintergrund hat die Farbe der Salzfläche, die Schaltflächen die der Traube, die Punkte die der roten Dattel, das Gebet das Grün der Palme.",
+      "d6_open_tafsir": "Ihr Tafsir in der App",
+      "d6_points": "Tippe auf einen Punkt der Zeichnung, um die Farbe zu sehen, die von dort stammt.",
+      "d6_surah": "Sure {{name}}",
+      "d6_why_sub": "Jede Farbe ist nach einem Wort des Korans oder eines authentischen Hadith benannt.",
+      "d7_note_taybah": "Taiba ist ein Name für Medina. Die Farben erinnern an die hohen Dattelpalmen der Stadt und ihre Früchte.",
+      "directions.sinwan": "Palmen aus einer Wurzel",
+      "f19": "Warum dieses Design?",
+      "listen": "Anhören",
+      "r4_anhar": "Die vier Flüsse aus 47:15: Wasser, Milch, Trank und Honig, die von oben fließen.",
+      "r4_asr": "Al-Asr: die Zeit – Nacht und Tag (as-Sa'di, Ibn Kathir): der Tag, der in die Nacht übergeht.",
+      "r4_b3t": "der Beginn der Offenbarung in der Höhle Hira",
+      "r4_b4084t": "Der Berg Uhud",
+      "r4_b4986t": "die Sammlung des Korans zur Zeit Abu Bakrs",
+      "r4_dhariyat": "Sanddünen und die Linien des Windes – aus dem ersten Vers der Sure „Die Aufwirbelnden“.",
+      "r4_duha": "Zwei Schwüre, zwei Themen: das Tagesthema aus dem ersten Vers, das Nachtthema aus dem zweiten.",
+      "r4_fajr": "Die Stunde der Morgendämmerung: das Indigo der letzten Nacht und das Rosa des ersten Lichts.",
+      "r4_fulk": "Die Schiffe, im Meer aufragend wie Berge – Sure „Der Allerbarmer“: das Blau des Meeres, Segel hoch wie Berge.",
+      "r4_ghaith": "Der Regen und die grüne Erde danach: das Blaugrau der Wolken, das Grün des Grases.",
+      "r4_ghar": "Die Nacht der Hidschra in der Wüste: Fels und Sand und ein tiefblauer Nachthimmel über der Höhle.",
+      "r4_ghuraf": "Wohnstätten, eine über der anderen gebaut, unter denen Flüsse fließen (39:20).",
+      "r4_hira": "Der dunkle Fels des Berges und das erste Morgenlicht an der Höhle, in der die Offenbarung begann.",
+      "r4_ibil": "Vier Farben aus vier aufeinanderfolgenden Versen: die Kamele, der Himmel, die Berge, die Erde.",
+      "r4_jannatan": "Zwei Gärten aus Silber, ihre Gefäße und alles darin (Sahih al-Bukhari 4878): tiefes Grün, zwei sprudelnde Quellen, Palmen und Granatäpfel.",
+      "r4_kawthar": "Ein Fluss, dessen Ufer Kuppeln aus hohlen Perlen sind (Sahih al-Bukhari 4964), sein Wasser weißer als Milch.",
+      "r4_khiyam": "Ein Zelt aus einer einzigen hohlen Perle (Sahih al-Bukhari 4879, Muslim 2838); das Wort al-chiyam (55:72).",
+      "r4_m1385t": "Medina, Taba genannt",
+      "r4_mamdud": "Dornenlose Lotusbäume, Akazien mit gereihten Früchten, ausgedehnter Schatten (56:28–30); ein Baum, in dessen Schatten ein Reiter hundert Jahre reitet (Sahih al-Bukhari 4881).",
+      "r4_mara": "Zwei Farbwörter in der Sure „Der Höchste“: die grüne Weide am Tag, die dunkle Farbe in der Nacht.",
+      "r4_nur": "Das Licht einer Lampe in ihrem Glas, ihr Öl und ein funkelnder Stern – Wörter aus dem Lichtvers.",
+      "r4_qamar": "Zwei Schwüre: das Tagesthema von der Sonne, das Nachtthema vom Mond – die ersten zwei Verse der Sure „Die Sonne“.",
+      "r4_qutuf": "Fruchttrauben, die nahe hängen (69:23, 76:14).",
+      "r4_shajara": "Der gute Baum ist die Palme (Sahih al-Bukhari 4698; as-Sa'di, Ibn Kathir): die Wurzel fest, die Zweige im Himmel, Frucht zu jeder Zeit.",
+      "r4_suhuf": "Die Farben dessen, worauf der Koran zuerst gesammelt wurde: Palmblattstiele und dünne weiße Steine, mit dunkler Tinte. Die ruhigste Richtung für langes Lesen.",
+      "r4_tayr": "Die Vögel über ihnen, in der Sure „Die Herrschaft“: das Blau des Himmels über offenem Land.",
+      "r4_tin": "Das Grün der Olive und das Purpur der Feige – aus dem ersten Vers der Sure „Die Feige“.",
+      "r4_uhud": "Der rote Fels des Berges Uhud unter dem Himmel Medinas.",
+      "r4_zar": "Das Grün junger Triebe und das Gold der Ähren – aus dem letzten Vers der Sure „Der Sieg“.",
+      "r4_zill": "Der ausgedehnte Schatten: die Zeit zwischen Morgendämmerung und Sonnenaufgang (Ibn Kathir, as-Sa'di), die Sonne als sein Wegweiser.",
+      "role_bg": "Hintergrund",
+      "role_card": "Karte",
+      "role_dot": "Punkte",
+      "role_ink": "Tinte",
+      "role_primary": "Schaltflächen",
+      "role_second": "Gebet",
+      "role_text": "Text"
+    },
+    "it": {
+      "book_b": "Sahih al-Bukhari {{n}}",
+      "book_m": "Sahih Muslim {{n}}",
+      "d6_from_quran": "Dal Corano",
+      "d6_from_sunnah": "Dalla Sunna",
+      "d6_logo": "Il logo",
+      "d6_logo_note": "Un arco di luce che sorge sull'orizzonte, con cinque brevi raggi: ricorda l'alba (89:1, 81:18) e la prima luce della rivelazione a Hira (Sahih al-Bukhari 3). Non contiene alcuna parola del Corano né alcun nome di Allah.",
+      "d6_note_mountains": "Bianco, rosso e nero intenso — tre colori da un solo versetto, con il contrasto più alto, per la luce del sole e la vista debole.",
+      "d6_note_sinwan": "Appezzamenti vicini irrigati da un'unica acqua: palme da un'unica radice e una palma da sola, una distesa salata dove nulla cresce, campi e viti. Lo sfondo prende il colore della distesa salata, i pulsanti quello dell'uva, i punti quello del dattero rosso, la preghiera il verde della palma.",
+      "d6_open_tafsir": "Il suo tafsir nell'app",
+      "d6_points": "Tocca un punto del disegno per vedere il colore preso da lì.",
+      "d6_surah": "Sura {{name}}",
+      "d6_why_sub": "Ogni colore prende il nome da una parola del Corano o di un hadith autentico.",
+      "d7_note_taybah": "Taiba è uno dei nomi di Medina. I colori si ispirano alle sue alte palme e ai loro datteri.",
+      "directions.sinwan": "Palme da un'unica radice",
+      "f19": "Perché questo design?",
+      "listen": "Ascolta",
+      "r4_anhar": "I quattro fiumi di 47:15: acqua, latte, bevanda e miele, che scorrono dall'alto.",
+      "r4_asr": "Al-Asr: il tempo, la notte e il giorno (al-Sa'di, Ibn Kathir): il giorno che passa nella notte.",
+      "r4_b3t": "l'inizio della rivelazione nella grotta di Hira",
+      "r4_b4084t": "Il monte Uhud",
+      "r4_b4986t": "la raccolta del Corano al tempo di Abu Bakr",
+      "r4_dhariyat": "Dune di sabbia e le linee del vento — dal primo versetto della sura di Quelli che spargono.",
+      "r4_duha": "Due giuramenti, due temi: il tema diurno dal primo versetto, quello notturno dal secondo.",
+      "r4_fajr": "L'ora dell'alba: l'indaco della fine della notte e il rosa della prima luce.",
+      "r4_fulk": "Le navi innalzate sul mare come montagne — sura del Compassionevole: l'azzurro del mare e vele alte come montagne.",
+      "r4_ghaith": "La pioggia e la terra verde dopo di essa: il grigio-azzurro delle nuvole, il verde dell'erba.",
+      "r4_ghar": "La notte dell'Egira nel deserto: roccia e sabbia, e un cielo notturno blu profondo sopra la grotta.",
+      "r4_ghuraf": "Dimore costruite una sopra l'altra, con fiumi che scorrono sotto (39:20).",
+      "r4_hira": "La roccia scura del monte e la prima luce del mattino presso la grotta dove iniziò la rivelazione.",
+      "r4_ibil": "Quattro colori da quattro versetti consecutivi: i cammelli, il cielo, le montagne, la terra.",
+      "r4_jannatan": "Due giardini d'argento, i loro vasi e quanto vi è (Sahih al-Bukhari 4878): verde intenso, due sorgenti zampillanti, palme e melograni.",
+      "r4_kawthar": "Un fiume le cui rive sono cupole di perla cava (Sahih al-Bukhari 4964), l'acqua più bianca del latte.",
+      "r4_khiyam": "Una tenda di una sola perla cava (Sahih al-Bukhari 4879, Muslim 2838); la parola al-khiyam (55:72).",
+      "r4_m1385t": "Medina chiamata Taba",
+      "r4_mamdud": "Loti senza spine, acacie dai frutti in file, un'ombra distesa (56:28–30); un albero alla cui ombra un cavaliere viaggia cent'anni (Sahih al-Bukhari 4881).",
+      "r4_mara": "Due parole di colore nella sura dell'Altissimo: il pascolo verde di giorno, il colore scuro di notte.",
+      "r4_nur": "La luce di una lampada nel suo vetro, il suo olio e una stella splendente — parole dal versetto della luce.",
+      "r4_qamar": "Due giuramenti: il tema del giorno dal sole, quello della notte dalla luna — i primi due versetti della sura del Sole.",
+      "r4_qutuf": "Grappoli di frutti a portata di mano (69:23, 76:14).",
+      "r4_shajara": "L'albero buono è la palma (Sahih al-Bukhari 4698; al-Sa'di, Ibn Kathir): radice salda, rami nel cielo, frutto in ogni tempo.",
+      "r4_suhuf": "I colori di ciò su cui il Corano fu raccolto per la prima volta: steli di palma e sottili pietre bianche, con inchiostro scuro. La direzione più calma per le letture lunghe.",
+      "r4_tayr": "Gli uccelli sopra di loro, nella sura della Sovranità: l'azzurro del cielo sulla terra aperta.",
+      "r4_tin": "Il verde dell'ulivo e il porpora del fico — dal primo versetto della sura del Fico.",
+      "r4_uhud": "La roccia rossa del monte Uhud sotto il cielo di Medina.",
+      "r4_zar": "Il verde dei germogli e l'oro delle spighe — dall'ultimo versetto della sura della Vittoria.",
+      "r4_zill": "L'ombra distesa: il tempo tra l'alba e il sorgere del sole (Ibn Kathir, al-Sa'di), con il sole come sua guida.",
+      "role_bg": "sfondo",
+      "role_card": "scheda",
+      "role_dot": "punti",
+      "role_ink": "inchiostro",
+      "role_primary": "pulsanti",
+      "role_second": "preghiera",
+      "role_text": "testo"
+    },
+    "fr": {
+      "book_b": "Sahih al-Bukhari {{n}}",
+      "book_m": "Sahih Muslim {{n}}",
+      "d6_from_quran": "Du Coran",
+      "d6_from_sunnah": "De la Sunna",
+      "d6_logo": "Le logo",
+      "d6_logo_note": "Un arc de lumière qui se lève sur l'horizon, avec cinq courts rayons : il rappelle l'aube (89:1, 81:18) et la première lumière de la révélation à Hira (Sahih al-Bukhari 3). Il ne contient aucun mot du Coran ni aucun nom d'Allah.",
+      "d6_note_mountains": "Blanc, rouge et noir intense — trois couleurs d'un seul verset, au contraste le plus fort, pour le plein soleil et la vue faible.",
+      "d6_note_sinwan": "Des parcelles voisines arrosées d'une même eau : des palmiers d'une même racine et un palmier seul, une étendue salée où rien ne pousse, des cultures et des vignes. Le fond prend la couleur de l'étendue salée, les boutons celle du raisin, les points celle de la datte rouge, la prière le vert du palmier.",
+      "d6_open_tafsir": "Son tafsir dans l'application",
+      "d6_points": "Touchez un point du dessin pour voir la couleur qui en est tirée.",
+      "d6_surah": "Sourate {{name}}",
+      "d6_why_sub": "Chaque couleur porte le nom d'un mot du Coran ou d'un hadith authentique.",
+      "d7_note_taybah": "Taiba est l’un des noms de Médine. Ses hauts palmiers et leurs dattes ont inspiré ces couleurs.",
+      "directions.sinwan": "Palmiers d'une même racine",
+      "f19": "Pourquoi ce design ?",
+      "listen": "Écouter",
+      "r4_anhar": "Les quatre fleuves de 47:15 : eau, lait, boisson et miel, coulant d'en haut.",
+      "r4_asr": "Al-Asr : le temps, la nuit et le jour (as-Sa'di, Ibn Kathir) : le jour qui passe à la nuit.",
+      "r4_b3t": "le début de la révélation dans la grotte de Hira",
+      "r4_b4084t": "Le mont Uhud",
+      "r4_b4986t": "le rassemblement du Coran au temps d'Abu Bakr",
+      "r4_dhariyat": "Des dunes de sable et les lignes du vent — du premier verset de la sourate Qui éparpillent.",
+      "r4_duha": "Deux serments, deux thèmes : le thème de jour vient du premier verset, celui de nuit du second.",
+      "r4_fajr": "L'heure de l'aube : l'indigo de la fin de la nuit et le rose de la première lumière.",
+      "r4_fulk": "Les navires dressés sur la mer comme des montagnes — sourate du Tout Miséricordieux : le bleu de la mer, des voiles hautes comme des montagnes.",
+      "r4_ghaith": "La pluie et la terre verte après elle : le gris-bleu des nuages, le vert de l'herbe.",
+      "r4_ghar": "La nuit de l'Hégire dans le désert : roche et sable, et un ciel nocturne d'un bleu profond au-dessus de la grotte.",
+      "r4_ghuraf": "Des demeures bâties les unes au-dessus des autres, sous lesquelles coulent des fleuves (39:20).",
+      "r4_hira": "La roche sombre de la montagne et la première lumière du matin à la grotte où commença la révélation.",
+      "r4_ibil": "Quatre couleurs de quatre versets consécutifs : les chameaux, le ciel, les montagnes, la terre.",
+      "r4_jannatan": "Deux jardins d'argent, leurs récipients et tout ce qu'ils contiennent (Sahih al-Bukhari 4878) : vert profond, deux sources jaillissantes, palmiers et grenadiers.",
+      "r4_kawthar": "Un fleuve dont les rives sont des dômes de perle creuse (Sahih al-Bukhari 4964), son eau plus blanche que le lait.",
+      "r4_khiyam": "Une tente d'une seule perle creuse (Sahih al-Bukhari 4879, Muslim 2838) ; le mot al-khiyam (55:72).",
+      "r4_m1385t": "Médine nommée Taba",
+      "r4_mamdud": "Jujubiers sans épines, acacias aux fruits en rangs, une ombre étendue (56:28–30) ; un arbre sous l'ombre duquel un cavalier chemine cent ans (Sahih al-Bukhari 4881).",
+      "r4_mara": "Deux mots de couleur dans la sourate du Très-Haut : le pâturage vert le jour, la couleur sombre la nuit.",
+      "r4_nur": "La lumière d'une lampe dans son verre, son huile et une étoile brillante — des mots du verset de la lumière.",
+      "r4_qamar": "Deux serments : le thème du jour vient du soleil, celui de la nuit de la lune — les deux premiers versets de la sourate du Soleil.",
+      "r4_qutuf": "Des grappes de fruits à portée de main (69:23, 76:14).",
+      "r4_shajara": "Le bon arbre est le palmier (Sahih al-Bukhari 4698 ; as-Sa'di, Ibn Kathir) : racine ferme, branches dans le ciel, fruit en tout temps.",
+      "r4_suhuf": "Les couleurs de ce sur quoi le Coran fut d'abord rassemblé : tiges de palmier et fines pierres blanches, à l'encre sombre. La direction la plus calme pour une longue lecture.",
+      "r4_tayr": "Les oiseaux au-dessus d'eux, dans la sourate de la Royauté : le bleu du ciel sur la terre ouverte.",
+      "r4_tin": "Le vert de l'olivier et le pourpre de la figue — du premier verset de la sourate du Figuier.",
+      "r4_uhud": "La roche rouge du mont Uhud sous le ciel de Médine.",
+      "r4_zar": "Le vert des jeunes pousses et l'or des épis — du dernier verset de la sourate de la Victoire.",
+      "r4_zill": "L'ombre étendue : le temps entre l'aube et le lever du soleil (Ibn Kathir, as-Sa'di), le soleil pour guide.",
+      "role_bg": "fond",
+      "role_card": "carte",
+      "role_dot": "points",
+      "role_ink": "encre",
+      "role_primary": "boutons",
+      "role_second": "prière",
+      "role_text": "texte"
+    },
+    "ur": {
+      "book_b": "صحیح بخاری {{n}}",
+      "book_m": "صحیح مسلم {{n}}",
+      "d6_from_quran": "قرآن سے",
+      "d6_from_sunnah": "سنت سے",
+      "d6_logo": "لوگو",
+      "d6_logo_note": "افق پر طلوع ہوتی روشنی کی ایک قوس، پانچ چھوٹی کرنوں کے ساتھ: یہ فجر (۸۹:۱، ۸۱:۱۸) اور غارِ حرا میں وحی کی پہلی روشنی (صحیح بخاری ۳) کی یاد دلاتی ہے۔ اس میں قرآن کا کوئی لفظ اور اللہ کا کوئی نام نہیں۔",
+      "d6_note_mountains": "سفید، سرخ اور گہرا سیاہ — ایک ہی آیت کے تین رنگ، سب سے زیادہ تضاد کے ساتھ، دھوپ میں پڑھنے اور کمزور نظر کے لیے۔",
+      "d6_note_sinwan": "ساتھ ساتھ قطعے جنہیں ایک ہی پانی سیراب کرتا ہے: ایک جڑ سے کئی کھجوریں اور ایک الگ کھجور، شور زمین جس میں کچھ نہیں اگتا، کھیتی اور انگور۔ پس منظر شور زمین کے رنگ کا، بٹن انگور کے رنگ کے، نقطے سرخ کھجور کے رنگ کے، اور نماز کھجور کے سبز رنگ میں۔",
+      "d6_open_tafsir": "ایپ میں اس کی تفسیر",
+      "d6_points": "تصویر پر کسی نقطے کو چھوئیں تاکہ اس سے لیا گیا رنگ دیکھ سکیں۔",
+      "d6_surah": "سورۂ {{name}}",
+      "d6_why_sub": "ہر رنگ قرآن یا کسی صحیح حدیث کے ایک لفظ کے نام پر ہے۔",
+      "d7_note_taybah": "طابہ مدینہ کے ناموں میں سے ایک ہے۔ یہ رنگ وہاں کے کھجور کے بلند درختوں اور ان کے پھلوں سے لیے گئے ہیں۔",
+      "directions.sinwan": "ایک جڑ سے کھجوریں",
+      "f19": "یہ ڈیزائن کیوں؟",
+      "listen": "سنیں",
+      "r4_anhar": "۴۷:۱۵ کی چار نہریں: پانی، دودھ، مشروب اور شہد، بلندی سے بہتی ہوئی۔",
+      "r4_asr": "العصر: زمانہ — رات اور دن (سعدی، ابن کثیر): دن رات میں ڈھلتا ہوا۔",
+      "r4_b3t": "غارِ حرا میں وحی کا آغاز",
+      "r4_b4084t": "جبلِ اُحد",
+      "r4_b4986t": "حضرت ابوبکر رضی اللہ عنہ کے زمانے میں قرآن کا جمع کیا جانا",
+      "r4_dhariyat": "ریت کے ٹیلے اور ہوا کی لکیریں — سورۃ الذاریات کی پہلی آیت سے۔",
+      "r4_duha": "دو قسمیں، دو انداز: دن کا انداز پہلی آیت سے، رات کا انداز دوسری آیت سے۔",
+      "r4_fajr": "فجر کی گھڑی: رات کے آخری حصے کا نیلگوں رنگ، اور پہلی روشنی کا گلابی رنگ۔",
+      "r4_fulk": "سمندر میں پہاڑوں کی طرح اونچے جہاز — سورۂ رحمٰن: سمندر کی نیلاہٹ اور پہاڑوں جیسے بلند بادبان۔",
+      "r4_ghaith": "بارش اور اس کے بعد سبز زمین: بادلوں کا نیلا سرمئی رنگ، گھاس کی ہریالی۔",
+      "r4_ghar": "صحرا میں ہجرت کی رات: چٹان اور ریت، اور غار کے اوپر گہرا نیلا رات کا آسمان۔",
+      "r4_ghuraf": "ایک کے اوپر ایک بنے بالاخانے، جن کے نیچے نہریں بہتی ہیں (۳۹:۲۰)۔",
+      "r4_hira": "پہاڑ کی گہری چٹان، اور اُس غار پر صبح کی پہلی روشنی جہاں وحی کا آغاز ہوا۔",
+      "r4_ibil": "چار مسلسل آیات سے چار رنگ: اونٹ، آسمان، پہاڑ، زمین۔",
+      "r4_jannatan": "چاندی کے دو باغ، ان کے برتن اور جو کچھ ان میں ہے (صحیح بخاری ۴۸۷۸): گہرا سبز، دو ابلتے چشمے، کھجور اور انار۔",
+      "r4_kawthar": "ایک نہر جس کے کنارے کھوکھلے موتیوں کے گنبد ہیں (صحیح بخاری ۴۹۶۴)، اس کا پانی دودھ سے زیادہ سفید۔",
+      "r4_khiyam": "ایک کھوکھلے موتی کا خیمہ (صحیح بخاری ۴۸۷۹، مسلم ۲۸۳۸)؛ لفظ «الخیام» (۵۵:۷۲)۔",
+      "r4_m1385t": "مدینہ کا نام طابہ رکھا جانا",
+      "r4_mamdud": "بے کانٹوں کی بیریاں، تہ بہ تہ پھلوں والے طلح، پھیلا ہوا سایہ (۵۶:۲۸–۳۰)؛ ایسا درخت جس کے سائے میں سوار سو سال چلے (صحیح بخاری ۴۸۸۱)۔",
+      "r4_mara": "سورۃ الاعلیٰ میں رنگ کے دو لفظ: دن میں ہری چراگاہ، رات میں گہرا رنگ۔",
+      "r4_nur": "چراغ کی روشنی اس کے شیشے میں، اس کا تیل، اور ایک چمکتا ستارہ — آیتِ نور کے الفاظ۔",
+      "r4_qamar": "دو قسمیں: دن کی تھیم سورج سے، رات کی تھیم چاند سے — سورۃ الشمس کی پہلی دو آیات۔",
+      "r4_qutuf": "قریب جھکے ہوئے پھلوں کے گچھے (۶۹:۲۳، ۷۶:۱۴)۔",
+      "r4_shajara": "پاکیزہ درخت کھجور ہے (صحیح بخاری ۴۶۹۸؛ سعدی، ابن کثیر): جڑ مضبوط، شاخیں آسمان میں، ہر وقت پھل۔",
+      "r4_suhuf": "اُن چیزوں کے رنگ جن پر قرآن پہلی بار جمع کیا گیا: کھجور کی شاخوں کی ڈنڈیاں اور پتلے سفید پتھر، گہری سیاہی کے ساتھ۔ طویل مطالعے کے لیے سب سے پُرسکون انداز۔",
+      "r4_tayr": "ان کے اوپر پرندے — سورۂ ملک سے: کھلی زمین پر آسمان کی نیلاہٹ۔",
+      "r4_tin": "زیتون کی سبزی اور انجیر کا ارغوانی رنگ — سورۃ التین کی پہلی آیت سے۔",
+      "r4_uhud": "مدینہ کے آسمان تلے جبلِ اُحد کی سرخ چٹان۔",
+      "r4_zar": "نئی کونپلوں کی سبزی اور بالیوں کا سنہرا رنگ — سورۃ الفتح کی آخری آیت سے۔",
+      "r4_zill": "پھیلا ہوا سایہ: فجر اور طلوعِ آفتاب کے درمیان کا وقت (ابن کثیر، سعدی)، اور سورج اس کا رہنما۔",
+      "role_bg": "پس منظر",
+      "role_card": "کارڈ",
+      "role_dot": "نقطے",
+      "role_ink": "روشنائی",
+      "role_primary": "بٹن",
+      "role_second": "نماز",
+      "role_text": "متن"
+    },
+    "hi": {
+      "book_b": "सहीह बुख़ारी {{n}}",
+      "book_m": "सहीह मुस्लिम {{n}}",
+      "d6_from_quran": "क़ुरआन से",
+      "d6_from_sunnah": "सुन्नत से",
+      "d6_logo": "लोगो",
+      "d6_logo_note": "क्षितिज पर उगता प्रकाश का एक चाप, पाँच छोटी किरणों के साथ: यह भोर (89:1, 81:18) और हिरा में वह्य के पहले प्रकाश (सहीह अल-बुख़ारी 3) की याद दिलाता है। इसमें क़ुरआन का कोई शब्द और अल्लाह का कोई नाम नहीं है।",
+      "d6_note_mountains": "सफ़ेद, लाल और गहरा काला — एक ही आयत के तीन रंग, सबसे अधिक कंट्रास्ट के साथ, धूप में पढ़ने और कमज़ोर नज़र के लिए।",
+      "d6_note_sinwan": "एक ही पानी से सींचे जाने वाले पास-पास के खेत: एक जड़ से कई खजूर और एक अकेला खजूर, खारी ज़मीन जिसमें कुछ नहीं उगता, फ़सल और अंगूर। पृष्ठभूमि खारी ज़मीन के रंग की, बटन अंगूर के रंग के, बिंदु लाल खजूर के रंग के, और नमाज़ खजूर के हरे रंग में।",
+      "d6_open_tafsir": "ऐप में इसकी तफ़सीर",
+      "d6_points": "चित्र पर किसी बिंदु को छुएँ और उससे लिया गया रंग देखें।",
+      "d6_surah": "सूरह {{name}}",
+      "d6_why_sub": "हर रंग का नाम क़ुरआन या किसी सही हदीस के एक शब्द पर रखा गया है।",
+      "d7_note_taybah": "तैबा मदीना का एक नाम है। ये रंग वहाँ के ऊँचे खजूर के पेड़ों और उनके फलों से प्रेरित हैं।",
+      "directions.sinwan": "एक जड़ से खजूर",
+      "f19": "यह डिज़ाइन क्यों?",
+      "listen": "सुनें",
+      "r4_anhar": "47:15 की चार नहरें: पानी, दूध, पेय और शहद, ऊँचाई से बहती हुई।",
+      "r4_asr": "अल-अस्र: समय — रात और दिन (सादी, इब्ने कसीर): दिन रात में ढलता हुआ।",
+      "r4_b3t": "हिरा की गुफा में वह्य की शुरुआत",
+      "r4_b4084t": "उहुद पहाड़",
+      "r4_b4986t": "अबू बक्र के समय में क़ुरआन का संकलन",
+      "r4_dhariyat": "रेत के टीले और हवा की रेखाएँ — सूरह अज़-ज़ारियात की पहली आयत से।",
+      "r4_duha": "दो क़समें, दो थीम: दिन की थीम पहली आयत से, रात की थीम दूसरी से।",
+      "r4_fajr": "फ़ज्र की घड़ी: रात के आख़िरी पहर का नील, और पहली रोशनी का गुलाबी।",
+      "r4_fulk": "समुद्र में पहाड़ों जैसे ऊँचे जहाज़ — सूरह रहमान: समुद्र का नीला और पहाड़ों जैसे ऊँचे पाल।",
+      "r4_ghaith": "बारिश और उसके बाद हरी धरती: बादलों का नीला-धूसर, घास का हरा।",
+      "r4_ghar": "रेगिस्तान में हिजरत की रात: चट्टान और रेत, और गुफा के ऊपर गहरा नीला रात का आसमान।",
+      "r4_ghuraf": "एक के ऊपर एक बने ऊँचे भवन, जिनके नीचे नहरें बहती हैं (39:20)।",
+      "r4_hira": "पहाड़ की गहरी चट्टान, और उस गुफा पर सुबह की पहली रोशनी जहाँ वह्य की शुरुआत हुई।",
+      "r4_ibil": "लगातार चार आयतों से चार रंग: ऊँट, आसमान, पहाड़, धरती।",
+      "r4_jannatan": "चाँदी के दो बाग़, उनके बर्तन और जो कुछ उनमें है (सहीह बुख़ारी 4878): गहरा हरा, दो उबलते चश्मे, खजूर और अनार।",
+      "r4_kawthar": "एक नहर जिसके किनारे खोखले मोतियों के गुंबद हैं (सहीह बुख़ारी 4964), उसका पानी दूध से भी सफ़ेद।",
+      "r4_khiyam": "एक खोखले मोती का ख़ेमा (सहीह बुख़ारी 4879, मुस्लिम 2838); शब्द «अल-ख़ियाम» (55:72)।",
+      "r4_m1385t": "मदीना का नाम ताबा",
+      "r4_mamdud": "बिना काँटों के बेर, परत-दर-परत फलों वाले तल्ह, फैली हुई छाया (56:28–30); एक पेड़ जिसकी छाया में सवार सौ साल चले (सहीह बुख़ारी 4881)।",
+      "r4_mara": "सूरह अल-आला में रंग के दो शब्द: दिन में हरी चरागाह, रात में गहरा रंग।",
+      "r4_nur": "दीपक की रोशनी उसके शीशे में, उसका तेल, और एक चमकता तारा — नूर की आयत के शब्द।",
+      "r4_qamar": "दो क़समें: दिन की थीम सूरज से, रात की थीम चाँद से — सूरह अश-शम्स की पहली दो आयतें।",
+      "r4_qutuf": "पास झुके फलों के गुच्छे (69:23, 76:14)।",
+      "r4_shajara": "पाक पेड़ खजूर है (सहीह बुख़ारी 4698; सादी, इब्ने कसीर): जड़ मज़बूत, शाखाएँ आसमान में, हर समय फल।",
+      "r4_suhuf": "उन चीज़ों के रंग जिन पर क़ुरआन पहली बार इकट्ठा किया गया: खजूर की डंठलें और पतले सफ़ेद पत्थर, गहरी स्याही के साथ। लंबे पठन के लिए सबसे शांत दिशा।",
+      "r4_tayr": "उनके ऊपर पक्षी — सूरह मुल्क से: खुली ज़मीन पर आसमान का नीला।",
+      "r4_tin": "ज़ैतून का हरा और अंजीर का बैंगनी — सूरह अत-तीन की पहली आयत से।",
+      "r4_uhud": "मदीना के आसमान के नीचे उहुद पहाड़ की लाल चट्टान।",
+      "r4_zar": "नई कोंपलों का हरा और बालियों का सुनहरा — सूरह अल-फ़त्ह की आख़िरी आयत से।",
+      "r4_zill": "फैली हुई छाया: फ़ज्र और सूर्योदय के बीच का समय (इब्ने कसीर, सादी), और सूरज उसका मार्गदर्शक।",
+      "role_bg": "पृष्ठभूमि",
+      "role_card": "कार्ड",
+      "role_dot": "बिंदु",
+      "role_ink": "स्याही",
+      "role_primary": "बटन",
+      "role_second": "नमाज़",
+      "role_text": "पाठ"
+    },
+    "ko": {
+      "book_b": "사히흐 알부카리 {{n}}",
+      "book_m": "사히흐 무슬림 {{n}}",
+      "d6_from_quran": "꾸란에서",
+      "d6_from_sunnah": "순나에서",
+      "d6_logo": "로고",
+      "d6_logo_note": "지평선 위로 떠오르는 빛의 호와 짧은 다섯 줄기 빛: 새벽(89:1, 81:18)과 히라 동굴에서 계시의 첫 빛(사히흐 알부카리 3)을 떠올리게 합니다. 꾸란의 낱말이나 알라의 이름은 들어 있지 않습니다.",
+      "d6_note_mountains": "흰색, 붉은색, 아주 짙은 검은색 — 한 구절에서 온 세 가지 색으로, 햇빛 아래와 약한 시력을 위해 대비가 가장 높습니다.",
+      "d6_note_sinwan": "한 물로 적셔지는 이웃한 땅들: 한 뿌리에서 난 대추야자들과 홀로 선 대추야자, 아무것도 자라지 않는 염전 같은 땅, 곡식과 포도나무. 배경은 염지의 색, 버튼은 포도의 색, 점은 붉은 대추의 색, 기도는 대추야자의 초록입니다.",
+      "d6_open_tafsir": "앱에서 보는 타프시르",
+      "d6_points": "그림의 점을 누르면 그곳에서 가져온 색을 볼 수 있습니다.",
+      "d6_surah": "수라 {{name}}",
+      "d6_why_sub": "모든 색은 꾸란이나 진정한 하디스의 한 낱말에서 이름을 땄습니다.",
+      "d7_note_taybah": "타이바는 메디나의 이름 중 하나입니다. 그곳의 키 큰 대추야자나무와 열매에서 색을 따왔습니다.",
+      "directions.sinwan": "한 뿌리의 대추야자",
+      "f19": "왜 이 디자인인가?",
+      "listen": "듣기",
+      "r4_anhar": "47:15의 네 강: 물, 우유, 음료, 꿀이 높은 곳에서 흐른다.",
+      "r4_asr": "알아스르: 시간 — 밤과 낮 (앗사아디, 이븐 카시르): 낮이 밤으로 넘어감.",
+      "r4_b3t": "히라 동굴에서 시작된 계시",
+      "r4_b4084t": "우후드 산",
+      "r4_b4986t": "아부 바크르 시대의 꾸란 수집",
+      "r4_dhariyat": "모래 언덕과 바람의 선 — 앗자리야트 장 첫 아야에서.",
+      "r4_duha": "두 맹세, 두 테마: 낮 테마는 첫째 아야에서, 밤 테마는 둘째 아야에서.",
+      "r4_fajr": "새벽의 시간: 밤의 끝자락의 남색과 첫 빛의 분홍색.",
+      "r4_fulk": "바다에 산처럼 솟은 배들 — 라흐만 장: 바다의 파랑과 산처럼 높은 돛.",
+      "r4_ghaith": "비와 그 뒤의 푸른 땅: 구름의 청회색, 풀의 초록.",
+      "r4_ghar": "사막에서의 히즈라의 밤: 바위와 모래, 그리고 동굴 위의 깊고 푸른 밤하늘.",
+      "r4_ghuraf": "층층이 지어진 높은 거처, 그 아래로 강이 흐른다 (39:20).",
+      "r4_hira": "산의 어두운 바위, 그리고 계시가 시작된 동굴의 첫 아침 빛.",
+      "r4_ibil": "연속된 네 아야에서 나온 네 가지 색: 낙타, 하늘, 산, 땅.",
+      "r4_jannatan": "은으로 된 두 정원, 그 그릇과 그 안의 모든 것 (사히흐 알부카리 4878): 짙은 초록, 솟구치는 두 샘, 대추야자와 석류.",
+      "r4_kawthar": "강둑이 속이 빈 진주 돔으로 된 강 (사히흐 알부카리 4964), 그 물은 우유보다 희다.",
+      "r4_khiyam": "하나의 속 빈 진주로 된 장막 (사히흐 알부카리 4879, 무슬림 2838); 단어 알키얌 (55:72).",
+      "r4_m1385t": "타바라고 불린 메디나",
+      "r4_mamdud": "가시 없는 대추나무, 열매가 겹겹인 탈흐, 늘어난 그늘 (56:28–30); 기수가 백 년을 가도 그늘을 벗어나지 못하는 나무 (사히흐 알부카리 4881).",
+      "r4_mara": "알아을라 장의 색을 뜻하는 두 단어: 낮에는 푸른 목초지, 밤에는 어두운 색.",
+      "r4_nur": "유리 안 등불의 빛, 그 기름, 그리고 빛나는 별 — 빛의 아야에 나오는 말들.",
+      "r4_qamar": "두 맹세: 낮 테마는 태양에서, 밤 테마는 달에서 — 앗샴스 장의 첫 두 아야.",
+      "r4_qutuf": "가까이 드리운 열매송이 (69:23, 76:14).",
+      "r4_shajara": "좋은 나무는 대추야자다 (사히흐 알부카리 4698; 앗사아디, 이븐 카시르): 뿌리는 단단하고 가지는 하늘에, 언제나 열매.",
+      "r4_suhuf": "꾸란이 처음 모아 기록된 재료의 색: 야자 잎줄기와 얇은 흰 돌, 그리고 어두운 잉크. 오래 읽기에 가장 차분한 방향.",
+      "r4_tayr": "그들 위의 새들 — 물크 장에서: 열린 땅 위 하늘의 파랑.",
+      "r4_tin": "올리브의 초록과 무화과의 자주 — 앗티인 장 첫 아야에서.",
+      "r4_uhud": "메디나 하늘 아래 우후드 산의 붉은 바위.",
+      "r4_zar": "새싹의 초록과 이삭의 금빛 — 알파트흐 장의 마지막 아야에서.",
+      "r4_zill": "늘어난 그늘: 새벽과 해돋이 사이의 시간 (이븐 카시르, 앗사아디), 태양이 그 길잡이.",
+      "role_bg": "배경",
+      "role_card": "카드",
+      "role_dot": "점",
+      "role_ink": "잉크",
+      "role_primary": "버튼",
+      "role_second": "예배",
+      "role_text": "글자"
+    },
+    "id": {
+      "book_b": "Sahih al-Bukhari {{n}}",
+      "book_m": "Sahih Muslim {{n}}",
+      "d6_from_quran": "Dari Al-Qur'an",
+      "d6_from_sunnah": "Dari Sunnah",
+      "d6_logo": "Logo",
+      "d6_logo_note": "Busur cahaya yang terbit di atas cakrawala, dengan lima sinar pendek: mengingatkan pada fajar (89:1, 81:18) dan cahaya pertama wahyu di Gua Hira (Shahih al-Bukhari 3). Di dalamnya tidak ada kata dari Al-Qur'an dan tidak ada nama Allah.",
+      "d6_note_mountains": "Putih, merah, dan hitam pekat — tiga warna dari satu ayat, dengan kontras tertinggi, untuk cahaya matahari dan penglihatan lemah.",
+      "d6_note_sinwan": "Petak-petak bertetangga yang disirami satu air: kurma dari satu akar dan sebatang kurma sendiri, tanah garam yang tak menumbuhkan apa pun, tanaman dan anggur. Latar mengambil warna tanah garam, tombol warna anggur, titik warna kurma merah, dan salat hijau kurma.",
+      "d6_open_tafsir": "Tafsirnya di aplikasi",
+      "d6_points": "Sentuh satu titik pada gambar untuk melihat warna yang diambil darinya.",
+      "d6_surah": "Surah {{name}}",
+      "d6_why_sub": "Setiap warna dinamai dengan satu kata dari Al-Qur'an atau dari hadis sahih.",
+      "d7_note_taybah": "Thaibah adalah salah satu nama Madinah. Warna ini terinspirasi dari pohon kurma yang tinggi dan buahnya di sana.",
+      "directions.sinwan": "Kurma dari satu akar",
+      "f19": "Mengapa desain ini?",
+      "listen": "Dengarkan",
+      "r4_anhar": "Empat sungai dalam 47:15: air, susu, minuman, dan madu, mengalir dari tempat tinggi.",
+      "r4_asr": "Al-'Ashr: waktu — malam dan siang (as-Sa'di, Ibnu Katsir): siang yang beralih ke malam.",
+      "r4_b3t": "permulaan wahyu di Gua Hira",
+      "r4_b4084t": "Gunung Uhud",
+      "r4_b4986t": "pengumpulan Al-Qur'an pada masa Abu Bakar",
+      "r4_dhariyat": "Bukit pasir dan garis-garis angin — dari ayat pertama Surah Adz-Dzariyat.",
+      "r4_duha": "Dua sumpah, dua tema: tema siang dari ayat pertama, tema malam dari ayat kedua.",
+      "r4_fajr": "Waktu fajar: nila di akhir malam, dan merah muda cahaya pertama.",
+      "r4_fulk": "Kapal-kapal yang tinggi di laut seperti gunung — Surah Ar-Rahman: biru laut dan layar setinggi gunung.",
+      "r4_ghaith": "Hujan dan bumi yang hijau sesudahnya: biru keabuan awan, hijau rumput.",
+      "r4_ghar": "Malam hijrah di gurun: batu dan pasir, dan langit malam biru tua di atas gua.",
+      "r4_ghuraf": "Kamar-kamar yang dibangun bertingkat, sungai-sungai mengalir di bawahnya (39:20).",
+      "r4_hira": "Batu gelap gunung, dan cahaya pagi pertama di gua tempat wahyu bermula.",
+      "r4_ibil": "Empat warna dari empat ayat berturut-turut: unta, langit, gunung, bumi.",
+      "r4_jannatan": "Dua kebun dari perak, bejana dan segala isinya (Sahih al-Bukhari 4878): hijau pekat, dua mata air yang memancar, kurma dan delima.",
+      "r4_kawthar": "Sungai yang tepinya kubah-kubah mutiara berongga (Sahih al-Bukhari 4964), airnya lebih putih dari susu.",
+      "r4_khiyam": "Kemah dari satu mutiara berongga (Sahih al-Bukhari 4879, Muslim 2838); kata al-khiyam (55:72).",
+      "r4_m1385t": "Madinah dinamai Thabah",
+      "r4_mamdud": "Pohon bidara tak berduri, pohon thalh bersusun buahnya, naungan yang terbentang (56:28–30); pohon yang naungannya ditempuh penunggang seratus tahun (Sahih al-Bukhari 4881).",
+      "r4_mara": "Dua kata warna dalam Surah Al-A'la: padang rumput hijau di siang hari, warna gelap di malam hari.",
+      "r4_nur": "Cahaya pelita dalam kacanya, minyaknya, dan bintang yang berkilau — kata-kata dari ayat cahaya.",
+      "r4_qamar": "Dua sumpah: tema siang dari matahari, tema malam dari bulan — dua ayat pertama Surah Asy-Syams.",
+      "r4_qutuf": "Buah-buahan yang dekat (69:23, 76:14).",
+      "r4_shajara": "Pohon yang baik adalah kurma (Sahih al-Bukhari 4698; as-Sa'di, Ibnu Katsir): akarnya kokoh, cabangnya di langit, berbuah setiap waktu.",
+      "r4_suhuf": "Warna-warna dari bahan tempat Al-Qur'an pertama kali dikumpulkan: pelepah kurma dan batu putih tipis, dengan tinta gelap. Arah paling tenang untuk membaca lama.",
+      "r4_tayr": "Burung-burung di atas mereka, dalam Surah Al-Mulk: biru langit di atas tanah terbuka.",
+      "r4_tin": "Hijau zaitun dan ungu buah tin — dari ayat pertama Surah At-Tin.",
+      "r4_uhud": "Batu merah Gunung Uhud di bawah langit Madinah.",
+      "r4_zar": "Hijau tunas muda dan emas bulir — dari ayat terakhir Surah Al-Fath.",
+      "r4_zill": "Bayang-bayang yang dipanjangkan: waktu antara fajar dan terbit matahari (Ibnu Katsir, as-Sa'di), matahari sebagai petunjuknya.",
+      "role_bg": "latar",
+      "role_card": "kartu",
+      "role_dot": "titik",
+      "role_ink": "tinta",
+      "role_primary": "tombol",
+      "role_second": "salat",
+      "role_text": "teks"
+    },
+    "ja": {
+      "book_b": "サヒーフ・ブハーリー {{n}}",
+      "book_m": "サヒーフ・ムスリム {{n}}",
+      "d6_from_quran": "クルアーンから",
+      "d6_from_sunnah": "スンナから",
+      "d6_logo": "ロゴ",
+      "d6_logo_note": "地平線から昇る光の弧と五本の短い光線。夜明け（89:1、81:18）と、ヒラーの洞窟での啓示の最初の光（サヒーフ・ブハーリー 3）を思わせます。クルアーンの言葉もアッラーの御名も含みません。",
+      "d6_note_mountains": "白、赤、そして真っ黒 — 一つの節から取った三色。日差しの下や弱い視力のため、最も高いコントラストで。",
+      "d6_note_sinwan": "一つの水で潤される隣り合った土地:一つの根から生えたナツメヤシと一本だけのナツメヤシ、何も育たない塩の地、作物とブドウ。背景は塩の地の色、ボタンはブドウの色、点は赤いナツメの色、礼拝はナツメヤシの緑です。",
+      "d6_open_tafsir": "アプリ内のタフスィール",
+      "d6_points": "絵の点に触れると、そこから取った色が表示されます。",
+      "d6_surah": "スーラ・{{name}}",
+      "d6_why_sub": "どの色も、クルアーンまたは真正なハディースの一語から名づけています。",
+      "d7_note_taybah": "タイバはマディーナの別名です。街にそびえるナツメヤシとその実をもとに色を選びました。",
+      "directions.sinwan": "一つの根のナツメヤシ",
+      "f19": "なぜこのデザイン?",
+      "listen": "聴く",
+      "r4_anhar": "47:15の四つの川：水、乳、飲み物、蜜が高みから流れる。",
+      "r4_asr": "アル・アスル：時、夜と昼（サアディー、イブン・カスィール）：昼が夜へと移る。",
+      "r4_b3t": "ヒラーの洞窟での啓示の始まり",
+      "r4_b4084t": "ウフド山",
+      "r4_b4986t": "アブー・バクルの時代のクルアーンの収集",
+      "r4_dhariyat": "砂丘と風の線 — ザーリヤート章の最初の節から。",
+      "r4_duha": "二つの誓い、二つのテーマ：昼のテーマは第一節から、夜のテーマは第二節から。",
+      "r4_fajr": "夜明けの時：夜の終わりの藍色と、最初の光のばら色。",
+      "r4_fulk": "海に山のようにそびえる船 — 慈悲あまねく御方章：海の青と山のように高い帆。",
+      "r4_ghaith": "雨とその後の緑の大地：雲の青みがかった灰色、草の緑。",
+      "r4_ghar": "砂漠のヒジュラの夜：岩と砂、そして洞窟の上の深い青の夜空。",
+      "r4_ghuraf": "重なり建てられた高い住まい、その下を川が流れる（39:20）。",
+      "r4_hira": "山の暗い岩と、啓示が始まった洞窟に差す朝の最初の光。",
+      "r4_ibil": "連続する四つの節からの四つの色：ラクダ、空、山、大地。",
+      "r4_jannatan": "銀の二つの園、その器とその中のすべて（サヒーフ・ブハーリー4878）：濃い緑、湧き出る二つの泉、ナツメヤシとザクロ。",
+      "r4_kawthar": "岸辺が中空の真珠のドームである川（サヒーフ・ブハーリー4964）、その水は乳より白い。",
+      "r4_khiyam": "一つの中空の真珠でできた天幕（サヒーフ・ブハーリー4879、ムスリム2838）；アル・ヒヤームという語（55:72）。",
+      "r4_m1385t": "ターバと名づけられたマディーナ",
+      "r4_mamdud": "棘のないスィドル、実の重なるタルフ、広がる陰（56:28–30）；騎手が百年進んでも抜けられない陰の木（サヒーフ・ブハーリー4881）。",
+      "r4_mara": "アアラー章の色を表す二つの言葉：昼は緑の牧草地、夜は暗い色。",
+      "r4_nur": "ガラスの中のともしびの光、その油、そして輝く星 — 光の節の言葉。",
+      "r4_qamar": "二つの誓い：昼のテーマは太陽から、夜のテーマは月から — シャムス章の最初の二節。",
+      "r4_qutuf": "近くに垂れる果実の房（69:23、76:14）。",
+      "r4_shajara": "良い木とはナツメヤシ（サヒーフ・ブハーリー4698、サアディー、イブン・カスィール）：根は堅く、枝は天に、いつも実を結ぶ。",
+      "r4_suhuf": "クルアーンが最初に集められた素材の色：ナツメヤシの葉柄と薄い白い石、そして濃いインク。長い読書にいちばん落ち着いた方向。",
+      "r4_tayr": "彼らの上の鳥 — 大権章より：開けた大地の上の空の青。",
+      "r4_tin": "オリーブの緑とイチジクの紫 — ティーン章の最初の節から。",
+      "r4_uhud": "マディーナの空の下、ウフド山の赤い岩。",
+      "r4_zar": "若芽の緑と穂の金 — ファトフ章の最後の節から。",
+      "r4_zill": "広げられた陰：夜明けから日の出までの時（イブン・カスィール、サアディー）、太陽がその導き。",
+      "role_bg": "背景",
+      "role_card": "カード",
+      "role_dot": "点",
+      "role_ink": "インク",
+      "role_primary": "ボタン",
+      "role_second": "礼拝",
+      "role_text": "文字"
+    },
+    "zh": {
+      "book_b": "《布哈里圣训实录》{{n}}",
+      "book_m": "《穆斯林圣训实录》{{n}}",
+      "d6_from_quran": "出自《古兰经》",
+      "d6_from_sunnah": "出自圣行",
+      "d6_logo": "标志",
+      "d6_logo_note": "一道在地平线上升起的光弧，带五道短光：令人想起黎明（89:1、81:18）以及希拉山洞中启示的第一道光（布哈里圣训实录 3）。其中没有《古兰经》的字句，也没有真主的尊名。",
+      "d6_note_mountains": "白、红与深黑 —— 取自同一节经文的三种颜色，对比度最高，适合阳光下阅读和视力弱者。",
+      "d6_note_sinwan": "由同一种水浇灌的相邻土地:同根而生的椰枣树和独生的一棵,寸草不生的盐碱地,庄稼和葡萄。背景取盐碱地的颜色,按钮取葡萄的颜色,圆点取红椰枣的颜色,礼拜取椰枣树的绿色。",
+      "d6_open_tafsir": "应用内的经注",
+      "d6_points": "点按图上的一个点，查看取自那里的颜色。",
+      "d6_surah": "{{name}}章",
+      "d6_why_sub": "每种颜色都以《古兰经》或一段可靠圣训中的一个词命名。",
+      "d7_note_taybah": "塔伊巴是麦地那的别名。这组配色源自当地高大的椰枣树和果实。",
+      "directions.sinwan": "同根的椰枣树",
+      "f19": "为何这样设计？",
+      "listen": "收听",
+      "r4_anhar": "47:15的四条河：水、乳、饮品与蜜，从高处流下。",
+      "r4_asr": "阿斯尔：时间——昼与夜（赛尔迪、伊本·凯西尔）：白昼转入黑夜。",
+      "r4_b3t": "希拉山洞中启示的开始",
+      "r4_b4084t": "吴侯德山",
+      "r4_b4986t": "艾布·伯克尔时期《古兰经》的汇集",
+      "r4_dhariyat": "沙丘与风的纹路——出自播种者章第一节。",
+      "r4_duha": "两个誓言，两种主题：白天主题来自第一节，夜间主题来自第二节。",
+      "r4_fajr": "黎明时分：夜尽时的靛蓝，和第一缕光的玫瑰色。",
+      "r4_fulk": "在海上高耸如山的船只——《至仁主章》：海的蓝与高如山的帆。",
+      "r4_ghaith": "雨和雨后的绿地：云的蓝灰色，草的绿色。",
+      "r4_ghar": "沙漠中迁徙之夜：岩石与沙，以及山洞上方深蓝的夜空。",
+      "r4_ghuraf": "层层建造的高楼，其下诸河流淌（39:20）。",
+      "r4_hira": "山上深色的岩石，以及启示开始的山洞前清晨的第一缕光。",
+      "r4_ibil": "来自连续四节经文的四种颜色：骆驼、天空、山岳、大地。",
+      "r4_jannatan": "两座银园，其器皿及其中一切（《布哈里圣训实录》4878）：深绿，两眼涌泉，椰枣与石榴。",
+      "r4_kawthar": "一条河，两岸是空心珍珠的穹顶（《布哈里圣训实录》4964），其水比乳更白。",
+      "r4_khiyam": "一整颗空心珍珠的帐篷（《布哈里圣训实录》4879、《穆斯林圣训实录》2838）；“帐篷”一词（55:72）。",
+      "r4_m1385t": "麦地那被称为塔巴",
+      "r4_mamdud": "无刺的酸枣树、果实层叠的塔勒哈、延伸的荫凉（56:28–30）；骑者行百年也走不出其荫的树（《布哈里圣训实录》4881）。",
+      "r4_mara": "至尊章中的两个颜色词：白天是青翠的牧场，夜晚是暗色。",
+      "r4_nur": "灯在玻璃中的光、它的油和一颗灿烂的星——出自光明节的词语。",
+      "r4_qamar": "两个誓言：白天主题来自太阳，夜间主题来自月亮——太阳章的前两节。",
+      "r4_qutuf": "垂得很低的果串（69:23、76:14）。",
+      "r4_shajara": "佳树即椰枣树（《布哈里圣训实录》4698；赛尔迪、伊本·凯西尔）：根柢坚固，枝条参天，时时结果。",
+      "r4_suhuf": "《古兰经》最初被汇集时所用材料的颜色：椰枣叶柄和薄薄的白石，配以深色墨水。最适合长时间阅读的宁静方向。",
+      "r4_tayr": "他们上空的鸟——出自《国权章》：开阔大地上空的蓝。",
+      "r4_tin": "橄榄的绿与无花果的紫——出自无花果章第一节。",
+      "r4_uhud": "麦地那天空下吴侯德山的红色岩石。",
+      "r4_zar": "嫩芽的绿与麦穗的金——出自胜利章最后一节。",
+      "r4_zill": "延伸的阴影：黎明至日出之间（伊本·凯西尔、赛尔迪），太阳为其指引。",
+      "role_bg": "背景",
+      "role_card": "卡片",
+      "role_dot": "圆点",
+      "role_ink": "墨色",
+      "role_primary": "按钮",
+      "role_second": "礼拜",
+      "role_text": "文字"
+    },
+    "tr": {
+      "book_b": "Sahîh-i Buhârî {{n}}",
+      "book_m": "Sahîh-i Müslim {{n}}",
+      "d6_from_quran": "Kur'an'dan",
+      "d6_from_sunnah": "Sünnet'ten",
+      "d6_logo": "Logo",
+      "d6_logo_note": "Ufkun üzerinde yükselen bir ışık yayı ve beş kısa ışın: şafağı (89:1, 81:18) ve Hira'daki vahyin ilk ışığını (Sahih-i Buhari 3) hatırlatır. İçinde Kur'an'dan bir kelime ve Allah'ın bir ismi yoktur.",
+      "d6_note_mountains": "Beyaz, kırmızı ve simsiyah — tek bir ayetten üç renk; güneş ışığı ve zayıf görme için en yüksek karşıtlıkla.",
+      "d6_note_sinwan": "Tek bir suyla sulanan komşu tarlalar: tek kökten hurmalar ve tek başına bir hurma, hiçbir şey bitmeyen bir tuzla, ekinler ve asmalar. Arka plan tuzlanın, düğmeler üzümün, noktalar kırmızı hurmanın, namaz hurmanın yeşilinin rengini alır.",
+      "d6_open_tafsir": "Uygulamada tefsiri",
+      "d6_points": "Çizimdeki bir noktaya dokunun, ondan alınan rengi görün.",
+      "d6_surah": "{{name}} Suresi",
+      "d6_why_sub": "Her renk, Kur'an'dan ya da sahih bir hadisten bir kelimeyle adlandırılmıştır.",
+      "d7_note_taybah": "Tayba, Medine’nin adlarından biridir. Bu renklere şehrin yüksek hurma ağaçları ve meyveleri ilham verdi.",
+      "directions.sinwan": "Tek kökten hurmalar",
+      "f19": "Neden bu tasarım?",
+      "listen": "Dinle",
+      "r4_anhar": "47:15'in dört nehri: su, süt, içecek ve bal, yükseklerden akar.",
+      "r4_asr": "el-Asr: zaman — gece ve gündüz (Sa'di, İbn Kesir): gündüzün geceye dönüşü.",
+      "r4_b3t": "Hira mağarasında vahyin başlangıcı",
+      "r4_b4084t": "Uhud Dağı",
+      "r4_b4986t": "Hz. Ebû Bekir döneminde Kur'an'ın toplanması",
+      "r4_dhariyat": "Kum tepeleri ve rüzgârın çizgileri — Zâriyât suresinin ilk ayetinden.",
+      "r4_duha": "İki yemin, iki tema: gündüz teması ilk âyetten, gece teması ikinciden.",
+      "r4_fajr": "Fecir vakti: gecenin sonunun çivit mavisi ve ilk ışığın pembesi.",
+      "r4_fulk": "Denizde dağlar gibi yükselen gemiler — Rahman suresi: denizin mavisi, dağlar kadar yüksek yelkenler.",
+      "r4_ghaith": "Yağmur ve ardından yeşeren yer: bulutların mavimsi grisi, otların yeşili.",
+      "r4_ghar": "Çölde hicret gecesi: kaya ve kum, mağaranın üstünde koyu mavi bir gece göğü.",
+      "r4_ghuraf": "Üst üste yapılmış yüksek köşkler, altlarından nehirler akar (39:20).",
+      "r4_hira": "Dağın koyu kayası ve vahyin başladığı mağarada sabahın ilk ışığı.",
+      "r4_ibil": "Art arda dört âyetten dört renk: develer, gök, dağlar, yer.",
+      "r4_jannatan": "Gümüşten iki bahçe, kapları ve içindeki her şey (Sahih-i Buhari 4878): koyu yeşil, fışkıran iki pınar, hurma ve nar.",
+      "r4_kawthar": "Kıyıları içi boş inciden kubbeler olan bir nehir (Sahih-i Buhari 4964), suyu sütten beyaz.",
+      "r4_khiyam": "Tek bir içi boş inciden çadır (Sahih-i Buhari 4879, Müslim 2838); el-hıyâm kelimesi (55:72).",
+      "r4_m1385t": "Medine'ye Tâbe denmesi",
+      "r4_mamdud": "Dikensiz sidreler, meyveleri dizili talhlar, uzayan gölge (56:28–30); gölgesinde bir süvarinin yüz yıl yol aldığı ağaç (Sahih-i Buhari 4881).",
+      "r4_mara": "A'lâ suresinde iki renk kelimesi: gündüz yeşil mera, gece koyu renk.",
+      "r4_nur": "Camı içindeki kandilin ışığı, yağı ve parlak bir yıldız — Nur âyetindeki kelimeler.",
+      "r4_qamar": "İki yemin: gündüz teması güneşten, gece teması aydan — Şems suresinin ilk iki ayeti.",
+      "r4_qutuf": "Yakına sarkan meyve salkımları (69:23, 76:14).",
+      "r4_shajara": "Güzel ağaç hurmadır (Sahih-i Buhari 4698; Sa'di, İbn Kesir): kökü sağlam, dalları gökte, her zaman meyve verir.",
+      "r4_suhuf": "Kur'an'ın ilk toplandığı malzemelerin renkleri: hurma dalı sapları ve ince beyaz taşlar, koyu mürekkeple. Uzun okuma için en sakin yön.",
+      "r4_tayr": "Üstlerindeki kuşlar, Mülk suresinde: açık arazinin üzerinde göğün mavisi.",
+      "r4_tin": "Zeytinin yeşili ve incirin moru — Tîn suresinin ilk ayetinden.",
+      "r4_uhud": "Medine göğü altında Uhud Dağı'nın kızıl kayası.",
+      "r4_zar": "Taze filizlerin yeşili ve başakların altını — Fetih suresinin son ayetinden.",
+      "r4_zill": "Uzatılan gölge: fecir ile güneşin doğuşu arasındaki vakit (İbn Kesir, Sa'di), güneş de ona kılavuz.",
+      "role_bg": "arka plan",
+      "role_card": "kart",
+      "role_dot": "noktalar",
+      "role_ink": "mürekkep",
+      "role_primary": "düğmeler",
+      "role_second": "namaz",
+      "role_text": "metin"
+    },
+    "bn": {
+      "book_b": "সহীহ বুখারী {{n}}",
+      "book_m": "সহীহ মুসলিম {{n}}",
+      "d6_from_quran": "কুরআন থেকে",
+      "d6_from_sunnah": "সুন্নাহ থেকে",
+      "d6_logo": "লোগো",
+      "d6_logo_note": "দিগন্তের ওপর উদিত আলোর একটি বৃত্তচাপ, পাঁচটি ছোট রশ্মি সহ: এটি ভোর (৮৯:১, ৮১:১৮) এবং হেরায় ওহির প্রথম আলোর (সহিহ বুখারি ৩) কথা মনে করায়। এতে কুরআনের কোনো শব্দ বা আল্লাহর কোনো নাম নেই।",
+      "d6_note_mountains": "সাদা, লাল ও গাঢ় কালো — একটি আয়াতের তিনটি রং, সর্বোচ্চ বৈপরীত্যে, রোদে পড়ার জন্য ও দুর্বল দৃষ্টির জন্য।",
+      "d6_note_sinwan": "এক পানিতে সিক্ত পাশাপাশি জমি: এক শিকড় থেকে কয়েকটি খেজুর গাছ ও একটি আলাদা খেজুর গাছ, লবণাক্ত জমি যেখানে কিছুই জন্মায় না, ফসল ও আঙুর। পটভূমি লবণাক্ত জমির রঙে, বোতাম আঙুরের রঙে, বিন্দু লাল খেজুরের রঙে, আর নামাজ খেজুর গাছের সবুজে।",
+      "d6_open_tafsir": "অ্যাপে এর তাফসির",
+      "d6_points": "ছবির একটি বিন্দু স্পর্শ করুন, সেখান থেকে নেওয়া রংটি দেখুন।",
+      "d6_surah": "সূরা {{name}}",
+      "d6_why_sub": "প্রতিটি রঙের নাম কুরআন বা একটি সহিহ হাদিসের একটি শব্দ থেকে।",
+      "d7_note_taybah": "তাইবা মদিনার একটি নাম। সেখানকার উঁচু খেজুরগাছ ও তার ফল থেকে এই রংগুলো নেওয়া হয়েছে।",
+      "directions.sinwan": "এক শিকড়ের খেজুর গাছ",
+      "f19": "কেন এই নকশা?",
+      "listen": "শুনুন",
+      "r4_anhar": "৪৭:১৫-এর চারটি নদী: পানি, দুধ, পানীয় ও মধু, উঁচু থেকে বয়ে আসে।",
+      "r4_asr": "আল-আসর: সময় — রাত ও দিন (সা'দী, ইবনে কাসীর): দিন রাতে মিশে যাচ্ছে।",
+      "r4_b3t": "হেরা গুহায় ওহির সূচনা",
+      "r4_b4084t": "উহুদ পাহাড়",
+      "r4_b4986t": "আবু বকরের যুগে কুরআন সংকলন",
+      "r4_dhariyat": "বালির টিলা আর বাতাসের রেখা — সূরা আয-যারিয়াতের প্রথম আয়াত থেকে।",
+      "r4_duha": "দুটি শপথ, দুটি থিম: দিনের থিম প্রথম আয়াত থেকে, রাতের থিম দ্বিতীয় আয়াত থেকে।",
+      "r4_fajr": "ফজরের সময়: রাতের শেষভাগের নীল, আর প্রথম আলোর গোলাপি।",
+      "r4_fulk": "সমুদ্রে পাহাড়ের মতো উঁচু জাহাজ — সূরা আর-রহমান: সমুদ্রের নীল আর পাহাড়ের মতো উঁচু পাল।",
+      "r4_ghaith": "বৃষ্টি ও তারপর সবুজ পৃথিবী: মেঘের নীলচে ধূসর, ঘাসের সবুজ।",
+      "r4_ghar": "মরুভূমিতে হিজরতের রাত: পাথর ও বালি, আর গুহার ওপরে গভীর নীল রাতের আকাশ।",
+      "r4_ghuraf": "একটির উপর একটি নির্মিত উঁচু প্রাসাদ, যার নিচে নদী বয়ে যায় (৩৯:২০)।",
+      "r4_hira": "পাহাড়ের গাঢ় পাথর, আর যে গুহায় ওহি শুরু হয়েছিল সেখানে ভোরের প্রথম আলো।",
+      "r4_ibil": "পরপর চারটি আয়াত থেকে চারটি রং: উট, আকাশ, পাহাড়, পৃথিবী।",
+      "r4_jannatan": "রুপার দুটি বাগান, তার পাত্র ও তাতে যা কিছু আছে (সহীহ বুখারী ৪৮৭৮): গাঢ় সবুজ, উচ্ছ্বসিত দুটি ঝরনা, খেজুর ও ডালিম।",
+      "r4_kawthar": "একটি নদী যার দুই তীরে ফাঁপা মুক্তার গম্বুজ (সহীহ বুখারী ৪৯৬৪), তার পানি দুধের চেয়েও সাদা।",
+      "r4_khiyam": "একটি ফাঁপা মুক্তার তাঁবু (সহীহ বুখারী ৪৮৭৯, মুসলিম ২৮৩৮); শব্দ «আল-খিয়াম» (৫৫:৭২)।",
+      "r4_m1385t": "মদীনার নাম তাবা",
+      "r4_mamdud": "কাঁটাহীন কুলগাছ, থরে থরে ফলের তালহ, প্রসারিত ছায়া (৫৬:২৮–৩০); এমন গাছ যার ছায়ায় আরোহী একশো বছর চলে (সহীহ বুখারী ৪৮৮১)।",
+      "r4_mara": "সূরা আল-আলায় রঙের দুটি শব্দ: দিনে সবুজ চারণভূমি, রাতে গাঢ় রং।",
+      "r4_nur": "কাচের ভেতরে প্রদীপের আলো, তার তেল, আর এক উজ্জ্বল তারা — নূরের আয়াতের শব্দ।",
+      "r4_qamar": "দুটি শপথ: দিনের থিম সূর্য থেকে, রাতের থিম চাঁদ থেকে — সূরা আশ-শামসের প্রথম দুই আয়াত।",
+      "r4_qutuf": "কাছে ঝুলে থাকা ফলের থোকা (৬৯:২৩, ৭৬:১৪)।",
+      "r4_shajara": "পবিত্র গাছ হলো খেজুর গাছ (সহীহ বুখারী ৪৬৯৮; সা'দী, ইবনে কাসীর): মূল দৃঢ়, শাখা আকাশে, সব সময় ফল।",
+      "r4_suhuf": "যেসব উপকরণে কুরআন প্রথম সংকলিত হয়েছিল তার রং: খেজুর পাতার ডাঁটা ও পাতলা সাদা পাথর, গাঢ় কালিতে। দীর্ঘ পাঠের জন্য সবচেয়ে শান্ত দিক।",
+      "r4_tayr": "তাদের উপরে পাখি — সূরা মুলক থেকে: খোলা ভূমির উপর আকাশের নীল।",
+      "r4_tin": "জলপাইয়ের সবুজ আর ডুমুরের বেগুনি — সূরা আত-তীনের প্রথম আয়াত থেকে।",
+      "r4_uhud": "মদীনার আকাশের নিচে উহুদ পাহাড়ের লাল পাথর।",
+      "r4_zar": "কচি চারার সবুজ আর শীষের সোনালি — সূরা আল-ফাতহের শেষ আয়াত থেকে।",
+      "r4_zill": "প্রসারিত ছায়া: ফজর থেকে সূর্যোদয়ের মাঝের সময় (ইবনে কাসীর, সা'দী), আর সূর্য তার পথপ্রদর্শক।",
+      "role_bg": "পটভূমি",
+      "role_card": "কার্ড",
+      "role_dot": "বিন্দু",
+      "role_ink": "কালি",
+      "role_primary": "বোতাম",
+      "role_second": "নামাজ",
+      "role_text": "লেখা"
+    },
+    "fa": {
+      "book_b": "صحیح بخاری {{n}}",
+      "book_m": "صحیح مسلم {{n}}",
+      "d6_from_quran": "از قرآن",
+      "d6_from_sunnah": "از سنت",
+      "d6_logo": "نشان",
+      "d6_logo_note": "کمانی از نور که بر افق طلوع می‌کند، با پنج پرتو کوتاه: یادآور سپیده‌دم (۸۹:۱، ۸۱:۱۸) و نخستین نور وحی در غار حرا (صحیح بخاری ۳). در آن هیچ واژه‌ای از قرآن و هیچ نامی از نام‌های الله نیست.",
+      "d6_note_mountains": "سفید و سرخ و سیاهِ بسیار سیاه — سه رنگ از یک آیه، با بیشترین تضاد، برای خواندن در آفتاب و برای کم‌بینایان.",
+      "d6_note_sinwan": "قطعه‌هایی کنار هم که با یک آب سیراب می‌شوند: نخل‌هایی از یک ریشه و نخلی تنها، شوره‌زاری که چیزی نمی‌رویاند، کشت و تاکستان. پس‌زمینه به رنگ شوره‌زار، دکمه‌ها به رنگ انگور، نقطه‌ها به رنگ خرمای سرخ و نماز به سبزی نخل است.",
+      "d6_open_tafsir": "تفسیر آن در برنامه",
+      "d6_points": "روی نقطه‌ای از نقاشی بزنید تا رنگی را که از آن گرفته شده ببینید.",
+      "d6_surah": "سوره {{name}}",
+      "d6_why_sub": "هر رنگ به نام واژه‌ای از قرآن یا از حدیثی صحیح نامیده شده است.",
+      "d7_note_taybah": "طابه یکی از نام‌های مدینه است. رنگ‌ها از نخل‌های بلند شهر و خرماهایشان الهام گرفته‌اند.",
+      "directions.sinwan": "نخل‌های یک‌ریشه",
+      "f19": "چرا این طراحی؟",
+      "listen": "شنیدن",
+      "r4_anhar": "چهار رود ۴۷:۱۵: آب، شیر، نوشیدنی و عسل، روان از بلندی.",
+      "r4_asr": "العصر: زمان — شب و روز (سعدی، ابن کثیر): روزی که به شب می‌رسد.",
+      "r4_b3t": "آغاز وحی در غار حرا",
+      "r4_b4084t": "کوه احد",
+      "r4_b4986t": "گردآوری قرآن در روزگار ابوبکر",
+      "r4_dhariyat": "تپه‌های شن و خطوط باد — از نخستین آیهٔ سورهٔ ذاریات.",
+      "r4_duha": "دو سوگند، دو حالت: حالت روز از آیهٔ نخست، حالت شب از آیهٔ دوم.",
+      "r4_fajr": "ساعت فجر: نیلیِ پایان شب، و صورتیِ نخستین روشنایی.",
+      "r4_fulk": "کشتی‌های برافراشته در دریا همچون کوه‌ها — سورهٔ الرحمن: آبی دریا و بادبان‌هایی بلند چون کوه.",
+      "r4_ghaith": "باران و زمین سبزِ پس از آن: خاکستری مایل به آبی ابرها، سبزی گیاه.",
+      "r4_ghar": "شب هجرت در صحرا: صخره و شن، و آسمان شب آبی ژرف بر فراز غار.",
+      "r4_ghuraf": "غرفه‌هایی ساخته‌شده بر فراز یکدیگر که از زیرشان رودها روان است (۳۹:۲۰).",
+      "r4_hira": "صخرهٔ تیرهٔ کوه، و نخستین روشنایی صبح در غاری که وحی در آن آغاز شد.",
+      "r4_ibil": "چهار رنگ از چهار آیهٔ پیاپی: شتران، آسمان، کوه‌ها، زمین.",
+      "r4_jannatan": "دو باغ از نقره، ظرف‌ها و هر آنچه در آن‌هاست (صحیح بخاری ۴۸۷۸): سبز تیره، دو چشمهٔ جوشان، خرما و انار.",
+      "r4_kawthar": "رودی که دو کرانه‌اش گنبدهایی از مروارید میان‌تهی است (صحیح بخاری ۴۹۶۴)، آبش سفیدتر از شیر.",
+      "r4_khiyam": "خیمه‌ای از یک مروارید میان‌تهی (صحیح بخاری ۴۸۷۹، مسلم ۲۸۳۸)؛ واژهٔ «الخیام» (۵۵:۷۲).",
+      "r4_m1385t": "نام‌گذاری مدینه به طابه",
+      "r4_mamdud": "سدرهای بی‌خار، طلح‌های پربار و لایه‌لایه، سایهٔ گسترده (۵۶:۲۸–۳۰)؛ درختی که سوار صد سال در سایه‌اش می‌رود (صحیح بخاری ۴۸۸۱).",
+      "r4_mara": "دو واژهٔ رنگ در سورهٔ اعلی: چراگاه سبز در روز، رنگ تیره در شب.",
+      "r4_nur": "نور چراغ در شیشه‌اش، روغنش، و ستاره‌ای درخشان — واژه‌هایی از آیهٔ نور.",
+      "r4_qamar": "دو سوگند: حالت روز از خورشید، حالت شب از ماه — دو آیهٔ نخست سورهٔ شمس.",
+      "r4_qutuf": "خوشه‌های میوهٔ نزدیک و در دسترس (۶۹:۲۳، ۷۶:۱۴).",
+      "r4_shajara": "درخت پاک همان نخل است (صحیح بخاری ۴۶۹۸؛ سعدی، ابن کثیر): ریشه‌اش استوار، شاخه‌اش در آسمان، هر زمان میوه می‌دهد.",
+      "r4_suhuf": "رنگ‌های آنچه قرآن نخستین بار بر آن گردآوری شد: ساقه‌های برگ خرما و سنگ‌های سفید نازک، با مرکبی تیره. آرام‌ترین جهت برای خواندن طولانی.",
+      "r4_tayr": "پرندگان بالای سرشان — از سورهٔ مُلک: آبی آسمان بر فراز زمین باز.",
+      "r4_tin": "سبزی زیتون و ارغوانی انجیر — از نخستین آیهٔ سورهٔ تین.",
+      "r4_uhud": "سرخی صخرهٔ کوه احد زیر آسمان مدینه.",
+      "r4_zar": "سبزی جوانه‌های نو و طلایی خوشه‌ها — از آخرین آیهٔ سورهٔ فتح.",
+      "r4_zill": "سایهٔ گسترده: زمان میان سپیده‌دم و طلوع آفتاب (ابن کثیر، سعدی)، و خورشید راهنمای آن.",
+      "role_bg": "پس‌زمینه",
+      "role_card": "کارت",
+      "role_dot": "نقطه‌ها",
+      "role_ink": "جوهر",
+      "role_primary": "دکمه‌ها",
+      "role_second": "نماز",
+      "role_text": "متن"
+    },
+    "ms": {
+      "book_b": "Sahih al-Bukhari {{n}}",
+      "book_m": "Sahih Muslim {{n}}",
+      "d6_from_quran": "Daripada al-Quran",
+      "d6_from_sunnah": "Daripada Sunnah",
+      "d6_logo": "Logo",
+      "d6_logo_note": "Lengkungan cahaya yang terbit di atas ufuk, dengan lima sinar pendek: ia mengingatkan kepada fajar (89:1, 81:18) dan cahaya pertama wahyu di Gua Hira (Sahih al-Bukhari 3). Ia tidak mengandungi perkataan al-Quran dan tiada nama Allah.",
+      "d6_note_mountains": "Putih, merah dan hitam pekat — tiga warna daripada satu ayat, dengan kontras tertinggi, untuk cahaya matahari dan penglihatan lemah.",
+      "d6_note_sinwan": "Petak-petak berjiran yang disiram dengan satu air: kurma dari satu akar dan sebatang kurma bersendirian, tanah masin yang tidak menumbuhkan apa-apa, tanaman dan anggur. Latar mengambil warna tanah masin, butang warna anggur, titik warna kurma merah, dan solat hijau kurma.",
+      "d6_open_tafsir": "Tafsirnya dalam aplikasi",
+      "d6_points": "Sentuh satu titik pada lukisan untuk melihat warna yang diambil daripadanya.",
+      "d6_surah": "Surah {{name}}",
+      "d6_why_sub": "Setiap warna dinamakan sempena satu perkataan daripada al-Quran atau hadis sahih.",
+      "d7_note_taybah": "Taibah ialah salah satu nama Madinah. Warna ini diilhamkan oleh pokok tamar yang tinggi dan buahnya di sana.",
+      "directions.sinwan": "Kurma dari satu akar",
+      "f19": "Mengapa reka bentuk ini?",
+      "listen": "Dengar",
+      "r4_anhar": "Empat sungai dalam 47:15: air, susu, minuman dan madu, mengalir dari tempat tinggi.",
+      "r4_asr": "Al-'Asr: masa — malam dan siang (as-Sa'di, Ibn Kathir): siang yang beralih kepada malam.",
+      "r4_b3t": "permulaan wahyu di Gua Hira",
+      "r4_b4084t": "Gunung Uhud",
+      "r4_b4986t": "pengumpulan al-Quran pada zaman Abu Bakar",
+      "r4_dhariyat": "Bukit pasir dan garis-garis angin — daripada ayat pertama Surah adz-Dzariyat.",
+      "r4_duha": "Dua sumpah, dua tema: tema siang daripada ayat pertama, tema malam daripada ayat kedua.",
+      "r4_fajr": "Waktu fajar: nila hujung malam, dan merah jambu cahaya pertama.",
+      "r4_fulk": "Kapal-kapal yang tinggi di laut seperti gunung — Surah ar-Rahman: biru laut dan layar setinggi gunung.",
+      "r4_ghaith": "Hujan dan bumi yang hijau selepasnya: kelabu kebiruan awan, hijau rumput.",
+      "r4_ghar": "Malam hijrah di padang pasir: batu dan pasir, dan langit malam biru pekat di atas gua.",
+      "r4_ghuraf": "Bilik-bilik tinggi yang dibina bertingkat, sungai mengalir di bawahnya (39:20).",
+      "r4_hira": "Batu gelap gunung, dan cahaya pagi pertama di gua tempat wahyu bermula.",
+      "r4_ibil": "Empat warna daripada empat ayat berturut-turut: unta, langit, gunung, bumi.",
+      "r4_jannatan": "Dua taman daripada perak, bekas-bekasnya dan segala isinya (Sahih al-Bukhari 4878): hijau pekat, dua mata air yang memancar, kurma dan delima.",
+      "r4_kawthar": "Sungai yang tebingnya kubah mutiara berongga (Sahih al-Bukhari 4964), airnya lebih putih daripada susu.",
+      "r4_khiyam": "Khemah daripada sebiji mutiara berongga (Sahih al-Bukhari 4879, Muslim 2838); perkataan al-khiyam (55:72).",
+      "r4_m1385t": "Madinah dinamakan Tabah",
+      "r4_mamdud": "Pokok bidara tanpa duri, pokok talh berbuah tersusun, naungan yang terbentang (56:28–30); pohon yang naungannya ditempuh penunggang seratus tahun (Sahih al-Bukhari 4881).",
+      "r4_mara": "Dua kata warna dalam Surah al-A'la: padang ragut hijau pada siang hari, warna gelap pada malam hari.",
+      "r4_nur": "Cahaya pelita dalam kacanya, minyaknya, dan bintang yang berkilau — perkataan daripada ayat cahaya.",
+      "r4_qamar": "Dua sumpah: tema siang daripada matahari, tema malam daripada bulan — dua ayat pertama Surah asy-Syams.",
+      "r4_qutuf": "Buah-buahan yang dekat (69:23, 76:14).",
+      "r4_shajara": "Pohon yang baik ialah kurma (Sahih al-Bukhari 4698; as-Sa'di, Ibn Kathir): akarnya teguh, dahannya di langit, berbuah setiap masa.",
+      "r4_suhuf": "Warna bahan tempat al-Quran mula-mula dikumpulkan: pelepah tamar dan batu putih yang nipis, dengan dakwat gelap. Arah paling tenang untuk bacaan panjang.",
+      "r4_tayr": "Burung-burung di atas mereka, dalam Surah al-Mulk: biru langit di atas tanah lapang.",
+      "r4_tin": "Hijau zaitun dan ungu buah tin — daripada ayat pertama Surah at-Tin.",
+      "r4_uhud": "Batu merah Gunung Uhud di bawah langit Madinah.",
+      "r4_zar": "Hijau pucuk muda dan emas tangkai bijian — daripada ayat terakhir Surah al-Fath.",
+      "r4_zill": "Bayang-bayang yang dipanjangkan: waktu antara fajar dan terbit matahari (Ibn Kathir, as-Sa'di), matahari sebagai penunjuknya.",
+      "role_bg": "latar",
+      "role_card": "kad",
+      "role_dot": "titik",
+      "role_ink": "dakwat",
+      "role_primary": "butang",
+      "role_second": "solat",
+      "role_text": "teks"
+    },
+    "sw": {
+      "book_b": "Sahih al-Bukhari {{n}}",
+      "book_m": "Sahih Muslim {{n}}",
+      "d6_from_quran": "Kutoka Qur'ani",
+      "d6_from_sunnah": "Kutoka Sunna",
+      "d6_logo": "Nembo",
+      "d6_logo_note": "Upinde wa nuru unaochomoza juu ya upeo wa macho, wenye miale mifupi mitano: unakumbusha alfajiri (89:1, 81:18) na nuru ya kwanza ya wahyi katika pango la Hira (Sahih al-Bukhari 3). Hauna neno la Qur'ani wala jina la Allah.",
+      "d6_note_mountains": "Nyeupe, nyekundu na nyeusi tititi — rangi tatu kutoka aya moja, kwa utofauti mkubwa kabisa, kwa jua kali na uoni hafifu.",
+      "d6_note_sinwan": "Mashamba jirani yanayonyweshwa kwa maji mamoja: mitende ya shina moja na mtende mmoja peke yake, ardhi ya chumvi isiyootesha kitu, mimea na mizabibu. Mandharinyuma yana rangi ya ardhi ya chumvi, vitufe rangi ya zabibu, vitone rangi ya tende nyekundu, na sala kijani cha mtende.",
+      "d6_open_tafsir": "Tafsiri yake ndani ya programu",
+      "d6_points": "Gusa nukta kwenye mchoro uone rangi iliyochukuliwa hapo.",
+      "d6_surah": "Sura {{name}}",
+      "d6_why_sub": "Kila rangi imepewa jina la neno la Qur'ani au la hadithi sahihi.",
+      "d7_note_taybah": "Taiba ni mojawapo ya majina ya Madina. Rangi hizi zimetokana na mitende yake mirefu na tende zake.",
+      "directions.sinwan": "Mitende ya shina moja",
+      "f19": "Kwa nini muundo huu?",
+      "listen": "Sikiliza",
+      "r4_anhar": "Mito minne ya 47:15: maji, maziwa, kinywaji na asali, ikitiririka kutoka juu.",
+      "r4_asr": "Al-Asr: wakati — usiku na mchana (as-Sa'di, Ibn Kathir): mchana unaogeuka usiku.",
+      "r4_b3t": "mwanzo wa wahyi katika pango la Hira",
+      "r4_b4084t": "Mlima Uhud",
+      "r4_b4986t": "kukusanywa kwa Qur'ani wakati wa Abu Bakr",
+      "r4_dhariyat": "Matuta ya mchanga na mistari ya upepo — kutoka aya ya kwanza ya Sura Adh-Dhariyat.",
+      "r4_duha": "Viapo viwili, mandhari mbili: ya mchana kutoka aya ya kwanza, ya usiku kutoka aya ya pili.",
+      "r4_fajr": "Saa ya alfajiri: rangi ya nili ya mwisho wa usiku, na waridi wa mwanga wa kwanza.",
+      "r4_fulk": "Merikebu zilizoinuka baharini kama milima — Surat Ar-Rahman: buluu ya bahari na matanga marefu kama milima.",
+      "r4_ghaith": "Mvua na ardhi ya kijani baada yake: kijivu-buluu cha mawingu, kijani cha nyasi.",
+      "r4_ghar": "Usiku wa Hijra jangwani: mwamba na mchanga, na anga la usiku la buluu iliyokolea juu ya pango.",
+      "r4_ghuraf": "Makazi yaliyojengwa juu ya mengine, mito ikipita chini yake (39:20).",
+      "r4_hira": "Mwamba mweusi wa mlima, na mwanga wa kwanza wa asubuhi kwenye pango ambako wahyi ulianza.",
+      "r4_ibil": "Rangi nne kutoka aya nne zinazofuatana: ngamia, mbingu, milima, ardhi.",
+      "r4_jannatan": "Bustani mbili za fedha, vyombo vyake na vyote vilivyomo (Sahih al-Bukhari 4878): kijani kibichi, chemchemi mbili zinazobubujika, mitende na makomamanga.",
+      "r4_kawthar": "Mto ambao kingo zake ni kuba za lulu zenye uwazi ndani (Sahih al-Bukhari 4964), maji yake meupe kuliko maziwa.",
+      "r4_khiyam": "Hema la lulu moja yenye uwazi ndani (Sahih al-Bukhari 4879, Muslim 2838); neno al-khiyam (55:72).",
+      "r4_m1385t": "Madina kuitwa Taba",
+      "r4_mamdud": "Mikunazi isiyo na miiba, miti ya talh yenye matunda kwa safu, kivuli kirefu (56:28–30); mti ambao mpanda farasi hutembea kivulini mwake miaka mia (Sahih al-Bukhari 4881).",
+      "r4_mara": "Maneno mawili ya rangi katika Sura Al-A'la: malisho ya kijani mchana, rangi nyeusi usiku.",
+      "r4_nur": "Mwanga wa taa ndani ya kioo chake, mafuta yake, na nyota inayong'aa — maneno kutoka aya ya nuru.",
+      "r4_qamar": "Viapo viwili: mandhari ya mchana kutoka jua, ya usiku kutoka mwezi — aya mbili za kwanza za Sura Ash-Shams.",
+      "r4_qutuf": "Vishada vya matunda vilivyo karibu (69:23, 76:14).",
+      "r4_shajara": "Mti mzuri ni mtende (Sahih al-Bukhari 4698; as-Sa'di, Ibn Kathir): mzizi wake imara, matawi yake mbinguni, matunda kila wakati.",
+      "r4_suhuf": "Rangi za vitu ambavyo Qur'ani ilikusanywa juu yake mara ya kwanza: mabua ya mitende na mawe meupe membamba, kwa wino mweusi. Mwelekeo tulivu zaidi kwa usomaji mrefu.",
+      "r4_tayr": "Ndege juu yao, katika Surat Al-Mulk: buluu ya anga juu ya ardhi wazi.",
+      "r4_tin": "Kijani cha mzeituni na zambarau ya tini — kutoka aya ya kwanza ya Sura At-Tin.",
+      "r4_uhud": "Mwamba mwekundu wa mlima Uhud chini ya anga la Madina.",
+      "r4_zar": "Kijani cha machipukizi na dhahabu ya masuke — kutoka aya ya mwisho ya Sura Al-Fath.",
+      "r4_zill": "Kivuli kilichorefushwa: wakati kati ya alfajiri na kuchomoza kwa jua (Ibn Kathir, as-Sa'di), na jua ni kiongozi wake.",
+      "role_bg": "mandharinyuma",
+      "role_card": "kadi",
+      "role_dot": "nukta",
+      "role_ink": "wino",
+      "role_primary": "vitufe",
+      "role_second": "swala",
+      "role_text": "maandishi"
+    },
+    "ha": {
+      "book_b": "Sahih al-Bukhari {{n}}",
+      "book_m": "Sahih Muslim {{n}}",
+      "d6_from_quran": "Daga Alƙur'ani",
+      "d6_from_sunnah": "Daga Sunna",
+      "d6_logo": "Tambari",
+      "d6_logo_note": "Baka na haske da ke fitowa a sararin sama, da gajerun hasken rana biyar: yana tuna da alfijir (89:1, 81:18) da hasken farko na wahayi a kogon Hira (Sahih al-Bukhari 3). Babu wata kalma ta Alƙur'ani ko sunan Allah a cikinsa.",
+      "d6_note_mountains": "Fari, ja da baƙi ƙirin — launuka uku daga aya ɗaya, da bambanci mafi girma, don hasken rana da raunin gani.",
+      "d6_note_sinwan": "Gonaki maƙwabta da ruwa ɗaya ke shayar da su: dabino daga saiwa ɗaya da dabino shi kaɗai, ƙasa mai gishiri da ba ta tsiro da komai, shuka da inabi. Bango yana da launin ƙasar gishiri, maɓallai launin inabi, ɗigo launin dabino ja, sallah kuma koren dabino.",
+      "d6_open_tafsir": "Tafsirinta a cikin manhaja",
+      "d6_points": "Taɓa wani ɗigo a zanen don ganin launin da aka ɗauka daga gare shi.",
+      "d6_surah": "Surar {{name}}",
+      "d6_why_sub": "Kowane launi an sa masa suna da wata kalma ta Alƙur'ani ko ta ingantaccen hadisi.",
+      "d7_note_taybah": "Taiba ɗaya ne daga cikin sunayen Madina. An ɗauko waɗannan launuka daga dogayen bishiyoyin dabinonta da ’ya’yansu.",
+      "directions.sinwan": "Dabino daga saiwa ɗaya",
+      "f19": "Me yasa wannan zane?",
+      "listen": "Saurara",
+      "r4_anhar": "Koguna huɗu na 47:15: ruwa, madara, abin sha da zuma, suna gudana daga sama.",
+      "r4_asr": "Al-Asr: zamani — dare da rana (as-Sa'di, Ibn Kathir): rana tana komawa dare.",
+      "r4_b3t": "farkon wahayi a kogon Hira",
+      "r4_b4084t": "Dutsen Uhudu",
+      "r4_b4986t": "tattara Alƙur'ani a zamanin Abubakar",
+      "r4_dhariyat": "Tuddan yashi da layukan iska — daga aya ta farko ta Suratuz Zariyat.",
+      "r4_duha": "Rantsuwa biyu, jigo biyu: jigon rana daga aya ta farko, na dare daga ta biyu.",
+      "r4_fajr": "Lokacin alfijir: shuɗin ƙarshen dare, da ruwan hoda na hasken farko.",
+      "r4_fulk": "Jiragen ruwa da aka ɗaga a teku kamar duwatsu — Suratur Rahman: shuɗin teku da filafilai masu tsayi kamar duwatsu.",
+      "r4_ghaith": "Ruwan sama da ƙasa mai kore bayansa: shuɗi-toka na gajimare, koren ciyawa.",
+      "r4_ghar": "Daren hijira a hamada: dutse da yashi, da sararin dare mai shuɗi mai zurfi a saman kogon.",
+      "r4_ghuraf": "Gidaje masu hawa ɗaya bisa ɗaya, koguna na gudana ƙarƙashinsu (39:20).",
+      "r4_hira": "Baƙin dutsen tsauni, da hasken farko na safiya a kogon da wahayi ya fara.",
+      "r4_ibil": "Launuka huɗu daga ayoyi huɗu masu jere: raƙuma, sama, duwatsu, ƙasa.",
+      "r4_jannatan": "Lambuna biyu na azurfa, kwanonsu da abin da ke cikinsu (Sahih al-Bukhari 4878): kore mai duhu, maɓuɓɓugai biyu masu bulbula, dabino da rumman.",
+      "r4_kawthar": "Kogi wanda gaɓarsa kubbobi ne na lu'ulu'u mai rami (Sahih al-Bukhari 4964), ruwansa ya fi madara fari.",
+      "r4_khiyam": "Tanti na lu'ulu'u guda mai rami (Sahih al-Bukhari 4879, Muslim 2838); kalmar al-khiyam (55:72).",
+      "r4_m1385t": "kiran Madina da suna Taba",
+      "r4_mamdud": "Magaryar da ba ta da ƙaya, itatuwan talh masu jerin 'ya'ya, inuwa mai faɗi (56:28–30); itacen da mahayi ke tafiya a inuwarsa shekara ɗari (Sahih al-Bukhari 4881).",
+      "r4_mara": "Kalmomi biyu na launi a Suratul A'la: makiyaya kore da rana, launi mai duhu da dare.",
+      "r4_nur": "Hasken fitila a cikin gilashinta, manta, da tauraro mai haske — kalmomi daga ayar haske.",
+      "r4_qamar": "Rantsuwa biyu: jigon rana daga rana, jigon dare daga wata — ayoyi biyu na farko na Suratush Shams.",
+      "r4_qutuf": "Nonnan 'ya'yan itace masu kusa (69:23, 76:14).",
+      "r4_shajara": "Itace mai kyau ita ce dabino (Sahih al-Bukhari 4698; as-Sa'di, Ibn Kathir): saiwarta tabbatacciya, rassanta a sama, tana 'ya'ya a kowane lokaci.",
+      "r4_suhuf": "Launukan abubuwan da aka fara tattara Alƙur'ani a kansu: karan dabino da siraran farin duwatsu, da tawada mai duhu. Mafi natsuwar zaɓi don dogon karatu.",
+      "r4_tayr": "Tsuntsaye a samansu, a Suratul Mulk: shuɗin sama a kan fili.",
+      "r4_tin": "Koren zaitun da shunayyar ɓaure — daga aya ta farko ta Suratut Tin.",
+      "r4_uhud": "Jan dutsen Uhudu ƙarƙashin sararin Madina.",
+      "r4_zar": "Koren tsiro da zinariyar zangarniya — daga aya ta ƙarshe ta Suratul Fath.",
+      "r4_zill": "Inuwar da aka shimfiɗa: lokaci tsakanin alfijir da fitowar rana (Ibn Kathir, as-Sa'di), rana kuma mai nuni gare ta.",
+      "role_bg": "bango",
+      "role_card": "kati",
+      "role_dot": "ɗigogi",
+      "role_ink": "tawada",
+      "role_primary": "maɓallai",
+      "role_second": "sallah",
+      "role_text": "rubutu"
+    },
+    "pt": {
+      "book_b": "Sahih al-Bukhari {{n}}",
+      "book_m": "Sahih Muslim {{n}}",
+      "d6_from_quran": "Do Alcorão",
+      "d6_from_sunnah": "Da Sunna",
+      "d6_logo": "O logótipo",
+      "d6_logo_note": "Um arco de luz que se eleva sobre o horizonte, com cinco raios curtos: lembra a aurora (89:1, 81:18) e a primeira luz da revelação em Hira (Sahih al-Bukhari 3). Não contém nenhuma palavra do Alcorão nem nenhum nome de Allah.",
+      "d6_note_mountains": "Branco, vermelho e preto intenso — três cores de um só versículo, com o maior contraste, para a luz do sol e a vista fraca.",
+      "d6_note_sinwan": "Terrenos vizinhos regados por uma só água: palmeiras de uma só raiz e uma palmeira sozinha, um salgado onde nada cresce, plantações e videiras. O fundo tem a cor do salgado, os botões a da uva, os pontos a da tâmara vermelha e a oração o verde da palmeira.",
+      "d6_open_tafsir": "O seu tafsir no aplicativo",
+      "d6_points": "Toque num ponto do desenho para ver a cor tirada dele.",
+      "d6_surah": "Surata {{name}}",
+      "d6_why_sub": "Cada cor tem o nome de uma palavra do Alcorão ou de um hadith autêntico.",
+      "d7_note_taybah": "Taiba é um dos nomes de Medina. As suas palmeiras altas e as suas tâmaras inspiraram estas cores.",
+      "directions.sinwan": "Palmeiras de uma só raiz",
+      "f19": "Porquê este design?",
+      "listen": "Ouvir",
+      "r4_anhar": "Os quatro rios de 47:15: água, leite, bebida e mel, a correr do alto.",
+      "r4_asr": "Al-Asr: o tempo — a noite e o dia (as-Sa'di, Ibn Kathir): o dia que passa à noite.",
+      "r4_b3t": "o início da revelação na caverna de Hira",
+      "r4_b4084t": "O monte Uhud",
+      "r4_b4986t": "a compilação do Alcorão no tempo de Abu Bakr",
+      "r4_dhariyat": "Dunas de areia e as linhas do vento — do primeiro versículo da surata dos que Dispersam.",
+      "r4_duha": "Dois juramentos, dois temas: o tema de dia vem do primeiro versículo; o de noite, do segundo.",
+      "r4_fajr": "A hora da aurora: o anil do fim da noite e o rosa da primeira luz.",
+      "r4_fulk": "Os navios erguidos no mar como montanhas — surata do Misericordioso: o azul do mar e velas altas como montanhas.",
+      "r4_ghaith": "A chuva e a terra verde depois dela: o cinza-azulado das nuvens, o verde da relva.",
+      "r4_ghar": "A noite da Hégira no deserto: rocha e areia, e um céu noturno azul profundo sobre a caverna.",
+      "r4_ghuraf": "Moradas construídas umas sobre as outras, com rios a correr por baixo (39:20).",
+      "r4_hira": "A rocha escura do monte e a primeira luz da manhã na caverna onde começou a revelação.",
+      "r4_ibil": "Quatro cores de quatro versículos seguidos: os camelos, o céu, as montanhas, a terra.",
+      "r4_jannatan": "Dois jardins de prata, os seus vasos e tudo o que há neles (Sahih al-Bukhari 4878): verde intenso, duas fontes que jorram, palmeiras e romãzeiras.",
+      "r4_kawthar": "Um rio cujas margens são cúpulas de pérola oca (Sahih al-Bukhari 4964), a sua água mais branca que o leite.",
+      "r4_khiyam": "Uma tenda de uma única pérola oca (Sahih al-Bukhari 4879, Muslim 2838); a palavra al-khiyam (55:72).",
+      "r4_m1385t": "Medina chamada Taba",
+      "r4_mamdud": "Lódãos sem espinhos, acácias de frutos em fileiras, uma sombra estendida (56:28–30); uma árvore em cuja sombra um cavaleiro viaja cem anos (Sahih al-Bukhari 4881).",
+      "r4_mara": "Duas palavras de cor na surata do Altíssimo: o pasto verde de dia e a cor escura à noite.",
+      "r4_nur": "A luz de uma lâmpada em seu vidro, seu óleo e uma estrela brilhante — palavras do versículo da luz.",
+      "r4_qamar": "Dois juramentos: o tema do dia vem do sol e o da noite vem da lua — os dois primeiros versículos da surata do Sol.",
+      "r4_qutuf": "Cachos de fruta ao alcance (69:23, 76:14).",
+      "r4_shajara": "A árvore boa é a palmeira (Sahih al-Bukhari 4698; as-Sa'di, Ibn Kathir): raiz firme, ramos no céu, fruto em todo o tempo.",
+      "r4_suhuf": "As cores daquilo em que o Alcorão foi reunido pela primeira vez: talos de palmeira e finas pedras brancas, com tinta escura. A direção mais calma para leituras longas.",
+      "r4_tayr": "As aves acima deles, na surata da Soberania: o azul do céu sobre a terra aberta.",
+      "r4_tin": "O verde da oliveira e o púrpura do figo — do primeiro versículo da surata do Figo.",
+      "r4_uhud": "A rocha vermelha do monte Uhud sob o céu de Medina.",
+      "r4_zar": "O verde dos rebentos e o ouro das espigas — do último versículo da surata da Vitória.",
+      "r4_zill": "A sombra estendida: o tempo entre a aurora e o nascer do sol (Ibn Kathir, as-Sa'di), com o sol como seu guia.",
+      "role_bg": "fundo",
+      "role_card": "cartão",
+      "role_dot": "pontos",
+      "role_ink": "tinta",
+      "role_primary": "botões",
+      "role_second": "oração",
+      "role_text": "texto"
+    },
+    "ps": {
+      "book_b": "صحیح بخاري {{n}}",
+      "book_m": "صحیح مسلم {{n}}",
+      "d6_from_quran": "له قرآنه",
+      "d6_from_sunnah": "له سنته",
+      "d6_logo": "نښان",
+      "d6_logo_note": "د رڼا یوه لیندۍ چې پر افق راختي، له پنځو لنډو وړانګو سره: سهار (۸۹:۱، ۸۱:۱۸) او په حرا کې د وحې لومړۍ رڼا (صحیح بخاري ۳) رایادوي. په کې د قرآن هېڅ کلمه او د الله هېڅ نوم نشته.",
+      "d6_note_mountains": "سپین، سور او ډېر تور — د یوه آیت درې رنګونه، تر ټولو زیات توپیر سره، د لمر رڼا او کمزورې لیدنې لپاره.",
+      "d6_note_sinwan": "ګاونډي ټوټې چې په یوې اوبو خړوبېږي: د یوې ریښې خرما او یوه یوازې خرما، مالګینه ځمکه چې هیڅ نه زرغونوي، کرنه او انګور. شالید د مالګینې ځمکې رنګ لري، تڼۍ د انګورو، ټکي د سورې خرما، او لمونځ د خرما شین رنګ.",
+      "d6_open_tafsir": "په اپلیکېشن کې یې تفسیر",
+      "d6_points": "په انځور کې پر یوه ټکي ټک وکړئ چې له هغه اخیستل شوی رنګ ووینئ.",
+      "d6_surah": "سورت {{name}}",
+      "d6_why_sub": "هر رنګ د قرآن یا د یوه صحیح حدیث د یوې کلمې په نوم نومول شوی.",
+      "d7_note_taybah": "طابه د مدینې یو نوم دی. دا رنګونه د مدینې د کجورو له لوړو ونو او د هغو له مېوو اخیستل شوي دي.",
+      "directions.sinwan": "د یوې ریښې خرما",
+      "f19": "ولې دا ډیزاین؟",
+      "listen": "واورئ",
+      "r4_anhar": "د ۴۷:۱۵ څلور سیندونه: اوبه، شیدې، څښاک او شات، له لوړې بهېږي.",
+      "r4_asr": "العصر: زمانه — شپه او ورځ (سعدي، ابن کثیر): ورځ چې شپې ته اوړي.",
+      "r4_b3t": "د حرا په سمڅ کې د وحې پیل",
+      "r4_b4084t": "د احد غر",
+      "r4_b4986t": "د ابوبکر په وخت کې د قرآن راټولول",
+      "r4_dhariyat": "د شګو غونډۍ او د باد کرښې — د سورة الذاريات له لومړي آیت څخه.",
+      "r4_duha": "دوه قسمونه، دوه بڼې: د ورځې بڼه له لومړي آیت، د شپې بڼه له دویم آیت.",
+      "r4_fajr": "د سهار وخت: د شپې د پای نیلي رنګ، او د لومړۍ رڼا ګلابي رنګ.",
+      "r4_fulk": "په سمندر کې د غرونو په څېر لوړې بېړۍ — سورة الرحمن: د سمندر شین رنګ او د غرونو په څېر لوړې بادبانې.",
+      "r4_ghaith": "باران او له هغه وروسته شنه ځمکه: د ورېځو شین‌خړ رنګ، د واښو شنه.",
+      "r4_ghar": "په دښته کې د هجرت شپه: ډبرې او شګه، او د سمڅې پر سر ژور شین د شپې اسمان.",
+      "r4_ghuraf": "یو پر بل جوړې شوې لوړې کوټې، چې لاندې یې سیندونه بهېږي (۳۹:۲۰).",
+      "r4_hira": "د غره تیاره ډبره، او د سهار لومړۍ رڼا په هغه سمڅ کې چې وحې پکې پیل شوه.",
+      "r4_ibil": "له څلورو پرله‌پسې آیتونو څلور رنګونه: اوښان، اسمان، غرونه، ځمکه.",
+      "r4_jannatan": "دوه باغونه د سپینو زرو، لوښي یې او هر څه چې پکې دي (صحیح بخاري ۴۸۷۸): تیز شین، دوه جوشېدونکې چینې، خرما او انار.",
+      "r4_kawthar": "یو سیند چې غاړې یې د تشو مرغلرو ګنبدې دي (صحیح بخاري ۴۹۶۴)، اوبه یې له شیدو سپینې.",
+      "r4_khiyam": "د یوې تشې مرغلرې خېمه (صحیح بخاري ۴۸۷۹، مسلم ۲۸۳۸)؛ کلمه «الخیام» (۵۵:۷۲).",
+      "r4_m1385t": "پر مدینه د طابه نوم ایښودل",
+      "r4_mamdud": "بې اغزو بېرې، په پوړونو مېوه لرونکي طلح، غځېدلی سیوری (۵۶:۲۸–۳۰)؛ داسې ونه چې سپور یې په سیوري کې سل کاله ځي (صحیح بخاري ۴۸۸۱).",
+      "r4_mara": "په سورة الأعلى کې د رنګ دوه کلمې: د ورځې شنه څړځای، د شپې تیاره رنګ.",
+      "r4_nur": "په ښیښه کې د څراغ رڼا، د هغه تېل، او یو ځلانده ستوری — د نور آیت کلمې.",
+      "r4_qamar": "دوه قسمونه: د ورځې بڼه له لمر څخه، د شپې بڼه له سپوږمۍ څخه — د سورة الشمس لومړني دوه آیتونه.",
+      "r4_qutuf": "نږدې ځوړند د مېوو وږي (۶۹:۲۳، ۷۶:۱۴).",
+      "r4_shajara": "پاکه ونه خرما ده (صحیح بخاري ۴۶۹۸؛ سعدي، ابن کثیر): رېښه یې ټینګه، ښاخونه یې په آسمان کې، هر وخت مېوه ورکوي.",
+      "r4_suhuf": "د هغو شیانو رنګونه چې قرآن لومړی ځل پرې راټول شو: د کجورې د پاڼو لښتي او نرۍ سپینې ډبرې، له تیاره رنګ سره. د اوږده لوستلو لپاره تر ټولو ارام لوری.",
+      "r4_tayr": "د دوی پر سر مرغان — له سورة الملک څخه: پر خلاصې ځمکې د آسمان شین رنګ.",
+      "r4_tin": "د زیتون شنه رنګ او د انځر ارغواني رنګ — د سورة التين له لومړي آیت څخه.",
+      "r4_uhud": "د مدینې د اسمان لاندې د احد غره سره ډبره.",
+      "r4_zar": "د نویو غوټیو شنه رنګ او د وږو طلایي رنګ — د سورة الفتح له وروستي آیت څخه.",
+      "r4_zill": "غځول شوی سیوری: د سهار او لمر ختو ترمنځ وخت (ابن کثیر، سعدي)، او لمر یې لارښود.",
+      "role_bg": "شالید",
+      "role_card": "کارت",
+      "role_dot": "ټکي",
+      "role_ink": "رنګ (سیاهي)",
+      "role_primary": "تڼۍ",
+      "role_second": "لمونځ",
+      "role_text": "متن"
+    },
+    "uz": {
+      "book_b": "Sahihi Buxoriy {{n}}",
+      "book_m": "Sahihi Muslim {{n}}",
+      "d6_from_quran": "Qurʼondan",
+      "d6_from_sunnah": "Sunnatdan",
+      "d6_logo": "Logotip",
+      "d6_logo_note": "Ufq uzra koʻtarilayotgan nur yoyi va beshta qisqa nur: u tongni (89:1, 81:18) va Hirodagi vahiyning ilk nurini (Sahih al-Buxoriy 3) eslatadi. Unda Qurʼondan biror soʻz ham, Allohning biror ismi ham yoʻq.",
+      "d6_note_mountains": "Oq, qizil va qop-qora — bir oyatdan uch rang, eng yuqori kontrast bilan: quyosh nurida va zaif koʻrish uchun.",
+      "d6_note_sinwan": "Bir suv bilan sugʻoriladigan qoʻshni yerlar: bir ildizdan oʻsgan xurmolar va yolgʻiz bir xurmo, hech narsa unmaydigan shoʻrxok, ekinlar va uzumzorlar. Fon shoʻrxok rangida, tugmalar uzum rangida, nuqtalar qizil xurmo rangida, namoz esa xurmoning yashil rangida.",
+      "d6_open_tafsir": "Ilovadagi tafsiri",
+      "d6_points": "Rasmdagi nuqtaga teging — undan olingan rangni koʻrasiz.",
+      "d6_surah": "{{name}} surasi",
+      "d6_why_sub": "Har bir rang Qurʼon yoki sahih hadisdagi bir soʻz nomi bilan atalgan.",
+      "d7_note_taybah": "Tayba — Madinaning nomlaridan biri. Bu ranglar shahardagi baland xurmo daraxtlari va ularning mevalaridan ilhomlangan.",
+      "directions.sinwan": "Bir ildizdan xurmolar",
+      "f19": "Nega bu dizayn?",
+      "listen": "Tinglash",
+      "r4_anhar": "47:15 dagi toʻrt daryo: suv, sut, ichimlik va asal, balanddan oqadi.",
+      "r4_asr": "Al-Asr: zamon — kecha va kunduz (as-Sa'diy, Ibn Kasir): kunduzning kechaga oʻtishi.",
+      "r4_b3t": "Hiro gʻorida vahiyning boshlanishi",
+      "r4_b4084t": "Uhud togʻi",
+      "r4_b4986t": "Abu Bakr davrida Qur’onning jamlanishi",
+      "r4_dhariyat": "Qum tepalari va shamol chiziqlari — Zoriyot surasining birinchi oyatidan.",
+      "r4_duha": "Ikki qasam, ikki mavzu: kunduzgi mavzu birinchi oyatdan, tungi mavzu ikkinchisidan.",
+      "r4_fajr": "Tong payti: tun oxirining nil rangi va ilk nurning pushti rangi.",
+      "r4_fulk": "Dengizda togʻlardek koʻtarilgan kemalar — Rahmon surasi: dengizning moviyligi va togʻdek baland yelkanlar.",
+      "r4_ghaith": "Yomgʻir va undan keyingi yashil yer: bulutlarning koʻkimtir kulrangi, oʻtlarning yashili.",
+      "r4_ghar": "Choʻldagi hijrat kechasi: qoya va qum, gʻor ustida chuqur moviy tun osmoni.",
+      "r4_ghuraf": "Biri ustiga biri qurilgan baland xonalar, ostidan daryolar oqadi (39:20).",
+      "r4_hira": "Togʻning qora qoyasi va vahiy boshlangan gʻordagi tongning ilk nuri.",
+      "r4_ibil": "Ketma-ket toʻrt oyatdan toʻrt rang: tuyalar, osmon, togʻlar, yer.",
+      "r4_jannatan": "Kumushdan ikki bogʻ, idishlari va undagi hamma narsa (Sahih al-Buxoriy 4878): toʻq yashil, otilib chiquvchi ikki buloq, xurmo va anor.",
+      "r4_kawthar": "Qirgʻoqlari ichi boʻsh marvarid gumbazlaridan iborat daryo (Sahih al-Buxoriy 4964), suvi sutdan oq.",
+      "r4_khiyam": "Bitta ichi boʻsh marvariddan chodir (Sahih al-Buxoriy 4879, Muslim 2838); al-xiyam soʻzi (55:72).",
+      "r4_m1385t": "Madinaning Toba deb atalishi",
+      "r4_mamdud": "Tikansiz sidr, mevalari qator talh, choʻzilgan soya (56:28–30); otliq yuz yil yursa ham soyasidan chiqolmaydigan daraxt (Sahih al-Buxoriy 4881).",
+      "r4_mara": "Aʼlo surasidagi ikki rang soʻzi: kunduzi yashil yaylov, kechasi qoramtir rang.",
+      "r4_nur": "Shishasidagi chiroq nuri, uning yogʻi va porloq yulduz — nur oyatidagi soʻzlar.",
+      "r4_qamar": "Ikki qasam: kunduzgi mavzu quyoshdan, tungi mavzu oydan — Shams surasining dastlabki ikki oyati.",
+      "r4_qutuf": "Yaqin osilgan meva shingillari (69:23, 76:14).",
+      "r4_shajara": "Yaxshi daraxt — xurmo (Sahih al-Buxoriy 4698; as-Sa'diy, Ibn Kasir): ildizi mustahkam, shoxlari osmonda, har doim meva beradi.",
+      "r4_suhuf": "Qur’on ilk bor toʻplangan narsalarning ranglari: xurmo shoxlarining bandlari va yupqa oq toshlar, toʻq siyoh bilan. Uzoq oʻqish uchun eng sokin yoʻnalish.",
+      "r4_tayr": "Ularning ustidagi qushlar, Mulk surasida: ochiq yer uzra osmonning moviyligi.",
+      "r4_tin": "Zaytunning yashili va anjirning binafsha rangi — Tiyn surasining birinchi oyatidan.",
+      "r4_uhud": "Madina osmoni ostidagi Uhud togʻining qizil qoyasi.",
+      "r4_zar": "Yosh nihollarning yashili va boshoqlarning oltin rangi — Fath surasining oxirgi oyatidan.",
+      "r4_zill": "Choʻzilgan soya: tong bilan quyosh chiqishi orasidagi vaqt (Ibn Kasir, as-Sa'diy), quyosh esa unga dalil.",
+      "role_bg": "fon",
+      "role_card": "karta",
+      "role_dot": "nuqtalar",
+      "role_ink": "siyoh",
+      "role_primary": "tugmalar",
+      "role_second": "namoz",
+      "role_text": "matn"
+    }
+  }
+}

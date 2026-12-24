@@ -476,7 +476,7 @@ def no_cross(svg_texts):
 
 def export_web(directions, text, artwork):
     """Publish only design data. Quran text, demo times and reader data stay out of the web manifest."""
-    keys = {"directions.sinwan", "listen", "d6_surah", "f19", "book_b", "book_m",
+    keys = {"directions.sinwan", "listen", "d6_surah", "d6_dirs_sub", "disclaimer", "f19", "book_b", "book_m",
             "d6_from_quran", "d6_from_sunnah", "d6_points", "d6_logo", "d6_logo_note", "d6_why_sub", "d6_open_tafsir"}
     records = {}
     for entry in directions:

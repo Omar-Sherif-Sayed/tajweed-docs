@@ -1,5 +1,7 @@
 # Design
 
+**2026-12-25** · [Design 7 Settings, first launch and F19](../sessions/2026-12-25-design-7-settings.md) on the web. The manifest includes the direction count label and disclaimer in every language. The web loads the coordinates and reference numbers with the explanation page and retrieves the ayahs from the backend.
+
 **2026-12-24** · The [Design 7 web manifest](design-7.json) supplies the 29 palettes, painting points and references, home order, new icons and labels. Build it with `python -I docs/design/prototypes/tools/build_round7.py --data-only` from the docs repository, then `node tools/sync-design.mjs` from the web repository. [Task 08 checks](../sessions/2026-12-24-design-7-web.md).
 
 **2026-12-22** · [Design 7](prototypes/round-7.html) · all 29 day and night paintings for review, with [art log](elements/design-7/paintings/LOG.md) and [checks and rebuild steps](../sessions/2026-12-22-design-7.md). Design 6 remains available for comparison.

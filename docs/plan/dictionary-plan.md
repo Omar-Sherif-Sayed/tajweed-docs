@@ -127,7 +127,7 @@ default, as with the translations; nothing of it goes into GitHub.
   «كل الكتب». Without a page the volume alone is shown.
 - **A long entry is shown in paragraphs** (the author, 2026-12-25): a new line at the source's own line ends and after «.», «؟», «!» once a paragraph has 80 letters, both edges
   even. It is a display only: the text is not touched, and copying gives it as it is. «…» between the halves of a verse is in the source itself.
-- From a word of an ayah to its root: [its own plan](ayah-word-dictionary-plan.md), waiting for the author.
+- From a word of an ayah to its root: [its own plan](ayah-word-dictionary-plan.md), built on 2026-12-26 (1.12.0).
 
 ## 4. The steps
 

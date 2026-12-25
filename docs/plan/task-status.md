@@ -74,6 +74,7 @@ reviewer). Task ids: `P<phase>-<area><n>`, areas **D** data · **B** backend · 
 | P1-A1 … A6 | Bundled Quran database · reader · Media3 playback service · modes and picker · About · tests and device checklist | ☐ |
 | P1-I1 … I6 | The same on iPhone, after Android is accepted | ☐ |
 | P1-B9, P1-W13 | F3: the seek bar, a waveform cut by the ayahs ([plan](seek-bar-plan.md)) | ✔ 2026-12-25 on the backend (1.9.0, `audio_waveform`) and the web; the author's look is left. ☐ Later: EveryAyah's ayah files, the phones |
+| P1-W14 | F2, F3, F16: the mushaf's constant page size, the button to the recited ayah, the index's search (the author, 2026-12-25) | ✔ 2026-12-25 on the web ([session](../sessions/2026-12-25-mushaf-and-index.md)); the author's look is left. ☐ The phones |
 | P1-D6, P1-W9, P1-A7, P1-I7 | F19 "Why this design": content in both languages (§8.10), then the screen on each client | ☐ (after the design is chosen) |
 | P1-Q1 | Eight acceptance checks, tried by hand and recorded | ◐ **the web 2026-11-29** (`docs/quality/p1-q1-web-2026-11-29.md`): 1, 6, 8 ✔; 3 ✔ after the two fixes of 2026-12-01; 2 ⏸ the author; 4, 5 ☐ by hand; 7 Android |
 

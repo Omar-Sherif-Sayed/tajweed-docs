@@ -1,0 +1,23 @@
+# 2026-12-25 · The Arabic dictionary, F52 (Claude)
+
+The author approved [the plan](../plan/dictionary-plan.md): its three tables, the eight books, the download, the tashkeel. Built the same day.
+
+- **Compared first:** the eight whole books beside one or two of OpenITI's copies ([§1.1](../plan/dictionary-plan.md)).
+- **Backend 1.10.0:** the tables, the import (25 files, each SHA-256 and each count checked), the search and four addresses under `/v1/dictionaries`.
+  No text of a book is in GitHub.
+- **Web:** `/dictionary` — one search box, the books with their counts, browsing by letter and root; an entry with the same root in the other books as
+  tabs, the text's size, copy with its source, sharing, printing, the entry before and after. Twenty new texts in the 22 languages; a tile and an icon.
+- **Made faster on the way:** the counts by book were read eight times over; a common word went from about 0.9 to 0.5 s, a usual one to 20 – 90 ms.
+- **Found by the end-to-end tests:** three texts of the seek bar and the index, and the Arabic digits of six others, had been written straight into the
+  generated `src/i18n`, so generating them again removed them. They are in `tools/extra-texts.json` now, and nothing older differs.
+
+| Check | Result |
+| --- | --- |
+| The stored texts beside the files | 42,572 of 42,572 the same |
+| Backend | 111 unit tests; 55 integration tests, one corrected (it counts the migrations) and passed again; style and Javadoc clean |
+| Web | lint clean, 127 unit tests, build 782.58 kB first load |
+| End-to-end | 23 tests, all passed; two are new. The seek bar's test failed at first, for the lost texts above |
+| 22 languages on a phone | the search and an entry, 44 views; browsing, 44 views: no finding after a one-pixel overflow was fixed |
+
+Tried on a private database and a private copy of both applications, removed afterwards. **Not checked:** the author's own database (his restart with
+`DICTIONARY_IMPORT_ON_START=true` is left), the texts beside the printed books, a real phone, a screen reader, the texts by native readers.

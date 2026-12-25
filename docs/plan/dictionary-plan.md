@@ -1,6 +1,7 @@
-# The Arabic dictionary (proposed F52) — the plan, waiting for the author
+# The Arabic dictionary (F52) — the plan
 
-**Status: ⏸ 2026-12-25 — written for his approval; no code, no table yet.** He asked for «معجم اللغة العربية كاملاً ب search بكل شيء» and
+**Status: ✔ 2026-12-25 — approved by the author and built on the backend (1.10.0) and the web.** His words: «موافق على المعجم - وموافق انها
+تنزل وتستخدم بالتشكيل». ⚠ The tashkeel's rights (§5) are settled before the public release. He asked for «معجم اللغة العربية كاملاً ب search بكل شيء» and
 chose to start with it («أبدأ بالمعجم»). Sources and rights: [the record](../data-sources/dictionary-lessons-hosting-2026-12-25.md), §1.
 
 ## 1. What was checked
@@ -21,7 +22,25 @@ The files come from [khizanat-almaajim](https://github.com/samt-qa/khizanat-alma
 - 42,573 entries, 43.6 million characters. The second site is `arabiclexicon.hawramani.com`; thirteen of the fifteen pages opened. The measure is runs of eight words.
 - Of the ayahs not found, those looked at (four a book) are other readings («وقتت», «بالوادي», «بسطان») or other spellings, not mistakes of the copy.
 - The project states its own limits ([`QUALITY.md`](https://github.com/samt-qa/khizanat-almaajim/blob/main/docs/QUALITY.md)): the roots of القاموس are inferred, by the tool, and some are wrong.
-- ⚠ **These are samples.** The full comparison is the first step below.
+- These were samples; the whole books follow.
+
+### 1.1 The whole books beside OpenITI's copies (2026-12-25)
+
+Runs of four words, without tashkeel: how much of our copy is found in one or in either of two other copies.
+
+| Book | One copy | Either of two | Entries under half |
+| --- | --- | --- | --- |
+| لسان العرب | 91.75% | 99.79% | 3 (14 words) |
+| القاموس المحيط | 98.42% | 99.86% | 2 (9 words) |
+| الصحاح | 99.66% | – | 0 |
+| مقاييس اللغة | 99.03% | – | 2 (83 words) |
+| المصباح المنير | 79.94% | 90.88% | 23 (434 words): the other copies' brackets and spelling differ |
+| مختار الصحاح | 96.39% | 97.81% | 13 (143 words), mostly cross references |
+| المفردات | 90.64% | 91.36% | 8 (118 words): references of ayahs written into one copy |
+| النهاية | 94.74% | 99.76% | 0 — the 76.2% above was the comparison site's edition, not our copy |
+
+- Equal to another digital copy is **not** checked against the printed book; copies may share a mistake.
+- لسان العرب 1193 (هرث) has no text in the source: left out. **42,572 entries** are kept, every stored text equal to its file.
 
 ## 2. The tables (backend 1.10.0)
 
@@ -46,10 +65,12 @@ default, as with the translations; nothing of it goes into GitHub.
 
 ## 4. The steps
 
-1. The full comparison of the eight books with OpenITI's copies (a download of its files for these books), and the counts.
-2. Backend: tables, import, search, tests. 3. Web: the pages, the 22 languages, tests. 4. The other 45 books, a few at a time.
+1. ✔ The full comparison (§1.1). 2. ✔ Backend. 3. ✔ Web. 4. ☐ The other 45 books, a few at a time. ☐ The phones.
 
-## 5. For the author
+**To load the books:** start the backend once with `DICTIONARY_IMPORT_ON_START=true`. It downloads the 25 files, checks them and writes them in the
+background: one to three minutes, about 160 MB in the database. Until then the page says the books are not loaded.
+
+## 5. What the author was asked (approved 2026-12-25)
 
 1. **The tables and the plan.** 2. **The eight books**, or others among the [53](https://github.com/samt-qa/khizanat-almaajim/blob/main/docs/SOURCES.md).
 3. ⚠ **The tashkeel.** The project says the tashkeel and page numbers of a modern edition belong to its editor or publisher, and gives no

@@ -2986,6 +2986,10 @@
       "search"
     ],
     [
+      "feature.f52",
+      "lexicon"
+    ],
+    [
       "nav.mosques",
       "pin"
     ],
@@ -3070,6 +3074,7 @@
     "pencil": "<svg viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'><path d='M4 16L16 4Q18 2 20 4Q22 6 20 8L8 20L3 21Z M14 6L18 10 M13 20H21'/></svg>",
     "kite": "<svg viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'><path d='M12 2L20 8L12 17L4 8Z M12 17C11 21 17 18 16 22 M9 8L12 6L15 8'/></svg>",
     "coins": "<svg viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'><path d='M3 12a6 6 0 1 0 12 0a6 6 0 1 0 -12 0 M13 5a7 7 0 1 1 2 14 M7 12H11'/></svg>",
+    "lexicon": "<svg viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'><path d='M7 3H19V21H7A2 2 0 0 1 5 19V5A2 2 0 0 1 7 3Z M5 19A2 2 0 0 1 7 17H19 M10 7H15 M10 11H13'/></svg>",
     "volumes": "<svg viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'><path d='M3 4H7V20H3Z M10 6H13V20H10Z M15 5L18.5 4L22 19L18.5 20Z'/></svg>"
   },
   "texts": {

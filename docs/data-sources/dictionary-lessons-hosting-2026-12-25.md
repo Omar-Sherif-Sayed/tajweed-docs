@@ -6,7 +6,7 @@ free material on YouTube, SoundCloud and the web can be shown, for example Sheik
 written out as text. **Nothing here is decided or built**: the proposals wait for his answer. Read by Claude on 2026-12-25;
 ☐ marks what was not checked. This is not legal advice.
 
-## 1. The dictionary (proposed as F52)
+## 1. The dictionary (proposed as F52 — approved and built the same day: [the plan](../plan/dictionary-plan.md))
 
 | Source | What | Rights | Use |
 | --- | --- | --- | --- |

@@ -96,7 +96,7 @@ POINTS = {
 # groups are only on «all sections».
 TILES = [("nav.quran", "book"), ("nav.recitation", "ear"), ("nav.prayer", "shadow"), ("feature.f12", "hand"),
          ("nav.qibla", "kaaba"), ("nav.misbaha", "ex-misbaha"), ("feature.f6", "madd"), ("feature.f23", "ex-dua"),
-         ("feature.f14", "sheet"), ("nav.hadith", "qalam"), ("nav.radio", "radio"), ("nav.search", "search"),
+         ("feature.f14", "sheet"), ("nav.hadith", "qalam"), ("nav.radio", "radio"), ("nav.search", "search"), ("feature.f52", "lexicon"),
          ("nav.mosques", "pin"), ("nav.hijri", "ex-cal"), ("nav.virtues", "mark"), ("nav.islamicDays", "marked-day"),
          ("feature.f39", "d3-names"), ("feature.f48", "d3-pnames"), ("nav.hifz", "d3-hifz"), ("nav.khatma", "progress"),
          ("nav.notes", "pencil"), ("nav.tracker", "sun"), ("nav.kids", "kite"), ("nav.zakat", "coins"),
@@ -415,6 +415,7 @@ HOME_PATHS = {
     "pencil": "M4 16L16 4Q18 2 20 4Q22 6 20 8L8 20L3 21Z M14 6L18 10 M13 20H21",
     "kite": "M12 2L20 8L12 17L4 8Z M12 17C11 21 17 18 16 22 M9 8L12 6L15 8",
     "coins": "M3 12a6 6 0 1 0 12 0a6 6 0 1 0 -12 0 M13 5a7 7 0 1 1 2 14 M7 12H11",
+    "lexicon": "M7 3H19V21H7A2 2 0 0 1 5 19V5A2 2 0 0 1 7 3Z M5 19A2 2 0 0 1 7 17H19 M10 7H15 M10 11H13",
     "volumes": "M3 4H7V20H3Z M10 6H13V20H10Z M15 5L18.5 4L22 19L18.5 20Z",
 }
 

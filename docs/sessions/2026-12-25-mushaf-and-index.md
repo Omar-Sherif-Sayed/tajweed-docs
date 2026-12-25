@@ -21,3 +21,6 @@ The author restarted his backend: the seek bar works on his machine. He asked fo
 repositories. Restored into a temporary container: 45 tables, the same rows. ⚠ The same disk as Docker, with 3.5 GB free on that day.
 
 **Not checked:** a real phone, a screen reader, other browsers.
+
+**Later the same day.** The database is copied by hand, not by a daily task (the author). His questions on an Arabic dictionary, free
+lessons and going online: [what was found](../data-sources/dictionary-lessons-hosting-2026-12-25.md), waiting for his answers.

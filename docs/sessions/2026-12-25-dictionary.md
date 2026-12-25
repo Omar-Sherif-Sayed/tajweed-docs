@@ -19,5 +19,11 @@ The author approved [the plan](../plan/dictionary-plan.md): its three tables, th
 | End-to-end | 23 tests, all passed; two are new. The seek bar's test failed at first, for the lost texts above |
 | 22 languages on a phone | the search and an entry, 44 views; browsing, 44 views: no finding after a one-pixel overflow was fixed |
 
-Tried on a private database and a private copy of both applications, removed afterwards. **Not checked:** the author's own database (his restart with
-`DICTIONARY_IMPORT_ON_START=true` is left), the texts beside the printed books, a real phone, a screen reader, the texts by native readers.
+Tried on a private database and a private copy of both applications, removed afterwards.
+
+**On the author's computer the same evening:** he restarted his backend with the switch on; the eight books were in after 1 minute 51 seconds, every count
+right, and the three end-to-end tests passed on his own site. He first saw «the books are not loaded»: the page was opened during the import, and the
+answer was allowed to stay in the browser for an hour. Now nothing is kept until every book is there, and the web asks for the books again after a minute.
+The switch is off again in `application.properties`; the books stay.
+
+**Not checked:** the texts beside the printed books, a real phone, a screen reader, the texts by native readers.

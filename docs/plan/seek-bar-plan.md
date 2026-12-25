@@ -1,8 +1,8 @@
-# The seek bar — a waveform cut by the ayahs (for the author's approval, 2026-12-11)
+# The seek bar — a waveform cut by the ayahs (approved 2026-12-11 and 2026-12-25; built 2026-12-25)
 
 The author chose (2026-12-09 / 12-11): a bar like SoundCloud's waveform, cut into one segment per ayah, each as long as
 the ayah lasts — «موافق علي الجدول الجديد». This file lists what is built, the exact table and the two points still
-his to approve. Nothing is built yet.
+his to approve. **Built on 2026-12-25: §7.**
 
 ## 1. What the visitor sees
 
@@ -19,7 +19,7 @@ The browser cannot: it would have to download and decode the whole file (al-Baqa
 before drawing. The server reads each surah file once, keeps only the loudness — about 10 bytes a second — and serves it
 to every visitor.
 
-## 3. The table (Flyway 1.8.0, `reciter` module)
+## 3. The table (Flyway 1.9.0, `reciter` module)
 
 `audio_waveform` — the loudness of one surah file of one recitation:
 
@@ -77,3 +77,33 @@ takes, and what exactly it does.
   MP3 decoding is hundreds of times faster than real time on one core — al-Baqarah (about 2 hours of recitation) a few
   seconds of CPU; the time is the download itself (131 MB). One file at a time, so the server is never loaded by it.
 - Letter 07b tells mp3quran about this reading.
+
+## 7. As built (2026-12-25, the author: «تمام موافقة ثبتة وأبدأ»)
+
+**What differs from the plan above:**
+
+- **The backend downloads, not ffmpeg.** It passes the file to ffmpeg as it arrives; ffmpeg is allowed no address and no file
+  (`-protocol_whitelist pipe`). One request gives the file, its size and its ETag, and half a file is a failure, never a short surah.
+- **A third answer:** `200` with `UNAVAILABLE` where there is nothing to read (EveryAyah, ffmpeg missing) or a file failed in the last hour.
+  The client keeps the plain bar.
+- A played surah's file is compared with its source again after 30 days (`updated_at` = the last comparison), and read again only if it changed.
+- A recitation without timings has the wave in one piece; a range shows only the range.
+- **The bar runs in the page's direction**: from the right in Arabic, like the ayahs of the mushaf.
+- Ayahs stand apart where a segment has 8 pixels on average; al-Baqarah's 286 run on, and the ayah is named under the pointer.
+- Keys: arrows 5 seconds, Page Up / Down an ayah, Home, End.
+
+**Measured on the author's machine** (al-Husary's murattal, real mp3quran files):
+
+| Surah | Sound | File | Read in | Kept |
+| --- | --- | --- | --- | --- |
+| Al-Fatihah (recitation 5) | 56 s | 0.9 MB | 1.6 s | 569 bytes |
+| Al-Baqarah (recitation 5) | 3 h 19 min | 191 MB | 35 s, download included | 120 kB |
+
+ffmpeg took 18 to 34 MB of memory. Its last timing (3:19:16) and the file's length (3:19:17) agree.
+
+**ffmpeg on the author's machine:** 9.1 «essentials» (gyan.dev), in `C:\Programming\Programs\ffmpeg-9.1-essentials_build` (330 MB unpacked), on the user's
+`PATH`. `winget install` failed on GitHub's certificate (AGENTS.md §1), so the same file was downloaded with certificate checks on and its SHA-256 compared with
+winget's. ⚠ IntelliJ must be closed completely and opened again to see it.
+
+**Left:** ☐ the size of the Docker image with ffmpeg (the image was not built) · ☐ EveryAyah's ayah files, after its answer · ☐ letter 07b, which tells
+mp3quran of this reading, is not sent yet · ☐ the phones.

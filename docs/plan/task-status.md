@@ -73,6 +73,7 @@ reviewer). Task ids: `P<phase>-<area><n>`, areas **D** data · **B** backend · 
 | P1-W1 … W8 | Home and language · reader · search · resilient audio engine · recitation modes · reciter picker · About / sources / privacy · tests | ◐ 2026-11-26 (`tajweed-frontend` 00b7527): **W1, W3 – W6, W8 ✔**; W2 ✔ by surah and **✔ the printed pages 2026-11-26** (two pages as design 3, Amiri Quran), **✔ the printed look 2026-11-27** (ornament, tabs, bands, margin labels, opening pages); **✔ the King Fahd QCF V1 letter shapes 2026-11-27**; W7 ✔ About, Sources, report a mistake, **✔ the privacy page 2026-11-27** |
 | P1-A1 … A6 | Bundled Quran database · reader · Media3 playback service · modes and picker · About · tests and device checklist | ☐ |
 | P1-I1 … I6 | The same on iPhone, after Android is accepted | ☐ |
+| P1-B9, P1-W13 | F3: the seek bar, a waveform cut by the ayahs ([plan](seek-bar-plan.md)) | ✔ 2026-12-25 on the backend (1.9.0, `audio_waveform`) and the web; the author's look is left. ☐ Later: EveryAyah's ayah files, the phones |
 | P1-D6, P1-W9, P1-A7, P1-I7 | F19 "Why this design": content in both languages (§8.10), then the screen on each client | ☐ (after the design is chosen) |
 | P1-Q1 | Eight acceptance checks, tried by hand and recorded | ◐ **the web 2026-11-29** (`docs/quality/p1-q1-web-2026-11-29.md`): 1, 6, 8 ✔; 3 ✔ after the two fixes of 2026-12-01; 2 ⏸ the author; 4, 5 ☐ by hand; 7 Android |
 

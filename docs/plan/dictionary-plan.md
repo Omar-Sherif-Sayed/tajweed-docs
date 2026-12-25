@@ -56,12 +56,14 @@ default, as with the translations; nothing of it goes into GitHub.
 ## 3. The search and the page
 
 - One box: a root, a word, a sentence, with or without tashkeel, in all the books or chosen ones. Order: the root, then the entry's
-  title, then inside the text with the words tinted. «ال», the hamza's shapes and ة/ه do not matter.
+  title, then inside the text with the words tinted; there, the entries of the root the word may come from are first (2026-12-25). «ال», the hamza's shapes and ة/ه do not matter.
 - An entry: the whole text, the book, its author, volume and page; the same root in the other books as tabs; copy with its source;
   the entry before and after; report a mistake. An inferred root says so.
 - Browsing by letter, then root. The interface in the 22 languages; the books in Arabic.
 - An ayah inside an entry is shown as the book has it, not dressed as the mushaf, with a note that a book may quote another reading.
-- Later: from a word of an ayah to its root. It needs a source for the roots of the Quran's words; we have none.
+- Later: from a word of an ayah to its root. A source was found on 2026-12-25: the [Quranic Arabic Corpus](https://corpus.quran.com/download/)
+  (Kais Dukes), corrected in [quran-morphology](https://github.com/mustafa0x/quran-morphology). ☐ Its licence is the GNU GPL with terms of its own: to be read
+  before it is used.
 
 ## 4. The steps
 

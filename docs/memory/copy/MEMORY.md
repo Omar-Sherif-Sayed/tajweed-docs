@@ -1,3 +1,4 @@
 - [Tajweed working agreement](tajweed-working-agreement.md) — plan-ask-code, accuracy rules, commits as him, memory copy in docs/memory with every commit, design rules
 - [Frontend port 4201](frontend-port.md) — never commit the author's --port 4201 (24201 is the fallback) in package.json; strip before, restore after
 - [ChatGPT collaboration](chatgpt-collaboration.md) — Claude tech lead, ChatGPT senior dev; Handoff/Tajweed board, tasks, memories
+- [Backend run by me](backend-run-by-agent.md) — I run and restart his backend (8080) with tools/run-backend.ps1; he is often on his phone

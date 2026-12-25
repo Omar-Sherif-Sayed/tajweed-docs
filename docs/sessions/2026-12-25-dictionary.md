@@ -26,4 +26,12 @@ right, and the three end-to-end tests passed on his own site. He first saw «the
 answer was allowed to stay in the browser for an hour. Now nothing is kept until every book is there, and the web asks for the books again after a minute.
 The switch is off again in `application.properties`; the books stay.
 
+**After his look, the same night («ابدأ بالإصلاح»):** «غفار» showed «أزر» first and «غفر» fourth; «رحمن» had its root at place 158. Among the entries
+that have the word in their text, those of the root it may come from are first now: the three roots found in the most entries. No table changed.
+Measured on 164 words and the roots expected for them, 80 of them added after its first draft: the expected root first in 139 (31 before), on the
+first page in 153 (84 before); the other 11 words are in no entry of their root. One moved down, from 7 to 8. Middle time 35 ms, longest 339 ms. The
+editions' years are in Arabic digits, and the credit reads in order. 125 unit and 56 integration tests, 127 unit and 24 end-to-end tests of the web: passed.
+
+**His new rule that night:** the agent runs and restarts his backend, by `tools/run-backend.ps1` of the backend; tried twice, the waves went on by themselves.
+
 **Not checked:** the texts beside the printed books, a real phone, a screen reader, the texts by native readers.

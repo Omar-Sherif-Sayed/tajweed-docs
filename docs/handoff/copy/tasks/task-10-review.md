@@ -41,3 +41,24 @@ Not repeated by me: 768 and 1440 in every language, all of the night views, the 
 3. The compass says «شمال» (and the word of each language) instead of «N». In the calendar on a phone the Gregorian day fits on one line in more languages.
 
 **Next:** 10C, after the author has seen 10B. It has two additions, see `task-10.md`.
+
+## 10C · 2026-12-25 · done by Claude
+
+ChatGPT is paused until its quota renews (the author), so Claude wrote this group and checked it himself; there was no second reviewer.
+
+- **Look:** the fourteen templates use the shared title, section, row, number, grid and chip. A box stays around a dhikr, a hadith, the result of Zakat and the
+  letters. Texts, links, credits, licences and actions are as before.
+- **Names:** `tools/date-names.mjs` copies the month and day names of Hausa, Pashto and Uzbek from Node's CLDR 48; `shared/utils/dates.ts` is the one door for
+  dates. CLDR has two wrong Hijri months in Pashto («جماعه II»): it takes the Arabic names, from the same data.
+- **Empty chapters:** the 26 have nothing under them either; they are not offered, and an address opened directly says «no results».
+- **Older faults fixed:** the dhikr counter covered the button above it; the numbers of a hadith's benefits were «1. 2.» in Arabic.
+
+| Check | Result |
+| --- | --- |
+| Lint · unit tests · build | Clean · 111 passed · 769.84 kB first load (+2.65 kB for the names and the date helper) |
+| End-to-end on 4201 | 18 passed, two of them new |
+| 18 pages in the 22 languages at 375, by day | 396 views, no finding: width, clipping, elements outside, raw keys, page errors |
+| 11 pages in ar, de, ur, ja, ru at 768 and 1440, at night | 110 views, no finding, console errors included |
+| By eye | Every page in Arabic at 1280 by day and 375 at night; the dates of the 22 languages; Pashto, Hausa, Uzbek, Urdu and German on a phone |
+
+Not checked: a full keyboard walk, contrast (no new colours), a real phone, a screen reader, other browsers.

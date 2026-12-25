@@ -19,4 +19,5 @@ whose checks passed (the author, 2026-12-21; no co-author line). The other proje
 Design 7 is the only design we continue (the author, 2026-12-23): approved 2026-12-24 with its icons and the web plan; Angular in tasks 08 – 10, ChatGPT codes, Claude reviews.
 The history of tajweed-docs was rewritten 2026-12-23 (private name removed): never bring back a commit from the old one;
 a private bundle of it is in `ai-agent-workspace\Tajweed\git-backups\`.
+2026-12-25: ChatGPT paused until its quota renews (the author) — Claude does the tasks himself until he says it is back.
 Related: [[tajweed-working-agreement]].

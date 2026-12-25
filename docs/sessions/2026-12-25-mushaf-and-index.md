@@ -17,4 +17,7 @@ The author restarted his backend: the seek bar works on his machine. He asked fo
 | End-to-end | 21 passed; the test with the button passed again after its last change |
 | 22 languages on a phone | the index and three searches, 88 views: no finding |
 
+**The database's copy** (the author asked for one afterwards): `tools/backup-db.ps1` and `restore-db.ps1` of the backend, three copies kept outside the
+repositories. Restored into a temporary container: 45 tables, the same rows. ⚠ The same disk as Docker, with 3.5 GB free on that day.
+
 **Not checked:** a real phone, a screen reader, other browsers.

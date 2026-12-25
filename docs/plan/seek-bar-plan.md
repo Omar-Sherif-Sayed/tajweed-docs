@@ -108,8 +108,8 @@ winget's. ⚠ IntelliJ must be closed completely and opened again to see it.
 **All the recitations, in batches** (the author, 2026-12-25: «كمل علي كل السور … قسمهم»; this replaces «never every moshaf at once» above). A script asks the
 author's own backend for one surah after another, ten recitations a batch; what is kept is answered at once, so it can stop and go on another day. No sound
 is written to the disk: it passes through memory to ffmpeg. Measured: recitation 1 (al-Minshawi) whole in 11 minutes, 114 surahs; about 14 kB kept a surah.
-For the 299 recitations, estimated from the size of surah Ya-Sin in 251 of them: about 500 GB downloaded, a day and a half or two without a stop, about
-0.4 GB in the database. ⚠ Letter 07b says a file is read when it is first played: it must be corrected before it is sent.
+For the 299 recitations, estimated from the size of surah Ya-Sin in 251 of them: about 500 GB downloaded, about
+0.4 GB in the database, and about three days without a stop (393 surahs, 6.9 GB in the first full hour). The author agreed («كمل كلهم»). ⚠ Letter 07b says a file is read when it is first played: it must be corrected before it is sent.
 
 **Left:** ☐ the size of the Docker image with ffmpeg (the image was not built) · ☐ EveryAyah's ayah files, after its answer · ☐ letter 07b, which tells
 mp3quran of this reading, is not sent yet · ☐ the phones.

@@ -27,6 +27,15 @@ After each group: commit, push, write `task-10-report.md` (one part per group) a
 - One shared style per piece (title, section, row), not the same classes repeated in 25 files; and one rule for the page width in
   `main-layout.scss` instead of a list of `:has(> tj-…)`.
 
+## Added to 10C (Claude, 2026-12-25)
+
+1. **Month and day names in Hausa, Pashto and Uzbek.** Chrome shows them in English, or as «M12 25» in Uzbek. Node's own data (CLDR) has all three: check it with
+   `Intl.DateTimeFormat.supportedLocalesOf`. Take the Gregorian and Hijri month names and the weekday names from it with a small script, never by hand
+   and never translated by you, and use them only where the browser lacks the language. Pashto also needs its own digits. Keep `intlLocale` the
+   one door; the prayer times and calculations do not change. Check in Chrome that a date in the other 19 languages is the same before and after.
+2. **Empty hadith chapters.** 26 of HadeethEnc's 493 categories have no hadith (`hadithCount` 0) and open an empty page. Do not offer them as a link, unless
+   chapters under them do have hadiths. An address opened directly says that there is none.
+
 ## Must not be touched
 
 The Quran text; the printed pages (15 lines, frame, fonts); the player's behaviour; the search's results; tashkeel rules; every credit, licence and

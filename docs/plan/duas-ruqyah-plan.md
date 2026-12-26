@@ -1,6 +1,6 @@
 # F23 duas and F38 ruqyah — the plan (2026-12-26)
 
-**Status: ✔ step 1 done 2026-12-26 (§8): the PDFs are read. ☐ Waiting for the author's answers (§8, end). No code and no table has been made.** The author approved
+**Status: ✔ built 2026-12-26 on the backend and the web (§9). ☐ The author's sample against his printed copy, and the line about the doctor.** The author approved
 using al-Qahtani's book on 2026-12-26, asked for this plan, and then said «نزلهم» to the download.
 
 ## 1. The book, and where its text can come from
@@ -18,8 +18,8 @@ does not list a book by this name.** It has:
 So the duas have an official digital text. **The ruqyah's official text is in the original book**, not in an abridgement.
 ☐ Whether the ruqyah of his printed copy is the same text, shortened, is known only by comparing.
 
-Not used: `archive.org` item `lis_adh08`, which a search offers as this book, is another edition with a translation: its text layer is not
-the Arabic book. Copies on other book sites do not say where they come from.
+`archive.org` item `lis_adh08` holds the Arabic book too (`lis_adh0807.pdf`, the 1408H edition; corrected 2026-12-26): an older, shorter edition, used only to
+compare with. Copies on other book sites do not say where they come from.
 
 ## 2. The rights
 
@@ -109,3 +109,24 @@ Downloaded from `cdn.binwahaf.com` over HTTPS into the private folder `ai-agent-
    notice, printed in the original it abridges and in the author's copy (recommended). The page would name the edition, and the Presidency as its publisher.
 2. The ruqyah: ask the Sheikh's site for the digital text of «العلاج بالرقى» and wait (recommended), or read the 124 pages by machine and have every page compared by a person before it is shown?
 3. The line about the doctor (§7, 5) waits with the ruqyah.
+
+## 9. The texts found and built (2026-12-26; the author: «ابدأ», and another copy with the whole text rather than pictures or a letter)
+
+**Both books have a whole digital text** in al-Maktaba al-Shamela, page for page as the print: the duas ([30900](https://shamela.ws/book/30900), the 21st edition, 1430H)
+and the ruqyah ([96469](https://shamela.ws/book/96469), «العلاج بالرقى من الكتاب والسنة», مطبعة سفير، الرياض). No letter and no reading of pictures is needed. The permission followed is the
+Sheikh's own notice (§2, §8). The saved pages stay in the private folder.
+
+| | Duas | Ruqyah |
+| --- | --- | --- |
+| Chapters · items · footnotes | 6 · 215 (149 numbered duas: 48 from the Quran, 101 from the Sunnah) · 165 | 19 · 170 · 133 |
+| Quran passages (shown from Tanzil) · counts | 53 · 1 | 29 · 2 |
+| Compared with | the official PDF: duas 49 – 149 letter for letter, the references of 7 – 48 by eye | the 1408H edition and the scans of the original, word by word |
+| Vowels against حصن المسلم | 761 shared words, 2 differ | 449 shared words, none differs |
+
+- **Corrections of the digital text** — a wrong vowel, a missing letter, a stray bracket: each is listed in the file's `corrections` with its page. One is a number: the footnote of 25:74 has
+  84 in the digital text and 74 in the official PDF.
+- **Differences between editions, left as the 1430H edition has them:** dua 80 (the PDF of 2025 is without a sentence), 104 (a spelling), 127 («كفرة الذين»).
+- A count is given to a text only when the book states one count for it.
+- Built: the five tables of §4 as approved, migrations 1.14.0 and 1.14.1, `GET /v1/duas/books` and `/v1/duas/books/{code}/chapters/{number}`; the web's `/duas` and `/ruqyah` in the 22 languages.
+
+**☐ Left:** the author compares a sample with his printed copy (20 duas and the ruqyah); the line about the doctor (§7, 5); a student of knowledge reads the ruqyah before the public release.

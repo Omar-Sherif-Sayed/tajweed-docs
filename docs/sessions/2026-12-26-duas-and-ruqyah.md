@@ -21,3 +21,6 @@ The author: «ابدأ» to the duas; for the ruqyah, another copy with its whol
 | Not done | the comparison with his printed copy; a reading by a student of knowledge; the other languages were not looked at one by one |
 
 The tests' database now allows 300 connections: with more than ten test contexts of ten connections each, one test had failed for lack of one.
+
+**GitHub's check of the backend had failed since 1.11.0 (2026-12-25)**, unseen until now: on Linux a program that is ended has its output closed under its reader, so a recording that stopped arriving
+was reported with another message than the one the test expects. Corrected in `SurahAudioReader`; the build step passes there again.

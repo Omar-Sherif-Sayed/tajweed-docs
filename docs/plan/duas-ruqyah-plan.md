@@ -1,7 +1,7 @@
 # F23 duas and F38 ruqyah — the plan (2026-12-26)
 
-**Status: ☐ waiting for the author's answers (§7). No code, no table and no file has been made.** The author approved
-using al-Qahtani's book on 2026-12-26 and asked for this plan.
+**Status: ✔ step 1 done 2026-12-26 (§8): the PDFs are read. ☐ Waiting for the author's answers (§8, end). No code and no table has been made.** The author approved
+using al-Qahtani's book on 2026-12-26, asked for this plan, and then said «نزلهم» to the download.
 
 ## 1. The book, and where its text can come from
 
@@ -85,3 +85,27 @@ them from their place in that book. They are few, so this is not a substitute fo
 3. The five tables of §4?
 4. The text in the public `tajweed-backend`, as for حصن المسلم, if the rights page allows it (recommended), or in the database only?
 5. The line about the doctor on the ruqyah page?
+
+## 8. What the PDFs gave (step 1, 2026-12-26; the author: «نزلهم»)
+
+Downloaded from `cdn.binwahaf.com` over HTTPS into the private folder `ai-agent-workspace\Tajweed\books\qahtani-2026-12-26` (never into a repository).
+
+| File | Pages | SHA-256 | Its text | Its rights page |
+| --- | --- | --- | --- | --- |
+| «الدعاء من الكتاب والسنة» | 105 | `42b6dcafb19f46c7d0d5870db0afc77f96ca8dc683f786b38d5a42a9e8967c96` | **Real text with fonts**; its letters are coded, so a decoder is needed, as for حصن المسلم | ⚠ **It has none.** It was made by «رئاسة الشؤون الدينية بالمسجد الحرام والمسجد النبوي», its publications department |
+| The original, volume 1 | 468 | `5d246a849c15ae1583e16472883e944b0d31bd86bcd7a12a51d6efabf27c6df5` | Pictures of pages | 3rd printing, Shaban 1422H: «حقوق الطبع محفوظة للمؤلف، إلا لمن أراد طبعه وتوزيعه مجانًا، بدون حذف أو إضافة أو تغيير، فله ذلك وجزاه الله خيرًا» |
+| volume 2 | 404 | `652f6bc620f71047bb53d80b03fb75bbcc232c4851144369dd545a725b0eeef7` | Pictures | not opened |
+| volume 3 (the duas) | 362 | `f8afb57796526ea57fd831ded55262302a562063ba909ed5499de5d5b78184c3` | Pictures | not opened |
+| volume 4 (**the ruqyah**, pages 1215 – 1338, then the indexes) | 291 | `ca3c0b0b46885f0cb01ca914ef729c7b195977824bbedf5acd56aead578360b2` | **Pictures**; the text behind them is a machine's reading in Latin letters, of no use | the same notice as volume 1 |
+
+- **The duas can be taken without typing.** The Sheikh's introduction says the book is his abridgement of the original's part on duas. Its parts: فضل الدعاء · آداب الدعاء وأسباب
+  الإجابة · أوقات وأحوال وأماكن يُستجاب فيها الدعاء · الدعاء من الكتاب والسنة. The ayahs in it are drawn with the King Fahd Complex's page fonts; ours come from Tanzil in any case (§3, 5).
+- **The ruqyah cannot, yet.** §3 says to stop at pictures and ask. The original's list of the Sheikh's books names a separate «العلاج بالرقى من الكتاب والسنة»;
+  the official site's list does not have it.
+
+**Questions:**
+
+1. The duas first: the text decoded from this PDF, with the five tables of §4, in the public backend as for حصن المسلم? The PDF is silent on rights; the permission followed would be the Sheikh's own
+   notice, printed in the original it abridges and in the author's copy (recommended). The page would name the edition, and the Presidency as its publisher.
+2. The ruqyah: ask the Sheikh's site for the digital text of «العلاج بالرقى» and wait (recommended), or read the 124 pages by machine and have every page compared by a person before it is shown?
+3. The line about the doctor (§7, 5) waits with the ruqyah.

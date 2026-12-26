@@ -53,7 +53,11 @@ decision: the `sunnah_*` tables belong to sunnah.com's sync, so they would get t
 ## 5. Order proposed
 
 1. ✔ **al-Zajjaj and al-Khattabi**, 2026-12-27: `dua_*` tables, a private folder read at start (`NameBookImport`), never GitHub.
-2. ☐ **Next, after his yes to the download:** al-Nawawi's «الأذكار» (1.1 MB) beside «حصن المسلم».
+2. ◐ al-Nawawi's «الأذكار» beside «حصن المسلم» (his yes to the download, 2026-12-27). **The text is ready in the private folder; the tables wait for his yes.**
+   - *Edition:* the six copies at OpenITI were compared; the base is Shamela 13566 (ed. Muhyi al-Din Mistu, Dar Ibn Kathir, 1410 / 1990; 1.4 MB, SHA-256 `e46e7e59…`), whose pages match the print. No copy has tashkeel.
+   - *Corrected:* 242 slips of the copy (broken words, wrong names, words fallen out of a hadith or dua), each only where other copies agree against it, and 12 places in or around an ayah. A reading that makes sense stays as this edition has it. Every change is written in the file. Left out: the editor's preface, notes and takhrij.
+   - *Result:* `adhkar-nawawi.json`, 359 chapters in 23 parts, 1,507 passages, the hadiths numbered 1 – 1091 (162 twice, as in the copy), 298 passages of the Quran, each found in the mushaf. Scripts: `tools/adhkar_fix.*`, `adhkar_quran.json`, `build_adhkar.py`, `check_adhkar.py` there.
+   - *Tables, waiting for his yes:* `dua_book.kind` also allows `ADHKAR`; a new nullable column `dua_chapter.part text`. «حصن المسلم» keeps its own tables.
 3. Malik's Muwatta (1.3 MB) and al-Darimi (1.6 MB).
 4. Ibn al-Qayyim's «الطب النبوي» and Ibn Kathir's «فضائل القرآن», then the rest.
 

@@ -24,3 +24,11 @@ The tests' database now allows 300 connections: with more than ten test contexts
 
 **GitHub's check of the backend had failed since 1.11.0 (2026-12-25)**, unseen until now: on Linux a program that is ended has its output closed under its reader, so a recording that stopped arriving
 was reported with another message than the one the test expects. Corrected in `SurahAudioReader`; the build step passes there again.
+
+## The differences checked (later the same day)
+
+The author: check the duas that differ between the editions, only them, in other sources; and no line about a doctor — only the book's words.
+
+- 80 and 104 stay as they were; in 127 one word was a slip and is corrected: [the plan, §9](../plan/duas-ruqyah-plan.md) has the evidence.
+- 42 slips of the vowel marks in the digital text were found on the way and corrected (backend 1.14.2).
+- Checked: the 65 database tests, the unit tests and the style checks passed; the author's database was compared with the corrected files after the update: every chapter, item and footnote is the same.

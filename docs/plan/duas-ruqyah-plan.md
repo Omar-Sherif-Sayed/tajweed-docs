@@ -1,6 +1,6 @@
 # F23 duas and F38 ruqyah — the plan (2026-12-26)
 
-**Status: ✔ built 2026-12-26 on the backend and the web (§9). ☐ The author's sample against his printed copy, and the line about the doctor.** The author approved
+**Status: ✔ built 2026-12-26 on the backend and the web (§9). ☐ The author's sample against his printed copy.** The author approved
 using al-Qahtani's book on 2026-12-26, asked for this plan, and then said «نزلهم» to the download.
 
 ## 1. The book, and where its text can come from
@@ -59,7 +59,7 @@ The shape of the `hisn_*` tables, with a book above them, so that one set serves
   adhkar. A filter «من القرآن / من السنة» (his word, 2026-11-20). An ayah's dua opens the ayah in the reader.
 - **«الرقية الشرعية»**: the book's chapters in its order; an ayah can be heard in the reciter the user chose; the counter where the book states a count.
 - On both: the book, its author, its edition, «وقف لله تعالى», and the report-a-mistake link.
-- On the ruqyah page, ☐ a line that ruqyah does not replace a doctor. It is an interface text about health, not a ruling; the author decides it.
+- On the ruqyah page, only the book's words: no line of ours that ruqyah does not replace a doctor (**the author, 2026-12-26**).
 - The home's «كل الأقسام», the user guide (F53) and the Sources page get their rows.
 
 ## 6. The steps, and what is checked
@@ -84,7 +84,7 @@ them from their place in that book. They are few, so this is not a substitute fo
 2. The ruqyah from the original book, on the official site, though it is longer than his printed copy (recommended: it is the only official digital text found)?
 3. The five tables of §4?
 4. The text in the public `tajweed-backend`, as for حصن المسلم, if the rights page allows it (recommended), or in the database only?
-5. The line about the doctor on the ruqyah page?
+5. The line about the doctor on the ruqyah page? ✔ No (the author, 2026-12-26: «لا بلاش خلينا بكلام الكتاب، مش عاوز إضافات من مزاجنا»).
 
 ## 8. What the PDFs gave (step 1, 2026-12-26; the author: «نزلهم»)
 
@@ -108,7 +108,7 @@ Downloaded from `cdn.binwahaf.com` over HTTPS into the private folder `ai-agent-
 1. The duas first: the text decoded from this PDF, with the five tables of §4, in the public backend as for حصن المسلم? The PDF is silent on rights; the permission followed would be the Sheikh's own
    notice, printed in the original it abridges and in the author's copy (recommended). The page would name the edition, and the Presidency as its publisher.
 2. The ruqyah: ask the Sheikh's site for the digital text of «العلاج بالرقى» and wait (recommended), or read the 124 pages by machine and have every page compared by a person before it is shown?
-3. The line about the doctor (§7, 5) waits with the ruqyah.
+3. The line about the doctor: ✔ decided, none (§7, 5).
 
 ## 9. The texts found and built (2026-12-26; the author: «ابدأ», and another copy with the whole text rather than pictures or a letter)
 
@@ -125,8 +125,19 @@ Sheikh's own notice (§2, §8). The saved pages stay in the private folder.
 
 - **Corrections of the digital text** — a wrong vowel, a missing letter, a stray bracket: each is listed in the file's `corrections` with its page. One is a number: the footnote of 25:74 has
   84 in the digital text and 74 in the official PDF.
-- **Differences between editions, left as the 1430H edition has them:** dua 80 (the PDF of 2025 is without a sentence), 104 (a spelling), 127 («كفرة الذين»).
+- **The three duas that the 1430H edition and the PDF of 2025 word differently**, checked on 2026-12-26 at the author's request:
+
+  | Dua | 1430H (ours) | PDF of 2025 | The hadith books, and the original book | Result |
+  | --- | --- | --- | --- | --- |
+  | 80 | has «وأعوذ بك من الشر كله…» | drops it | Ibn Majah 3846 and al-Adab al-Mufrad 639 have it; the original, page 1135, too | ours is right, unchanged |
+  | 104 | «السموات» | «السماوات» | the same word, two spellings; Abu Dawud 1495, Ibn Majah 3858, Nasa'i 1300; the original, page 1164 | unchanged |
+  | 127 | «قاتل كفرة الذين أوتوا الكتاب» | «قاتل الكفرة الذين…» | Musnad Ahmad 15492 (whose wording the book says it gives), al-Adab al-Mufrad 699 and the original, page 1198: «الكفرة الذين» | **ours was a slip, corrected** |
+
+  Al-Hakim's own text of 127 was not found online; the book cites it for «آمين» only.
+- **Slips of the vowels found on the way:** every phrase that also stands in the hadith books of sunnah.com was compared with them (2,648 words of the duas, 1,449 of the ruqyah), and
+  marks no word can carry were searched for. 42 words more were corrected («دُعُيَ» → «دُعِيَ», «عُفُوٌّ» → «عَفُوٌّ»), each in its file's `corrections`. 1.14.2 brings an existing database to the
+  corrected files. ⚠ A word outside those phrases was only read by eye, so the author's sample is still worth doing.
 - A count is given to a text only when the book states one count for it.
 - Built: the five tables of §4 as approved, migrations 1.14.0 and 1.14.1, `GET /v1/duas/books` and `/v1/duas/books/{code}/chapters/{number}`; the web's `/duas` and `/ruqyah` in the 22 languages.
 
-**☐ Left:** the author compares a sample with his printed copy (20 duas and the ruqyah); the line about the doctor (§7, 5); a student of knowledge reads the ruqyah before the public release.
+**☐ Left:** the author compares a sample with his printed copy (20 duas and the ruqyah); a student of knowledge reads the ruqyah before the public release.

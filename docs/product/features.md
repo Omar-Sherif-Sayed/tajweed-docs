@@ -1,6 +1,6 @@
 # The product and its features
 
-The scope: the hard rules and the features F1 – F52.
+The scope: the hard rules and the features F1 – F53.
 Section numbers are those of the parent [`AGENTS.md`](../../AGENTS.md), where this text stood until 2026-12-24. A path in
 `code` is relative to the repository.
 
@@ -62,7 +62,7 @@ too long for a store title, the store shows "Tajweed" with the rest as the subti
 | F31 | Khatma and wird | Split the Quran over a chosen number of days; today's portion and the progress; no reminder. |
 | F32 | Personal notes | A private note on any ayah, on the device only. |
 | F33 | Share an ayah | An ayah as an image or text, from the shipped text with its reference (⏸ the font's permission for images). |
-| F34 | Word meanings and asbab al-nuzul | In the ayah actions, only from named books with their rights (§8.13). |
+| F34 | Word meanings and asbab al-nuzul | In the ayah actions, only from named books with their rights (§8.13). ✔ Word meanings 2026-12-26 ([plan](../plan/ayah-short-meaning-plan.md)); asbab al-nuzul waits for its book. |
 | F35 | Calendar of Islamic days | Ramadan, the two Eids, the day of Arafah, Ashura, the white days, Mondays and Thursdays — each with its authentic hadith; no reminder. |
 | F36 | The last third of the night | Calculated from Maghrib and Fajr, shown on the prayer screen. |
 | F37 | Prayer and fasting tracker | Private, on the device only. |
@@ -81,6 +81,7 @@ too long for a store title, the store shows "Tajweed" with the rest as the subti
 | F50 | Islamic manners — الآداب الشرعية | From Dorar's encyclopedia «موسوعة الآداب الشرعية»: each subject verbatim with its title, «الدرر السنية» and its clickable link; online only (§8.14) — added by the author, 2026-11-20. |
 | F51 | The scholars of Islam — علماء المسلمين | A fourth part of «السِّيَر» (author, 2026-11-21): the great Sunni scholars — al-Bukhari, Muslim, Ibn Kathir, Ibn al-Qayyim and others — each with his life verbatim from a named book of biographies (book · volume · page), and his books linked to F14; ✔ the list of 53 scholars approved by the author (2026-11-21), shown **by group or by time** — in order of death, since the year of birth is not recorded for some and differs between sources for others (§8.11). |
 | F52 | The Arabic dictionary — معجم اللغة العربية | Classical dictionaries searched by root, word or sentence, with or without tashkeel, in one book or in all; every entry verbatim with its book, author, volume and page, and the same root in the other books. All 53 books of the source since 2026-12-26, in five kinds ([the plan](../plan/dictionary-plan.md)); a word of an ayah opens its root, and an entry shows its ayahs ([the plan](../plan/ayah-word-dictionary-plan.md)) — added by the author, 2026-12-25. |
+| F53 | User guide — دليل الاستخدام | What every working section offers and how to use it, in the 22 languages; a change to a feature changes its guide — added by the author, 2026-12-26. |
 | F16 | Quran search | Search for a word with or without tashkeel, by the surah's name, and by the ayah's number (§8.1) — added by the author, 2026-11-17. |
 | F20 | Stories of the prophets — قصص الأنبياء | The prophets named in the Quran, each with the ayahs about him (copied from the shipped text), the authentic hadiths about him with their grade, and his story verbatim from a named classical source; the Seerah of the Prophet ﷺ is the last and longest story (§8.11) — added by the author, 2026-11-19. |
 | F21 | The Companions — الصحابة | The life of each Companion verbatim from the classical books of the Companions, with the hadiths of his or her virtues and their grade; **all the Companions with all their stories** (author, 2026-11-21, R12) — first the ten promised Paradise, the Mothers of the Believers and the people of Badr, then all the others (§8.11) — added by the author, 2026-11-19. |

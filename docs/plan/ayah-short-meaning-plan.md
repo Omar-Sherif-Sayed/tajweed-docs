@@ -1,6 +1,6 @@
 # A short meaning under the ayah's words — the plan (F34)
 
-**Status: ☐ for the author's approval (2026-12-26); no code is written.** He asked for it with «تمام جهزها», after [the way from an ayah to the dictionary](ayah-word-dictionary-plan.md)
+**Status: ✔ approved (all three questions, as recommended) and built 2026-12-26** ([session](../sessions/2026-12-26-word-meanings-and-guide.md); backend 1.13.0, web). He asked for it with «تمام جهزها», after [the way from an ayah to the dictionary](ayah-word-dictionary-plan.md)
 was built. This is the first half of F34 (word meanings and asbab al-nuzul); asbab al-nuzul is not in it.
 
 ## 1. What the visitor gets

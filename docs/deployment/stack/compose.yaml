@@ -15,7 +15,8 @@ services:
     volumes:
       - postgres:/var/lib/postgresql
     healthcheck:
-      test: ['CMD-SHELL', 'pg_isready -U tajweed -d tajweed']
+      # Over TCP: while a new database is being made, PostgreSQL answers on its own socket only, and is not ready yet.
+      test: ['CMD-SHELL', 'pg_isready -h 127.0.0.1 -U tajweed -d tajweed']
       interval: 5s
       timeout: 5s
       retries: 24

@@ -58,7 +58,14 @@ decision: the `sunnah_*` tables belong to sunnah.com's sync, so they would get t
    - *Corrected:* 242 slips of the copy (broken words, wrong names, words fallen out of a hadith or dua), each only where other copies agree against it, and 12 places in or around an ayah. A reading that makes sense stays as this edition has it. Every change is written in the file. Left out: the editor's preface, notes and takhrij.
    - *Result:* `adhkar-nawawi.json`, 359 chapters in 23 parts, 1,507 passages, the hadiths numbered 1 – 1091 (162 twice, as in the copy), 298 passages of the Quran, each found in the mushaf. Scripts: `tools/adhkar_fix.*`, `adhkar_quran.json`, `build_adhkar.py`, `check_adhkar.py` there.
    - *Tables* (his yes, 2026-12-27): `dua_book.kind` also allows `ADHKAR`; the new nullable column `dua_chapter.part`. «حصن المسلم» keeps its own tables.
-3. ☐ **Next, after his yes to the download, then to their tables:** Malik's Muwatta (1.3 MB) and al-Darimi (1.6 MB).
+3. ◐ Malik's Muwatta and al-Darimi (his yes to the download, 2026-12-27). **Both files are in the private folder; they are not good enough alone: a yes is asked for the copies below.**
+   - *The two files:* Muwatta, narration of Yahya al-Laythi, numbers of Muhammad Fu'ad Abd al-Baqi (OpenITI JK000466, 1,344,119 bytes, SHA-256 `2f9ccd97…`): 61 books, numbers 1 – 1823, 1493 and 1581 missing.
+     al-Darimi, ed. Zamarli and al-Alami, Dar al-Kitab al-Arabi, 1407 (JK000842, 1,574,728 bytes, `9018a1a6…`): an introduction and 23 books, numbers 1 – 3503, 1270 missing, 2085 empty, some numbers twice.
+   - *The ayahs:* the 136 and 185 passages marked as Quran are words of the mushaf (alifs and hamzas aside). But the mark itself can be wrong: in the Muwatta «بعضكم على بعض» inside a hadith is marked as an ayah. Every mark is read before the import.
+   - *Why not alone:* «ابن» is written «بن» everywhere, there are broken words («امتتابعات», «السلييل»), no punctuation, no tashkeel; an editor's references («س 5 - 131 ت 24 - 94») stand inside most hadiths of the Muwatta.
+   - *Asked for* (OpenITI, 7.4 MB together): Muwatta Shamela 1699, the same edition with its punctuation (1.4 MB), and Shamela 28107, ed. al-A'zami (2.4 MB); al-Darimi Shamela 21795, ed. Husayn Salim Asad (2.1 MB), and Shamela 33961, ed. Dahman, 1349 AH (1.6 MB).
+   - *Other narrations of the Muwatta* at OpenITI (al-Shaybani, Abu Mus'ab, Ibn al-Qasim, Suwayd, Ibn Ziyad): books of their own, never mixed with this one; later.
+   - *Grades:* those of a modern editor (Asad on al-Darimi) are his work: not taken. The sync's `sunnah_*` tables hold both collections empty (0 hadiths at sunnah.com's API). The tables are proposed after the comparison.
 4. Ibn al-Qayyim's «الطب النبوي» and Ibn Kathir's «فضائل القرآن», then the rest.
 
 A student of knowledge still has to read what is shown before the public release: a comparison proves that our copy equals

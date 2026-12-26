@@ -1,0 +1,36 @@
+# The one door of the server: HTTPS certificates are obtained and renewed by Caddy itself.
+{
+	servers {
+		# Only our own containers may say who the visitor is (the web's server does, for the pages it renders).
+		trusted_proxies static private_ranges
+		trusted_proxies_strict
+	}
+}
+
+(common) {
+	encode zstd gzip
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		X-Content-Type-Options "nosniff"
+		X-Frame-Options "DENY"
+		Referrer-Policy "strict-origin-when-cross-origin"
+		-Server
+		-X-Powered-By
+	}
+}
+
+{$SITE_SCHEME}://{$SITE_HOST} {
+	import common
+	reverse_proxy web:4000
+}
+
+{$SITE_SCHEME}://{$API_HOST} {
+	import common
+	# The public API only; the health check stays inside.
+	handle /v1/* {
+		reverse_proxy backend:8080
+	}
+	handle {
+		respond 404
+	}
+}

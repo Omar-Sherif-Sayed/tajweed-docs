@@ -1,7 +1,7 @@
 {
  "_status": "by the agent, 2026-11-21 — corrected from users' reports (GitHub issues, LANG-02)",
  "g_sample": "Beispiel — keine echten Daten",
- "g_device": "Nur auf deinem Gerät gespeichert",
+ "g_device": "Nur auf Ihrem Gerät gespeichert",
  "g_online": "Benötigt eine Internetverbindung",
  "g_ph": "Wird nach der Prüfung wörtlich aus der Quelle übernommen.",
  "g_from": "Aus: {src}",

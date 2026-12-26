@@ -1,0 +1,134 @@
+# The server's stack (docs/deployment/stack): builds the images of the backend and the web from their main branches, starts
+# everything as on the server but over http and with a new database, and asks it the questions below. It runs when the
+# stack changes, or by hand. By hand, with «publish», it also puts the images on GitHub's registry (ghcr.io) for the given
+# domain. Nothing here deploys: the author starts the server himself. No key is used, and every sync is off.
+name: stack
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'docs/deployment/stack/**'
+      - '.github/workflows/stack.yml'
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: 'Publish the images after the checks'
+        type: boolean
+        default: false
+      api_host:
+        description: 'The backend''s name on the internet, e.g. api.example.org (needed to publish)'
+        type: string
+        default: ''
+
+permissions:
+  contents: read
+  packages: write
+
+jobs:
+  stack:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      SITE: http://tajweed.test
+      API: http://api.tajweed.test
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        with:
+          repository: Omar-Sherif-Sayed/tajweed-backend
+          path: backend
+      - uses: actions/checkout@v7
+        with:
+          repository: Omar-Sherif-Sayed/tajweed-frontend
+          path: frontend
+
+      - name: Build the two images
+        run: |
+          docker build -t tajweed-backend:test backend & backend=$!
+          docker build -t tajweed-frontend:test --build-arg API_URL="$API" frontend
+          wait $backend
+          docker image ls --format '{{.Repository}}:{{.Tag}} {{.Size}}' | grep tajweed
+
+      - name: Start the stack
+        working-directory: docs/deployment/stack
+        run: |
+          echo '127.0.0.1 tajweed.test api.tajweed.test' | sudo tee -a /etc/hosts
+          cat > .env <<END
+          SITE_SCHEME=http
+          SITE_HOST=tajweed.test
+          API_HOST=api.tajweed.test
+          BACKEND_IMAGE=tajweed-backend:test
+          WEB_IMAGE=tajweed-frontend:test
+          DB_PASSWORD=$(openssl rand -hex 32)
+          RATE_LIMIT_PER_MINUTE=60
+          QF_SYNC_ENABLED=false
+          SUNNAH_SYNC_ENABLED=false
+          HADEETHENC_SYNC_ENABLED=false
+          QURANENC_SYNC_ENABLED=false
+          AUDIO_HEALTH_ENABLED=false
+          WAVEFORM_ENABLED=false
+          END
+          mkdir -p qf-fonts && echo font > qf-fonts/probe.txt
+          docker compose up -d --wait --wait-timeout 300
+
+      - name: The site and the API answer
+        run: |
+          fail() { echo "::error::$1"; exit 1; }
+          curl -sf "$API/v1/surahs" | jq -e '.data | length == 114' || fail 'the 114 surahs'
+          curl -sf "$SITE/ar/quran/1" > page.html || fail 'the page of al-Fatihah'
+          grep -q 'lang="ar"' page.html || fail 'the page is not Arabic'
+          grep -q 'ٱلْحَمْدُ' page.html || fail 'the ayahs are not in the page the server renders'
+          grep -rq 'example.invalid' page.html && fail 'the placeholder address is in the page'
+          [ "$(curl -s "$SITE/qf-fonts/probe.txt")" = font ] || fail 'the mounted fonts'
+          [ "$(curl -s -o /dev/null -w '%{http_code}' "$API/actuator/health")" = 404 ] || fail 'the health check is public'
+          curl -sI "$SITE/ar" | grep -qi '^x-content-type-options: nosniff' || fail 'the security headers'
+          curl -sf -H "Origin: $SITE" -D - -o /dev/null "$API/v1/surahs" | grep -qi "^access-control-allow-origin: $SITE" || fail 'CORS'
+          for port in 5432 8080 4000; do ! nc -z 127.0.0.1 $port || fail "port $port is open to the outside"; done
+
+      - name: Each visitor has their own limit, also for the pages the server renders
+        run: |
+          fail() { echo "::error::$1"; exit 1; }
+          code() { curl -s -o /dev/null -w '%{http_code}' -H "X-Forwarded-For: $1" "$2"; }
+          # The runner speaks from a private address, so Caddy believes the visitor it names (a visitor from outside is not believed).
+          for _ in $(seq 90); do code 203.0.113.7 "$SITE/ar/quran/1" > /dev/null; done
+          [ "$(code 203.0.113.7 "$API/v1/surahs")" = 429 ] || fail 'the pages of a visitor are not counted as theirs'
+          [ "$(code 203.0.113.8 "$API/v1/surahs")" = 200 ] || fail 'one visitor used up the limit of another'
+
+      - name: A copy of the database and its way back
+        working-directory: docs/deployment/stack
+        run: |
+          fail() { echo "::error::$1"; exit 1; }
+          ./backup.sh
+          copy=$(ls backups/tajweed-*.dump)
+          ./restore.sh "$copy" && fail 'a full database was replaced without --replace'
+          ./restore.sh "$copy" --replace
+          curl -sf "$API/v1/surahs" | jq -e '.data | length == 114' || fail 'the surahs after the restore'
+          # the first day: nothing but the copy
+          docker compose down -v
+          ./restore.sh "$copy"
+          curl -sf "$SITE/ar/quran/1" | grep -q 'ٱلْحَمْدُ' || fail 'the site after the first restore'
+
+      - name: The logs of a failure
+        if: failure()
+        working-directory: docs/deployment/stack
+        run: docker compose ps -a; docker compose logs --tail 80
+
+      - name: Publish the images
+        if: github.event_name == 'workflow_dispatch' && inputs.publish
+        env:
+          API_HOST: ${{ inputs.api_host }}
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          [[ "$API_HOST" =~ ^[a-z0-9.-]+\.[a-z]+$ ]] || { echo '::error::api_host is missing or is not a name like api.example.org'; exit 1; }
+          echo "$TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
+          docker build -t tajweed-frontend:live --build-arg API_URL="https://$API_HOST" frontend
+          docker tag tajweed-backend:test tajweed-backend:live
+          day=$(date -u +%Y-%m-%d-%H%M)
+          for name in tajweed-backend tajweed-frontend; do
+            for tag in latest "$day"; do
+              docker tag "$name:live" "ghcr.io/omar-sherif-sayed/$name:$tag"
+              docker push -q "ghcr.io/omar-sherif-sayed/$name:$tag"
+            done
+          done
+          echo "Published: latest and $day, for https://$API_HOST" >> "$GITHUB_STEP_SUMMARY"

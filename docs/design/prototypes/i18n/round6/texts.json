@@ -20,7 +20,7 @@
     "ms": "Reka bentuk 6 — prototaip untuk disemak. Aplikasi tidak berubah.",
     "sw": "Muundo 6 — mfano wa kukaguliwa. Programu haijabadilika.",
     "ha": "Zane na 6 — samfuri don dubawa. Manhajar ba ta canza ba.",
-    "pt": "Design 6 — um protótipo para revisão. O aplicativo não mudou.",
+    "pt": "Design 6 — um protótipo para revisão. A aplicação não mudou.",
     "ps": "ډیزاین ۶ — د کتنې لپاره بېلګه؛ اپلیکېشن نه دی بدل شوی.",
     "uz": "6-dizayn — koʻrib chiqish uchun namuna. Ilova oʻzgarmagan."
   },
@@ -68,7 +68,7 @@
     "ms": "Contoh — aplikasi mengira waktu pada peranti anda berdasarkan lokasi anda.",
     "sw": "Mfano — programu inahesabu nyakati kwenye kifaa chako kutokana na mahali ulipo.",
     "ha": "Misali — manhajar tana ƙididdige lokutan a na'urarka daga inda kake.",
-    "pt": "Exemplo — o aplicativo calcula os horários no seu dispositivo a partir da sua localização.",
+    "pt": "Exemplo — a aplicação calcula os horários no seu dispositivo a partir da sua localização.",
     "ps": "بېلګه — اپلیکېشن وختونه ستاسو په وسیله کې ستاسو له ځای څخه حسابوي.",
     "uz": "Misol — ilova vaqtlarni qurilmangizda joylashuvingizdan hisoblaydi."
   },
@@ -101,7 +101,7 @@
     "en": "Tap a point on the drawing to see the colour taken from it.",
     "ru": "Нажмите на точку на рисунке, чтобы увидеть взятый из неё цвет.",
     "es": "Toca un punto del dibujo para ver el color tomado de él.",
-    "de": "Tippe auf einen Punkt der Zeichnung, um die Farbe zu sehen, die von dort stammt.",
+    "de": "Tippen Sie auf einen Punkt der Zeichnung, um die Farbe zu sehen, die von dort stammt.",
     "it": "Tocca un punto del disegno per vedere il colore preso da lì.",
     "fr": "Touchez un point du dessin pour voir la couleur qui en est tirée.",
     "ur": "تصویر پر کسی نقطے کو چھوئیں تاکہ اس سے لیا گیا رنگ دیکھ سکیں۔",
@@ -364,7 +364,7 @@
     "ar": "قوس من الضوء يطلع فوق الأفق، بخمسة أشعة قصيرة: يذكّر بالفجر (٨٩:١، ٨١:١٨) وبأول نور الوحي في غار حراء (صحيح البخاري ٣). ليس فيه كلمة من القرآن ولا اسم من أسماء الله.",
     "en": "An arc of light rising over the horizon, with five short rays: it recalls the dawn (89:1, 81:18) and the first light of the revelation at Hira (Sahih al-Bukhari 3). It contains no word of the Quran and no name of Allah.",
     "ru": "Дуга света, восходящая над горизонтом, с пятью короткими лучами: она напоминает о рассвете (89:1, 81:18) и о первом свете откровения в Хира (Сахих аль-Бухари 3). В ней нет ни слова Корана, ни имени Аллаха.",
-    "es": "Un arco de luz que se eleva sobre el horizonte, con cinco rayos cortos: recuerda el alba (89:1, 81:18) y la primera luz de la revelación en Hira (Sahih al-Bujari 3). No contiene ninguna palabra del Corán ni ningún nombre de Al-lah.",
+    "es": "Un arco de luz que se eleva sobre el horizonte, con cinco rayos cortos: recuerda el alba (89:1, 81:18) y la primera luz de la revelación en Hira (Sahih al-Bujari 3). No contiene ninguna palabra del Corán ni ningún nombre de Allah.",
     "de": "Ein Lichtbogen, der über dem Horizont aufsteigt, mit fünf kurzen Strahlen: Er erinnert an die Morgendämmerung (89:1, 81:18) und an das erste Licht der Offenbarung in Hira (Sahih al-Buchari 3). Er enthält kein Wort des Korans und keinen Namen Allahs.",
     "it": "Un arco di luce che sorge sull'orizzonte, con cinque brevi raggi: ricorda l'alba (89:1, 81:18) e la prima luce della rivelazione a Hira (Sahih al-Bukhari 3). Non contiene alcuna parola del Corano né alcun nome di Allah.",
     "fr": "Un arc de lumière qui se lève sur l'horizon, avec cinq courts rayons : il rappelle l'aube (89:1, 81:18) et la première lumière de la révélation à Hira (Sahih al-Bukhari 3). Il ne contient aucun mot du Coran ni aucun nom d'Allah.",
@@ -379,7 +379,7 @@
     "fa": "کمانی از نور که بر افق طلوع می‌کند، با پنج پرتو کوتاه: یادآور سپیده‌دم (۸۹:۱، ۸۱:۱۸) و نخستین نور وحی در غار حرا (صحیح بخاری ۳). در آن هیچ واژه‌ای از قرآن و هیچ نامی از نام‌های الله نیست.",
     "ms": "Lengkungan cahaya yang terbit di atas ufuk, dengan lima sinar pendek: ia mengingatkan kepada fajar (89:1, 81:18) dan cahaya pertama wahyu di Gua Hira (Sahih al-Bukhari 3). Ia tidak mengandungi perkataan al-Quran dan tiada nama Allah.",
     "sw": "Upinde wa nuru unaochomoza juu ya upeo wa macho, wenye miale mifupi mitano: unakumbusha alfajiri (89:1, 81:18) na nuru ya kwanza ya wahyi katika pango la Hira (Sahih al-Bukhari 3). Hauna neno la Qur'ani wala jina la Allah.",
-    "ha": "Baka na haske da ke fitowa a sararin sama, da gajerun hasken rana biyar: yana tuna da alfijir (89:1, 81:18) da hasken farko na wahayi a kogon Hira (Sahih al-Bukhari 3). Babu wata kalma ta Alƙur'ani ko sunan Allah a cikinsa.",
+    "ha": "Baka na haske da ke fitowa a sararin sama, da gajerun haskoki biyar: yana tuna da alfijir (89:1, 81:18) da hasken farko na wahayi a kogon Hira (Sahih al-Bukhari 3). Babu wata kalma ta Alƙur'ani ko sunan Allah a cikinsa.",
     "pt": "Um arco de luz que se eleva sobre o horizonte, com cinco raios curtos: lembra a aurora (89:1, 81:18) e a primeira luz da revelação em Hira (Sahih al-Bukhari 3). Não contém nenhuma palavra do Alcorão nem nenhum nome de Allah.",
     "ps": "د رڼا یوه لیندۍ چې پر افق راختي، له پنځو لنډو وړانګو سره: سهار (۸۹:۱، ۸۱:۱۸) او په حرا کې د وحې لومړۍ رڼا (صحیح بخاري ۳) رایادوي. په کې د قرآن هېڅ کلمه او د الله هېڅ نوم نشته.",
     "uz": "Ufq uzra koʻtarilayotgan nur yoyi va beshta qisqa nur: u tongni (89:1, 81:18) va Hirodagi vahiyning ilk nurini (Sahih al-Buxoriy 3) eslatadi. Unda Qurʼondan biror soʻz ham, Allohning biror ismi ham yoʻq."
@@ -453,7 +453,7 @@
     "sw": "Mielekeo {{n}}, kila mmoja mchana na usiku",
     "ha": "Hanyoyi {{n}}, kowace da rana da dare",
     "pt": "{{n}} direções, cada uma de dia e de noite",
-    "ps": "{{n}} لوري، هره یوه د ورځې او شپې سره",
+    "ps": "{{n}} لوري، هر یو د ورځې او شپې سره",
     "uz": "{{n}} yoʻnalish, har biri kunduz va tunda"
   },
   "d6_from_quran": {
@@ -524,7 +524,7 @@
     "ms": "Tafsirnya dalam aplikasi",
     "sw": "Tafsiri yake ndani ya programu",
     "ha": "Tafsirinta a cikin manhaja",
-    "pt": "O seu tafsir no aplicativo",
+    "pt": "O seu tafsir na aplicação",
     "ps": "په اپلیکېشن کې یې تفسیر",
     "uz": "Ilovadagi tafsiri"
   },
@@ -548,7 +548,7 @@
     "ms": "Contoh daripada senarai qari; aplikasi mempunyai 244.",
     "sw": "Mifano kutoka orodha ya wasomaji; programu ina 244.",
     "ha": "Misalai daga jerin masu karatu; manhajar tana da 244.",
-    "pt": "Exemplos da lista de recitadores; o aplicativo tem 244.",
+    "pt": "Exemplos da lista de recitadores; a aplicação tem 244.",
     "ps": "د قاریانو له لړلیک څخه بېلګې؛ اپلیکېشن ۲۴۴ قاریان لري.",
     "uz": "Qorilar roʻyxatidan misollar; ilovada 244 ta bor."
   },
@@ -589,7 +589,7 @@
     "ko": "한 물로 적셔지는 이웃한 땅들: 한 뿌리에서 난 대추야자들과 홀로 선 대추야자, 아무것도 자라지 않는 염전 같은 땅, 곡식과 포도나무. 배경은 염지의 색, 버튼은 포도의 색, 점은 붉은 대추의 색, 기도는 대추야자의 초록입니다.",
     "id": "Petak-petak bertetangga yang disirami satu air: kurma dari satu akar dan sebatang kurma sendiri, tanah garam yang tak menumbuhkan apa pun, tanaman dan anggur. Latar mengambil warna tanah garam, tombol warna anggur, titik warna kurma merah, dan salat hijau kurma.",
     "ja": "一つの水で潤される隣り合った土地:一つの根から生えたナツメヤシと一本だけのナツメヤシ、何も育たない塩の地、作物とブドウ。背景は塩の地の色、ボタンはブドウの色、点は赤いナツメの色、礼拝はナツメヤシの緑です。",
-    "zh": "由同一种水浇灌的相邻土地:同根而生的椰枣树和独生的一棵,寸草不生的盐碱地,庄稼和葡萄。背景取盐碱地的颜色,按钮取葡萄的颜色,圆点取红椰枣的颜色,礼拜取椰枣树的绿色。",
+    "zh": "由同一种水浇灌的相邻土地：同根而生的椰枣树和独生的一棵，寸草不生的盐碱地，庄稼和葡萄。背景取盐碱地的颜色，按钮取葡萄的颜色，圆点取红椰枣的颜色，礼拜取椰枣树的绿色。",
     "tr": "Tek bir suyla sulanan komşu tarlalar: tek kökten hurmalar ve tek başına bir hurma, hiçbir şey bitmeyen bir tuzla, ekinler ve asmalar. Arka plan tuzlanın, düğmeler üzümün, noktalar kırmızı hurmanın, namaz hurmanın yeşilinin rengini alır.",
     "bn": "এক পানিতে সিক্ত পাশাপাশি জমি: এক শিকড় থেকে কয়েকটি খেজুর গাছ ও একটি আলাদা খেজুর গাছ, লবণাক্ত জমি যেখানে কিছুই জন্মায় না, ফসল ও আঙুর। পটভূমি লবণাক্ত জমির রঙে, বোতাম আঙুরের রঙে, বিন্দু লাল খেজুরের রঙে, আর নামাজ খেজুর গাছের সবুজে।",
     "fa": "قطعه‌هایی کنار هم که با یک آب سیراب می‌شوند: نخل‌هایی از یک ریشه و نخلی تنها، شوره‌زاری که چیزی نمی‌رویاند، کشت و تاکستان. پس‌زمینه به رنگ شوره‌زار، دکمه‌ها به رنگ انگور، نقطه‌ها به رنگ خرمای سرخ و نماز به سبزی نخل است.",
@@ -597,7 +597,7 @@
     "sw": "Mashamba jirani yanayonyweshwa kwa maji mamoja: mitende ya shina moja na mtende mmoja peke yake, ardhi ya chumvi isiyootesha kitu, mimea na mizabibu. Mandharinyuma yana rangi ya ardhi ya chumvi, vitufe rangi ya zabibu, vitone rangi ya tende nyekundu, na sala kijani cha mtende.",
     "ha": "Gonaki maƙwabta da ruwa ɗaya ke shayar da su: dabino daga saiwa ɗaya da dabino shi kaɗai, ƙasa mai gishiri da ba ta tsiro da komai, shuka da inabi. Bango yana da launin ƙasar gishiri, maɓallai launin inabi, ɗigo launin dabino ja, sallah kuma koren dabino.",
     "pt": "Terrenos vizinhos regados por uma só água: palmeiras de uma só raiz e uma palmeira sozinha, um salgado onde nada cresce, plantações e videiras. O fundo tem a cor do salgado, os botões a da uva, os pontos a da tâmara vermelha e a oração o verde da palmeira.",
-    "ps": "ګاونډي ټوټې چې په یوې اوبو خړوبېږي: د یوې ریښې خرما او یوه یوازې خرما، مالګینه ځمکه چې هیڅ نه زرغونوي، کرنه او انګور. شالید د مالګینې ځمکې رنګ لري، تڼۍ د انګورو، ټکي د سورې خرما، او لمونځ د خرما شین رنګ.",
+    "ps": "ګاونډي ټوټې چې په یوو اوبو خړوبېږي: د یوې ریښې خرما او یوه یوازې خرما، مالګینه ځمکه چې هیڅ نه زرغونوي، کرنه او انګور. شالید د مالګینې ځمکې رنګ لري، تڼۍ د انګورو، ټکي د سرې خرما، او لمونځ د خرما شین رنګ.",
     "uz": "Bir suv bilan sugʻoriladigan qoʻshni yerlar: bir ildizdan oʻsgan xurmolar va yolgʻiz bir xurmo, hech narsa unmaydigan shoʻrxok, ekinlar va uzumzorlar. Fon shoʻrxok rangida, tugmalar uzum rangida, nuqtalar qizil xurmo rangida, namoz esa xurmoning yashil rangida."
   },
   "d6_surah": {

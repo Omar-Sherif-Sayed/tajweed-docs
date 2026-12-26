@@ -1,0 +1,104 @@
+# The whole application on one server: PostgreSQL, the backend, the web's server, and Caddy in front (HTTPS by itself).
+# Only Caddy is reachable from outside. The settings are in `.env` beside this file (a copy of `.env.example`), which is
+# never committed. The guide: ../README.md.
+name: tajweed
+
+services:
+  postgres:
+    image: postgres:18
+    restart: unless-stopped
+    shm_size: 256m
+    environment:
+      POSTGRES_DB: tajweed
+      POSTGRES_USER: tajweed
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?set it in .env}
+    volumes:
+      - postgres:/var/lib/postgresql
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U tajweed -d tajweed']
+      interval: 5s
+      timeout: 5s
+      retries: 24
+
+  backend:
+    image: ${BACKEND_IMAGE:?set it in .env}
+    restart: unless-stopped
+    mem_limit: ${BACKEND_MEMORY:-2g}
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/tajweed
+      SPRING_DATASOURCE_USERNAME: tajweed
+      SPRING_DATASOURCE_PASSWORD: ${DB_PASSWORD}
+      CORS_ORIGINS: ${SITE_SCHEME:-https}://${SITE_HOST:?set it in .env}
+      SERVER_FORWARDEDHEADERSSTRATEGY: native
+      RATE_LIMIT_PER_MINUTE: ${RATE_LIMIT_PER_MINUTE:-120}
+      API_DOCS_ENABLED: 'false'
+      SWAGGER_UI_ENABLED: 'false'
+      # The keys and the switches of the syncs: whatever `.env` sets. Without a key its sync is skipped.
+      QF_CLIENT_ID: ${QF_CLIENT_ID:-}
+      QF_CLIENT_SECRET: ${QF_CLIENT_SECRET:-}
+      QF_ENV: ${QF_ENV:-production}
+      SUNNAH_API_KEY: ${SUNNAH_API_KEY:-}
+      QF_SYNC_ENABLED: ${QF_SYNC_ENABLED:-true}
+      SUNNAH_SYNC_ENABLED: ${SUNNAH_SYNC_ENABLED:-true}
+      HADEETHENC_SYNC_ENABLED: ${HADEETHENC_SYNC_ENABLED:-true}
+      QURANENC_SYNC_ENABLED: ${QURANENC_SYNC_ENABLED:-true}
+      AUDIO_HEALTH_ENABLED: ${AUDIO_HEALTH_ENABLED:-true}
+      WAVEFORM_ENABLED: ${WAVEFORM_ENABLED:-true}
+    healthcheck:
+      test: ['CMD', 'bash', '-c', 'exec 3<>/dev/tcp/127.0.0.1/8080 && printf "GET /actuator/health HTTP/1.0\r\n\r\n" >&3 && grep -q UP <&3']
+      interval: 10s
+      timeout: 5s
+      retries: 30
+      start_period: 60s
+
+  web:
+    image: ${WEB_IMAGE:?set it in .env}
+    restart: unless-stopped
+    mem_limit: ${WEB_MEMORY:-1g}
+    depends_on:
+      backend:
+        condition: service_healthy
+    environment:
+      # The one address this server answers for, and the headers it believes from Caddy.
+      NG_ALLOWED_HOSTS: ${SITE_HOST}
+      NG_TRUST_PROXY_HEADERS: x-forwarded-for,x-forwarded-proto,x-forwarded-host
+    volumes:
+      # The King Fahd page fonts: copied to the server by hand, never in an image or a repository (their terms).
+      - ./qf-fonts:/app/browser/qf-fonts:ro
+    healthcheck:
+      test: ['CMD', 'node', '-e', "require('net').connect(4000,'127.0.0.1').on('connect',()=>process.exit(0)).on('error',()=>process.exit(1))"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+
+  caddy:
+    image: caddy:2.11
+    restart: unless-stopped
+    depends_on:
+      web:
+        condition: service_healthy
+    environment:
+      SITE_SCHEME: ${SITE_SCHEME:-https}
+      SITE_HOST: ${SITE_HOST}
+      API_HOST: ${API_HOST:?set it in .env}
+    ports:
+      - '80:80'
+      - '443:443'
+      - '443:443/udp'
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+    networks:
+      default:
+        # The web's server reaches the backend at its public address without leaving this computer.
+        aliases:
+          - ${API_HOST}
+
+volumes:
+  postgres:
+  caddy-data:
+  caddy-config:

@@ -1,0 +1,4 @@
+# Only on the server.
+.env
+backups/
+qf-fonts/

@@ -1,0 +1,60 @@
+# Many books in every section — plan (2026-12-26)
+
+The author, 2026-12-26: «عاوز في كل الأقسام أني أعتمد علي كتب كتير» — no section relies on one source. Several books beside
+each other, each with its own words, order and numbers; a search in one book or in all of them. Nothing is merged, and no
+line of ours says which is right (AGENTS §6.10).
+
+Legend: **✔** done · **☐** waits for the author's yes · **⏸** waits for an answer to a letter.
+
+## 1. Where every section stands
+
+| Section | Books today | Books that can be added |
+| --- | --- | --- |
+| Hadith (F13) | ✔ 19 collections of sunnah.com with the six books first, and HadeethEnc's encyclopedia; a search everywhere | ☐ Malik's Muwatta, Sunan al-Darimi, Musnad Ahmad whole, Sahih Ibn Khuzayma, al-Hakim's Mustadrak: sunnah.com's API gives none of their hadiths, or only some (Ahmad: 1,359) |
+| Names of Allah (F39) | ✔ al-Qahtani's explanation · ✔ the list in al-Tirmidhi 3507 · ✔ the list in Ibn Majah 3861 | ☐ al-Zajjaj (d. 311) «تفسير أسماء الله الحسنى» · ☐ al-Khattabi (d. 388) «شأن الدعاء» · later al-Bayhaqi «الأسماء والصفات» · ⏸ Ibn Uthaymin, al-Sa'di, al-Badr |
+| Adhkar (F12) | «حصن المسلم» | ☐ al-Nawawi «الأذكار» · Ibn al-Sunni «عمل اليوم والليلة» · al-Nasa'i «عمل اليوم والليلة» · Ibn Taymiyya «الكلم الطيب» · Ibn al-Qayyim «الوابل الصيب» |
+| Duas (F23) | «الدعاء من الكتاب والسنة» | ☐ al-Tabarani «الدعاء» · al-Bayhaqi «الدعوات الكبير» |
+| Ruqyah (F38) | «العلاج بالرقى من الكتاب والسنة» | ☐ Ibn al-Qayyim «الطب النبوي» |
+| Virtues (F29) | «حصن المسلم», «الجامع المختصر لفضائل الآيات والسور», HadeethEnc | ☐ Ibn Kathir «فضائل القرآن» · al-Nasa'i «فضائل القرآن» · al-Nawawi «التبيان» |
+| Stories of the prophets (F20), Companions (F21, F22) | none yet | ☐ Ibn Kathir «قصص الأنبياء» · al-Nasa'i «فضائل الصحابة» · Ibn Hajar «الإصابة» |
+| Tafsir (F5), translations, dictionary (F52), reciters (F3) | ✔ several each | — |
+
+## 2. What was read and checked
+
+- **The three lists of the Names differ, as the author said.** al-Tirmidhi's (99) is the one recited in Egypt; 29 of its
+  entries are not written so in al-Qahtani's 99, and four of these are the same Name in another form («المتعالي» /
+  «المتعال», «الجامع», «النور», «البديع»). Ibn Majah's has 101 entries, «الصمد» and «الرحيم» twice; it is shown as written.
+- **What the sources say of the two narrations** is shown with them: al-Tirmidhi's own words after the hadith, and the grade
+  sunnah.com gives (Darussalam: weak, both; al-Albani: weak, in Mishkat 2288). The grade stood only beside the English
+  text; the Arabic interface now shows it too, for every collection.
+- **Where the texts are.** Every book of §1 marked ☐ is in the OpenITI corpus (github.com/OpenITI) as a text file, most of
+  them from al-Shamela; the file's head names the editor and the publisher (al-Zajjaj and al-Khattabi: edited by Ahmad
+  Yusuf al-Daqqaq, Dar al-Thaqafa al-Arabiyya). Seen: the list of files, and the heads of these two. Not yet: the whole texts.
+
+## 3. Rights
+
+The books are centuries old. The editor's introduction, notes and tashkeel may not be free: only the author's own text is taken,
+without the editor's notes, into the database only, never to GitHub — as with the dictionaries (decision R13, still open
+for the public release). OpenITI publishes under a non-commercial licence; its current terms are read before the download.
+
+## 4. How a book is added
+
+1. The author's yes to the download (name, source, size), and to the exact tables.
+2. The text is compared, word by word, with a second copy; what differs is looked up in the printed book.
+3. Its chapters and Names are cut by a script with counts that must match, and its SHA-256 is recorded.
+4. The web shows it as one more button above the same page; the search covers it with the others.
+
+**Tables.** For the Names, the duas, the ruqyah: the `dua_*` tables hold a book already; al-Zajjaj and al-Khattabi are two more rows
+of `dua_book` with their chapters and Names, no new table. The adhkar have tables of their own (`hisn_*`): a second book
+goes into the `dua_*` tables with a new kind `ADHKAR` in the check `ck_dua_book_kind`. The hadith books without grades need a
+decision: the `sunnah_*` tables belong to sunnah.com's sync, so they would get their own.
+
+## 5. Order proposed
+
+1. **al-Zajjaj and al-Khattabi** (0.06 MB and 0.2 MB): the Names explained, in al-Tirmidhi's order.
+2. al-Nawawi's «الأذكار» (1.1 MB) beside «حصن المسلم».
+3. Malik's Muwatta (1.3 MB) and al-Darimi (1.6 MB).
+4. Ibn al-Qayyim's «الطب النبوي» and Ibn Kathir's «فضائل القرآن», then the rest.
+
+A student of knowledge still has to read what is shown before the public release: a comparison proves that our copy equals
+the book, not more.

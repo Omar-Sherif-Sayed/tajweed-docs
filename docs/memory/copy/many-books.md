@@ -1,0 +1,13 @@
+---
+name: many-books
+description: No section of the application relies on one source; several books beside each other, search in one or in all
+metadata:
+  type: feedback
+---
+
+The author (2026-12-26): «مش عاوزك تعتمد علي مصدر واحد في أي قسم». Every section shows several books, each with its own words, order and numbers,
+with a search inside one book or in all. He noticed that al-Qahtani's 99 Names are not the list known in Egypt (al-Tirmidhi's).
+
+**Why:** respected books differ; one of them alone looks wrong or incomplete to people who learned another.
+**How to apply:** when planning a section, propose at least two books and a choice between them; never merge them or say which is right
+([[only-the-books-words]]). A download still waits for his yes. Plan: `tajweed-docs/docs/plan/many-books-plan.md`.

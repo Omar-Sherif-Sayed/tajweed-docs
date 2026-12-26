@@ -10,7 +10,7 @@ Legend: **✔** done · **☐** waits for the author's yes · **⏸** waits for 
 
 | Section | Books today | Books that can be added |
 | --- | --- | --- |
-| Hadith (F13) | ✔ 19 collections of sunnah.com with the six books first, and HadeethEnc's encyclopedia; a search everywhere | ☐ Malik's Muwatta, Sunan al-Darimi, Musnad Ahmad whole, Sahih Ibn Khuzayma, al-Hakim's Mustadrak: sunnah.com's API gives none of their hadiths, or only some (Ahmad: 1,359) |
+| Hadith (F13) | ✔ 19 collections of sunnah.com with the six books first, and HadeethEnc's encyclopedia; a search everywhere · ✔ Malik's Muwatta (Yahya al-Laythi) · ✔ Sunan al-Darimi (2026-12-27) | ☐ Musnad Ahmad whole, Sahih Ibn Khuzayma, al-Hakim's Mustadrak: sunnah.com's API gives none of their hadiths, or only some (Ahmad: 1,359) |
 | Names of Allah (F39) | ✔ al-Qahtani's explanation · ✔ the list in al-Tirmidhi 3507 · ✔ the list in Ibn Majah 3861 · ✔ al-Zajjaj (d. 311) «تفسير أسماء الله الحسنى» · ✔ al-Khattabi (d. 388) «شأن الدعاء», its part on the Names (2026-12-27) | later al-Bayhaqi «الأسماء والصفات» · ⏸ Ibn Uthaymin, al-Sa'di, al-Badr |
 | Adhkar (F12) | «حصن المسلم» · ✔ al-Nawawi (d. 676) «الأذكار» (2026-12-27) | ☐ Ibn al-Sunni «عمل اليوم والليلة» · al-Nasa'i «عمل اليوم والليلة» · Ibn Taymiyya «الكلم الطيب» · Ibn al-Qayyim «الوابل الصيب» |
 | Duas (F23) | «الدعاء من الكتاب والسنة» | ☐ al-Tabarani «الدعاء» · al-Bayhaqi «الدعوات الكبير» |
@@ -58,11 +58,11 @@ decision: the `sunnah_*` tables belong to sunnah.com's sync, so they would get t
    - *Corrected:* 242 slips of the copy (broken words, wrong names, words fallen out of a hadith or dua), each only where other copies agree against it, and 12 places in or around an ayah. A reading that makes sense stays as this edition has it. Every change is written in the file. Left out: the editor's preface, notes and takhrij.
    - *Result:* `adhkar-nawawi.json`, 359 chapters in 23 parts, 1,507 passages, the hadiths numbered 1 – 1091 (162 twice, as in the copy), 298 passages of the Quran, each found in the mushaf. Scripts: `tools/adhkar_fix.*`, `adhkar_quran.json`, `build_adhkar.py`, `check_adhkar.py` there.
    - *Tables* (his yes, 2026-12-27): `dua_book.kind` also allows `ADHKAR`; the new nullable column `dua_chapter.part`. «حصن المسلم» keeps its own tables.
-3. ◐ Malik's Muwatta and al-Darimi (his yes to the six downloads, 2026-12-27). **The texts are ready in the private folder [(session)](../sessions/2026-12-27-muwatta-darimi-texts.md); the tables wait for his yes.**
+3. ✔ Malik's Muwatta and al-Darimi (his yes to the six downloads, 2026-12-27). [The texts](../sessions/2026-12-27-muwatta-darimi-texts.md), then [the tables, the API and the web](../sessions/2026-12-27-hadith-two-more-books.md), the same day.
    - *Editions:* the Muwatta in the narration of Yahya al-Laythi, numbers of Muhammad Fu'ad Abd al-Baqi (Shamela 1699); al-Darimi, ed. Husayn Salim Asad (Shamela 21795). Each compared with two other copies.
    - *Result:* the Muwatta 61 books, 703 chapters, 1,891 texts; al-Darimi 24, 1,374 and 3,546. No tashkeel in any copy.
    - *Grades:* those of a modern editor (Asad on al-Darimi) are his work: not taken. The page shows the book without a grade.
-   - *Tables proposed,* new and apart from the `sunnah_*` tables of the sync (all with `created_at`, `updated_at`; they serve any later hadith book):
+   - *Tables* (his yes, 2026-12-27), new and apart from the `sunnah_*` tables of the sync (all with `created_at`, `updated_at`; they serve any later hadith book):
      - `hadith_book`: `pk_id` smallint, `code` varchar(30) unique, `title`, `author`, `narrator` (nullable), `edition`, `source_url` text, `sha256` char(64)
      - `hadith_section` (a كتاب): `pk_id`, `book_id`, `position`, `number_in_book` smallint (nullable: the introduction), `title` text, `page` smallint (nullable)
      - `hadith_chapter` (a باب): `pk_id`, `section_id`, `position`, `title` text (nullable: one is untitled), `page` smallint (nullable)

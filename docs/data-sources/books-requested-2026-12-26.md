@@ -1,6 +1,6 @@
 # Two books the author wants, and the dictionary's next steps (2026-12-26)
 
-**Status: ☐ kept in mind, nothing started.** The author sent photos of two books of his own and wrote: «ده موضوع تاني خليه في بالك بس». The photos are not in this repository.
+**Status: the duas and ruqyah have [a plan](../plan/duas-ruqyah-plan.md), waiting for his answers (2026-12-26); the rest is kept in mind, not started.** The author sent photos of two books of his own and wrote: «ده موضوع تاني خليه في بالك بس». The photos are not in this repository.
 
 ## 1. The two books
 

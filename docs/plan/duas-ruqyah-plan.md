@@ -1,0 +1,87 @@
+# F23 duas and F38 ruqyah — the plan (2026-12-26)
+
+**Status: ☐ waiting for the author's answers (§7). No code, no table and no file has been made.** The author approved
+using al-Qahtani's book on 2026-12-26 and asked for this plan.
+
+## 1. The book, and where its text can come from
+
+The author's printed copy is «الدعاء، ويليه العلاج بالرقى من الكتاب والسنة», سعيد بن علي بن وهف القحطاني رحمه الله, the
+22nd printing, Shawwal 1434H, 160 pages. The Sheikh's official site was read on 2026-12-26 (its 13 pages of books): **it
+does not list a book by this name.** It has:
+
+| On [binwahaf.com](https://binwahaf.com/ar/book/) | What the site says | File |
+| --- | --- | --- |
+| [«الدعاء من الكتاب والسنة»](https://binwahaf.com/ar/book/733/) | The Sheikh's abridgement of the part on duas of the book below, with duas and notes he added | one PDF, 4.2 MB |
+| [«الذكر والدعاء والعلاج بالرقى من الكتاب والسنة»](https://binwahaf.com/ar/book/691/) | The whole original: dhikr, duas and the ruqyah | four PDFs, 73 MB together |
+| [«حصن المسلم»](https://binwahaf.com/ar/book/854/) | Already in the application (F12) | — |
+
+So the duas have an official digital text. **The ruqyah's official text is in the original book**, not in an abridgement.
+☐ Whether the ruqyah of his printed copy is the same text, shortened, is known only by comparing.
+
+Not used: `archive.org` item `lis_adh08`, which a search offers as this book, is another edition with a translation: its text layer is not
+the Arabic book. Copies on other book sites do not say where they come from.
+
+## 2. The rights
+
+- His printed copy carries the same notice as [حصن المسلم](../permissions/answers/04-hisn-almuslim-printed-notice-2026-12-07.md):
+  anyone may print and distribute it free, with nothing removed, added or changed, with «وقف لله تعالى» on the cover.
+- ☐ **The rights page of each PDF must be read before anything is taken from it.** The site's footer says «جميع الحقوق محفوظة»,
+  as it did for حصن المسلم, where the book's own notice was followed.
+- What the notice asks shapes the screens: the book is shown whole and in its order, with its footnotes, and «وقف لله تعالى».
+- The Arabic only. A translation has its own translator and needs its own permission.
+
+## 3. How the text is taken — as for حصن المسلم, nothing typed
+
+1. Read the PDF's rights page and edition; record its SHA-256.
+2. See whether its text layer is sound. If not, the decoder made for حصن المسلم (glyph names) is tried. ⚠ If the pages are
+   pictures, **stop and come back to the author**: a text read by a machine from pictures is not shipped without a full human check.
+3. Compare with a second source: the duas that are also in حصن المسلم, and the hadiths in the sunnah.com collections of the database.
+4. The author compares a sample with his printed copy (proposed: 20 duas and the whole ruqyah).
+5. **The ayahs come from the shipped Tanzil text**, by surah and ayah, never from the book's copy (§6.1).
+
+## 4. The tables — proposed (migration 1.14.0, module `dua`)
+
+The shape of the `hisn_*` tables, with a book above them, so that one set serves both. No existing table changes.
+
+| Table | Columns |
+| --- | --- |
+| `dua_book` | `pk_id` smallint PK · `code` varchar(30) NOT NULL UNIQUE · `kind` varchar(10) NOT NULL (`DUA`, `RUQYAH` — named check) · `title` text NOT NULL · `author` text NOT NULL · `edition` text NOT NULL · `source_url` text NOT NULL · `sha256` char(64) NOT NULL · `created_at`, `updated_at` |
+| `dua_chapter` | `pk_id` serial PK · `book_id` smallint NOT NULL FK `dua_book` · `position` smallint NOT NULL · `title` text NOT NULL (verbatim) · `text` text NULL (a chapter that is prose: the virtue of dua, its manners) · `page` smallint NOT NULL · `created_at`, `updated_at` · unique (`book_id`, `position`) |
+| `dua_item` | `pk_id` serial PK · `chapter_id` integer NOT NULL FK `dua_chapter` · `position` smallint NOT NULL · `number_in_book` smallint NULL · `text` text NOT NULL (verbatim) · `repeat_count` smallint NULL · `repeat_text` text NULL (the book's own words) · `page` smallint NOT NULL · `created_at`, `updated_at` · unique (`chapter_id`, `position`) |
+| `dua_footnote` | `pk_id` serial PK · `chapter_id` integer NULL FK · `item_id` integer NULL FK (one of the two — named check) · `position` smallint NOT NULL · `text` text NOT NULL (verbatim: the takhrij and the grade) · `page` smallint NOT NULL · `created_at`, `updated_at` |
+| `dua_quran_passage` | `pk_id` serial PK · `chapter_id` / `item_id` integer NULL FK (one of the two — named check) · `occurrence` smallint NOT NULL · `surah_id` smallint NOT NULL FK `surah` · `ayah_from`, `ayah_to` smallint NOT NULL · `word_from`, `word_to` smallint NULL · `created_at`, `updated_at` |
+
+⚠ A proposal until the PDF is read: a book divided in another way changes the columns, and then he is asked again.
+
+## 5. The screens (design 7, 22 languages)
+
+- **«الأدعية»**: the book's chapters, searchable; a chapter's duas one under another, each with its takhrij, copy and counter as in the
+  adhkar. A filter «من القرآن / من السنة» (his word, 2026-11-20). An ayah's dua opens the ayah in the reader.
+- **«الرقية الشرعية»**: the book's chapters in its order; an ayah can be heard in the reciter the user chose; the counter where the book states a count.
+- On both: the book, its author, its edition, «وقف لله تعالى», and the report-a-mistake link.
+- On the ruqyah page, ☐ a line that ruqyah does not replace a doctor. It is an interface text about health, not a ruling; the author decides it.
+- The home's «كل الأقسام», the user guide (F53) and the Sources page get their rows.
+
+## 6. The steps, and what is checked
+
+| # | Step | Needs |
+| --- | --- | --- |
+| 1 | Download the PDFs, read the rights pages, say what the text layer gives | his yes (§7, 1) |
+| 2 | The text as a file with its counts, the comparison report, the sample for his printed copy | step 1 |
+| 3 | The tables and the import with checksum and counts; `GET /v1/duas/books`, `/books/{code}/chapters`, `/chapters/{id}` | his yes to §4 |
+| 4 | The two screens, 22 languages, the tests, the guide | step 3 |
+
+**The reviewer (§6.6):** the hadiths' grades are the book's own. The ruqyah is the part a student of knowledge should read first,
+before the public release.
+
+**What is possible without any of this:** حصن المسلم, already in the application, has chapters of the same subject: 45 (طرد الشيطان),
+48 (ما يعوذ به الأولاد), 49 (الدعاء للمريض), 124 (من أحس وجعًا), 125 (من خشي أن يصيب شيئًا بعينه), 128 (رد كيد مردة الشياطين). A «الرقية» page could open
+them from their place in that book. They are few, so this is not a substitute for the book.
+
+## 7. Questions for the author
+
+1. May the agent download the five PDFs from the Sheikh's official site: «الدعاء من الكتاب والسنة» (4.2 MB) and the original's four (73 MB)?
+2. The ruqyah from the original book, on the official site, though it is longer than his printed copy (recommended: it is the only official digital text found)?
+3. The five tables of §4?
+4. The text in the public `tajweed-backend`, as for حصن المسلم, if the rights page allows it (recommended), or in the database only?
+5. The line about the doctor on the ruqyah page?

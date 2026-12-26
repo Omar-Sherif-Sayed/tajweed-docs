@@ -12,7 +12,7 @@ Legend: **✔** done · **☐** waits for the author's yes · **⏸** waits for 
 | --- | --- | --- |
 | Hadith (F13) | ✔ 19 collections of sunnah.com with the six books first, and HadeethEnc's encyclopedia; a search everywhere | ☐ Malik's Muwatta, Sunan al-Darimi, Musnad Ahmad whole, Sahih Ibn Khuzayma, al-Hakim's Mustadrak: sunnah.com's API gives none of their hadiths, or only some (Ahmad: 1,359) |
 | Names of Allah (F39) | ✔ al-Qahtani's explanation · ✔ the list in al-Tirmidhi 3507 · ✔ the list in Ibn Majah 3861 · ✔ al-Zajjaj (d. 311) «تفسير أسماء الله الحسنى» · ✔ al-Khattabi (d. 388) «شأن الدعاء», its part on the Names (2026-12-27) | later al-Bayhaqi «الأسماء والصفات» · ⏸ Ibn Uthaymin, al-Sa'di, al-Badr |
-| Adhkar (F12) | «حصن المسلم» | ☐ al-Nawawi «الأذكار» · Ibn al-Sunni «عمل اليوم والليلة» · al-Nasa'i «عمل اليوم والليلة» · Ibn Taymiyya «الكلم الطيب» · Ibn al-Qayyim «الوابل الصيب» |
+| Adhkar (F12) | «حصن المسلم» · ✔ al-Nawawi (d. 676) «الأذكار» (2026-12-27) | ☐ Ibn al-Sunni «عمل اليوم والليلة» · al-Nasa'i «عمل اليوم والليلة» · Ibn Taymiyya «الكلم الطيب» · Ibn al-Qayyim «الوابل الصيب» |
 | Duas (F23) | «الدعاء من الكتاب والسنة» | ☐ al-Tabarani «الدعاء» · al-Bayhaqi «الدعوات الكبير» |
 | Ruqyah (F38) | «العلاج بالرقى من الكتاب والسنة» | ☐ Ibn al-Qayyim «الطب النبوي» |
 | Virtues (F29) | «حصن المسلم», «الجامع المختصر لفضائل الآيات والسور», HadeethEnc | ☐ Ibn Kathir «فضائل القرآن» · al-Nasa'i «فضائل القرآن» · al-Nawawi «التبيان» |
@@ -47,18 +47,18 @@ for the public release). OpenITI 2025.1.9 is CC BY-NC-SA 4.0 (read
 
 **Tables.** For the Names, the duas, the ruqyah: the `dua_*` tables hold a book already; al-Zajjaj and al-Khattabi are two more rows
 of `dua_book` with their chapters and Names, no new table. The adhkar have tables of their own (`hisn_*`): a second book
-goes into the `dua_*` tables with a new kind `ADHKAR` in the check `ck_dua_book_kind`. The hadith books without grades need a
+is in the `dua_*` tables with the kind `ADHKAR` (since 1.18.0). The hadith books without grades need a
 decision: the `sunnah_*` tables belong to sunnah.com's sync, so they would get their own.
 
 ## 5. Order proposed
 
-1. ✔ **al-Zajjaj and al-Khattabi**, 2026-12-27: `dua_*` tables, a private folder read at start (`NameBookImport`), never GitHub.
-2. ◐ al-Nawawi's «الأذكار» beside «حصن المسلم» (his yes to the download, 2026-12-27). **The text is ready in the private folder; the tables wait for his yes.**
+1. ✔ **al-Zajjaj and al-Khattabi**, 2026-12-27: `dua_*` tables, a private folder read at start (`PrivateBookImport`), never GitHub.
+2. ✔ al-Nawawi's «الأذكار» beside «حصن المسلم» (his yes to the download, 2026-12-27). Built 2026-12-27 [(session)](../sessions/2026-12-27-adhkar-nawawi.md).
    - *Edition:* the six copies at OpenITI were compared; the base is Shamela 13566 (ed. Muhyi al-Din Mistu, Dar Ibn Kathir, 1410 / 1990; 1.4 MB, SHA-256 `e46e7e59…`), whose pages match the print. No copy has tashkeel.
    - *Corrected:* 242 slips of the copy (broken words, wrong names, words fallen out of a hadith or dua), each only where other copies agree against it, and 12 places in or around an ayah. A reading that makes sense stays as this edition has it. Every change is written in the file. Left out: the editor's preface, notes and takhrij.
    - *Result:* `adhkar-nawawi.json`, 359 chapters in 23 parts, 1,507 passages, the hadiths numbered 1 – 1091 (162 twice, as in the copy), 298 passages of the Quran, each found in the mushaf. Scripts: `tools/adhkar_fix.*`, `adhkar_quran.json`, `build_adhkar.py`, `check_adhkar.py` there.
-   - *Tables, waiting for his yes:* `dua_book.kind` also allows `ADHKAR`; a new nullable column `dua_chapter.part text`. «حصن المسلم» keeps its own tables.
-3. Malik's Muwatta (1.3 MB) and al-Darimi (1.6 MB).
+   - *Tables* (his yes, 2026-12-27): `dua_book.kind` also allows `ADHKAR`; the new nullable column `dua_chapter.part`. «حصن المسلم» keeps its own tables.
+3. ☐ **Next, after his yes to the download, then to their tables:** Malik's Muwatta (1.3 MB) and al-Darimi (1.6 MB).
 4. Ibn al-Qayyim's «الطب النبوي» and Ibn Kathir's «فضائل القرآن», then the rest.
 
 A student of knowledge still has to read what is shown before the public release: a comparison proves that our copy equals

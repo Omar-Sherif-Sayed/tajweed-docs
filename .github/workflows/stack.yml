@@ -93,7 +93,7 @@ jobs:
           fail() { echo "::error::$1"; exit 1; }
           code() { curl -s -o /dev/null -w '%{http_code}' -H "X-Forwarded-For: $1" "$2"; }
           # The runner speaks from a private address, so Caddy believes the visitor it names (a visitor from outside is not believed).
-          # Ninety different surahs, several at once: the web's server keeps a page's answers and would not ask twice for the same.
+          # Ninety pages, several at once, before the limit has time to refill.
           export -f code; export SITE
           seq 25 114 | xargs -P 6 -I{} bash -c 'code 203.0.113.7 "$SITE/ar/quran/{}"' > /dev/null
           [ "$(code 203.0.113.7 "$API/v1/surahs")" = 429 ] || fail 'the pages of a visitor are not counted as theirs'

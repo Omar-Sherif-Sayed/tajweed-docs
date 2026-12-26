@@ -11,7 +11,7 @@ Legend: **✔** done · **☐** waits for the author's yes · **⏸** waits for 
 | Section | Books today | Books that can be added |
 | --- | --- | --- |
 | Hadith (F13) | ✔ 19 collections of sunnah.com with the six books first, and HadeethEnc's encyclopedia; a search everywhere | ☐ Malik's Muwatta, Sunan al-Darimi, Musnad Ahmad whole, Sahih Ibn Khuzayma, al-Hakim's Mustadrak: sunnah.com's API gives none of their hadiths, or only some (Ahmad: 1,359) |
-| Names of Allah (F39) | ✔ al-Qahtani's explanation · ✔ the list in al-Tirmidhi 3507 · ✔ the list in Ibn Majah 3861 | ☐ al-Zajjaj (d. 311) «تفسير أسماء الله الحسنى» · ☐ al-Khattabi (d. 388) «شأن الدعاء» · later al-Bayhaqi «الأسماء والصفات» · ⏸ Ibn Uthaymin, al-Sa'di, al-Badr |
+| Names of Allah (F39) | ✔ al-Qahtani's explanation · ✔ the list in al-Tirmidhi 3507 · ✔ the list in Ibn Majah 3861 · ✔ al-Zajjaj (d. 311) «تفسير أسماء الله الحسنى» · ✔ al-Khattabi (d. 388) «شأن الدعاء», its part on the Names (2026-12-27) | later al-Bayhaqi «الأسماء والصفات» · ⏸ Ibn Uthaymin, al-Sa'di, al-Badr |
 | Adhkar (F12) | «حصن المسلم» | ☐ al-Nawawi «الأذكار» · Ibn al-Sunni «عمل اليوم والليلة» · al-Nasa'i «عمل اليوم والليلة» · Ibn Taymiyya «الكلم الطيب» · Ibn al-Qayyim «الوابل الصيب» |
 | Duas (F23) | «الدعاء من الكتاب والسنة» | ☐ al-Tabarani «الدعاء» · al-Bayhaqi «الدعوات الكبير» |
 | Ruqyah (F38) | «العلاج بالرقى من الكتاب والسنة» | ☐ Ibn al-Qayyim «الطب النبوي» |
@@ -29,13 +29,14 @@ Legend: **✔** done · **☐** waits for the author's yes · **⏸** waits for 
   text; the Arabic interface now shows it too, for every collection.
 - **Where the texts are.** Every book of §1 marked ☐ is in the OpenITI corpus (github.com/OpenITI) as a text file, most of
   them from al-Shamela; the file's head names the editor and the publisher (al-Zajjaj and al-Khattabi: edited by Ahmad
-  Yusuf al-Daqqaq, Dar al-Thaqafa al-Arabiyya). Seen: the list of files, and the heads of these two. Not yet: the whole texts.
+  Yusuf al-Daqqaq, Dar al-Thaqafa al-Arabiyya). These two were read whole and checked ([session](../sessions/2026-12-27-names-two-more-books.md)).
 
 ## 3. Rights
 
 The books are centuries old. The editor's introduction, notes and tashkeel may not be free: only the author's own text is taken,
 without the editor's notes, into the database only, never to GitHub — as with the dictionaries (decision R13, still open
-for the public release). OpenITI publishes under a non-commercial licence; its current terms are read before the download.
+for the public release). OpenITI 2025.1.9 is CC BY-NC-SA 4.0 (read
+2026-12-26): it is named under every page of the two books, with what was left out; the application is free and sells nothing.
 
 ## 4. How a book is added
 
@@ -51,8 +52,8 @@ decision: the `sunnah_*` tables belong to sunnah.com's sync, so they would get t
 
 ## 5. Order proposed
 
-1. **al-Zajjaj and al-Khattabi** (0.06 MB and 0.2 MB): the Names explained, in al-Tirmidhi's order.
-2. al-Nawawi's «الأذكار» (1.1 MB) beside «حصن المسلم».
+1. ✔ **al-Zajjaj and al-Khattabi**, 2026-12-27: `dua_*` tables, a private folder read at start (`NameBookImport`), never GitHub.
+2. ☐ **Next, after his yes to the download:** al-Nawawi's «الأذكار» (1.1 MB) beside «حصن المسلم».
 3. Malik's Muwatta (1.3 MB) and al-Darimi (1.6 MB).
 4. Ibn al-Qayyim's «الطب النبوي» and Ibn Kathir's «فضائل القرآن», then the rest.
 

@@ -12,5 +12,6 @@ passed, restart it myself, then check that `GET /v1/dictionaries` answers 200; n
 sometimes answers from his phone through the remote session.
 
 **How to apply:** `tajweed-backend/tools/run-backend.ps1` as a background task (it stays running), with `JAVA_HOME`, `TEMP`, `TMP` and
-`JAVA_TOOL_OPTIONS` as in the backend's AGENTS.md. It stops only this backend. After a computer restart, start it and the waves again. Do not
+`JAVA_TOOL_OPTIONS` as in the backend's AGENTS.md, and `NAME_BOOKS_FOLDER` =
+`C:\Programming\WorkSpaces\ai-agent-workspace\Tajweed\books-openiti` (al-Zajjaj and al-Khattabi). It stops only this backend. After a computer restart, start it and the waves again. Do not
 give him steps that need him at the laptop when I can do them. Related: [[tajweed-working-agreement]], [[frontend-port]].

@@ -10,4 +10,5 @@ with a search inside one book or in all. He noticed that al-Qahtani's 99 Names a
 
 **Why:** respected books differ; one of them alone looks wrong or incomplete to people who learned another.
 **How to apply:** when planning a section, propose at least two books and a choice between them; never merge them or say which is right
-([[only-the-books-words]]). A download still waits for his yes. Plan: `tajweed-docs/docs/plan/many-books-plan.md`.
+([[only-the-books-words]]). A download still waits for his yes. Books that differ on the Attributes are shown without a
+condition or caution («ضيفهم من غير شرط», 2026-12-27). Plan: `tajweed-docs/docs/plan/many-books-plan.md`.

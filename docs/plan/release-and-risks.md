@@ -17,7 +17,7 @@ Section numbers are those of the parent [`AGENTS.md`](../../AGENTS.md), where th
 | Google Play | Developer account (one-time fee, identity verification). ⚠ A new **personal** account must run a closed test with **12 testers for 14 days** before publishing. Then: signed app bundle, data-safety form, content rating, privacy-policy link, declarations for exact alarms / playback service / location. | 25 USD once |
 | Apple App Store | Apple Developer Program (yearly). ⚠ Needs a Mac with Xcode (or a cloud macOS build service) and an iPhone. TestFlight beta, App Review, privacy labels, background-audio declaration, proof of content rights if asked. | 99 USD / year |
 
-A step-by-step guide for each row is written in `docs/deployment/` when its phase starts.
+A step-by-step guide for each row is written in `docs/deployment/` when its phase starts. ✔ The server's: [`docs/deployment/README.md`](../deployment/README.md) (2026-12-26).
 
 ---
 

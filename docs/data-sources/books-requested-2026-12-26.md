@@ -25,3 +25,14 @@
 2. **To review:** four books without a second copy to compare (مجمع الغرائب, الكليات, دستور العلماء, الغريب المصنف) and the difference in مشارق الأنوار; the inferred roots, 119,988 of
    256,051 entries.
 3. **Before the public release:** the rights of the tashkeel; a reviewer's note for the books of terms; the question to the author of the Quranic Arabic Corpus.
+
+## The same Sheikh's other books (found 2026-12-26 on [his official site](https://binwahaf.com/ar/book/))
+
+His notice allows free printing and distribution unchanged, so these could open sections that wait for a letter. ☐ Each book's own rights page is read first, and the author decides.
+
+| Section | Book |
+| --- | --- |
+| F39 the Names of Allah | «شرح أسماء الله الحسنى» — [the plan](../plan/names-of-allah-plan.md) |
+| F40 guides | «طهور المسلم» (723), «صلاة المؤمن» (864), «مناسك الحج والعمرة» (677) |
+| F49 ethics | «الخلق الحسن» (690), «الأخلاق في الإسلام» (685) |
+| F20 – F22, the seerah | «رحمة للعالمين» (852) |

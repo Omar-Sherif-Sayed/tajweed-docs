@@ -136,7 +136,12 @@ Sheikh's own notice (§2, §8). The saved pages stay in the private folder.
   Al-Hakim's own text of 127 was not found online; the book cites it for «آمين» only.
 - **Slips of the vowels found on the way:** every phrase that also stands in the hadith books of sunnah.com was compared with them (2,648 words of the duas, 1,449 of the ruqyah), and
   marks no word can carry were searched for. 42 words more were corrected («دُعُيَ» → «دُعِيَ», «عُفُوٌّ» → «عَفُوٌّ»), each in its file's `corrections`. 1.14.2 brings an existing database to the
-  corrected files. ⚠ A word outside those phrases was only read by eye, so the author's sample is still worth doing.
+  corrected files.
+- **Every word, later the same day** (the author: «هاعتمد عليك في المراجعة»): all the words of both books, and every pair of neighbouring words, were compared with the hadith, tafsir and
+  dictionary texts of the database, and what was met nowhere was read in its place. The duas: nothing more. The ruqyah: **five vowels corrected** (pages 17, 34, 53, 79, 80), brought to an existing
+  database by 1.14.3; the author's database was then compared with the files: every item and footnote is the same.
+- ⚠ **What this does not prove:** a word that is itself possible but is not the print's. The official site has the ruqyah as a PDF after all
+  ([1359](https://binwahaf.com/ar/book/1359/), 2.4 MB; §8 said it does not) and one volume shaped like his printed copy ([703](https://binwahaf.com/ar/book/703/), 88.8 MB): ☐ his yes to download them.
 - A count is given to a text only when the book states one count for it.
 - Built: the five tables of §4 as approved, migrations 1.14.0 and 1.14.1, `GET /v1/duas/books` and `/v1/duas/books/{code}/chapters/{number}`; the web's `/duas` and `/ruqyah` in the 22 languages.
 

@@ -5,6 +5,10 @@ was changed in the applications: they still play them as they are. Status: ☐ t
 
 An address below is `https://cdn.mp3quran.net/audio/<folder>/<surah>.mp3`.
 
+**What could be said without listening (2026-12-26, words a second against each reciter's own pace in surahs of like length).** The four recordings under رشيد إفراد and الحصري fit
+الحصري's pace (0.51, 0.56, 0.47, 0.49 against his 0.52, 0.52, 0.50, 0.49; إفراد's is 0.57, 0.54, 0.54, 0.53): probably الحصري's. Surah 079 is nearer المنشاوي's (0.62 against 0.72; الشمراني's is 0.91):
+probably المنشاوي's. The recording under both 096 and 097 fits neither well (0.74 and 0.33 against 0.52): probably 096. ⚠ An estimate, not a proof: an ear decides.
+
 ## 1. Certain from the file itself
 
 | Reciter | Folder | Surah | What is wrong |

@@ -534,7 +534,7 @@ notifies (author, 2026-11-20).
 
 | Task | What | Needs |
 | --- | --- | --- |
-| RT-01 | Hosting decision and a written guide in `docs/deployment/`: web on a free static host; backend as a Docker image on a small server with PostgreSQL, HTTPS and a daily backup. | (author) account, a small monthly cost |
+| RT-01 | Hosting decision and a written guide in `docs/deployment/`: the web (rendered by a server, so not a static host) and the backend as Docker images on one small server with PostgreSQL, HTTPS and a daily backup. ✔ The files and [the guide](../deployment/README.md), 2026-12-26; ☐ the decision, the server. | (author) account, a small monthly cost |
 | RT-02 | Domain: web, `api.`, privacy policy. | (author) purchase |
 | RT-03 | Staging deployment from CI, then production. Before every release: QuranEnc's translations refreshed (`QURANENC_SYNC_ON_START=true`, IslamHouse's condition of 2026-12-15 — `translations-quranenc-plan.md` §4). | RT-01, RT-02 |
 | RT-04 | Privacy policy and sources pages, Arabic and English, published on the domain. | RT-02 |

@@ -109,12 +109,16 @@ winget's. ⚠ IntelliJ must be closed completely and opened again to see it.
 author's own backend for one surah after another, ten recitations a batch; what is kept is answered at once, so it can stop and go on another day. No sound
 is written to the disk: it passes through memory to ffmpeg. Measured: recitation 1 (al-Minshawi) whole in 11 minutes, 114 surahs; about 14 kB kept a surah.
 For the 299 recitations, estimated from the size of surah Ya-Sin in 251 of them: about 500 GB downloaded, about
-0.4 GB in the database, and about three days without a stop (393 surahs, 6.9 GB in the first full hour). The author agreed («كمل كلهم»). ⚠ Letter 07b says a file is read when it is first played: it must be corrected before it is sent.
+0.4 GB in the database, and about three days without a stop (393 surahs, 6.9 GB in the first full hour). The author agreed («كمل كلهم»). ⚠ Letter 07b says a file is read when it is first played: it must be corrected before it is sent; so must «one file at a time» (eight were read at once).
 
 **Faster (the author, 2026-12-25: «لو تمام سرعها»).** The limit was the speed of one connection to mp3quran (6 – 8 Mbit/s), not the disk or the processor. The backend now
 reads several files at once (`WAVEFORM_PARALLEL`, 1 by default; 8 on his computer for this work), over HTTP/1.1, one connection a file. One file: 17 – 19 Mbit/s. Four: 28 – 30.
 Eight: 52 – 60 on average over ten minutes and more, 2026-12-26 — 17 to 20 hours for what was left (24,191 surahs), if the line holds. A connection that hangs is given up after a minute
 (`WAVEFORM_STALL`); before, it held its place for 15. What fails is asked again an hour later, twice.
+
+**Finished 2026-12-26 at about 11 a.m.:** all 28,486 surahs of the 299 recitations, none left unread: 6,867 hours of sound, 431 GB read, 259 MB in the database.
+The work had stopped at 7:54 at a short drop of the internet line; since then the script waits until the source answers. The length of every wave agrees with its duration.
+The database was backed up after it (521 MB, read back whole). ⚠ The comparison found [recordings that look wrong at the source](../data-sources/recordings-to-check-2026-12-26.md).
 
 **Left:** ☐ the size of the Docker image with ffmpeg (the image was not built) · ☐ EveryAyah's ayah files, after its answer · ☐ letter 07b, which tells
 mp3quran of this reading, is not sent yet · ☐ the phones.

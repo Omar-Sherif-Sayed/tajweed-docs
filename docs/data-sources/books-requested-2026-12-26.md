@@ -21,7 +21,7 @@
 
 1. **A short meaning beside the word, in the ayah's sheet** (F34): two short books are already in the database. By root, «نزهة القلوب» of السجستاني reaches 40,181 of the 49,968
    words that have a root (its entries: 52 characters in the middle) and «تحفة الأريب» of أبو حيان 30,467 (34 characters). ⚠ By root only: whether an entry speaks of *this* word is not known, and
-   must be settled first.
+   must be settled first. **✔ Settled the same day: not these two, but two books that name the ayah — [the plan](../plan/ayah-short-meaning-plan.md).**
 2. **To review:** four books without a second copy to compare (مجمع الغرائب, الكليات, دستور العلماء, الغريب المصنف) and the difference in مشارق الأنوار; the inferred roots, 119,988 of
    256,051 entries.
 3. **Before the public release:** the rights of the tashkeel; a reviewer's note for the books of terms; the question to the author of the Quranic Arabic Corpus.

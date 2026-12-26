@@ -141,8 +141,10 @@ Sheikh's own notice (§2, §8). The saved pages stay in the private folder.
   dictionary texts of the database, and what was met nowhere was read in its place. The duas: nothing more. The ruqyah: **five vowels corrected** (pages 17, 34, 53, 79, 80), brought to an existing
   database by 1.14.3; the author's database was then compared with the files: every item and footnote is the same.
 - ⚠ **What this does not prove:** a word that is itself possible but is not the print's. The official site has the ruqyah as a PDF after all
-  ([1359](https://binwahaf.com/ar/book/1359/), 2.4 MB; §8 said it does not) and one volume shaped like his printed copy ([703](https://binwahaf.com/ar/book/703/), 88.8 MB): ☐ his yes to download them.
+  ([1359](https://binwahaf.com/ar/book/1359/), 2.4 MB; §8 said it does not) and one volume shaped like his printed copy ([703](https://binwahaf.com/ar/book/703/), 88.8 MB).
+- ✔ **The ruqyah against that PDF** (downloaded with his yes, 2026-12-26): the same edition page for page; the letters of its 5,900 words outside the ayahs compared, 5,734 by a program and the others by
+  eye: no difference. The vowels were compared by eye only on those 53 pages.
 - A count is given to a text only when the book states one count for it.
 - Built: the five tables of §4 as approved, migrations 1.14.0 and 1.14.1, `GET /v1/duas/books` and `/v1/duas/books/{code}/chapters/{number}`; the web's `/duas` and `/ruqyah` in the 22 languages.
 
-**☐ Left:** the author compares a sample with his printed copy (20 duas and the ruqyah); a student of knowledge reads the ruqyah before the public release.
+**☐ Left:** a student of knowledge reads the ruqyah before the public release.

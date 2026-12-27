@@ -15,7 +15,7 @@ Legend: **✔** done · **◐** partly · **☐** waits for the author's yes · 
 | Adhkar (F12) | «حصن المسلم» · ✔ al-Nawawi (d. 676) «الأذكار» · ✔ Ibn Taymiyya (d. 728) «الكلم الطيب» (2026-12-27) | ☐ Ibn al-Sunni «عمل اليوم والليلة» · al-Nasa'i «عمل اليوم والليلة» · Ibn al-Qayyim «الوابل الصيب» |
 | Duas (F23) | «الدعاء من الكتاب والسنة» · ✔ al-Bayhaqi (d. 458) «الدعوات الكبير» (2026-12-27) | ☐ al-Tabarani «الدعاء» |
 | Ruqyah (F38) | «العلاج بالرقى من الكتاب والسنة» | ✔ Ibn al-Qayyim (d. 751) «الطب النبوي» |
-| Virtues (F29) | «حصن المسلم», «الجامع المختصر لفضائل الآيات والسور», HadeethEnc | ✔ Ibn Kathir (d. 774) «فضائل القرآن» · ☐ al-Nasa'i «فضائل القرآن» (held back, §5) · al-Nawawi «التبيان» |
+| Virtues (F29) | «حصن المسلم», «الجامع المختصر لفضائل الآيات والسور», HadeethEnc | ✔ Ibn Kathir (d. 774) «فضائل القرآن» · ✔ al-Nasa'i (d. 303) «فضائل القرآن» (2026-12-27) · ☐ al-Nawawi «التبيان» |
 | Stories of the prophets (F20), Companions (F21, F22) | none yet | ☐ Ibn Kathir «قصص الأنبياء» · al-Nasa'i «فضائل الصحابة» · Ibn Hajar «الإصابة» |
 | Tafsir (F5), translations, dictionary (F52), reciters (F3) | ✔ several each | — |
 
@@ -74,7 +74,7 @@ decision: the `sunnah_*` tables belong to sunnah.com's sync, so they would get t
    - *Table, approved 2026-12-27:* `dua_book.kind` also allows `VIRTUES`. No new table, no new column: the chapters, texts and passages fit `dua_chapter`, `dua_item` and `dua_quran_passage`. «الطب النبوي» needs no change (`RUQYAH`).
    - *To decide:* Ibn Kathir's book quotes weak narrations too, while F29 was planned for authentic hadiths only.
 5. ✔ Ibn Taymiyya's «الكلم الطيب» and al-Bayhaqi's «الدعوات الكبير» (his yes to the seven downloads, 2026-12-27): [the session](../sessions/2026-12-27-kalim-dawat.md). No table changed.
-   - ⏸ *al-Nasa'i's «فضائل القرآن»:* no copy writes the prayer upon the Prophet ﷺ; it may stand in his «السنن الكبرى» (7.7 MB), whose download waits for his yes.
+   - ✔ *al-Nasa'i's «فضائل القرآن»* (the same day): the copies of the separate book do not write the prayer upon the Prophet ﷺ, so it was taken from his «السنن الكبرى» after his yes to the download: [the session](../sessions/2026-12-27-fadail-nasai.md). The same file holds his «عمل اليوم والليلة» and his «المناقب», for later: no new download.
 6. Then the rest.
 
 A student of knowledge still has to read what is shown before the public release: a comparison proves that our copy equals

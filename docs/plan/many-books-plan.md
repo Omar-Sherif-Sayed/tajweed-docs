@@ -14,8 +14,8 @@ Legend: **✔** done · **◐** partly · **☐** waits for the author's yes · 
 | Names of Allah (F39) | ✔ al-Qahtani's explanation · ✔ the list in al-Tirmidhi 3507 · ✔ the list in Ibn Majah 3861 · ✔ al-Zajjaj (d. 311) «تفسير أسماء الله الحسنى» · ✔ al-Khattabi (d. 388) «شأن الدعاء», its part on the Names (2026-12-27) | later al-Bayhaqi «الأسماء والصفات» · ⏸ Ibn Uthaymin, al-Sa'di, al-Badr |
 | Adhkar (F12) | «حصن المسلم» · ✔ al-Nawawi (d. 676) «الأذكار» (2026-12-27) | ☐ Ibn al-Sunni «عمل اليوم والليلة» · al-Nasa'i «عمل اليوم والليلة» · Ibn Taymiyya «الكلم الطيب» · Ibn al-Qayyim «الوابل الصيب» |
 | Duas (F23) | «الدعاء من الكتاب والسنة» | ☐ al-Tabarani «الدعاء» · al-Bayhaqi «الدعوات الكبير» |
-| Ruqyah (F38) | «العلاج بالرقى من الكتاب والسنة» | ◐ Ibn al-Qayyim (d. 751) «الطب النبوي»: the text is ready |
-| Virtues (F29) | «حصن المسلم», «الجامع المختصر لفضائل الآيات والسور», HadeethEnc | ◐ Ibn Kathir (d. 774) «فضائل القرآن»: the text is ready · ☐ al-Nasa'i «فضائل القرآن» · al-Nawawi «التبيان» |
+| Ruqyah (F38) | «العلاج بالرقى من الكتاب والسنة» | ✔ Ibn al-Qayyim (d. 751) «الطب النبوي» |
+| Virtues (F29) | «حصن المسلم», «الجامع المختصر لفضائل الآيات والسور», HadeethEnc | ✔ Ibn Kathir (d. 774) «فضائل القرآن» · ☐ al-Nasa'i «فضائل القرآن» · al-Nawawi «التبيان» |
 | Stories of the prophets (F20), Companions (F21, F22) | none yet | ☐ Ibn Kathir «قصص الأنبياء» · al-Nasa'i «فضائل الصحابة» · Ibn Hajar «الإصابة» |
 | Tafsir (F5), translations, dictionary (F52), reciters (F3) | ✔ several each | — |
 
@@ -69,9 +69,9 @@ decision: the `sunnah_*` tables belong to sunnah.com's sync, so they would get t
      - `hadith_item`: `pk_id`, `chapter_id`, `position`, `number_in_book` varchar(20) (nullable; «1224 م»), `text`, `page` smallint (nullable)
      - `hadith_quran_passage`: `pk_id`, `item_id`, `occurrence`, `surah_id`, `ayah_from`, `ayah_to` smallint, `word_from`, `word_to` smallint (nullable)
    - *Other narrations of the Muwatta* at OpenITI (al-Shaybani, Abu Mus'ab, Ibn al-Qasim, Suwayd, Ibn Ziyad): books of their own, never mixed with this one; later.
-4. ◐ Ibn al-Qayyim's «الطب النبوي» and Ibn Kathir's «فضائل القرآن» (his yes to the eight downloads, 2026-12-27). **The texts are ready in the private folder [(session)](../sessions/2026-12-27-tibb-fadail-texts.md); the change below waits for his yes.**
+4. ✔ Ibn al-Qayyim's «الطب النبوي» and Ibn Kathir's «فضائل القرآن» (his yes to the eight downloads and to the table, 2026-12-27): [the texts](../sessions/2026-12-27-tibb-fadail-texts.md), then [the application](../sessions/2026-12-27-tibb-fadail-app.md), backend 1.20.0 and web.
    - *Where:* «الطب النبوي» on the ruqyah page beside al-Qahtani's book; «فضائل القرآن» on the virtues page beside the three sources there.
-   - *Table proposed:* `dua_book.kind` also allows `VIRTUES`. No new table, no new column: the chapters, texts and passages fit `dua_chapter`, `dua_item` and `dua_quran_passage`. «الطب النبوي» needs no change (`RUQYAH`).
+   - *Table, approved 2026-12-27:* `dua_book.kind` also allows `VIRTUES`. No new table, no new column: the chapters, texts and passages fit `dua_chapter`, `dua_item` and `dua_quran_passage`. «الطب النبوي» needs no change (`RUQYAH`).
    - *To decide:* Ibn Kathir's book quotes weak narrations too, while F29 was planned for authentic hadiths only.
 5. Then the rest.
 

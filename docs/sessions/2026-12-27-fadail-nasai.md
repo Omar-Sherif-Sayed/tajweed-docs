@@ -45,7 +45,7 @@ The author, on the download of «السنن الكبرى»: «نزّلها». An
 
 ## Found, not done
 
-Empty or doubled quotation marks left in the punctuation of three books already shown: al-Nawawi's «الأذكار» (about eight places), Ibn Kathir's «فضائل القرآن» (six) and the Muwatta (three). No word is wrong.
+Empty or doubled quotation marks left in the punctuation of three books already shown: al-Nawawi's «الأذكار» (about eight places), Ibn Kathir's «فضائل القرآن» (six) and the Muwatta (three). No word is wrong. Done the same day: [the session](2026-12-27-quotation-marks.md).
 
 ## Next
 

@@ -20,7 +20,7 @@ only his own account can open it, and it has no link. The size was compared, not
 | Corrected | 295 slips | 89 slips |
 | Split | 195 chapters, 484 texts, pages 5 – 317 | 31 chapters, 238 texts, pages 33 – 307 |
 | Passages of the Quran | 115 | 103 |
-| File | `tibb-nabawi.json`, `2511f09d…` | `fadail-quran.json`, `4a80e3f8…` |
+| File | `tibb-nabawi.json`, `2511f09d…` | `fadail-quran.json`, `4a80e3f8…` (since [the correction of its marks](2026-12-27-quotation-marks.md): `266103e7…`) |
 
 - **What was corrected:** a broken word, a wrong name, words fallen out, a repetition. In the first book, where the other copies agree against the base, with a few that rest on fewer than all. In the
   second there is only one other copy, so only plain slips were taken from it; where the two manuscripts read differently and both make sense, the base stays. Every change is listed in the file (`corrections`).

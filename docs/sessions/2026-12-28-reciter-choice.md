@@ -15,7 +15,7 @@ language; and in the mushaf, when an ayah is chosen and «استماع» pressed
 - Two recitations of one reciter in one style are told apart by «لكل آية» (al-Husary and Abd al-Basit, mujawwad). The memorisation's list is in the same order.
 - The guide of F3 and F26 in the 22 languages.
 
-⚠ The recitation played before any choice is al-Minshawi's murattal (`DEFAULT_RECITATION`), not Abd al-Basit's, whom the author named as the default: nothing was changed; asked.
+⚠ The recitation played before any choice is al-Minshawi's murattal (`DEFAULT_RECITATION`), not Abd al-Basit's, whom the author named as the default: nothing was changed; asked. **Answered the same day: al-Minshawi stays the default.**
 
 ## Checks
 

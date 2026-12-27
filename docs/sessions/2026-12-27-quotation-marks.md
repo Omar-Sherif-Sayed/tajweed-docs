@@ -39,4 +39,4 @@ with a test). The tests of the backend: 138 unit and 74 integration, 0 failed.
 
 A single mark whose partner is missing: 149 texts of the Muwatta, 121 of al-Darimi, 34 of «الأذكار» and 11 of Ibn Kathir (a text
 counts when its marks are an odd number). It is not the same case: a quotation is really there, and where its other mark
-belongs has to be seen in another copy, text by text. No word is wrong.
+belongs has to be seen in another copy, text by text. No word is wrong. Reviewed the same day: [the session](2026-12-27-single-quotation-marks.md).

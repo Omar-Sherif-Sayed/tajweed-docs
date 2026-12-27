@@ -26,8 +26,8 @@ the tables, which wait for his yes ([plan, §5, 3](../plan/many-books-plan.md)).
 
 | | Books | Chapters | Texts | With a number | Passages of the Quran |
 | --- | --- | --- | --- | --- | --- |
-| Muwatta (`hadith-muwatta.json`, `70521bb4…`, since [the correction of its marks](2026-12-27-quotation-marks.md) `21533dc5…`) | 61 | 703 | 1,891 | 1,832 | 133 |
-| al-Darimi (`hadith-darimi.json`, `95fa2ff0…` since its code became `SUNAN_DARIMI`) | 24, the introduction with them | 1,374 | 3,546 | 3,545 | 168 |
+| Muwatta (`hadith-muwatta.json`, `70521bb4…`, since [the correction of its marks](2026-12-27-quotation-marks.md) `21533dc5…`, and [the second](2026-12-27-single-quotation-marks.md) `71a00653…`) | 61 | 703 | 1,891 | 1,832 | 133 |
+| al-Darimi (`hadith-darimi.json`, `95fa2ff0…`, since [the correction of its marks](2026-12-27-single-quotation-marks.md) `b769a9ff…` since its code became `SUNAN_DARIMI`) | 24, the introduction with them | 1,374 | 3,546 | 3,545 | 168 |
 
 - **Checked:** every word of the base is in the result, in order; the only differences are the corrections above and the references of the ayahs. Every passage marked as Quran was found in the mushaf; the marks that are short or without a reference were read one by one. The editor's reference was replaced in 17 places by the place found in the mushaf (it named one ayah of several, or the basmala for al-Fatiha 3).
 - **Numbers as printed:** in the Muwatta they start again in every book. In al-Darimi ten numbers do not exist in the edition (589, 667, 688, 954, 959, 1696, 1707, 1868, 2088, 2149); no hadith was found missing there. Six numbers stand twice, and there are «1224 م», «1283 م», «2532 مكرر».

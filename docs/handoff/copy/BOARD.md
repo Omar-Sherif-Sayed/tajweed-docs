@@ -11,7 +11,7 @@ The product's wider list of open work is `tajweed-docs/AGENTS.md` §0 («Next ta
 | [08](tasks/task-08.md) | Design 7 on the web: the base, the header and the home | — | ✔ Approved 2026-12-24 ([review](tasks/task-08-review.md)); three small corrections by Claude |
 | [09](tasks/task-09.md) | Design 7 on the web: Settings, «Why this design?», the first launch | — | ✔ Approved 2026-12-25 ([review](tasks/task-09-review.md)) |
 | [10](tasks/task-10.md) | Design 7 on the web: every other page, in three groups | — | ✔ 10A approved ([review](tasks/task-10-review.md)) · 10B ✔ approved (same review) · 10C ✔ done by Claude |
-| [11](tasks/task-11.md) | A new design for pages 1 and 2 of the mushaf only: A two designs in HTML, B the chosen one in Angular | ChatGPT (GPT-6.3 Astra, the author's choice) | ☐ A waiting for ChatGPT |
+| [11](tasks/task-11.md) | A new design for pages 1 and 2 of the mushaf only: A two designs in HTML, B the chosen one in Angular | Author | ⏸ [Part A preview and plan](tasks/task-11-plan.md) · choose the frame before B |
 
 ## State on 2026-12-23 (Claude)
 

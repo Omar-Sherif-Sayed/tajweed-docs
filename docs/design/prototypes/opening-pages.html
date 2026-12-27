@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-style="a" data-leaf="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تجويد · ١ — ٢</title>
+<style>
+@font-face{font-family:Amiri;src:url(../elements/design-6/fonts/amiri-arabic-700-normal.woff2);font-weight:700}
+@font-face{font-family:Quran;src:url(../elements/design-6/fonts/amiri-quran-arabic-400-normal.woff2)}
+@font-face{font-family:Plex;src:url(../elements/design-6/fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2)}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.5 Plex,system-ui,sans-serif;background:var(--t-bg);color:var(--t-text)}
+button,select{color:inherit;font:inherit;cursor:pointer;min-height:44px;border:0;background:none;border-radius:30px;padding:3px 15px}
+select{max-width:14em;border:1px solid var(--t-border);background-color:var(--t-surface)}
+button:hover{background:var(--t-surface2)}
+:focus-visible{outline:2px solid var(--t-dot);outline-offset:2px}
+button[aria-pressed=true]{color:var(--t-onprimary);background:var(--t-primary)}
+.pair{display:inline-flex;max-width:96vw;border:1px solid var(--t-border);border-radius:28px;background:var(--t-surface);padding:2px}
+.pair button{min-width:48px;overflow-wrap:anywhere;display:flex;align-items:center;justify-content:center;gap:9px}
+header{display:flex;gap:12px;align-items:center;justify-content:center;flex-wrap:wrap;border-bottom:1px solid var(--t-border);padding:14px 2%}
+#styles button{font:700 23px Amiri,serif;min-width:77px}
+.shape{width:18px;height:25px;border:1.6px solid currentColor;display:inline-block;border-radius:3px;position:relative}
+.shape:after{content:"";position:absolute;inset:3px 2px;border:1px solid currentColor;border-radius:48% 48% 25% 25%}
+[data-design=b] .shape:after{border-radius:50%}
+.swatch{display:flex;align-items:center;gap:6px}
+.swatch i{display:block;width:12px;height:12px;border-radius:50%;background:var(--t-primary)}
+.swatch i:nth-child(2){background:var(--t-dot)}
+.swatch i:nth-child(3){background:var(--t-second)}
+#leaves{display:none}
+.library{display:block;width:0;height:0;position:absolute;overflow:hidden}
+main{display:flex;direction:rtl;width:min(1140px,97%);margin:20px auto 12px;justify-content:center;gap:2px}
+article{position:relative;flex:1;min-width:0;aspect-ratio:1000/1470;container-type:inline-size;color:var(--t-ink);background:var(--t-page);box-shadow:0 2px 12px #0001,0 14px 35px #0001;border-radius:4px}
+article:after{content:"";position:absolute;pointer-events:none;inset:0;background:linear-gradient(to right,#0002,transparent 2.4%);border-radius:inherit}
+article+article:after{transform:scaleX(-1)}
+.art{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+[data-style=a] .b,[data-style=b] .a{display:none}
+.meta{position:absolute;translate:-50% -50%;left:50%;text-align:center;font:700 3.2cqw/1.2 Amiri,serif;white-space:nowrap}
+.juz{top:8cqw;font-size:3.35cqw;color:var(--filigree)}
+.title{top:18cqw;display:flex;direction:rtl;align-items:center;justify-content:center;font-size:6cqw}
+.names .title{font:400 8cqw/1 Names;top:17.2cqw}
+.title span{display:inline-block;direction:ltr}
+.medal{top:17.9cqw;font:3.25cqw/1.25 Plex,sans-serif}
+.medal small{display:block;font-size:2.15cqw}
+.count{left:16.2%}.order{left:83.8%}
+.folio{top:134.4cqw;font:4.3cqw/1 Plex,sans-serif}
+[data-style=b] .juz{color:var(--t-second);top:7.6cqw}
+[data-style=b] .title{top:24.9cqw}
+[data-style=b].names .title{top:24cqw}
+[data-style=b] .medal{top:17.4cqw}
+[data-style=b] .count{left:14%}[data-style=b] .order{left:86%}
+[data-style=b] .folio{top:139.7cqw}
+.lines{position:absolute;inset:33cqw 0 auto;display:grid;grid-template-rows:repeat(7,12cqw);direction:rtl;font:4.8cqw/1 Quran,serif}
+.line{display:flex;align-items:center;justify-content:center;white-space:nowrap}
+.fit{display:block;direction:rtl}
+.glyph .lines{font:7cqw/1 PageOne;word-spacing:-.11em}
+.glyph article+article .lines{font-family:PageTwo;word-spacing:.145em}
+.glyph .heading{font:1.3em/1 PageOne;word-spacing:-.11em}
+.word{display:inline-block}
+.run{position:relative;white-space:nowrap;isolation:isolate}
+.run:is(.play,.mark):before{content:"";position:absolute;inset-inline:-.42cqw;top:56%;translate:0 -50%;height:9.5cqw;border-radius:.85cqw;z-index:-1}
+.glyph .run:before{top:50%}
+.run.play:before{border-bottom:.35cqw solid var(--t-second)}
+.run.mark:before{border-bottom:.5cqw dotted var(--mark-rule)}
+:root{--mark-rule:color-mix(in srgb,var(--marker) 72%,var(--t-ink));--panel:var(--t-primary);--filigree:var(--t-onprimary)}
+:root[data-night=true]{--panel:color-mix(in srgb,var(--t-primary) 22%,var(--t-page));--filigree:var(--t-ink)}
+.legend .play,.run.play:before{background:color-mix(in srgb,var(--t-second) 9%,var(--t-secondsoft))}
+.legend .mark,.run.mark:before{background:color-mix(in srgb,var(--marker) 15%,var(--t-page))}
+@media(min-width:1024px){
+ article:first-child .mark:before,article+article .play:before{display:none}
+}
+.end{display:inline-grid;place-items:center;vertical-align:middle;font:2.55cqw/1 Plex;width:4.5cqw;height:4.5cqw;border:1px solid var(--t-dot);border-radius:50%}
+footer{color:var(--t-muted);text-align:center;font-size:13px;padding:6px 3% 24px;overflow-wrap:anywhere}
+footer a{color:inherit}
+footer p{margin:10px auto}
+.legend{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 14px;font-size:15px}
+.legend span{padding:3px 9px;border-radius:5px;box-shadow:none;color:var(--t-ink)}
+.legend .play{border-bottom:2px solid var(--t-second)}
+.legend .mark{border-bottom:3px dotted var(--mark-rule)}
+#font{font-size:14px;border:1px solid var(--t-border)}
+@media(max-width:1023px){
+ main{width:min(98%,640px);margin-top:12px}
+ [data-leaf="1"] article+article,[data-leaf="2"] article:first-child{display:none}
+ #leaves{display:flex}
+ article:after{display:none}
+}
+@media(max-width:640px){
+ header{gap:7px;padding:9px 4px}
+ #styles button{min-width:55px}
+ button,select{font-size:14px;padding:2px 9px}
+ select{max-width:42vw}
+ .swatch{gap:3px}
+ .swatch i{width:9px;height:9px}
+}
+</style>
+</head>
+<body>
+<!-- #====================================================================
+#
+#  Tanzil Quran Text (Uthmani, Version 1.1)
+#  Copyright (C) 2007-2026 Tanzil Project
+#  License: Creative Commons Attribution 3.0
+#
+#  This copy of the Quran text is carefully produced, highly
+#  verified and continuously monitored by a group of specialists
+#  at Tanzil Project.
+#
+#  TERMS OF USE:
+#
+#  - Permission is granted to copy and distribute verbatim copies
+#    of this text, but CHANGING IT IS NOT ALLOWED.
+#
+#  - This Quran text can be used in any website or application,
+#    provided that its source (Tanzil Project) is clearly indicated,
+#    and a link is made to tanzil.net to enable users to keep
+#    track of changes.
+#
+#  - This copyright notice shall be included in all verbatim copies
+#    of the text, and shall be reproduced appropriately in all files
+#    derived from or containing substantial portion of this text.
+#
+#  Please check updates at: http://tanzil.net/updates/
+#
+#==================================================================== -->
+
+<svg xmlns="http://www.w3.org/2000/svg" class="library" aria-hidden="true"><defs>
+<g id="bud">
+  <path d="M0 0C-3-21-29-27-19-57Q-14-45-6-42Q-15-60 0-85Q15-60 6-42Q14-45 19-57C29-27 3-21 0 0Z" fill="currentColor"/>
+  <path d="M0-17Q-1-32-13-42Q-3-38 0-32Q3-38 13-42Q1-32 0-17M0-39Q-8-51 0-69Q8-51 0-39" fill="var(--ground)"/>
+  <circle cy="-93" r="3.6" fill="currentColor"/>
+</g>
+<g id="sprig" fill="currentColor">
+  <path d="M0 0Q-10-46 21-88Q-6-43 0 0M-3-12Q-37-27-28-58C-21-40-6-46-3-12M2-24Q26-27 34-49C15-46 5-42 2-24M5-55Q-12-69 4-89Q0-78 5-55M10-61Q37-59 39-79Q29-68 10-61M16-81Q16-110 37-116Q36-92 16-81"/>
+  <path d="M-7-21Q-21-31-24-45M10-29Q22-34 27-41" stroke="var(--ground)" stroke-width="1.6" fill="none"/>
+</g>
+<g id="curl" fill="currentColor">
+  <path d="M0 0C26-38 94-48 117-103C143-162 78-180 56-143C37-110 82-91 90-119" stroke="currentColor" stroke-width="3" fill="none"/>
+  <circle cx="90" cy="-120" r="6.5"/>
+  <path d="M30-27C43-76 86-67 87-100Q46-88 30-27M74-48C106-49 130-54 141-89Q117-70 74-48M108-90Q101-111 118-130Q118-108 108-90"/>
+</g>
+<g id="fan" fill="currentColor">
+  <use href="#bud"/>
+  <path d="M-7-6Q-67-10-59-67C-49-47-23-52-7-6M7-6Q67-10 59-67C49-47 23-52 7-6"/>
+  <path d="M-19-15Q-37-20-49-47Q-27-30-19-15M19-15Q37-20 49-47Q27-30 19-15" fill="var(--ground)"/>
+  <circle cx="-36" cy="-63" r="4"/><circle cx="36" cy="-63" r="4"/>
+</g>
+<g id="chain" fill="currentColor">
+  <path d="M0 0Q35-20 70 0Q35 20 0 0M13 0Q35 9 57 0Q35-9 13 0" fill-rule="evenodd"/>
+  <circle cx="35" r="3.7"/><circle cx="81" r="3.7"/>
+</g>
+<g id="lace" fill="currentColor">
+  <path d="M0 0C30-4 56-31 96-21Q60-5 0 0M13 8C43 9 75 34 114 16Q70 12 13 8"/>
+  <circle cx="114" cy="-15" r="5"/>
+</g>
+<g id="finial">
+  <path d="M0 0Q-100-15-160 2Q-94-5 0 0" fill="currentColor"/>
+  <use href="#lace" transform="translate(-16 -5) scale(-.78 .62)"/>
+  <circle cx="-171" cy="3" r="4" fill="currentColor"/>
+</g>
+<!-- A: cut-paper arch, with an outer pair of vine scrolls and a continuous book hinge. -->
+<g id="aSide">
+  <path d="M50 392V1082" fill="none" stroke="var(--glint)" stroke-width="2.2" stroke-dasharray="1 12" stroke-linecap="round"/>
+  <use href="#chain" transform="translate(68 422) rotate(90) scale(.84)"/>
+  <use href="#chain" transform="translate(68 501) rotate(90) scale(.84)"/>
+  <use href="#chain" transform="translate(68 580) rotate(90) scale(.84)"/>
+  <use href="#chain" transform="translate(68 659) rotate(90) scale(.84)"/>
+  <use href="#chain" transform="translate(68 738) rotate(90) scale(.84)"/>
+  <use href="#chain" transform="translate(68 817) rotate(90) scale(.84)"/>
+  <use href="#chain" transform="translate(68 896) rotate(90) scale(.84)"/>
+  <use href="#chain" transform="translate(68 975) rotate(90) scale(.84)"/>
+</g>
+<g id="aHalf">
+  <use href="#aSide" opacity=".78"/>
+  <use href="#curl" transform="translate(60 59) scale(.63 -.37)"/>
+  <use href="#lace" opacity=".77" transform="translate(173 79) scale(.75 .56)"/>
+  <use href="#lace" opacity=".77" transform="translate(270 79) scale(.98 .57)"/>
+  <use href="#bud" transform="translate(76 211) scale(.75 .82)"/>
+  <use href="#bud" transform="translate(238 152) rotate(25) scale(.55)"/>
+  <use href="#curl" transform="translate(60 348) scale(.94 .62)"/>
+  <use href="#sprig" transform="translate(202 312) rotate(30) scale(.47)"/>
+  <use href="#bud" transform="translate(253 300) rotate(57) scale(.68)"/>
+  <use href="#lace" transform="translate(328 287) rotate(-10) scale(.75 .55)"/>
+  <path d="M500 279C432 329 320 338 232 338Q215 370 166 371Q163 407 105 423V990Q109 1047 174 1051Q180 1109 249 1119Q255 1170 351 1183Q460 1199 500 1248" fill="none" stroke="var(--t-dot)" stroke-width="2.5"/>
+  <use href="#sprig" transform="translate(87 1197) rotate(-12) scale(.72 .97)"/>
+  <use href="#fan" transform="translate(178 1218) rotate(-22) scale(.84)"/>
+  <use href="#curl" transform="translate(70 1401) scale(1.24 1.08)"/>
+  <use href="#bud" transform="translate(94 1330) rotate(-9) scale(.96)"/>
+  <use href="#sprig" transform="translate(170 1409) rotate(37) scale(.43)"/>
+  <use href="#curl" transform="translate(247 1403) scale(1.13 .94)"/>
+  <use href="#bud" transform="translate(268 1336) scale(.88)"/>
+  <use href="#fan" transform="translate(374 1410) rotate(18) scale(.54)"/>
+  <use href="#bud" transform="translate(455 1280) rotate(-59) scale(.71)"/>
+  <circle cx="162" cy="178" r="55" stroke="currentColor" stroke-width="3" fill="var(--t-page)"/>
+  <circle cx="162" cy="178" r="49" stroke="var(--t-dot)" stroke-width="1.7" fill="none"/>
+</g>
+<g id="a" style="--ground:var(--panel);--glint:var(--filigree);color:var(--glint)">
+  <rect x="23" y="25" width="954" height="1420" rx="13" fill="none" stroke="var(--t-dot)" stroke-width="3"/>
+  <rect x="34" y="36" width="932" height="1398" rx="7" fill="var(--ground)"/>
+  <rect x="42" y="44" width="916" height="1382" rx="4" fill="none" stroke="var(--glint)" stroke-width="1.6"/>
+  <path d="M500 260C432 315 314 321 219 321Q204 353 151 354Q149 390 89 409V994Q92 1054 158 1066Q166 1124 235 1134Q249 1188 350 1200Q451 1213 500 1268Q549 1213 650 1200Q751 1188 765 1134Q834 1124 842 1066Q908 1054 911 994V409Q851 390 849 354Q796 353 781 321C686 321 568 315 500 260Z" fill="var(--t-page)" stroke="var(--glint)" stroke-width="5"/>
+  <use href="#aHalf"/><use href="#aHalf" transform="translate(1000 0) scale(-1 1)"/>
+  <path id="aLabel" d="M500 105Q557 123 664 115Q667 140 724 155Q744 171 755 178Q744 185 724 201Q667 216 664 241Q557 233 500 251Q443 233 336 241Q333 216 276 201Q256 185 245 178Q256 171 276 155Q333 140 336 115Q443 123 500 105Z" fill="var(--t-page)" stroke="var(--glint)" stroke-width="4"/>
+  <use href="#aLabel" transform="translate(30 16) scale(.94 .91)" style="--glint:var(--t-dot)"/>
+  <circle cx="500" cy="1344" r="57" fill="var(--t-page)" stroke="currentColor" stroke-width="3"/>
+  <circle cx="500" cy="1344" r="49" fill="none" stroke="var(--t-dot)" stroke-width="2.5"/>
+  <use href="#fan" transform="translate(500 1215) scale(.44)" style="color:var(--t-dot);--ground:var(--t-page)"/>
+</g>
+<!-- B: a high oval, branches along its shoulders, open paper at the outer edges. -->
+<g id="bCorner">
+  <path d="M48 443V97Q88 96 94 50H350" fill="none" stroke="var(--t-rule)" stroke-width="2.4"/>
+  <path d="M64 420V111Q103 107 108 66H310" fill="none" stroke="var(--t-second)" stroke-width="2"/>
+  <path d="M88 497C127 308 280 151 440 140Q246 186 88 497Z" fill="var(--t-second)"/>
+  <use href="#sprig" transform="translate(101 441) rotate(-9) scale(.69 .82)"/>
+  <use href="#sprig" transform="translate(145 355) rotate(-8) scale(1.02 .92)"/>
+  <use href="#sprig" transform="translate(210 268) rotate(4) scale(.74 .85)"/>
+  <use href="#sprig" transform="translate(264 214) rotate(22) scale(.68)"/>
+  <use href="#sprig" transform="translate(327 175) rotate(38) scale(.73)"/>
+  <use href="#bud" transform="translate(415 137) rotate(57) scale(.45)" style="color:var(--t-dot)"/>
+  <use href="#fan" transform="translate(259 136) rotate(-52) scale(.64)" style="color:var(--t-dot)"/>
+  <use href="#bud" transform="translate(98 311) rotate(2) scale(.52)" style="color:var(--t-dot)"/>
+</g>
+<g id="bHalf">
+  <use href="#bCorner"/>
+  <use href="#bCorner" transform="translate(0 1470) scale(1 -1)"/>
+  <use href="#fan" transform="translate(149 1270) rotate(-139) scale(.83)" style="color:var(--t-dot)"/>
+  <path d="M48 500Q17 735 48 970Q31 735 48 500" fill="var(--t-dot)"/>
+  <use href="#bud" transform="translate(54 729) scale(.42 1.26)"/>
+  <use href="#bud" transform="translate(54 741) scale(.42 -1.26)"/>
+  <circle cx="140" cy="173" r="53" fill="var(--t-page)" stroke="var(--t-dot)" stroke-width="2"/>
+  <circle cx="140" cy="173" r="46" fill="none" stroke="var(--t-rule)" stroke-width="1.8"/>
+  <use href="#finial" transform="translate(452 1399) scale(.68)"/>
+</g>
+<g id="b" style="--ground:var(--t-page);color:var(--t-second)">
+  <rect x="25" y="26" width="950" height="1418" rx="81" stroke="var(--t-second)" stroke-width="3" fill="none"/>
+  <ellipse cx="500" cy="735" rx="435" ry="592" fill="var(--t-secondsoft)"/>
+  <ellipse cx="500" cy="735" rx="428" ry="585" stroke="var(--t-second)" stroke-width="2.8" fill="none"/>
+  <ellipse cx="500" cy="735" rx="421" ry="578" stroke="var(--t-dot)" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="1 11" fill="none"/>
+  <ellipse cx="500" cy="735" rx="413" ry="570" stroke="var(--t-rule)" stroke-width="2" fill="var(--ground)"/>
+  <use href="#bHalf"/><use href="#bHalf" transform="translate(1000 0) scale(-1 1)"/>
+  <use href="#fan" transform="translate(500 1268) scale(.86)"/>
+  <use href="#finial" transform="translate(450 1240) scale(.61)"/>
+  <use href="#finial" transform="translate(550 1240) scale(-.61 .61)"/>
+  <path d="M339 310Q407 325 481 312Q409 335 339 310M661 310Q593 325 519 312Q591 335 661 310" fill="var(--t-dot)"/>
+  <circle cx="500" cy="314" r="6" fill="var(--t-dot)"/>
+</g>
+</defs></svg>
+<header>
+  <div class="pair" id="styles" role="group"><button data-design="a"><i class="shape"></i>أ</button><button data-design="b"><i class="shape"></i>ب</button></div>
+  <div class="swatch"><i></i><i></i><i></i></div>
+  <select id="palette"></select>
+  <div class="pair" id="mode"><button></button><button></button></div>
+  <div class="pair" id="leaves"><button></button><button></button></div>
+</header>
+<main dir="rtl" lang="ar"></main>
+<footer>
+  <div class="legend"><span class="play"></span><span class="mark"></span><button id="font" dir="ltr">Amiri Quran</button><select id="locale"></select></div>
+  <p dir="ltr"><a href="https://tanzil.net/">Tanzil Quran Text</a> (Uthmani 1.1 · CC BY 3.0) ·
+  <a href="assets/digitalkhatt/LICENSE-digitalkhatt.org-MIT.txt">DigitalKhatt · 1405H</a> (MIT) ·
+  <a href="https://quran.foundation/">Quran fonts provided by Quran Foundation</a></p>
+</footer>
+<script type="application/json" id="source">{"pages":[{"name":"الفاتحة","count":7,"lines":[[{"key":"1:1","text":"بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ","code":"ﭑ ﭒ ﭓ ﭔ ﭕ","end":1}],[{"key":"1:2","text":"ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَـٰلَمِينَ","code":"ﭖ ﭗ ﭘ ﭙ ﭚ","end":2}],[{"key":"1:3","text":"ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ","code":"ﭛ ﭜ ﭝ","end":3},{"key":"1:4","text":"مَـٰلِكِ يَوْمِ ٱلدِّينِ","code":"ﭞ ﭟ ﭠ ﭡ","end":4}],[{"key":"1:5","text":"إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ","code":"ﭢ ﭣ ﭤ ﭥ ﭦ","end":5},{"key":"1:6","text":"ٱهْدِنَا ","code":"ﭧ","end":null}],[{"key":"1:6","text":"ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ","code":"ﭨ ﭩ ﭪ","end":6},{"key":"1:7","text":"صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ ","code":"ﭫ ﭬ ﭭ","end":null}],[{"key":"1:7","text":"عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ ","code":"ﭮ ﭯ ﭰ ﭱ","end":null}],[{"key":"1:7","text":"وَلَا ٱلضَّآلِّينَ","code":"ﭲ ﭳ ﭴ","end":7}]]},{"name":"البقرة","count":286,"lines":[[{"key":"2:1","heading":true,"text":"بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ ","code":"ﭑ ﭒ ﭓ ﭔ"}],[{"key":"2:1","text":"الٓمٓ","code":"ﭑ ﭒ","end":1},{"key":"2:2","text":"ذَٰلِكَ ٱلْكِتَـٰبُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًى ","code":"ﭓ ﭔ ﭕ ﭖﭗ ﭘﭙ ﭚ","end":null}],[{"key":"2:2","text":"لِّلْمُتَّقِينَ","code":"ﭛ ﭜ","end":2},{"key":"2:3","text":"ٱلَّذِينَ يُؤْمِنُونَ بِٱلْغَيْبِ وَيُقِيمُونَ ٱلصَّلَوٰةَ ","code":"ﭝ ﭞ ﭟ ﭠ ﭡ","end":null}],[{"key":"2:3","text":"وَمِمَّا رَزَقْنَـٰهُمْ يُنفِقُونَ","code":"ﭢ ﭣ ﭤ ﭥ","end":3},{"key":"2:4","text":"وَٱلَّذِينَ يُؤْمِنُونَ بِمَآ أُنزِلَ ","code":"ﭦ ﭧ ﭨ ﭩ","end":null}],[{"key":"2:4","text":"إِلَيْكَ وَمَآ أُنزِلَ مِن قَبْلِكَ وَبِٱلْـَٔاخِرَةِ هُمْ يُوقِنُونَ","code":"ﭪ ﭫ ﭬ ﭭ ﭮ ﭯ ﭰ ﭱ ﭲ","end":4}],[{"key":"2:5","text":"أُو۟لَـٰٓئِكَ عَلَىٰ هُدًى مِّن رَّبِّهِمْ ۖ وَأُو۟لَـٰٓئِكَ ","code":"ﭳ ﭴ ﭵ ﭶ ﭷﭸ ﭹ","end":null}],[{"key":"2:5","text":"هُمُ ٱلْمُفْلِحُونَ","code":"ﭺ ﭻ ﭼ","end":5}]]}],"palettes":{"suhuf":{"light":{"bg":"#F3F0E8","surface":"#FBFAF6","surface2":"#E9E4D8","border":"#D6CDBB","page":"#F8F6F0","primary":"#3A3024","onprimary":"#FBFAF6","text":"#26211A","muted":"#5E5546","ink":"#1D1913","rule":"#B5A88E","dot":"#8C5A2B","second":"#5B6B3E","secondsoft":"#E2E7D3"},"dark":{"bg":"#1A1814","surface":"#232019","surface2":"#2D2920","border":"#45403A","page":"#1F1C17","primary":"#E3D8C2","onprimary":"#1D1913","text":"#E9E3D6","muted":"#B3A994","ink":"#EDE7DA","rule":"#615848","dot":"#D5A574","second":"#AEBB92","secondsoft":"#2A3020"}},"hira":{"light":{"bg":"#EEECE8","surface":"#FAF9F7","surface2":"#E3E0DA","border":"#CCC7BE","page":"#F6F5F2","primary":"#2B2722","onprimary":"#FAF9F7","text":"#1F1D1A","muted":"#57524A","ink":"#181613","rule":"#A49D90","dot":"#785A13","second":"#4C5A4F","secondsoft":"#DFE5E0"},"dark":{"bg":"#191816","surface":"#22201E","surface2":"#2C2926","border":"#423E39","page":"#1E1C1A","primary":"#E6D3A3","onprimary":"#201A0C","text":"#E8E4DC","muted":"#B0A99D","ink":"#ECE7DE","rule":"#5D5750","dot":"#DDBE78","second":"#A9B8AC","secondsoft":"#263028"}},"ghar":{"light":{"bg":"#F1ECE2","surface":"#FBF8F2","surface2":"#E7DFD0","border":"#D2C6AF","page":"#F7F3EA","primary":"#24304A","onprimary":"#FBF8F2","text":"#22201C","muted":"#5D5547","ink":"#1B1915","rule":"#B0A184","dot":"#7E5229","second":"#4A5E73","secondsoft":"#DDE4EB"},"dark":{"bg":"#13171F","surface":"#1A1F29","surface2":"#222833","border":"#353C4A","page":"#171B24","primary":"#D9C9A5","onprimary":"#1A1408","text":"#E5E7EC","muted":"#A9AFBC","ink":"#ECEDF0","rule":"#4C5566","dot":"#D9A877","second":"#A3B6CC","secondsoft":"#1D2836"}},"taybah":{"light":{"bg":"#EFEDE2","surface":"#FAF9F2","surface2":"#E4E2D3","border":"#CDC9B3","page":"#F7F6EE","primary":"#2F4D2B","onprimary":"#FAF9F2","text":"#1F241A","muted":"#535A45","ink":"#181D13","rule":"#A8A388","dot":"#874422","second":"#3F6A38","secondsoft":"#DDE8D6"},"dark":{"bg":"#151A11","surface":"#1D2318","surface2":"#262C20","border":"#3A4230","page":"#191F15","primary":"#B4D2A0","onprimary":"#142010","text":"#E6EADF","muted":"#AEB7A2","ink":"#EBEEE5","rule":"#556047","dot":"#DFA081","second":"#A6C796","secondsoft":"#233021"}},"uhud":{"light":{"bg":"#F2ECE8","surface":"#FBF8F6","surface2":"#E8DED8","border":"#D4C4BB","page":"#F8F3F0","primary":"#6B2E22","onprimary":"#FBF8F6","text":"#241C19","muted":"#5E4E47","ink":"#1C1512","rule":"#B39B8E","dot":"#8E3B26","second":"#4F6170","secondsoft":"#DFE5EA"},"dark":{"bg":"#1C1615","surface":"#251D1B","surface2":"#2F2522","border":"#463733","page":"#211A18","primary":"#E6B6A5","onprimary":"#2A0F09","text":"#EEE4E0","muted":"#BCA9A2","ink":"#F1E8E4","rule":"#634E47","dot":"#E39A84","second":"#A9B9C6","secondsoft":"#222C34"}},"ibil":{"light":{"bg":"#F2EEE6","surface":"#FBF9F4","surface2":"#E8E1D5","border":"#D3C8B5","page":"#F8F5EF","primary":"#2E4A63","onprimary":"#FBF9F4","text":"#23201B","muted":"#5B5446","ink":"#1B1814","rule":"#B1A389","dot":"#8B5A2B","second":"#5C6470","secondsoft":"#E2E5E9"},"dark":{"bg":"#14181D","surface":"#1C2127","surface2":"#252B32","border":"#384049","page":"#181D22","primary":"#A9C8E3","onprimary":"#0D1C2A","text":"#E6E9EC","muted":"#ABB3BC","ink":"#ECEEF0","rule":"#4F5A66","dot":"#DCAA77","second":"#B5BDC7","secondsoft":"#222930"}},"fajr":{"light":{"bg":"#F4EFF0","surface":"#FCFAFA","surface2":"#EAE2E4","border":"#D6CACD","page":"#F9F5F6","primary":"#3B3560","onprimary":"#FCFAFA","text":"#221D22","muted":"#5A5059","ink":"#1A161A","rule":"#B3A2A7","dot":"#93445A","second":"#5A5E86","secondsoft":"#E3E3EE"},"dark":{"bg":"#191823","surface":"#21202D","surface2":"#2A2837","border":"#3B384C","page":"#191824","primary":"#D8C7E6","onprimary":"#1C1428","text":"#E9E6EE","muted":"#B1ACBE","ink":"#EEEBF1","rule":"#534F67","dot":"#E5A0B2","second":"#B3B5DA","secondsoft":"#24253A"}},"duha":{"light":{"bg":"#F7F2E4","surface":"#FFFCF4","surface2":"#EFE7D2","border":"#DCCFAE","page":"#FCF8EC","primary":"#5C4410","onprimary":"#FFFCF4","text":"#25200F","muted":"#5F5536","ink":"#1D190B","rule":"#BBA97F","dot":"#8A5B06","second":"#3E6380","secondsoft":"#DCE7F0"},"dark":{"bg":"#161922","surface":"#1D212B","surface2":"#262B36","border":"#343A48","page":"#161A23","primary":"#C7D2E8","onprimary":"#121A2A","text":"#E4E7ED","muted":"#A8AEBA","ink":"#EAECF1","rule":"#4A5262","dot":"#D6C08A","second":"#9FB3CF","secondsoft":"#1D2738"}},"ghaith":{"light":{"bg":"#EEF1EF","surface":"#FAFBFA","surface2":"#E2E7E4","border":"#C8D0CB","page":"#F6F8F7","primary":"#2F4B5B","onprimary":"#FAFBFA","text":"#1C2320","muted":"#4F5A54","ink":"#151B18","rule":"#A0ACA5","dot":"#2E6A3A","second":"#3D5F73","secondsoft":"#DCE6EC"},"dark":{"bg":"#12181C","surface":"#192228","surface2":"#212B32","border":"#314049","page":"#161D22","primary":"#A9C9DB","onprimary":"#0E1D27","text":"#E3EAEE","muted":"#A6B4BC","ink":"#E9EFF2","rule":"#475A65","dot":"#8FCB99","second":"#9EBACB","secondsoft":"#1C2A34"}},"jannatan":{"light":{"bg":"#EFF1EB","surface":"#FAFBF7","surface2":"#E3E7DC","border":"#C9D0BF","page":"#F7F8F3","primary":"#14402C","onprimary":"#FAFBF7","text":"#17221A","muted":"#4A5649","ink":"#111A13","rule":"#A3AD98","dot":"#9A2B39","second":"#2F6B44","secondsoft":"#D9EADF"},"dark":{"bg":"#101913","surface":"#16221B","surface2":"#1E2C23","border":"#2C4334","page":"#141F18","primary":"#9CCFB0","onprimary":"#0A2116","text":"#E3EDE6","muted":"#A4B8AA","ink":"#E9F1EB","rule":"#3E5B48","dot":"#E59AA5","second":"#8FCCA4","secondsoft":"#17301F"}},"tin":{"light":{"bg":"#F1F0E8","surface":"#FBFBF6","surface2":"#E6E5D8","border":"#CECDB8","page":"#F8F8F1","primary":"#3F4A1E","onprimary":"#FBFBF6","text":"#1F2118","muted":"#545645","ink":"#181A12","rule":"#A9A88E","dot":"#6E2E55","second":"#55652A","secondsoft":"#E2E8D2"},"dark":{"bg":"#16170F","surface":"#1E2017","surface2":"#272A1F","border":"#3B3F2F","page":"#1A1C13","primary":"#C7D29A","onprimary":"#1A200A","text":"#E7E8DF","muted":"#B0B3A0","ink":"#ECEDE4","rule":"#545944","dot":"#D7A0C2","second":"#B5C58E","secondsoft":"#252D18"}},"kawthar":{"light":{"bg":"#EEF3F5","surface":"#FAFCFD","surface2":"#E1E9ED","border":"#C6D3DA","page":"#F6F9FA","primary":"#1D4E6B","onprimary":"#FAFCFD","text":"#18232A","muted":"#4B5A63","ink":"#121B21","rule":"#9FB1BB","dot":"#7A5A14","second":"#2F6874","secondsoft":"#D9EAED"},"dark":{"bg":"#11181C","surface":"#182127","surface2":"#202A31","border":"#304049","page":"#151D22","primary":"#9DCBE3","onprimary":"#0B1C26","text":"#E3ECF0","muted":"#A5B6BE","ink":"#E9F0F3","rule":"#465963","dot":"#D9C186","second":"#95C9D1","secondsoft":"#192C30"}},"qamar":{"light":{"bg":"#F1F1F3","surface":"#FBFBFC","surface2":"#E5E5EA","border":"#CCCCD5","page":"#F7F7F9","primary":"#2E3157","onprimary":"#FBFBFC","text":"#1D1E25","muted":"#50515C","ink":"#16171C","rule":"#A7A7B3","dot":"#7A5C14","second":"#4F5A7A","secondsoft":"#E0E3EC"},"dark":{"bg":"#141520","surface":"#1B1C29","surface2":"#242534","border":"#363849","page":"#181926","primary":"#D7D9EC","onprimary":"#15172A","text":"#E8E8EE","muted":"#ADAEBD","ink":"#EDEDF2","rule":"#4D5065","dot":"#E2CD94","second":"#AEB7D4","secondsoft":"#22263A"}},"dhariyat":{"light":{"bg":"#F6F0E4","surface":"#FDFAF4","surface2":"#EEE4D2","border":"#DBCCB0","page":"#FBF6EC","primary":"#6A4416","onprimary":"#FDFAF4","text":"#2A2015","muted":"#625340","ink":"#20180F","rule":"#BBA885","dot":"#8A3F1E","second":"#5A5F42","secondsoft":"#E8E6D8"},"dark":{"bg":"#1B1611","surface":"#241E17","surface2":"#2E271E","border":"#463C2F","page":"#201A13","primary":"#E8C99A","onprimary":"#2A1A06","text":"#EEE6D9","muted":"#BBAE98","ink":"#F2EBDF","rule":"#625544","dot":"#E3A27E","second":"#C2C29C","secondsoft":"#2A2A1C"}},"zar":{"light":{"bg":"#F0F2E8","surface":"#FBFCF6","surface2":"#E4E8D7","border":"#CBD1B6","page":"#F7F9F0","primary":"#2E5422","onprimary":"#FBFCF6","text":"#1B2216","muted":"#4E5844","ink":"#141B10","rule":"#A6AE8D","dot":"#7A5A0E","second":"#4A6A28","secondsoft":"#E0EAD2"},"dark":{"bg":"#12180F","surface":"#1A2116","surface2":"#222B1D","border":"#33402C","page":"#161D12","primary":"#B2D69C","onprimary":"#10200A","text":"#E5EBDF","muted":"#AAB6A0","ink":"#EAF0E4","rule":"#4A5A40","dot":"#DCC07E","second":"#B4CC8C","secondsoft":"#223019"}},"mara":{"light":{"bg":"#EFF1EA","surface":"#FAFBF7","surface2":"#E2E6DA","border":"#C8CEBC","page":"#F6F8F2","primary":"#3B4F2E","onprimary":"#FAFBF7","text":"#1C211A","muted":"#4D5547","ink":"#151A13","rule":"#A1AA93","dot":"#6B4A2A","second":"#4F693B","secondsoft":"#E0E9D8"},"dark":{"bg":"#171A12","surface":"#1F2218","surface2":"#25291E","border":"#383E2E","page":"#181B13","primary":"#BACB98","onprimary":"#161E0A","text":"#E6E9DF","muted":"#AEB4A2","ink":"#EBEEE4","rule":"#505845","dot":"#D9B48E","second":"#AFC594","secondsoft":"#232C1B"}},"shajara":{"light":{"bg":"#EEF1E8","surface":"#F9FBF6","surface2":"#E1E6D8","border":"#C6CEB8","page":"#F5F8F1","primary":"#2D4A1E","onprimary":"#F9FBF6","text":"#1B2118","muted":"#4D5645","ink":"#151A12","rule":"#9FA98E","dot":"#7A4E1E","second":"#3C652A","secondsoft":"#D9E8D2"},"dark":{"bg":"#13170F","surface":"#1A2017","surface2":"#222A1F","border":"#343F2F","page":"#161C13","primary":"#B0D29A","onprimary":"#11200A","text":"#E3E8DF","muted":"#A8B3A0","ink":"#E8EDE4","rule":"#4B5944","dot":"#D8B07A","second":"#9EC58E","secondsoft":"#1C2D18"}},"tayr":{"light":{"bg":"#EEF4F5","surface":"#FAFDFD","surface2":"#E1EBED","border":"#C6D7DA","page":"#F6FAFA","primary":"#1D5E6B","onprimary":"#FAFDFD","text":"#18272A","muted":"#4B5F63","ink":"#121E21","rule":"#9FB7BB","dot":"#7A4614","second":"#2A6867","secondsoft":"#D9EDEC"},"dark":{"bg":"#111A1C","surface":"#182427","surface2":"#202D31","border":"#304549","page":"#152022","primary":"#9DD9E3","onprimary":"#0B2126","text":"#E3EFF0","muted":"#A5BBBE","ink":"#E9F2F3","rule":"#465F63","dot":"#D9B086","second":"#95D1CD","secondsoft":"#19302F"}},"zill":{"light":{"bg":"#F7F6E4","surface":"#FFFEF4","surface2":"#EFEDD2","border":"#DCD8AE","page":"#FCFBEC","primary":"#5C5310","onprimary":"#FFFEF4","text":"#25240F","muted":"#5F5D36","ink":"#1D1D0B","rule":"#BBB57F","dot":"#716005","second":"#3E5680","secondsoft":"#DCE3F0"},"dark":{"bg":"#161722","surface":"#1D1E2B","surface2":"#262836","border":"#343648","page":"#161723","primary":"#C7CBE8","onprimary":"#12152A","text":"#E4E5ED","muted":"#A8AABA","ink":"#EAEBF1","rule":"#4A4D62","dot":"#D6CF8A","second":"#9FA9CF","secondsoft":"#1D2238"}},"fulk":{"light":{"bg":"#EEF1F5","surface":"#FAFBFD","surface2":"#E1E5ED","border":"#C6CDDA","page":"#F6F8FA","primary":"#1D376B","onprimary":"#FAFBFD","text":"#181E2A","muted":"#4B5363","ink":"#121621","rule":"#9FA9BB","dot":"#646310","second":"#2F5374","secondsoft":"#D9E4ED"},"dark":{"bg":"#11171E","surface":"#181C27","surface2":"#202531","border":"#303849","page":"#151922","primary":"#9DB6E3","onprimary":"#0B1426","text":"#E3E8F0","muted":"#A5AEBE","ink":"#E9EDF3","rule":"#465063","dot":"#D8D986","second":"#95B7D1","secondsoft":"#192530"}},"asr":{"light":{"bg":"#F7EEE4","surface":"#FFFAF4","surface2":"#EFE1D2","border":"#DCC6AE","page":"#FCF5EC","primary":"#5C3510","onprimary":"#FFFAF4","text":"#251C0F","muted":"#5F4D36","ink":"#1D150B","rule":"#BB9D7F","dot":"#8A4106","second":"#386573","secondsoft":"#DCEBF0"},"dark":{"bg":"#161B22","surface":"#1D242B","surface2":"#262E36","border":"#343E48","page":"#161D23","primary":"#C7D9E8","onprimary":"#121F2A","text":"#E4E9ED","muted":"#A8B2BA","ink":"#EAEDF1","rule":"#4A5762","dot":"#D6B18A","second":"#9FBDCF","secondsoft":"#1D2C38"}},"mamdud":{"light":{"bg":"#EEF1EB","surface":"#F9FBF7","surface2":"#E1E7DC","border":"#C6D0BF","page":"#F6F8F3","primary":"#144035","onprimary":"#F9FBF7","text":"#17221C","muted":"#49564B","ink":"#111A15","rule":"#9FAD98","dot":"#9A332B","second":"#2F6B50","secondsoft":"#D9EAE2"},"dark":{"bg":"#101915","surface":"#16221D","surface2":"#1E2C26","border":"#2C4339","page":"#141F1A","primary":"#9CCFBA","onprimary":"#0A211B","text":"#E3EDE8","muted":"#A4B8AE","ink":"#E9F1ED","rule":"#3E5B4E","dot":"#E59E9A","second":"#8FCCB0","secondsoft":"#173024"}},"anhar":{"light":{"bg":"#EEF5F5","surface":"#FAFDFD","surface2":"#E1ECED","border":"#C6D8DA","page":"#F6FAFA","primary":"#1D626B","onprimary":"#FAFDFD","text":"#18272A","muted":"#4B6063","ink":"#121F21","rule":"#9FB8BB","dot":"#7A4014","second":"#296560","secondsoft":"#D9EDEB"},"dark":{"bg":"#111B1C","surface":"#182527","surface2":"#202E31","border":"#304649","page":"#152022","primary":"#9DDCE3","onprimary":"#0B2326","text":"#E3EFF0","muted":"#A5BCBE","ink":"#E9F2F3","rule":"#466063","dot":"#D9AC86","second":"#95D1CA","secondsoft":"#19302E"}},"ghuraf":{"light":{"bg":"#F5F3EC","surface":"#FDFCF8","surface2":"#EBE7DC","border":"#D7D0BF","page":"#FAF8F2","primary":"#4A3A12","onprimary":"#FDFCF8","text":"#222019","muted":"#59544A","ink":"#1A1813","rule":"#B4AA94","dot":"#86610E","second":"#4B6175","secondsoft":"#DFE7EE"},"dark":{"bg":"#181712","surface":"#201F19","surface2":"#2A2820","border":"#3E3C33","page":"#1D1C16","primary":"#E4D3A6","onprimary":"#221A06","text":"#EDEAE0","muted":"#B4AE9F","ink":"#F1EEE4","rule":"#565246","dot":"#DCC58E","second":"#ABC0D2","secondsoft":"#222C35"}},"qutuf":{"light":{"bg":"#EDF1E8","surface":"#F8FBF6","surface2":"#DFE6D8","border":"#C2CEB8","page":"#F4F8F1","primary":"#254A1E","onprimary":"#F8FBF6","text":"#1A2118","muted":"#4A5645","ink":"#131A12","rule":"#9AA98E","dot":"#6E2E30","second":"#33652A","secondsoft":"#D5E8D2"},"dark":{"bg":"#13190F","surface":"#192017","surface2":"#212A1F","border":"#323F2F","page":"#151C13","primary":"#A6D29A","onprimary":"#0D200A","text":"#E2E8DF","muted":"#A5B3A0","ink":"#E7EDE4","rule":"#485944","dot":"#D7A0A2","second":"#95C58E","secondsoft":"#192D18"}},"khiyam":{"light":{"bg":"#EEEEF5","surface":"#FAFAFD","surface2":"#E1E1ED","border":"#C6C6DA","page":"#F6F6FA","primary":"#201D6B","onprimary":"#FAFAFD","text":"#19182A","muted":"#4C4B63","ink":"#131221","rule":"#A09FBB","dot":"#4A6A10","second":"#2F3A74","secondsoft":"#D9DDED"},"dark":{"bg":"#16162A","surface":"#1E1D33","surface2":"#27263F","border":"#313049","page":"#1A1930","primary":"#9E9DE3","onprimary":"#0C0B26","text":"#E3E3F0","muted":"#A5A5BE","ink":"#E9E9F3","rule":"#464663","dot":"#BAD986","second":"#95A1D1","secondsoft":"#191D30"}},"nur":{"light":{"bg":"#F5F3EC","surface":"#FDFCF8","surface2":"#EBE7DC","border":"#D7D0BF","page":"#FAF8F2","primary":"#4A3A12","onprimary":"#FDFCF8","text":"#222019","muted":"#59544A","ink":"#1A1813","rule":"#B4AA94","dot":"#86610E","second":"#4B6175","secondsoft":"#DFE7EE"},"dark":{"bg":"#181712","surface":"#201F19","surface2":"#2A2820","border":"#3E3C33","page":"#1D1C16","primary":"#E4D3A6","onprimary":"#221A06","text":"#EDEAE0","muted":"#B4AE9F","ink":"#F1EEE4","rule":"#565246","dot":"#DCC58E","second":"#ABC0D2","secondsoft":"#222C35"}},"sinwan":{"light":{"bg":"#F4EFE4","surface":"#FCFAF5","surface2":"#EBE4D6","border":"#D6CCBA","page":"#FAF6EE","primary":"#5B2B4C","onprimary":"#FCFAF5","text":"#241C20","muted":"#5E5157","ink":"#1E1619","rule":"#B3A792","dot":"#9A3F25","second":"#3F6232","secondsoft":"#E0E8D7"},"dark":{"bg":"#1C1620","surface":"#251E29","surface2":"#2F2734","border":"#403545","page":"#201A24","primary":"#D8AECB","onprimary":"#2A1424","text":"#ECE4E9","muted":"#B8AAB3","ink":"#F2EBEF","rule":"#5A4C60","dot":"#E6A28C","second":"#ABC79A","secondsoft":"#1F2A1B"}},"mountains":{"light":{"bg":"#FFFFFF","surface":"#FFFFFF","surface2":"#F0F0F0","border":"#767676","page":"#FFFFFF","primary":"#000000","onprimary":"#FFFFFF","text":"#000000","muted":"#333333","ink":"#000000","rule":"#3D3D3D","dot":"#8E0016","second":"#000000","secondsoft":"#F0F0F0"},"dark":{"bg":"#000000","surface":"#000000","surface2":"#1A1A1A","border":"#8A8A8A","page":"#000000","primary":"#FFFFFF","onprimary":"#000000","text":"#FFFFFF","muted":"#D6D6D6","ink":"#FFFFFF","rule":"#C8C8C8","dot":"#FF9C9C","second":"#FFFFFF","secondsoft":"#1A1A1A"}}},"languages":{"ar":{"language":"العربية","colours":"الألوان","day":"نهاري","night":"ليلي","lang":"اللغة · Language","page":"الصفحة {{n}}","now":"يُتلى الآن","marker":"للتدبر","appearance":"المظهر","directions":{"suhuf":"الصُّحُف","hira":"حِراء","ghar":"الغار","taybah":"طابة","uhud":"أُحُد","ibil":"أفلا ينظرون","fajr":"الفجر","duha":"الضحى","ghaith":"الغيث","jannatan":"الجنّتان","tin":"التين والزيتون","kawthar":"الكوثر","qamar":"الشمس والقمر","dhariyat":"الذاريات","zar":"الزرع","mara":"المرعى","shajara":"الشجرة الطيبة","tayr":"الطير","zill":"الظل","fulk":"الجوار المنشآت","asr":"العصر","mamdud":"ظل ممدود","anhar":"الأنهار","ghuraf":"الغرف","qutuf":"قطوفها دانية","khiyam":"الخيام","nur":"النور","sinwan":"صِنوان","mountains":"الجبال — لضعف البصر وعمى الألوان"}},"en":{"language":"English","colours":"Colours","day":"Day","night":"Night","lang":"Language · اللغة","page":"Page {{n}}","now":"Now playing","marker":"Reflect","appearance":"Appearance","directions":{"suhuf":"The first sheets","hira":"Hira","ghar":"The Cave","taybah":"Taybah","uhud":"Uhud","ibil":"Look at the camels","fajr":"Dawn","duha":"Forenoon","ghaith":"Rain","jannatan":"The two gardens","tin":"The fig and the olive","kawthar":"Al-Kawthar","qamar":"The sun and the moon","dhariyat":"The scattering winds","zar":"The crop","mara":"The pasture","shajara":"The good tree","tayr":"The birds","zill":"The shade","fulk":"The ships","asr":"Al-Asr","mamdud":"Extended shade","anhar":"The rivers","ghuraf":"Lofty dwellings","qutuf":"Fruit hanging near","khiyam":"The tents","nur":"Light","sinwan":"Palms from one root","mountains":"Mountains — for low vision and colour blindness"}},"ru":{"language":"Русский","colours":"Цвета","day":"День","night":"Ночь","lang":"Язык · Language","page":"Страница {{n}}","now":"Сейчас звучит","marker":"Поразмыслить","appearance":"Оформление","directions":{"suhuf":"Первые листы","hira":"Хира","ghar":"Пещера","taybah":"Тайба","uhud":"Ухуд","ibil":"Взгляните на верблюдов","fajr":"Рассвет","duha":"Утро","ghaith":"Дождь","jannatan":"Два сада","tin":"Смоковница и олива","kawthar":"Аль-Каусар","qamar":"Солнце и луна","dhariyat":"Рассеивающие ветры","zar":"Посев","mara":"Пастбище","shajara":"Благое дерево","tayr":"Птицы","zill":"Тень","fulk":"Корабли","asr":"Аль-Аср","mamdud":"Простёртая тень","anhar":"Реки","ghuraf":"Горницы","qutuf":"Близкие плоды","khiyam":"Шатры","nur":"Свет","sinwan":"Пальмы от одного корня","mountains":"Горы — для слабого зрения и дальтонизма"}},"es":{"language":"Español","colours":"Colores","day":"Día","night":"Noche","lang":"Idioma · Language","page":"Página {{n}}","now":"Sonando ahora","marker":"Reflexionar","appearance":"Apariencia","directions":{"suhuf":"Las primeras hojas","hira":"Hira","ghar":"La cueva","taybah":"Taiba","uhud":"Uhud","ibil":"Mirad los camellos","fajr":"El alba","duha":"La mañana","ghaith":"La lluvia","jannatan":"Los dos jardines","tin":"El higo y el olivo","kawthar":"Al-Kawzar","qamar":"El sol y la luna","dhariyat":"Los vientos que esparcen","zar":"El sembrado","mara":"El pasto","shajara":"El árbol bueno","tayr":"Las aves","zill":"La sombra","fulk":"Las naves","asr":"Al-Asr","mamdud":"La sombra extendida","anhar":"Los ríos","ghuraf":"Las moradas altas","qutuf":"Frutos al alcance","khiyam":"Las tiendas","nur":"La luz","sinwan":"Palmeras de una sola raíz","mountains":"Montañas — para baja visión y daltonismo"}},"de":{"language":"Deutsch","colours":"Farben","day":"Tag","night":"Nacht","lang":"Sprache · Language","page":"Seite {{n}}","now":"Läuft gerade","marker":"Nachdenken","appearance":"Darstellung","directions":{"suhuf":"Die ersten Blätter","hira":"Hira","ghar":"Die Höhle","taybah":"Taiba","uhud":"Uhud","ibil":"Seht die Kamele","fajr":"Morgen­dämmerung","duha":"Vormittag","ghaith":"Regen","jannatan":"Die zwei Gärten","tin":"Die Feige und die Olive","kawthar":"Al-Kauthar","qamar":"Die Sonne und der Mond","dhariyat":"Die aufwirbelnden Winde","zar":"Die Saat","mara":"Die Weide","shajara":"Der gute Baum","tayr":"Die Vögel","zill":"Der Schatten","fulk":"Die Schiffe","asr":"Al-Asr","mamdud":"Ausgedehnter Schatten","anhar":"Die Flüsse","ghuraf":"Hohe Wohnstätten","qutuf":"Nahe Früchte","khiyam":"Die Zelte","nur":"Licht","sinwan":"Palmen aus einer Wurzel","mountains":"Berge – für Sehschwäche und Farbenblindheit"}},"it":{"language":"Italiano","colours":"Colori","day":"Giorno","night":"Notte","lang":"Lingua · Language","page":"Pagina {{n}}","now":"In riproduzione","marker":"Riflettere","appearance":"Aspetto","directions":{"suhuf":"I primi fogli","hira":"Hira","ghar":"La grotta","taybah":"Taiba","uhud":"Uhud","ibil":"Guardate i cammelli","fajr":"L'alba","duha":"Il mattino","ghaith":"La pioggia","jannatan":"I due giardini","tin":"Il fico e l'ulivo","kawthar":"Al-Kawthar","qamar":"Il sole e la luna","dhariyat":"I venti che spargono","zar":"Il seminato","mara":"Il pascolo","shajara":"L'albero buono","tayr":"Gli uccelli","zill":"L'ombra","fulk":"Le navi","asr":"Al-Asr","mamdud":"L'ombra distesa","anhar":"I fiumi","ghuraf":"Le dimore alte","qutuf":"Frutti vicini","khiyam":"Le tende","nur":"La luce","sinwan":"Palme da un'unica radice","mountains":"Montagne — per ipovisione e daltonismo"}},"fr":{"language":"Français","colours":"Couleurs","day":"Jour","night":"Nuit","lang":"Langue · Language","page":"Page {{n}}","now":"En cours de lecture","marker":"Méditer","appearance":"Apparence","directions":{"suhuf":"Les premières feuilles","hira":"Hira","ghar":"La grotte","taybah":"Taiba","uhud":"Uhud","ibil":"Regardez les chameaux","fajr":"L'aube","duha":"La matinée","ghaith":"La pluie","jannatan":"Les deux jardins","tin":"La figue et l'olive","kawthar":"Al-Kawthar","qamar":"Le soleil et la lune","dhariyat":"Les vents qui éparpillent","zar":"La semence","mara":"Le pâturage","shajara":"Le bon arbre","tayr":"Les oiseaux","zill":"L'ombre","fulk":"Les navires","asr":"Al-Asr","mamdud":"L'ombre étendue","anhar":"Les fleuves","ghuraf":"Les hautes demeures","qutuf":"Fruits à portée","khiyam":"Les tentes","nur":"La lumière","sinwan":"Palmiers d'une même racine","mountains":"Montagnes — pour la basse vision et le daltonisme"}},"ur":{"language":"اردو","colours":"رنگ","day":"دن","night":"رات","lang":"زبان · Language","page":"صفحہ {{n}}","now":"اب چل رہا ہے","marker":"تدبر","appearance":"ظاہری انداز","directions":{"suhuf":"اوّلین صحیفے","hira":"حرا","ghar":"غار","taybah":"طابہ","uhud":"اُحد","ibil":"اونٹوں کو دیکھو","fajr":"فجر","duha":"چاشت","ghaith":"بارش","jannatan":"دو باغ","tin":"التین والزیتون","kawthar":"الکوثر","qamar":"سورج اور چاند","dhariyat":"الذاریات","zar":"کھیتی","mara":"چراگاہ","shajara":"پاکیزہ درخت","tayr":"پرندے","zill":"سایہ","fulk":"جہاز","asr":"العصر","mamdud":"پھیلا ہوا سایہ","anhar":"نہریں","ghuraf":"بالاخانے","qutuf":"قریب پھل","khiyam":"خیمے","nur":"نور","sinwan":"ایک جڑ سے کھجوریں","mountains":"پہاڑ — کمزور نظر اور رنگ کوری کے لیے"}},"hi":{"language":"हिन्दी","colours":"रंग","day":"दिन","night":"रात","lang":"भाषा · Language","page":"पृष्ठ {{n}}","now":"अभी चल रहा है","marker":"चिंतन","appearance":"रूप-रंग","directions":{"suhuf":"पहले पन्ने","hira":"हिरा","ghar":"गुफा","taybah":"तैबा","uhud":"उहुद","ibil":"ऊँटों को देखो","fajr":"फ़ज्र","duha":"चाश्त","ghaith":"बारिश","jannatan":"दो बाग़","tin":"अंजीर और ज़ैतून","kawthar":"अल-कौसर","qamar":"सूरज और चाँद","dhariyat":"बिखेरने वाली हवाएँ","zar":"खेती","mara":"चरागाह","shajara":"पाक पेड़","tayr":"पक्षी","zill":"छाया","fulk":"जहाज़","asr":"अल-अस्र","mamdud":"फैली हुई छाया","anhar":"नहरें","ghuraf":"ऊँचे भवन","qutuf":"पास के फल","khiyam":"ख़ेमे","nur":"नूर","sinwan":"एक जड़ से खजूर","mountains":"पहाड़ — कमज़ोर दृष्टि और वर्णांधता के लिए"}},"ko":{"language":"한국어","colours":"색상","day":"낮","night":"밤","lang":"언어 · Language","page":"{{n}}쪽","now":"지금 재생 중","marker":"숙고","appearance":"화면 모양","directions":{"suhuf":"첫 기록","hira":"히라","ghar":"동굴","taybah":"타이바","uhud":"우후드","ibil":"낙타를 보라","fajr":"새벽","duha":"오전","ghaith":"비","jannatan":"두 정원","tin":"무화과와 올리브","kawthar":"알카우사르","qamar":"태양과 달","dhariyat":"흩뿌리는 바람","zar":"농작물","mara":"목초지","shajara":"좋은 나무","tayr":"새들","zill":"그늘","fulk":"배들","asr":"알아스르","mamdud":"늘어난 그늘","anhar":"강들","ghuraf":"높은 거처","qutuf":"가까운 열매","khiyam":"장막들","nur":"빛","sinwan":"한 뿌리의 대추야자","mountains":"산 — 저시력·색각 이상을 위해"}},"id":{"language":"Bahasa Indonesia","colours":"Warna","day":"Siang","night":"Malam","lang":"Bahasa · Language","page":"Halaman {{n}}","now":"Sedang diputar","marker":"Tadabur","appearance":"Tampilan","directions":{"suhuf":"Lembaran pertama","hira":"Hira","ghar":"Gua","taybah":"Thaibah","uhud":"Uhud","ibil":"Lihatlah unta","fajr":"Fajar","duha":"Duha","ghaith":"Hujan","jannatan":"Dua taman","tin":"Tin dan zaitun","kawthar":"Al-Kautsar","qamar":"Matahari dan bulan","dhariyat":"Angin yang menerbangkan","zar":"Tanaman","mara":"Padang rumput","shajara":"Pohon yang baik","tayr":"Burung-burung","zill":"Bayang-bayang","fulk":"Kapal-kapal","asr":"Al-'Ashr","mamdud":"Naungan terbentang","anhar":"Sungai-sungai","ghuraf":"Kamar-kamar tinggi","qutuf":"Buah yang dekat","khiyam":"Kemah-kemah","nur":"Cahaya","sinwan":"Kurma dari satu akar","mountains":"Gunung — untuk penglihatan lemah dan buta warna"}},"ja":{"language":"日本語","colours":"色","day":"昼","night":"夜","lang":"言語 · Language","page":"{{n}}ページ","now":"再生中","marker":"熟考","appearance":"外観","directions":{"suhuf":"最初の書写","hira":"ヒラー","ghar":"洞窟","taybah":"タイバ","uhud":"ウフド","ibil":"ラクダを見よ","fajr":"夜明け","duha":"朝","ghaith":"雨","jannatan":"二つの園","tin":"イチジクとオリーブ","kawthar":"アル＝カウサル","qamar":"太陽と月","dhariyat":"まき散らす風","zar":"作物","mara":"牧草地","shajara":"良い木","tayr":"鳥","zill":"陰","fulk":"船","asr":"アル・アスル","mamdud":"広がる陰","anhar":"川","ghuraf":"高い住まい","qutuf":"近い果実","khiyam":"天幕","nur":"光","sinwan":"一つの根のナツメヤシ","mountains":"山 — 弱視・色覚特性の方へ"}},"zh":{"language":"中文","colours":"颜色","day":"白天","night":"夜间","lang":"语言 · Language","page":"第{{n}}页","now":"正在播放","marker":"思考","appearance":"外观","directions":{"suhuf":"最初的书页","hira":"希拉","ghar":"山洞","taybah":"塔伊巴","uhud":"吴侯德","ibil":"看看骆驼","fajr":"黎明","duha":"上午","ghaith":"雨","jannatan":"两座园圃","tin":"无花果与橄榄","kawthar":"考赛尔","qamar":"太阳与月亮","dhariyat":"播种的风","zar":"庄稼","mara":"牧场","shajara":"佳树","tayr":"鸟","zill":"阴影","fulk":"船只","asr":"阿斯尔","mamdud":"延伸的荫凉","anhar":"诸河","ghuraf":"高楼","qutuf":"低垂的果实","khiyam":"帐篷","nur":"光","sinwan":"同根的椰枣树","mountains":"群山——为低视力和色盲者设计"}},"tr":{"language":"Türkçe","colours":"Renkler","day":"Gündüz","night":"Gece","lang":"Dil · Language","page":"Sayfa {{n}}","now":"Şimdi çalıyor","marker":"Tefekkür","appearance":"Görünüm","directions":{"suhuf":"İlk sahifeler","hira":"Hira","ghar":"Mağara","taybah":"Tayba","uhud":"Uhud","ibil":"Develere bakın","fajr":"Fecir","duha":"Kuşluk","ghaith":"Yağmur","jannatan":"İki bahçe","tin":"İncir ve zeytin","kawthar":"el-Kevser","qamar":"Güneş ve ay","dhariyat":"Savuran rüzgârlar","zar":"Ekin","mara":"Mera","shajara":"Güzel ağaç","tayr":"Kuşlar","zill":"Gölge","fulk":"Gemiler","asr":"el-Asr","mamdud":"Uzayan gölge","anhar":"Nehirler","ghuraf":"Yüksek köşkler","qutuf":"Yakın meyveler","khiyam":"Çadırlar","nur":"Nur","sinwan":"Tek kökten hurmalar","mountains":"Dağlar — az görme ve renk körlüğü için"}},"bn":{"language":"বাংলা","colours":"রং","day":"দিন","night":"রাত","lang":"ভাষা · Language","page":"পৃষ্ঠা {{n}}","now":"এখন চলছে","marker":"চিন্তা","appearance":"চেহারা","directions":{"suhuf":"প্রথম পাতা","hira":"হেরা","ghar":"গুহা","taybah":"তাইবা","uhud":"উহুদ","ibil":"উটের দিকে তাকাও","fajr":"ফজর","duha":"চাশত","ghaith":"বৃষ্টি","jannatan":"দুই বাগান","tin":"ডুমুর ও জলপাই","kawthar":"আল-কাওসার","qamar":"সূর্য ও চাঁদ","dhariyat":"বিক্ষিপ্তকারী বাতাস","zar":"শস্য","mara":"চারণভূমি","shajara":"পবিত্র গাছ","tayr":"পাখি","zill":"ছায়া","fulk":"জাহাজ","asr":"আল-আসর","mamdud":"প্রসারিত ছায়া","anhar":"নদীসমূহ","ghuraf":"উঁচু প্রাসাদ","qutuf":"কাছের ফল","khiyam":"তাঁবু","nur":"নূর","sinwan":"এক শিকড়ের খেজুর গাছ","mountains":"পাহাড় — দুর্বল দৃষ্টি ও বর্ণান্ধতার জন্য"}},"fa":{"language":"فارسی","colours":"رنگ‌ها","day":"روز","night":"شب","lang":"زبان · Language","page":"صفحهٔ {{n}}","now":"در حال پخش","marker":"تدبر","appearance":"ظاهر","directions":{"suhuf":"نخستین صحیفه‌ها","hira":"حرا","ghar":"غار","taybah":"طابه","uhud":"احد","ibil":"به شتران بنگرید","fajr":"فجر","duha":"چاشت","ghaith":"باران","jannatan":"دو باغ","tin":"تین و زیتون","kawthar":"کوثر","qamar":"خورشید و ماه","dhariyat":"ذاریات","zar":"کشت","mara":"چراگاه","shajara":"درخت پاک","tayr":"پرندگان","zill":"سایه","fulk":"کشتی‌ها","asr":"العصر","mamdud":"سایهٔ گسترده","anhar":"رودها","ghuraf":"غرفه‌ها","qutuf":"میوه‌های نزدیک","khiyam":"خیمه‌ها","nur":"نور","sinwan":"نخل‌های یک‌ریشه","mountains":"کوه‌ها — برای کم‌بینایی و کوررنگی"}},"ms":{"language":"Bahasa Melayu","colours":"Warna","day":"Siang","night":"Malam","lang":"Bahasa · Language","page":"Halaman {{n}}","now":"Sedang dimainkan","marker":"Tadabbur","appearance":"Paparan","directions":{"suhuf":"Lembaran pertama","hira":"Hira","ghar":"Gua","taybah":"Taibah","uhud":"Uhud","ibil":"Lihatlah unta","fajr":"Fajar","duha":"Duha","ghaith":"Hujan","jannatan":"Dua taman","tin":"Tin dan zaitun","kawthar":"Al-Kauthar","qamar":"Matahari dan bulan","dhariyat":"Angin yang menerbangkan","zar":"Tanaman","mara":"Padang ragut","shajara":"Pohon yang baik","tayr":"Burung-burung","zill":"Bayang-bayang","fulk":"Kapal-kapal","asr":"Al-'Asr","mamdud":"Naungan terbentang","anhar":"Sungai-sungai","ghuraf":"Bilik-bilik tinggi","qutuf":"Buah yang dekat","khiyam":"Khemah-khemah","nur":"Cahaya","sinwan":"Kurma dari satu akar","mountains":"Gunung — untuk penglihatan lemah dan buta warna"}},"sw":{"language":"Kiswahili","colours":"Rangi","day":"Mchana","night":"Usiku","lang":"Lugha · Language","page":"Ukurasa {{n}}","now":"Inacheza sasa","marker":"Kutafakari","appearance":"Mwonekano","directions":{"suhuf":"Kurasa za kwanza","hira":"Hira","ghar":"Pango","taybah":"Taiba","uhud":"Uhud","ibil":"Watazame ngamia","fajr":"Alfajiri","duha":"Dhuha","ghaith":"Mvua","jannatan":"Bustani mbili","tin":"Tini na mzeituni","kawthar":"Al-Kawthar","qamar":"Jua na mwezi","dhariyat":"Pepo zinazotawanya","zar":"Mmea","mara":"Malisho","shajara":"Mti mzuri","tayr":"Ndege","zill":"Kivuli","fulk":"Merikebu","asr":"Al-Asr","mamdud":"Kivuli kirefu","anhar":"Mito","ghuraf":"Makazi ya juu","qutuf":"Matunda ya karibu","khiyam":"Mahema","nur":"Nuru","sinwan":"Mitende ya shina moja","mountains":"Milima — kwa uoni hafifu na upofu wa rangi"}},"ha":{"language":"Hausa","colours":"Launuka","day":"Rana","night":"Dare","lang":"Harshe · Language","page":"Shafi {{n}}","now":"Ana kunnawa yanzu","marker":"Tunani","appearance":"Kamanni","directions":{"suhuf":"Takardun farko","hira":"Hira","ghar":"Kogo","taybah":"Taiba","uhud":"Uhudu","ibil":"Ku dubi raƙuma","fajr":"Alfijir","duha":"Walaha","ghaith":"Ruwan sama","jannatan":"Lambuna biyu","tin":"Ɓaure da zaitun","kawthar":"Al-Kausar","qamar":"Rana da wata","dhariyat":"Iskokin da ke watsawa","zar":"Shuka","mara":"Makiyaya","shajara":"Itace mai kyau","tayr":"Tsuntsaye","zill":"Inuwa","fulk":"Jiragen ruwa","asr":"Al-Asr","mamdud":"Inuwa mai faɗi","anhar":"Koguna","ghuraf":"Manyan gidaje","qutuf":"'Ya'ya na kusa","khiyam":"Tantuna","nur":"Haske","sinwan":"Dabino daga saiwa ɗaya","mountains":"Duwatsu — don raunin gani da makantar launi"}},"pt":{"language":"Português","colours":"Cores","day":"Dia","night":"Noite","lang":"Idioma · Language","page":"Página {{n}}","now":"A tocar agora","marker":"Refletir","appearance":"Aparência","directions":{"suhuf":"As primeiras folhas","hira":"Hira","ghar":"A caverna","taybah":"Taiba","uhud":"Uhud","ibil":"Olhai os camelos","fajr":"A aurora","duha":"A manhã","ghaith":"A chuva","jannatan":"Os dois jardins","tin":"O figo e a oliveira","kawthar":"Al-Kawthar","qamar":"O sol e a lua","dhariyat":"Os ventos que dispersam","zar":"A sementeira","mara":"O pasto","shajara":"A árvore boa","tayr":"As aves","zill":"A sombra","fulk":"Os navios","asr":"Al-Asr","mamdud":"A sombra estendida","anhar":"Os rios","ghuraf":"As moradas altas","qutuf":"Frutos ao alcance","khiyam":"As tendas","nur":"A luz","sinwan":"Palmeiras de uma só raiz","mountains":"Montanhas — para baixa visão e daltonismo"}},"ps":{"language":"پښتو","colours":"رنګونه","day":"ورځ","night":"شپه","lang":"ژبه · Language","page":"مخ {{n}}","now":"اوس غږېږي","marker":"تدبر","appearance":"بڼه","directions":{"suhuf":"لومړنۍ پاڼې","hira":"حرا","ghar":"سمڅه","taybah":"طابه","uhud":"احد","ibil":"اوښانو ته وګورئ","fajr":"سهار","duha":"څاښت","ghaith":"باران","jannatan":"دوه باغونه","tin":"انځر او زیتون","kawthar":"الکوثر","qamar":"لمر او سپوږمۍ","dhariyat":"الذاريات","zar":"کښت","mara":"څړځای","shajara":"پاکه ونه","tayr":"مرغان","zill":"سیوری","fulk":"بېړۍ","asr":"العصر","mamdud":"غځېدلی سیوری","anhar":"سیندونه","ghuraf":"لوړې کوټې","qutuf":"نږدې مېوې","khiyam":"خېمې","nur":"نور","sinwan":"د یوې ریښې خرما","mountains":"غرونه — د کمزورې لید او رنګ ړوندوالي لپاره"}},"uz":{"language":"Oʻzbekcha","colours":"Ranglar","day":"Kunduz","night":"Tun","lang":"Til · Language","page":"{{n}}-sahifa","now":"Hozir ijro etilmoqda","marker":"Tadabbur","appearance":"Koʻrinish","directions":{"suhuf":"Ilk sahifalar","hira":"Hiro","ghar":"Gʻor","taybah":"Tayba","uhud":"Uhud","ibil":"Tuyalarga boqing","fajr":"Tong","duha":"Zuho","ghaith":"Yomgʻir","jannatan":"Ikki bogʻ","tin":"Anjir va zaytun","kawthar":"Al-Kavsar","qamar":"Quyosh va oy","dhariyat":"Sochuvchi shamollar","zar":"Ekin","mara":"Yaylov","shajara":"Yaxshi daraxt","tayr":"Qushlar","zill":"Soya","fulk":"Kemalar","asr":"Al-Asr","mamdud":"Choʻzilgan soya","anhar":"Daryolar","ghuraf":"Baland xonalar","qutuf":"Yaqin mevalar","khiyam":"Chodirlar","nur":"Nur","sinwan":"Bir ildizdan xurmolar","mountains":"Togʻlar — zaif koʻrish va rang koʻrligi uchun"}}},"marker":"#2F5DA8"}</script>
+<script>
+const {pages, palettes, languages, marker} = JSON.parse(document.getElementById('source').textContent);
+const root = document.documentElement, find = selector => document.querySelector(selector);
+const palette = find('#palette'), locale = find('#locale'), font = find('#font');
+let night = false, available = false;
+const digits = n => String(n).replace(/[0-9]/g, d => String.fromCharCode(1632 + Number(d)));
+
+/** Set a visible state and an accessible pressed state without moving keyboard focus.
+ * @param {string} id Button group selector.
+ * @param {number} index Zero-based choice. */
+function select(id, index) {
+  [...find(id).children].forEach((b, i) => b.setAttribute('aria-pressed', String(i === index)));
+}
+
+/** Both pages use the very same Design 7 tokens. */
+function colours() {
+  const tones = palettes[palette.value][night ? 'dark' : 'light'];
+  for (const [role, value] of Object.entries(tones)) root.style.setProperty('--t-' + role, value);
+  root.style.setProperty('--marker', marker);
+  root.dataset.night = String(night);
+  root.style.colorScheme = night ? 'dark' : 'light';
+  select('#mode', Number(night));
+}
+
+/** Only the interface changes language. */
+function translate() {
+  const lang = locale.value, t = languages[lang], previous = palette.value || 'suhuf';
+  root.lang = lang;
+  root.dir = ['ar', 'fa', 'ps', 'ur'].includes(lang) ? 'rtl' : 'ltr';
+  find('#styles').setAttribute('aria-label', t.appearance);
+  locale.setAttribute('aria-label', t.lang);
+  palette.setAttribute('aria-label', t.colours);
+  palette.replaceChildren(...Object.entries(t.directions).map(([id, name]) => new Option(name,id)));
+  palette.value = previous;
+  find('#mode').firstElementChild.textContent = t.day;
+  find('#mode').lastElementChild.textContent = t.night;
+  find('.legend .play').textContent = t.now;
+  find('.legend .mark').textContent = t.marker;
+  [...find('#leaves').children].forEach((b, i) => {
+    b.textContent = t.page.replace('{{n}}', lang === 'ar' ? digits(i+1) : String(i+1));
+  });
+  colours();
+}
+
+/** Derive the visual pause-mark units separately. The stored source and accessible name stay exact.
+ * @param {object} r One consecutive source slice in the printed line.
+ * @param {boolean} glyph Whether the matching QCF font is ready. */
+function drawRun(r, glyph) {
+  const el = document.createElement('span');
+  el.className = 'run';
+  el.setAttribute('role', 'group');
+  el.setAttribute('aria-label', r.text);
+  if (r.heading) el.classList.add('heading');
+  else {
+    el.dataset.ayah = r.key;
+    if (['1:2','2:2'].includes(r.key)) el.classList.add('play');
+    if (['1:4','2:5'].includes(r.key)) el.classList.add('mark');
+  }
+  if (glyph) el.textContent = r.code;
+  else {
+    const units = [];
+    for (const word of r.text.trim().split(' ')) {
+      if (units.length && !/\p{L}/u.test(word)) units[units.length-1] += word;
+      else units.push(word);
+    }
+    for (const text of units) {
+      const unit = document.createElement('span');
+      unit.className = 'word';
+      unit.textContent = text;
+      if (el.childNodes.length) el.append(' ');
+      el.append(unit);
+    }
+    if (r.end) {
+      const end = document.createElement('span');
+      end.className = 'end';
+      end.textContent = digits(r.end);
+      el.append(' ',end);
+    }
+  }
+  return el;
+}
+
+/** The seven lines are fixed by the source. Never justify an opening line.
+ * @param {boolean} glyph Whether to show the page font. */
+function draw(glyph) {
+  root.classList.toggle('glyph',glyph);
+  font.textContent = glyph ? 'QCF V1' : 'Amiri Quran';
+  find('main').replaceChildren();
+  pages.forEach((page, i) => {
+    const leaf = document.createElement('article');
+    leaf.innerHTML = '<svg class="art" viewBox="0 0 1000 1470" aria-hidden="true"><use class="a" href="#a"/><use class="b" href="#b"/></svg>' +
+      '<div class="meta juz">الجزء الأول</div><div class="meta title"></div>' +
+      '<div class="meta order medal"><small>ترتيبها</small>' + digits(i+1) + '</div>' +
+      '<div class="meta count medal"><small>آياتها</small>' + digits(page.count) + '</div>' +
+      '<div class="lines"></div><div class="meta folio">' + digits(i+1) + '</div>';
+    const title = leaf.querySelector('.title');
+    title.setAttribute('aria-label', 'سورة ' + page.name);
+    if (root.classList.contains('names')) title.innerHTML = '<span>surah</span><span>00' + (i+1) + '</span>';
+    else title.textContent = title.getAttribute('aria-label');
+    for (const parts of page.lines) {
+      const line = document.createElement('div'), fit = document.createElement('span');
+      line.className = 'line';
+      fit.className = 'fit';
+      for (const part of parts) {
+        if (fit.childNodes.length) fit.append(' ');
+        fit.append(drawRun(part,glyph));
+      }
+      line.append(fit);
+      leaf.querySelector('.lines').append(line);
+    }
+    find('main').append(leaf);
+  });
+}
+
+/** The disk preview links to the website's existing local assets. No bundled page fonts.
+ * @param {string} name Family for this face.
+ * @param {string} path Relative path under the web font directory. */
+async function load(name, path) {
+  const base = location.protocol === 'file:' ? '../../../../tajweed-frontend/public/qf-fonts/' : '/qf-fonts/';
+  try {
+    document.fonts.add(await new FontFace(name,'url(' + base + path + ')').load());
+    return true;
+  } catch { return false; }
+}
+
+for (const [id,t] of Object.entries(languages)) locale.add(new Option(t.language,id));
+locale.onchange = translate;
+palette.onchange = colours;
+[...find('#styles').children].forEach((b,i) => b.onclick = () => {
+  root.dataset.style = b.dataset.design;
+  select('#styles',i);
+});
+[...find('#mode').children].forEach((b,i) => b.onclick = () => {
+  night = Boolean(i);
+  colours();
+});
+[...find('#leaves').children].forEach((b,i) => b.onclick = () => {
+  root.dataset.leaf = String(i+1);
+  select('#leaves',i);
+});
+document.addEventListener('keydown', e => {
+  if (e.target.tagName === 'SELECT' || e.altKey || e.ctrlKey || e.metaKey || !matchMedia('(max-width:1023px)').matches) return;
+  if (['ArrowLeft','ArrowRight'].includes(e.key)) find('#leaves').children[Number(e.key === 'ArrowLeft')].click();
+});
+font.disabled = true;
+font.onclick = () => draw(available && !root.classList.contains('glyph'));
+translate();
+select('#styles',0);
+select('#leaves',0);
+draw(false);
+Promise.all([load('PageOne','v1/p1.woff2'),load('PageTwo','v1/p2.woff2'),load('Names','sura_names.woff2')])
+  .then(([one,two,names]) => {
+    available = one && two;
+    font.disabled = !available;
+    root.classList.toggle('names',names);
+    draw(available);
+    root.dataset.ready = 'true';
+  });
+</script>
+</body>
+</html>

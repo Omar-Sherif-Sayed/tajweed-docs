@@ -25,7 +25,7 @@ The author, on the two books and the change of one table: «تمام موافق 
 
 - **Repaired:** a book with a Quran passage in a chapter's own text could not be replaced by a corrected file (its passages were not deleted first). A new test found it.
 - **Repaired:** what was typed in the search of the adhkar before the page had finished loading was sometimes lost (1 time in 6 in the browser test); 10 times in a row now without a failure.
-- ☐ **Not repaired — older than this work:** many pages come from the server with «جارٍ التحميل…» in place of their content (the ruqyah, the duas, the Names, the radio, the sources, a chapter of the adhkar); the browser
+- ✔ **Repaired afterwards ([the next session](2026-12-27-server-pages.md)); older than this work:** many pages came from the server with «جارٍ التحميل…» in place of their content (the ruqyah, the duas, the Names, the radio, the sources, a chapter of the adhkar); the browser
   then draws it at once from the data that came with the page. Visitors see a short wait; a search engine may not see the text. Seen on the development server only; the released build was not tried.
 
 ## What it does not prove

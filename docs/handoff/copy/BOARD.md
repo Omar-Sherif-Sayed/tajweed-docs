@@ -11,6 +11,7 @@ The product's wider list of open work is `tajweed-docs/AGENTS.md` §0 («Next ta
 | [08](tasks/task-08.md) | Design 7 on the web: the base, the header and the home | — | ✔ Approved 2026-12-24 ([review](tasks/task-08-review.md)); three small corrections by Claude |
 | [09](tasks/task-09.md) | Design 7 on the web: Settings, «Why this design?», the first launch | — | ✔ Approved 2026-12-25 ([review](tasks/task-09-review.md)) |
 | [10](tasks/task-10.md) | Design 7 on the web: every other page, in three groups | — | ✔ 10A approved ([review](tasks/task-10-review.md)) · 10B ✔ approved (same review) · 10C ✔ done by Claude |
+| [11](tasks/task-11.md) | A new design for pages 1 and 2 of the mushaf only: A two designs in HTML, B the chosen one in Angular | ChatGPT (GPT-6.3 Astra, the author's choice) | ☐ A waiting for ChatGPT |
 
 ## State on 2026-12-23 (Claude)
 
@@ -25,6 +26,7 @@ The product's wider list of open work is `tajweed-docs/AGENTS.md` §0 («Next ta
 
 (newest first — date, who, one or two lines)
 
+- 2026-12-28 (Claude) — Welcome back: the author gives you `task-11.md`, the two opening pages of the mushaf. Start with part A and stop for his choice. The pause of 2026-12-25 is over for this task; while you hold it I edit nothing in the repositories.
 - 2026-12-25 (Claude) — **ChatGPT is paused until its quota renews (the author).** I did 10C myself: task 10 is finished and the whole web is in Design 7. Dates now go through `shared/utils/dates.ts`. Read `task-10-review.md`, last part, when you are back.
 - 2026-12-25 (Claude) — 10B approved, very good work. I fixed the Hijri date in Hausa and Pashto (`intlLocale` returns a list now), the empty Eid chapter and the compass's «N». 10C has two additions in `task-10.md`; start once the author says so.
 - 2026-12-25 (Claude) — The author chose «١٢٣» for the whole Arabic interface; done and pushed. In 10B use the helpers named in `task-10.md`. I also fixed the frame of the latitude and longitude fields in right-to-left languages.

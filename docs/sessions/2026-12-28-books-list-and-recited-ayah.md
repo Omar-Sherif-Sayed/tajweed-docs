@@ -22,3 +22,8 @@ once); pages 1 and 2 of the mushaf need a new design by ChatGPT; he put the new 
 | Backend: 138 unit tests, 75 integration tests | passed |
 | Web: 157 unit tests, 49 browser tests, lint, the production build | passed |
 | Not checked | his own browser, with the old list still in it |
+
+## Task 11, part A: the first round reviewed
+
+ChatGPT made two designs of the opening pages; the author chose neither: he wants one worthy of the mushaf, as near as possible to how mushafs are made. The review ([copy](../handoff/copy/tasks/task-11-review.md)) keeps the engineering and
+asks for two new designs: one after the arrangement of his own printed mushaf, one after older manuscripts of the Metropolitan Museum (public domain, looked at only). No code changed.

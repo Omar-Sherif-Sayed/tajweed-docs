@@ -1,83 +1,85 @@
-# Task 11 · Part A · 2026-12-28 (ChatGPT)
+# Task 11 · Part A, second round · 2026-12-28 (ChatGPT)
 
-## تجربة الصفحتين
+## جرّب الصفحتين
 
-افتح `tajweed-docs/docs/design/prototypes/opening-pages.html` من الجهاز، وبدّل بين **أ** و**ب** من فوق.
-جرّب الصُّحُف، والغيث، وصِنوان، والجبال نهار وليل. على الموبايل اختار الصفحة من فوق، أو استخدم السهمين.
-من تحت تقدر تقارن خط المصحف بـ Amiri Quran وتغيّر لغة الأدوات. التظليل مثال ثابت، مفيش صوت شغّال.
+افتح `tajweed-docs/docs/design/prototypes/opening-pages.html` واعمل تحديث لو الصفحة مفتوحة من قبل كده.
+ابدأ بـ **ج** على «الجنّتان»، وبدّل لـ **د** بنفس الألوان. بعد كده جرّب «ألوان المصحف» من آخر القائمة بالنهار والليل.
+على الموبايل اختار الصفحة من فوق أو استخدم السهمين. التظليل مثال للتلاوة والتدبّر، ومفيش صوت شغّال.
 
-**أ · القوس**
+**ج · أقرب للمصحف اللي عندك**
 
-اسم السورة جوّه إطار مستقل فوق قوس متدرّج. الزخرفة بتتجمّع في الأركان وعند رقم الصفحة.
-الحافتين المستقيمتين بيدّوا السطور الطويلة مساحة أكبر، واللون عند طيّة الكتاب بيربط الصفحتين ببعض.
+فصوص صغيرة متتابعة، وبين كل اتنين ورقة أصغر. في كل ركن فرع مايل بيكمّل الحاشية وهو بيلف.
+اسم السورة وترتيبها في اللوحة اللي فوق، وعدد الآيات في لوحة زيّها تحت. الزخرفة بتنسحب عند السطور الطويلة.
 
-**ب · الغصنين**
+**د · المخطوط**
 
-الاسم والسطور جوّه شكل بيضاوي واحد. غصنين على الجانبين بيتبعوا منحنى الإطار والورق ظاهر حواليهم.
-رقم الصفحة منفصل تحت، واللون أقل حوالين الكتابة، خصوصًا في الوضع الليلي.
+الفصوص أكبر، ولون الحاشية داخل في لون الأرضية على شكل موجة عريضة. على الجانبين وردتين جوّه إطارين مفصّصين.
+العنوان أوسع وطرفه مدبّب، والتفاصيل حوالين الورد أقل عشان العين تشوف توزيع اللون من بعيد.
 
-### رأيي والقرارين اللي محتاجهم منك
+### القرارين اللي محتاجهم منك
 
-1. **تختار أ ولا ب؟** برشّح **ب**. الفراغ حوالي العنوان بيخلّي العين تبدأ منه وتنزل لأول سطر، والزخرفة أخف على شاشة الموبايل.
-2. **نحتفظ بالبيضاوي ولا ممكن نغيّره؟** برشّح نحتفظ بالبيضاوي الواسع بتاع **ب**. لو حابب نغيّره، القوس في **أ** بيدي السطور الطويلة مساحة جانبية أكبر.
+1. **تختار ج ولا د؟** برشّح **ج**. الحاشية متصلة، والورد الصغير أخف جنب أول سطر وآخر سطر، والصفحتين أقرب لصورة مصحفك.
+2. **ألوان الاتجاه ولا ألوان المصحف الخاصة؟** برشّح **ألوان الاتجاه**. كده لون الورق وتظليل التلاوة يفضلوا مألوفين لما تقلّب للصفحة التالتة. لو عاوز للافتتاحية لون ثابت، جرّب الأزرق والذهبي مع **د** قبل ما تختار.
 
-## Evidence and limits (ChatGPT)
+### إيه اللي اتغيّر لما حطّيت النموذج جنب صورة ٥ بحجم متقارب؟
 
-- The prototype opens from disk. The only product files for A are the HTML, its generator under
-  `docs/design/prototypes/tools/build_opening_pages.py` and a row in `docs/design/README.md`.
-  The two facing leaves share a single SVG library. All lettering is live type. The order and ayah count
-  appear once per page. When the pair is visible, 1:2 illustrates recitation and 2:5 the reflection marker.
-  On a single leaf the second example is brought onto that leaf too. Solid and dotted edges distinguish them.
+1. لوحة الاسم كانت عريضة والرقم قريب من الشعاع. ضيّقت اللوحة في ج، كبّرت خط الاسم، وقصّرت الأشعة العادية وسيبت أشعة الأركان أطول.
+2. الأركان الداخلية وخلفية الورد كانوا فاضيين جنب المطبوع. مدّيت الفصوص ناحية السطرين القصيرين وضفت فروع لولبية خفيفة جوّه الأركان واللوحتين.
+3. النقشة بقت واضحة زيادة، وعلى الموبايل تخفيف الحاشية ساب فراغات. صغّرت النقشة وخفّفت لونها ورجّعت الفروع مع تقليل الورد الصغير والأشعة. في التكبير عدّلت التقاء جناح ج بالعنوان وشلت وردة كان طرف عنوان د بيغطّي جزء منها.
+
+**فين المطبوع لسه أحلى؟** خط عدد الآيات فيه متداخل وبيملا اللوحة. هنا العدد مكتوب بخط مقروء، والفراغ حواليه أكبر، خصوصًا في الفاتحة.
+تفاصيل الفروع في المطبوع أوضح من الشاشة الصغيرة، وفي ج أجزاء من الخطوط الرفيعة بتندمج عند عرض ٣٢٠ بكسل.
+
+## Checks and limits (ChatGPT)
+
+- The private photographs stayed local. I inspected the full opening and the flatter detail, then the
+  [Ottoman opening](https://www.metmuseum.org/art/collection/search/453024),
+  [Ibrahim Sultan, second image](https://www.metmuseum.org/art/collection/search/446540) and
+  [Indian manuscript, first image](https://www.metmuseum.org/art/collection/search/456964) in the browser.
+  All curves are original. I enlarged a lobe with its valley, diagonal corner, panel wing and spandrel
+  before repeating them. I inspected the assembled corners, stems and joins at 4× for §8.10.
+  The small flowers have five petals. Rays end in a drop. The narrow ruling uses parallel waves.
 - Run `python -I docs/design/prototypes/tools/build_opening_pages.py --check` in `tajweed-docs`.
-  The generator checks the backend Tanzil file against the registered SHA-256 and uses the existing
-  round 7 verifier for the old Madinah 1405H lines. It reads back the generated file, joins the original
-  text slices, including spaces and the heading prefix of 2:1, and compares their UTF-8 bytes to the
-  source. All 12 ayahs matched. The first basmala ends with an ayah number. The second is a separate
-  unnumbered heading. All 14 QCF line strings matched the running web at `/ar/quran/page/1`.
-- Chrome blocked cross-origin fonts from port 4201 for a file opened from disk. The disk version links
-  directly to the web checkout’s existing `public/qf-fonts/` through relative URLs. No font file is copied,
-  embedded or committed. With QCF unavailable the page uses local Amiri Quran and the title uses Amiri.
-  Verified the fallback with all three font loads rejected and checked page switching with the keyboard.
-- Chrome on disk passed 1,160 layout cases. Two frames × 29 directions × day and night × two fonts ×
-  five views (a spread at 1440 and each single page at 390 and 320). Seven rows per page, two sample
-  highlights, no horizontal overflow, no console errors and positive line clearance against the frame
-  geometry. Switched through all 22 control languages at the three widths. Inspected both designs by eye
-  and enlarged corners and repeats at 2.6× to check §8.10. The vector motifs are original.
-- Across the 58 palettes the lowest calculated ink contrast was 13.78 to 1 on paper, 9.17 on the
-  recitation tint and 12.33 on the marker. Juz labels reached at least 5.37 to 1 and exceeded 7 on
-  Mountains. This is a desktop Chrome check with simulated phone widths. Physical devices, other
-  engines and a scholar’s review of a printed copy remain outside A.
-- Both frames together use 8,887 bytes of shared SVG before compression. The entire preview is 63,323
-  bytes (21,770 gzip) including both frames, the text, the data for all palettes and the language picker.
-  The 60 KB limit applies to the SVG. The Angular estimates below count only the selected drawing.
+  The backend Tanzil SHA-256 check, 1405H layout and independent byte comparison of all 12 ayahs
+  passed, including spaces and the heading prefix of 2:1. Both leaves have seven rows. The 14 QCF
+  strings matched the local web sample. Both basmalas use PageOne at 1em. Only the first is numbered.
+  Fonts are linked from the existing local assets. With the three QCF loads blocked, Amiri Quran and
+  the Amiri title appeared and the keyboard switched pages.
+- Chrome from disk passed 1,200 layout cases during development across 29 directions and the comparison
+  palette, two designs, two modes, two fonts and five views. After changing the SVG repeats I rechecked
+  200 cases on the four requested sample directions and the comparison palette. Seven rows, positive
+  clearance, both tints and no horizontal overflow or console errors. Checked all 22 control languages.
+  Inspected both designs at 1440 and each leaf at 390 and 320 in Jannatan, Ghaith, Fajr, Mountains
+  and Mushaf colours in both modes. The minimum calculated contrast ratios over all 60 colour sets
+  were 13.78 on paper, 8.93 on recitation, 12.33 on the marker and 5.48 on the coloured panels.
+- The selected frame uses a shared SVG definition, tiled lobes and whole repeat counts. There is no
+  animation. At 390 px, 30 scroll steps and 30 alternating turns per run in headless Chrome gave median
+  frame intervals of 16.7–16.8 ms. One interval reached 217 ms in the first ج turn run. The repeat
+  peaked at 33.5 ms. These are animation-frame samples, not input latency measurements. Check cold
+  turns on real devices in B. Other engines and physical phones have not been tested.
+- The selected SVG definitions for both widths and leaves cost **22,590 bytes (2,966 gzip) for ج** or
+  **20,790 (2,886 gzip) for د** including common motifs. The whole preview with both drawings, controls
+  and all data costs 97,347 bytes (23,955 gzip). The fixed pair is only a preview option.
+  The previous pair remains in `56f795d`.
 
-## Part B after the author's choice (ChatGPT)
+## Part B after the author chooses (ChatGPT)
 
-1. Take baseline screenshots of pages 3 and 50 with fixed time, theme, fonts, viewport and browser.
-   Add `opening-page.ts`, `opening-page.html` and `opening-page.scss` inside
-   `tajweed-frontend/src/app/component/quran/`. One standalone OnPush component takes metadata and
-   projects the existing line list. Use inline SVG with page-specific IDs for the selected art and CSS
-   container units for the type. Keep the SVG hidden from assistive technology and pointer events.
-   Per leaf, including the shared shapes, allow about 6,050 bytes for A or 4,763 for B before compression
-   (about 1,892 or 1,544 gzip). Two instances would still be under 13 KB raw. These estimates exclude
-   Angular compilation and styling. Measure the production bundle in B.
-2. In `mushaf.ts` import the component. In `mushaf.html` branch inside the existing page shell for
-   pages 1 and 2 only. Pass the current juz, title, font readiness, surah order, count and folio.
-   Keep the existing `line` template, `.mlines`, `.fit`, `data-ayah`, SSR data and events in the parent.
-   Preserve the existing header, band, frame, footer and line path for every page from 3 onward.
-   Remove only superseded opening rules from `mushaf.scss`. Keep the desktop spread, mobile page
-   choice, arrow keys, juz list and sizing observer in the parent.
-3. For the opening lines only, retain 7cqw QCF, 1.3em for the separate heading and 4.8cqw Amiri
-   Quran. At a 70 px font the native spaces measured about 21 px and 3 px. The prototype uses
-   −0.11em on the page-one face and 0.145em on page two, for nearly equal 13 px spaces. Apply
-   the former to the heading drawn in the page-one face. Preserve `fitLines()` as the guard. Use
-   the existing selected, hovered, recited, found and marked ayah state for real backgrounds. Keep
-   the marker number colour, credits and report link. No preview controls, hard-coded example state,
-   additional requests, copies of Quran text or alternate frame in the application.
-4. Add Playwright coverage under `e2e/` for the pair, first ayah and heading, keyboard turn, single
-   leaf, ayah focus and actions. Compare the two baseline pages pixel for pixel. Run lint, unit tests,
-   production build and the three-worker Playwright suite. Check Arabic and a left-to-right language,
-   four or more directions, both modes and the five requested widths. Record results, limits and
-   updated project documentation in the task report.
+1. Capture pages 3 and 50 at a fixed time, viewport, theme and font state. In
+   `tajweed-frontend/src/app/component/quran/` add `opening-page.ts`, `opening-page.html` and
+   `opening-page.scss`. Use a standalone OnPush component with metadata inputs and projected lines.
+   Share only the chosen SVG definitions once per spread, scope IDs to the reader, hide decorative SVG
+   from assistive technology and disable its pointer events. Use the chosen tokens locally. No review
+   controls, example state, font copies or new network requests. Measure the compiled size separately.
+2. Import in `mushaf.ts`. In `mushaf.html` branch only for pages 1 and 2, preserving the existing
+   `line` template, `.mlines`, `.fit`, `data-ayah`, SSR, actions and scroll target. Retain the sizing
+   observer, `fitLines()`, keyboard turns and all hover, recitation, search and marker states.
+   Remove only obsolete opening styles from `mushaf.scss`. Keep all other pages on their existing path.
+3. Use 6.4cqw QCF on wide leaves and 7cqw through 640 px. Keep the page-one space adjustment of
+   −0.11em including the separate heading, and 0.145em on the second page body. Use 4.45cqw and
+   4.8cqw respectively for the Amiri Quran fallback. Verify the heading against the first line again.
+4. Add Playwright coverage under `e2e/` for the opening, single-leaf turns, keyboard, ayah actions,
+   fonts and tints. Compare pages 3 and 50 pixel for pixel. Run Angular lint, unit tests, production
+   build and the three-worker Playwright suite. Check Arabic and an LTR language at 1440, 1024, 800,
+   390 and 320 across at least four directions in both modes. Document results and limitations in B.
 
-**Stopped at A.** No Angular, backend, database, other reader pages or unpublished designs changed.
+**Stopped at A.** No application, backend, data, pages 3–604 or unpublished designs changed.

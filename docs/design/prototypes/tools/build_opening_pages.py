@@ -1,4 +1,5 @@
 """Build the disk preview for task 11A. Run with python -I, or add --check to audit the saved HTML."""
+import gzip
 import hashlib
 import json
 from pathlib import Path
@@ -72,6 +73,16 @@ def verify(pair):
     print("12/12 ayahs byte-identical to backend Tanzil, 7 + 7 printed rows, both basmalas checked.")
 
 
+MUSHAF = {
+    "ar": "ألوان المصحف", "en": "Mushaf colours", "ru": "Цвета мусхафа", "es": "Colores del mushaf",
+    "de": "Mushaf-Farben", "it": "Colori del mushaf", "fr": "Couleurs du moushaf", "ur": "مصحف کے رنگ",
+    "hi": "मुसहफ़ के रंग", "ko": "무스하프 색상", "id": "Warna mushaf", "ja": "ムスハフの色",
+    "zh": "古兰经配色", "tr": "Mushaf renkleri", "bn": "মুসহাফের রং", "fa": "رنگ‌های مصحف",
+    "ms": "Warna mushaf", "sw": "Rangi za msahafu", "ha": "Launukan Mushafi", "pt": "Cores do mushaf",
+    "ps": "د مصحف رنګونه", "uz": "Mushaf ranglari",
+}
+
+
 def controls(palettes):
     """Reuse the site's labels in each locale. The printed pair always stays Arabic and right-to-left."""
     result = {}
@@ -81,136 +92,233 @@ def controls(palettes):
         result[lang] = dict(language=source.NATIVE[lang], colours=intro["colours"], day=intro["day"],
                             night=intro["night"], lang=intro["language"], page=j["quran"]["page"],
                             now=j["player"]["now"], marker=j["markers"]["reflect"], appearance=j["settings"]["appearance"],
-                            directions={k: j["directions"][k] for k in palettes})
+                            directions={k: MUSHAF[lang] if k == "mushaf" else j["directions"][k] for k in palettes})
     return result
 
 
-# All coordinates are ours. One shared library for the two facing leaves, reflected only outside the type.
-ART = """
-<svg xmlns="http://www.w3.org/2000/svg" class="library" aria-hidden="true"><defs>
-<g id="bud">
-  <path d="M0 0C-3-21-29-27-19-57Q-14-45-6-42Q-15-60 0-85Q15-60 6-42Q14-45 19-57C29-27 3-21 0 0Z" fill="currentColor"/>
-  <path d="M0-17Q-1-32-13-42Q-3-38 0-32Q3-38 13-42Q1-32 0-17M0-39Q-8-51 0-69Q8-51 0-39" fill="var(--ground)"/>
-  <circle cy="-93" r="3.6" fill="currentColor"/>
-</g>
-<g id="sprig" fill="currentColor">
-  <path d="M0 0Q-10-46 21-88Q-6-43 0 0M-3-12Q-37-27-28-58C-21-40-6-46-3-12M2-24Q26-27 34-49C15-46 5-42 2-24M5-55Q-12-69 4-89Q0-78 5-55M10-61Q37-59 39-79Q29-68 10-61M16-81Q16-110 37-116Q36-92 16-81"/>
-  <path d="M-7-21Q-21-31-24-45M10-29Q22-34 27-41" stroke="var(--ground)" stroke-width="1.6" fill="none"/>
-</g>
-<g id="curl" fill="currentColor">
-  <path d="M0 0C26-38 94-48 117-103C143-162 78-180 56-143C37-110 82-91 90-119" stroke="currentColor" stroke-width="3" fill="none"/>
-  <circle cx="90" cy="-120" r="6.5"/>
-  <path d="M30-27C43-76 86-67 87-100Q46-88 30-27M74-48C106-49 130-54 141-89Q117-70 74-48M108-90Q101-111 118-130Q118-108 108-90"/>
-</g>
-<g id="fan" fill="currentColor">
-  <use href="#bud"/>
-  <path d="M-7-6Q-67-10-59-67C-49-47-23-52-7-6M7-6Q67-10 59-67C49-47 23-52 7-6"/>
-  <path d="M-19-15Q-37-20-49-47Q-27-30-19-15M19-15Q37-20 49-47Q27-30 19-15" fill="var(--ground)"/>
-  <circle cx="-36" cy="-63" r="4"/><circle cx="36" cy="-63" r="4"/>
-</g>
-<g id="chain" fill="currentColor">
-  <path d="M0 0Q35-20 70 0Q35 20 0 0M13 0Q35 9 57 0Q35-9 13 0" fill-rule="evenodd"/>
-  <circle cx="35" r="3.7"/><circle cx="81" r="3.7"/>
-</g>
-<g id="lace" fill="currentColor">
-  <path d="M0 0C30-4 56-31 96-21Q60-5 0 0M13 8C43 9 75 34 114 16Q70 12 13 8"/>
-  <circle cx="114" cy="-15" r="5"/>
-</g>
-<g id="finial">
-  <path d="M0 0Q-100-15-160 2Q-94-5 0 0" fill="currentColor"/>
-  <use href="#lace" transform="translate(-16 -5) scale(-.78 .62)"/>
-  <circle cx="-171" cy="3" r="4" fill="currentColor"/>
-</g>
-<!-- A: cut-paper arch, with an outer pair of vine scrolls and a continuous book hinge. -->
-<g id="aSide">
-  <path d="M50 392V1082" fill="none" stroke="var(--glint)" stroke-width="2.2" stroke-dasharray="1 12" stroke-linecap="round"/>
-  <use href="#chain" transform="translate(68 422) rotate(90) scale(.84)"/>
-  <use href="#chain" transform="translate(68 501) rotate(90) scale(.84)"/>
-  <use href="#chain" transform="translate(68 580) rotate(90) scale(.84)"/>
-  <use href="#chain" transform="translate(68 659) rotate(90) scale(.84)"/>
-  <use href="#chain" transform="translate(68 738) rotate(90) scale(.84)"/>
-  <use href="#chain" transform="translate(68 817) rotate(90) scale(.84)"/>
-  <use href="#chain" transform="translate(68 896) rotate(90) scale(.84)"/>
-  <use href="#chain" transform="translate(68 975) rotate(90) scale(.84)"/>
-</g>
-<g id="aHalf">
-  <use href="#aSide" opacity=".78"/>
-  <use href="#curl" transform="translate(60 59) scale(.63 -.37)"/>
-  <use href="#lace" opacity=".77" transform="translate(173 79) scale(.75 .56)"/>
-  <use href="#lace" opacity=".77" transform="translate(270 79) scale(.98 .57)"/>
-  <use href="#bud" transform="translate(76 211) scale(.75 .82)"/>
-  <use href="#bud" transform="translate(238 152) rotate(25) scale(.55)"/>
-  <use href="#curl" transform="translate(60 348) scale(.94 .62)"/>
-  <use href="#sprig" transform="translate(202 312) rotate(30) scale(.47)"/>
-  <use href="#bud" transform="translate(253 300) rotate(57) scale(.68)"/>
-  <use href="#lace" transform="translate(328 287) rotate(-10) scale(.75 .55)"/>
-  <path d="M500 279C432 329 320 338 232 338Q215 370 166 371Q163 407 105 423V990Q109 1047 174 1051Q180 1109 249 1119Q255 1170 351 1183Q460 1199 500 1248" fill="none" stroke="var(--t-dot)" stroke-width="2.5"/>
-  <use href="#sprig" transform="translate(87 1197) rotate(-12) scale(.72 .97)"/>
-  <use href="#fan" transform="translate(178 1218) rotate(-22) scale(.84)"/>
-  <use href="#curl" transform="translate(70 1401) scale(1.24 1.08)"/>
-  <use href="#bud" transform="translate(94 1330) rotate(-9) scale(.96)"/>
-  <use href="#sprig" transform="translate(170 1409) rotate(37) scale(.43)"/>
-  <use href="#curl" transform="translate(247 1403) scale(1.13 .94)"/>
-  <use href="#bud" transform="translate(268 1336) scale(.88)"/>
-  <use href="#fan" transform="translate(374 1410) rotate(18) scale(.54)"/>
-  <use href="#bud" transform="translate(455 1280) rotate(-59) scale(.71)"/>
-  <circle cx="162" cy="178" r="55" stroke="currentColor" stroke-width="3" fill="var(--t-page)"/>
-  <circle cx="162" cy="178" r="49" stroke="var(--t-dot)" stroke-width="1.7" fill="none"/>
-</g>
-<g id="a" style="--ground:var(--panel);--glint:var(--filigree);color:var(--glint)">
-  <rect x="23" y="25" width="954" height="1420" rx="13" fill="none" stroke="var(--t-dot)" stroke-width="3"/>
-  <rect x="34" y="36" width="932" height="1398" rx="7" fill="var(--ground)"/>
-  <rect x="42" y="44" width="916" height="1382" rx="4" fill="none" stroke="var(--glint)" stroke-width="1.6"/>
-  <path d="M500 260C432 315 314 321 219 321Q204 353 151 354Q149 390 89 409V994Q92 1054 158 1066Q166 1124 235 1134Q249 1188 350 1200Q451 1213 500 1268Q549 1213 650 1200Q751 1188 765 1134Q834 1124 842 1066Q908 1054 911 994V409Q851 390 849 354Q796 353 781 321C686 321 568 315 500 260Z" fill="var(--t-page)" stroke="var(--glint)" stroke-width="5"/>
-  <use href="#aHalf"/><use href="#aHalf" transform="translate(1000 0) scale(-1 1)"/>
-  <path id="aLabel" d="M500 105Q557 123 664 115Q667 140 724 155Q744 171 755 178Q744 185 724 201Q667 216 664 241Q557 233 500 251Q443 233 336 241Q333 216 276 201Q256 185 245 178Q256 171 276 155Q333 140 336 115Q443 123 500 105Z" fill="var(--t-page)" stroke="var(--glint)" stroke-width="4"/>
-  <use href="#aLabel" transform="translate(30 16) scale(.94 .91)" style="--glint:var(--t-dot)"/>
-  <circle cx="500" cy="1344" r="57" fill="var(--t-page)" stroke="currentColor" stroke-width="3"/>
-  <circle cx="500" cy="1344" r="49" fill="none" stroke="var(--t-dot)" stroke-width="2.5"/>
-  <use href="#fan" transform="translate(500 1215) scale(.44)" style="color:var(--t-dot);--ground:var(--t-page)"/>
-</g>
-<!-- B: a high oval, branches along its shoulders, open paper at the outer edges. -->
-<g id="bCorner">
-  <path d="M48 443V97Q88 96 94 50H350" fill="none" stroke="var(--t-rule)" stroke-width="2.4"/>
-  <path d="M64 420V111Q103 107 108 66H310" fill="none" stroke="var(--t-second)" stroke-width="2"/>
-  <path d="M88 497C127 308 280 151 440 140Q246 186 88 497Z" fill="var(--t-second)"/>
-  <use href="#sprig" transform="translate(101 441) rotate(-9) scale(.69 .82)"/>
-  <use href="#sprig" transform="translate(145 355) rotate(-8) scale(1.02 .92)"/>
-  <use href="#sprig" transform="translate(210 268) rotate(4) scale(.74 .85)"/>
-  <use href="#sprig" transform="translate(264 214) rotate(22) scale(.68)"/>
-  <use href="#sprig" transform="translate(327 175) rotate(38) scale(.73)"/>
-  <use href="#bud" transform="translate(415 137) rotate(57) scale(.45)" style="color:var(--t-dot)"/>
-  <use href="#fan" transform="translate(259 136) rotate(-52) scale(.64)" style="color:var(--t-dot)"/>
-  <use href="#bud" transform="translate(98 311) rotate(2) scale(.52)" style="color:var(--t-dot)"/>
-</g>
-<g id="bHalf">
-  <use href="#bCorner"/>
-  <use href="#bCorner" transform="translate(0 1470) scale(1 -1)"/>
-  <use href="#fan" transform="translate(149 1270) rotate(-139) scale(.83)" style="color:var(--t-dot)"/>
-  <path d="M48 500Q17 735 48 970Q31 735 48 500" fill="var(--t-dot)"/>
-  <use href="#bud" transform="translate(54 729) scale(.42 1.26)"/>
-  <use href="#bud" transform="translate(54 741) scale(.42 -1.26)"/>
-  <circle cx="140" cy="173" r="53" fill="var(--t-page)" stroke="var(--t-dot)" stroke-width="2"/>
-  <circle cx="140" cy="173" r="46" fill="none" stroke="var(--t-rule)" stroke-width="1.8"/>
-  <use href="#finial" transform="translate(452 1399) scale(.68)"/>
-</g>
-<g id="b" style="--ground:var(--t-page);color:var(--t-second)">
-  <rect x="25" y="26" width="950" height="1418" rx="81" stroke="var(--t-second)" stroke-width="3" fill="none"/>
-  <ellipse cx="500" cy="735" rx="435" ry="592" fill="var(--t-secondsoft)"/>
-  <ellipse cx="500" cy="735" rx="428" ry="585" stroke="var(--t-second)" stroke-width="2.8" fill="none"/>
-  <ellipse cx="500" cy="735" rx="421" ry="578" stroke="var(--t-dot)" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="1 11" fill="none"/>
-  <ellipse cx="500" cy="735" rx="413" ry="570" stroke="var(--t-rule)" stroke-width="2" fill="var(--ground)"/>
-  <use href="#bHalf"/><use href="#bHalf" transform="translate(1000 0) scale(-1 1)"/>
-  <use href="#fan" transform="translate(500 1268) scale(.86)"/>
-  <use href="#finial" transform="translate(450 1240) scale(.61)"/>
-  <use href="#finial" transform="translate(550 1240) scale(-.61 .61)"/>
-  <path d="M339 310Q407 325 481 312Q409 335 339 310M661 310Q593 325 519 312Q591 335 661 310" fill="var(--t-dot)"/>
-  <circle cx="500" cy="314" r="6" fill="var(--t-dot)"/>
-</g>
-</defs></svg>"""
+# Original ornament in local coordinates. The open end of a sprig sits on its parent stem.
+def use(name, transform=""):
+    """Reference one motif, keeping the definitions common to the two leaves."""
+    placement = f' transform="{transform}"' if transform else ""
+    return f'<use href="#{name}"{placement}/>'
+
+
+def reflected(markup):
+    """Reflect across the stem, without rotating the petals upside down."""
+    return markup + f'<g transform="scale(-1 1)">{markup}</g>'
+
+
+def group(name, content):
+    """Give a drawing a single reusable identity."""
+    return f'<g id="{name}">{content}</g>\n'
+
+
+def washes(path, layers):
+    """Rule a contour in successive widths, outside first."""
+    return "".join(f'<path d="{path}" stroke="var(--{tone})" stroke-width="{width}"/>' for tone, width in layers)
+
+
+def flowers():
+    """Five cupped petals, a split acanthus, a coiled branch and a spear of light."""
+    rose = """<path fill="var(--milk)" d="M-3-4C-7-13 7-13 3-4C10-10 15 3 5 2C14 6 2 15 0 5C-2 15-14 6-5 2C-15 3-10-10-3-4Z"/>"""
+    rose += '<circle r="3.6" fill="var(--blush)"/><circle r="1.5" fill="var(--edge)" stroke="none"/>'
+    leaf = """<path fill="var(--bud)" d="M0 0C-11-2-12-14-19-14C-12-20-1-14 0 0Z"/>
+<path d="M0 0Q-6-11-12-12"/>"""
+    # The little scroll ends at the heart of the blossom.
+    curl = """<path d="M0 0C2-29 17-50 39-47C67-43 59-5 35-10C17-14 25-37 39-31Q46-28 42-22"/>
+<path fill="var(--milk)" d="M5-22Q1-41 21-45Q12-42 12-33Q9-35 5-22ZM48-13Q62-26 55-40Q66-24 48-13Z"/>
+<path fill="var(--blush)" d="M17-35Q16-46 30-45Q26-36 17-35Z"/>
+<path d="M17-35Q24-42 27-42"/>""" + use("rose", "translate(40 -23) scale(.69)") + use("leaf", "translate(25 -22) rotate(-18) scale(.64)")
+    half = """<path fill="var(--bud)" d="M0 0C-23 2-33-17-24-24C-28-32-19-39-14-36Q-15-44-6-48L0-59"/>
+<path fill="var(--milk)" d="M0-5C-10-1-26-13-20-22Q-16-28-10-20C-15-26-28-27-32-34Q-23-32-20-35Q-13-38-8-30Q-14-40-5-45L0-54"/>
+<path fill="var(--blush)" d="M0-8C-13-9-17-20-13-19Q-8-15-4-17Q-9-25-5-30L0-37"/>
+<path d="M-1-9Q-5-20-14-30M-3-10Q-17-9-18-17M0-3Q-11 5-18-2Q-11 1-9-5"/>
+<circle cx="-8" cy="-12" r="1.8" fill="var(--edge)" stroke="none"/>"""
+    palm = reflected(half) + """<path fill="var(--milk)" d="M0-16Q-12-26 0-40Q12-26 0-16Z"/>
+<path fill="var(--edge)" d="M0-20Q-5-27 0-32Q5-27 0-20Z"/>
+<path d="M0 1V-12"/><circle cy="-5" r="3" fill="var(--milk)"/>"""
+    ray = '<path d="M0 0V-18"/><path fill="var(--edge)" d="M0-15Q-4-17 0-24Q4-17 0-15Z"/>'
+    return "".join(group(*pair) for pair in (("rose", rose), ("leaf", leaf), ("curl", curl),
+                                              ("palm", palm), ("ray", ray)))
+
+
+EDGE = (("edge", 5), ("blush", 3), ("edge", 1))
+RIM = (("edge", 7), ("milk", 5), ("gold", 3), ("edge", .9))
+
+
+def border(kind):
+    """One full front from valley to valley and a separate diagonal planting."""
+    fine = kind == "c"
+    edge = ("M-60-47C-48-47-47-54-39-53Q-35-59-28-58C-20-67-12-59 0-76"
+            "C12-59 20-67 28-58Q35-59 39-53C47-54 48-47 60-47" if fine else
+            "M-60-47Q-48-47-44-56C-36-53-25-56-23-63Q-7-63 0-78Q7-63 23-63C25-56 36-53 44-56Q48-47 60-47")
+    corner = ("M-47 0Q-47-12-54-16Q-51-24-61-31Q-60-38-66-42Q-64-54-75-75"
+              "Q-54-64-42-66Q-38-60-31-61Q-24-51-16-54Q-12-47 0-47")
+    mantle = '<path fill="var(--ground)" stroke="none" d="' + edge + 'V0H-60Z"/>'
+    elbow = '<path fill="var(--ground)" stroke="none" d="' + corner + 'V0Z"/>'
+    if not fine:
+        mantle += f"""<path fill="var(--sea)" d="{edge}V-25Q40-25 35-15Q20-18 17-7Q6-8 0 0Q-6-8-17-7Q-20-18-35-15Q-40-25-60-25Z"/>"""
+        elbow += '<path fill="var(--sea)" d="' + corner + 'V-25Q-15-25-15-15Q-25-15-25 0Z"/>'
+    mantle += '<path fill="url(#lace)" stroke="none" d="' + edge + 'V0H-60Z"/>'
+    mantle += washes(edge, EDGE) + use("ray", f"translate(0 {-78 if fine else -80}) scale(.86)")
+    elbow += washes(corner, EDGE) + use("ray", "translate(-76 -76) rotate(-45) scale(1.28)")
+    # Stems rise from the same baseline as the little valley palmettes.
+    side = """<path d="M-60-3C-35-3-45-35-29-39Q-12-44-9-28"/>
+<path fill="var(--bud)" d="M-24-47Q-25-58-10-60Q-13-48-24-47Z"/>
+<circle cx="-10" cy="-56" r="2" fill="var(--milk)"/>"""
+    side += """<path fill="var(--bud)" d="M-39-5Q-34-12-26-9Q-31-3-39-5Z"/>
+<path d="M-51-39Q-41-44-43-51M-28-33Q-23-46-16-39"/>
+<circle cx="-49" cy="-42" r="2" fill="var(--milk)"/>"""
+    side += use("curl", "translate(-55 -4) scale(.68 .86)")
+    side += '<g class="minor">' + use("rose", "translate(-32 -48) scale(.59)") + '</g>'
+    mantle += '<g class="fine">' + reflected(side) + '</g>'
+    mantle += use("palm", "translate(0 -6) scale(.79 .98)")
+    elbow += '<path fill="url(#lace)" stroke="none" d="' + corner + 'V0Z"/>'
+    elbow += use("curl", "translate(-4 -4) scale(-.65 .78)") + use("curl", "translate(-4 -4) rotate(-90) scale(.65 .78)")
+    elbow += use("palm", "translate(-13 -13) rotate(-45) scale(.7 1.08)") + use("rose", "translate(-7 -7) scale(.61)")
+    return group(kind+"lobe", mantle) + group(kind+"corner", elbow)
+
+
+def wings(kind):
+    """The wing of one register, from its outside edge into the central cartouche."""
+    outline = ("M209 57Q219 8 175 8H64Q60 19 44 16Q42 26 25 28Q26 41 15 45Q20 60 4 75"
+               "Q20 90 15 105Q26 109 25 122Q42 124 44 134Q60 131 64 142H175Q219 142 209 93" if kind == "c" else
+               "M184 75Q192 48 160 45Q151 18 120 26Q98 4 76 26Q45 18 36 45Q4 48 12 75"
+               "Q4 102 36 105Q45 132 76 124Q98 146 120 124Q151 132 160 105Q192 102 184 75Z")
+    ground = "ground" if kind == "c" else "sea"
+    wing = f'<path stroke="none" d="{outline}" fill="var(--{ground})"/>' + washes(outline, RIM)
+    if kind == "c":
+        wing += '<path fill="url(#lace)" stroke="none" d="' + outline + '"/>'
+        twig = """<path d="M194 33Q140 7 102 47T31 63M59 26Q97 60 126 43Q162 24 160 48"/>
+<path fill="var(--blush)" d="M70 38Q52 43 47 31Q60 29 70 38Z"/>"""
+        twig += use("curl","translate(75 66) rotate(-20) scale(.86)") + use("curl","translate(112 71) rotate(-2) scale(1.02)")
+        twig += use("palm","translate(125 58) rotate(-53) scale(.73)") + use("rose","translate(136 29) scale(.74)")
+        wing += twig + '<g transform="translate(0 150) scale(1 -1)">' + twig + '</g>'
+        wing += use("palm", "translate(106 75) rotate(-90) scale(1.42)") + use("rose","translate(117 75)")
+    else:
+        wing += '<path fill="var(--ground)" d="M53 75Q43 57 77 57Q98 26 119 57Q153 57 143 75Q153 93 119 93Q98 124 77 93Q43 93 53 75Z"/>'
+        wing += use("curl","translate(98 75) rotate(-67) scale(.7)") + use("curl","translate(98 75) rotate(113) scale(.7)")
+        wing += use("rose","translate(98 75) scale(1.77)") + use("rose","translate(35 75) scale(.8)")
+    return group(kind+"wing", wing)
+
+
+def spandrel(kind):
+    """Quiet, self-contained quarter of the field. No fill continues behind a word."""
+    edge = ("M203 0C170 4 184 34 144 33Q133 48 124 43Q115 64 98 53"
+            "Q104 74 81 77Q73 98 57 91C52 114 22 95 22 134Q14 147 18 163Q1 174 0 218" if kind == "c" else
+            "M203 0Q191 25 153 28Q144 54 97 53Q91 83 53 86Q42 119 19 136Q18 191 0 218")
+    quarter = f'<path fill="var(--mist)" d="{edge}V0Z"/>'
+    quarter += f'<path fill="url(#lace)" stroke="none" d="{edge}V0Z"/>'
+    quarter += use("curl", "translate(6 5) rotate(90) scale(1.15 1.31)")
+    quarter += use("curl", "translate(71 6) rotate(90) scale(.52 .85)")
+    quarter += use("curl", "translate(5 66) rotate(90) scale(.64 .6)")
+    quarter += '<path d="M5 187Q9 124 28 103M114 18Q144 5 172 6M31 84Q68 81 74 41"/>'
+    quarter += use("leaf", "translate(15 124) rotate(40) scale(.6)") + use("leaf", "translate(133 12) rotate(95) scale(.65)")
+    return group(kind+"quarter", quarter + washes(edge, (("blush", 7), ("edge", 3.2), ("milk", 1))))
+
+
+def size(value):
+    """Avoid machine-dependent tails on placement coordinates."""
+    return f"{value:.4f}".rstrip("0").rstrip(".")
+
+
+def repeat(width):
+    """Scale the running wave so both ends terminate on the baseline."""
+    length = round(width/24)*24
+    return (f'<rect x="0" y="-6" width="{length}" height="12" transform="scale({size(width/length)} 1)" '
+            'fill="url(#ripple)" stroke="none"/>')
+
+
+def tile(kind):
+    """Paint a whole valley-to-valley repeat once, even on the long edges."""
+    unit = use(kind+"lobe", "translate(60 110)")
+    return (f'<pattern id="{kind}tile" patternUnits="userSpaceOnUse" width="120" height="110">'
+            f'<g fill="none" stroke="var(--edge)" stroke-linecap="round" stroke-linejoin="round">{unit}</g></pattern>')
+
+
+def fringe(kind, name, length, count, depth, small):
+    """Use an exact valley at each end. The corner takes the two last small flowers."""
+    sprig = use("palm", "translate(0 -3) scale(.41 .54)")
+    units = f'<rect y="-103" width="{120*count}" height="103" fill="url(#{kind}tile)" stroke="none"/>'
+    units += "".join(f'<g transform="translate({120*i} 0)">{sprig}</g>' for i in range(1, count))
+    if not small:
+        units += "".join(use("ray", f"translate({120*i} -49) scale(.61)") for i in range(1, count))
+    return group(name, f'<g transform="scale({size(length/(120*count))} {depth})">{units}</g>')
+
+
+def frame(x, y, width, height, layers):
+    """Closed rectangular rulings with a clean turn instead of intersecting rules."""
+    return "".join(f'<rect x="{x}" y="{y}" width="{width}" height="{height}" stroke="var(--{tone})" '
+                   f'stroke-width="{weight}"/>' for tone, weight in layers)
+
+
+def register(kind, x):
+    """Make a complete end panel, reused unchanged for the ayah count."""
+    fine = kind == "c"
+    half = ("M0-66H147Q176-66 181-43Q205-42 206-21Q226-14 226 0Q226 14 206 21Q205 42 181 43Q176 66 147 66H0" if fine else
+            "M0-79Q18-64 64-65H117Q154-65 159-43Q193-48 196-23Q203-12 227 0Q203 12 196 23Q193 48 159 43Q154 65 117 65H64Q18 64 0 79")
+    span = (316 if fine else 293) - x
+    wing = use(kind+"wing", f"translate({x+10} -75) scale({size(span/195)} 1)")
+    body = f'<rect x="{x}" y="-87" width="{1000-2*x}" height="174" fill="var(--mist)"/>'
+    body += f'<rect x="{x}" y="-87" width="{1000-2*x}" height="174" fill="url(#lace)" opacity=".68" stroke="none"/>'
+    body += frame(x+5, -82, 990-2*x, 164, (("blush", 6), ("milk", 3), ("edge", .9)))
+    body += wing + f'<g transform="translate(1000 0) scale(-1 1)">{wing}</g>'
+    name = f'<path stroke="none" d="{half}" fill="var(--panel)"/>' + washes(half, RIM)
+    shrink = ".88 .94" if fine else "1 .97"
+    body += f'<g transform="translate(500 0) scale({shrink})">' + reflected(name) + '</g>'
+    return body
+
+
+def drawing(kind, small):
+    """Use separate narrow and full spreads. Only the visible border is painted."""
+    k = kind + ("n" if small else "w")
+    fine = kind == "c"
+    x, y = (64 if small else 108), 136
+    w, h = 1000-2*x, 1470-2*y
+    inset = 20 if small else 28
+    field = x+inset
+    count = (6 if small else 7) if fine else 4
+    depth = ".59" if small else "1"
+    defs = fringe(kind, k+"top", w, count, "1", small)
+    defs += fringe(kind, k+"side", h, (9 if small else 11) if fine else 7, depth, small)
+    defs += group(k+"end", register(kind, field))
+    # One wave per side returns to the same baseline, separated at each mitre.
+    defs += group(k+"across", repeat(w-2*inset))
+    defs += group(k+"along", repeat(h-2*inset))
+    pair = use(k+"top") + use(k+"side", f"translate({w} 0) rotate(90)")
+    pair += use(kind+"corner", f"scale({depth} 1)") + use(kind+"corner", f"translate({w} 0) scale(-{depth} 1)")
+    gap = 12 if small else 18
+    bands = use(k+"across", f"translate({inset} {gap})") + use(k+"along", f"translate({w-gap} {inset}) rotate(90)")
+    art = f'<g transform="translate({x} {y})">{pair}<g transform="translate({w} {h}) rotate(180)">{pair}</g></g>'
+    art += frame(x+gap, y+gap, w-2*gap, h-2*gap, (("mist", 11),))
+    art += f'<g transform="translate({x} {y})">{bands}<g transform="translate({w} {h}) rotate(180)">{bands}</g></g>'
+    art += frame(x+4, y+4, w-8, h-8, (("edge", 9), ("blush", 6), ("edge", 2)))
+    art += frame(x+inset-2, y+inset-2, w-2*inset+4, h-2*inset+4, (("gold", 2),))
+    # Inset the pen slightly at the first and last line, fully open at the third.
+    quarter = use(kind+"quarter", "scale(.85 .93)" if small else "scale(.9 .94)")
+    corners = f'<g transform="translate({field} 350)">{quarter}</g><g transform="translate({1000-field} 350) scale(-1 1)">{quarter}</g>'
+    art += corners + '<g transform="translate(0 1470) scale(1 -1)">' + corners + '</g>'
+    art += frame(field, 350, 1000-2*field, 770, (("edge", 2), ("milk", .8)))
+    for centre in (252, 1218):
+        art += use(k+"end", f"translate(0 {centre})")
+        art += use(k+"across", f"translate({field} {345 if centre==252 else 1125}) scale(1 .75)")
+    return defs + group(k, art)
+
+
+WAVE = """<pattern id="ripple" patternUnits="userSpaceOnUse" width="24" y="-6" height="12">
+<g transform="translate(12 6)" fill="none"><path stroke="var(--gold)" d="M-12-1C-6-11 6 9 12-1"/>
+<path stroke="var(--blush)" stroke-width="2" d="M-12 2C-6-8 6 12 12 2"/></g></pattern>"""
+LACE = """<pattern id="lace" width="32" height="32" patternTransform="scale(.72)" patternUnits="userSpaceOnUse">
+<path stroke="var(--gold)" opacity=".38" fill="none" stroke-width="1.6" d="M0 22C4 33 30 32 29 15C28-1 6 1 6 14C6 26 24 25 22 14Q21 9 15 13M0 22Q7 39 18 26"/>
+<circle cx="15" cy="13" r="2" fill="var(--blush)" stroke="none"/></pattern>"""
+COMMON = flowers() + WAVE + LACE
+DESIGNS = {key: border(key) + tile(key) + wings(key) + spandrel(key) + drawing(key, False) + drawing(key, True)
+           for key in "cd"}
+ART = '<svg class="library" aria-hidden="true"><defs>' + COMMON + "".join(DESIGNS.values()) + '</defs></svg>'
+
 
 HTML = r"""<!doctype html>
-<html lang="ar" dir="rtl" data-style="a" data-leaf="1">
+<html lang="ar" dir="rtl" data-style="c" data-leaf="1">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -232,7 +340,7 @@ header{display:flex;gap:12px;align-items:center;justify-content:center;flex-wrap
 #styles button{font:700 23px Amiri,serif;min-width:77px}
 .shape{width:18px;height:25px;border:1.6px solid currentColor;display:inline-block;border-radius:3px;position:relative}
 .shape:after{content:"";position:absolute;inset:3px 2px;border:1px solid currentColor;border-radius:48% 48% 25% 25%}
-[data-design=b] .shape:after{border-radius:50%}
+[data-design=d] .shape:after{border-radius:50%}
 .swatch{display:flex;align-items:center;gap:6px}
 .swatch i{display:block;width:12px;height:12px;border-radius:50%;background:var(--t-primary)}
 .swatch i:nth-child(2){background:var(--t-dot)}
@@ -244,36 +352,35 @@ article{position:relative;flex:1;min-width:0;aspect-ratio:1000/1470;container-ty
 article:after{content:"";position:absolute;pointer-events:none;inset:0;background:linear-gradient(to right,#0002,transparent 2.4%);border-radius:inherit}
 article+article:after{transform:scaleX(-1)}
 .art{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-[data-style=a] .b,[data-style=b] .a{display:none}
+article+article .art{transform:scaleX(-1)}
+.art{fill:none;stroke:var(--edge);stroke-linejoin:round;stroke-linecap:round}
 .meta{position:absolute;translate:-50% -50%;left:50%;text-align:center;font:700 3.2cqw/1.2 Amiri,serif;white-space:nowrap}
-.juz{top:8cqw;font-size:3.35cqw;color:var(--filigree)}
-.title{top:18cqw;display:flex;direction:rtl;align-items:center;justify-content:center;font-size:6cqw}
-.names .title{font:400 8cqw/1 Names;top:17.2cqw}
+.juz{top:2.1cqw;font-size:2.8cqw}
+.title,.count{color:var(--lit);display:flex;align-items:center;gap:1.4cqw;direction:rtl}
+.title{top:25.2cqw;font-size:5.7cqw}
+.names .title{font:400 9.6cqw/1 Names;top:24.9cqw}
 .title span{display:inline-block;direction:ltr}
-.medal{top:17.9cqw;font:3.25cqw/1.25 Plex,sans-serif}
-.medal small{display:block;font-size:2.15cqw}
-.count{left:16.2%}.order{left:83.8%}
-.folio{top:134.4cqw;font:4.3cqw/1 Plex,sans-serif}
-[data-style=b] .juz{color:var(--t-second);top:7.6cqw}
-[data-style=b] .title{top:24.9cqw}
-[data-style=b].names .title{top:24cqw}
-[data-style=b] .medal{top:17.4cqw}
-[data-style=b] .count{left:14%}[data-style=b] .order{left:86%}
-[data-style=b] .folio{top:139.7cqw}
-.lines{position:absolute;inset:33cqw 0 auto;display:grid;grid-template-rows:repeat(7,12cqw);direction:rtl;font:4.8cqw/1 Quran,serif}
+.title small{font:400 3.5cqw/1 Plex;padding-top:1cqw}
+.count{top:121.8cqw;font-size:5.65cqw}
+.folio{top:145cqw;font:3cqw/1 Plex,sans-serif}
+.lines{position:absolute;inset:36.75cqw 0 auto;display:grid;grid-template-rows:repeat(7,10.5cqw);direction:rtl;font:4.45cqw/1 Quran,serif}
 .line{display:flex;align-items:center;justify-content:center;white-space:nowrap}
 .fit{display:block;direction:rtl}
-.glyph .lines{font:7cqw/1 PageOne;word-spacing:-.11em}
+.glyph .lines{font:6.4cqw/1 PageOne;word-spacing:-.11em}
 .glyph article+article .lines{font-family:PageTwo;word-spacing:.145em}
-.glyph .heading{font:1.3em/1 PageOne;word-spacing:-.11em}
+.glyph .heading{font:1em/1 PageOne;word-spacing:-.11em}
 .word{display:inline-block}
 .run{position:relative;white-space:nowrap;isolation:isolate}
 .run:is(.play,.mark):before{content:"";position:absolute;inset-inline:-.42cqw;top:56%;translate:0 -50%;height:9.5cqw;border-radius:.85cqw;z-index:-1}
 .glyph .run:before{top:50%}
 .run.play:before{border-bottom:.35cqw solid var(--t-second)}
 .run.mark:before{border-bottom:.5cqw dotted var(--mark-rule)}
-:root{--mark-rule:color-mix(in srgb,var(--marker) 72%,var(--t-ink));--panel:var(--t-primary);--filigree:var(--t-onprimary)}
-:root[data-night=true]{--panel:color-mix(in srgb,var(--t-primary) 22%,var(--t-page));--filigree:var(--t-ink)}
+:root{--mark-rule:color-mix(in srgb,var(--marker) 72%,var(--t-ink))}
+:root{--edge:var(--t-dot);--paper:var(--t-page);--milk:color-mix(in srgb,var(--paper) 95%,var(--edge));--gold:var(--t-second);
+ --blush:color-mix(in srgb,var(--edge) 40%,var(--paper));--ground:color-mix(in srgb,var(--gold) 34%,var(--paper));
+ --mist:color-mix(in srgb,var(--gold) 18%,var(--paper));--bud:color-mix(in srgb,var(--gold) 54%,var(--paper));
+ --sea:color-mix(in srgb,var(--edge) 80%,var(--paper));--panel:var(--edge);--lit:var(--t-onprimary)}
+:root[data-night=true]{--sea:color-mix(in srgb,var(--edge) 44%,var(--paper));--panel:color-mix(in srgb,var(--edge) 25%,var(--paper));--lit:var(--t-ink)}
 .legend .play,.run.play:before{background:color-mix(in srgb,var(--t-second) 9%,var(--t-secondsoft))}
 .legend .mark,.run.mark:before{background:color-mix(in srgb,var(--marker) 15%,var(--t-page))}
 @media(min-width:1024px){
@@ -295,6 +402,9 @@ footer p{margin:10px auto}
  article:after{display:none}
 }
 @media(max-width:640px){
+ .fine .minor{display:none}
+ .lines{font-size:4.8cqw}
+ .glyph .lines{font-size:7cqw}
  header{gap:7px;padding:9px 4px}
  #styles button{min-width:55px}
  button,select{font-size:14px;padding:2px 9px}
@@ -308,7 +418,7 @@ footer p{margin:10px auto}
 <!-- COPYRIGHT -->
 ARTWORK
 <header>
-  <div class="pair" id="styles" role="group"><button data-design="a"><i class="shape"></i>أ</button><button data-design="b"><i class="shape"></i>ب</button></div>
+  <div class="pair" id="styles" role="group"><button data-design="c"><i class="shape"></i>ج</button><button data-design="d"><i class="shape"></i>د</button></div>
   <div class="swatch"><i></i><i></i><i></i></div>
   <select id="palette"></select>
   <div class="pair" id="mode"><button></button><button></button></div>
@@ -348,7 +458,7 @@ function colours() {
 
 /** Only the interface changes language. */
 function translate() {
-  const lang = locale.value, t = languages[lang], previous = palette.value || 'suhuf';
+  const lang = locale.value, t = languages[lang], previous = palette.value || 'jannatan';
   root.lang = lang;
   root.dir = ['ar', 'fa', 'ps', 'ur'].includes(lang) ? 'rtl' : 'ltr';
   find('#styles').setAttribute('aria-label', t.appearance);
@@ -404,6 +514,14 @@ function drawRun(r, glyph) {
   return el;
 }
 
+const narrow = matchMedia('(max-width:640px)');
+/** Instantiate only the selected design at the current width. Both leaves share its geometry. */
+function frame() {
+  const id = '#' + root.dataset.style + (narrow.matches ? 'n' : 'w');
+  for (const art of document.querySelectorAll('.art use')) art.setAttribute('href', id);
+}
+narrow.addEventListener('change', frame);
+
 /** The seven lines are fixed by the source. Never justify an opening line.
  * @param {boolean} glyph Whether to show the page font. */
 function draw(glyph) {
@@ -412,15 +530,18 @@ function draw(glyph) {
   find('main').replaceChildren();
   pages.forEach((page, i) => {
     const leaf = document.createElement('article');
-    leaf.innerHTML = '<svg class="art" viewBox="0 0 1000 1470" aria-hidden="true"><use class="a" href="#a"/><use class="b" href="#b"/></svg>' +
+    leaf.innerHTML = '<svg class="art" viewBox="0 0 1000 1470" aria-hidden="true"><use/></svg>' +
       '<div class="meta juz">الجزء الأول</div><div class="meta title"></div>' +
-      '<div class="meta order medal"><small>ترتيبها</small>' + digits(i+1) + '</div>' +
-      '<div class="meta count medal"><small>آياتها</small>' + digits(page.count) + '</div>' +
+      '<div class="meta count">آياتها ' + digits(page.count) + '</div>' +
       '<div class="lines"></div><div class="meta folio">' + digits(i+1) + '</div>';
     const title = leaf.querySelector('.title');
     title.setAttribute('aria-label', 'سورة ' + page.name);
     if (root.classList.contains('names')) title.innerHTML = '<span>surah</span><span>00' + (i+1) + '</span>';
     else title.textContent = title.getAttribute('aria-label');
+    const order = document.createElement('small');
+    order.textContent = digits(i+1);
+    title.append(order);
+    title.setAttribute('aria-label', title.getAttribute('aria-label') + '، ترتيبها ' + digits(i+1));
     for (const parts of page.lines) {
       const line = document.createElement('div'), fit = document.createElement('span');
       line.className = 'line';
@@ -434,6 +555,7 @@ function draw(glyph) {
     }
     find('main').append(leaf);
   });
+  frame();
 }
 
 /** The disk preview links to the website's existing local assets. No bundled page fonts.
@@ -451,8 +573,10 @@ for (const [id,t] of Object.entries(languages)) locale.add(new Option(t.language
 locale.onchange = translate;
 palette.onchange = colours;
 [...find('#styles').children].forEach((b,i) => b.onclick = () => {
+  if (root.dataset.style === b.dataset.design) return;
   root.dataset.style = b.dataset.design;
   select('#styles',i);
+  frame();
 });
 [...find('#mode').children].forEach((b,i) => b.onclick = () => {
   night = Boolean(i);
@@ -492,6 +616,12 @@ def build():
     roles = "bg surface surface2 border page primary onprimary text muted ink rule dot second secondsoft".split()
     palettes = {key: {mode: {role: spec[mode][role] for role in roles} for mode in ("light", "dark")}
                 for key, spec in directions.items()}
+    palettes["mushaf"] = {
+        "light": dict(palettes["suhuf"]["light"], dot="#213F72", primary="#213F72", second="#AB823E",
+                      secondsoft="#F4E8CE", page="#FFF9EC", ink="#1C1814"),
+        "dark": dict(palettes["suhuf"]["dark"], dot="#93ACD7", primary="#93ACD7", second="#D1AB60",
+                     secondsoft="#423520", page="#101C34", ink="#FBF1DA", bg="#0A1223"),
+    }
     reading = read(WEB / "src/app/shared/service/reading.service.ts")
     marker = re.search(r"id: 'reflect', colour: '(#[0-9A-Fa-f]{6})'", reading).group(1)
     data = dict(pages=pages(), palettes=palettes, languages=controls(palettes), marker=marker)
@@ -499,14 +629,18 @@ def build():
     copyright_text = read(TANZIL)
     notice = "\n".join(line.rstrip() for line in copyright_text[copyright_text.index("#===="):].splitlines())
     html = HTML.replace("COPYRIGHT", notice).replace("ARTWORK", ART).replace("PAYLOAD", payload)
-    require(len(ART.encode()) < 60000, "SVG budget")
+    for key, design in DESIGNS.items():
+        svg = (COMMON + design).encode()
+        compressed = len(gzip.compress(svg))
+        require(len(svg) <= 150000 and compressed <= 40000, "SVG budget")
+        print(f"{key}: {len(svg)} bytes, {compressed} gzip including shared motifs")
     if "--check" in sys.argv:
         require(OUT.read_bytes() == html.encode(), "stale prototype")
     else:
         OUT.write_bytes(html.encode())
     saved = json.loads(read(OUT).split('id="source">')[1].split("</script>")[0])
     verify(saved["pages"])
-    print(f"{len(palettes)} directions, {len(data['languages'])} languages. SVG {len(ART.encode())} bytes. HTML {OUT.stat().st_size} bytes.")
+    print(f"{len(palettes)} palettes, {len(data['languages'])} languages. SVG {len(ART.encode())} bytes. HTML {OUT.stat().st_size} bytes.")
 
 
 if __name__ == "__main__":

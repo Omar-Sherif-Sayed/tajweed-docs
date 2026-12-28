@@ -1,6 +1,6 @@
 # Design
 
-**2026-12-28** · [Two opening spreads](prototypes/opening-pages.html) · Task 11A, pages 1 and 2 only. [Build and byte check](prototypes/tools/build_opening_pages.py) · [Plan](../handoff/copy/tasks/task-11-plan.md).
+**2026-12-28** · [Opening spreads ج and د](prototypes/opening-pages.html) · Task 11A, second round, pages 1 and 2 only. [Build and byte check](prototypes/tools/build_opening_pages.py) · [Plan](../handoff/copy/tasks/task-11-plan.md).
 
 **2026-12-25** · [Design 7 Settings, first launch and F19](../sessions/2026-12-25-design-7-settings.md) on the web. The manifest includes the direction count label and disclaimer in every language. The web loads the coordinates and reference numbers with the explanation page and retrieves the ayahs from the backend.
 

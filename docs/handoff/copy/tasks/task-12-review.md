@@ -18,7 +18,7 @@ One edition is the base, and the book is shown **as that edition has it**. For e
 | **E.** The same heading twice, one after the other | The library's repeat: one is left out, listed |
 | **F.** A heading that stands only in the base's print and in no other | The editor's: left out, listed |
 
-⚠ **The formula ﷺ, and only it, waits for the author.** He told you to keep the rule against taking it from another copy. So A and B apply to it **only if his message to you says that he agrees**; without that, every such place stays as the base has it and is listed as doubtful (C). With his yes: only where a copy has it **at that very place**, each one listed. No other words are ever joined from two copies. When A – F do not settle a place, leave the base as it is and list it: **one doubtful place no longer stops a book.**
+✔ **The formula ﷺ too: the author agreed on 2026-12-28 («موافق»).** Where the base's typing dropped it, A and B apply: only where a copy has it **at that very place**, taken by script, each one listed in `corrections` and in the report. No other words are ever joined from two copies. When A – F do not settle a place, leave the base as it is and list it: **one doubtful place no longer stops a book.**
 
 ## 1 · «الوابل الصيب» — base: `Shamela0000216` (Dar al-Hadith, Cairo, 3rd, 1999)
 

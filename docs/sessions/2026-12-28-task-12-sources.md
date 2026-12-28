@@ -20,4 +20,4 @@ The source markers do not establish the wording of a printed page. The stops pre
 ## Claude's review the same night
 
 Read: the long differences of «الوابل الصيب» and «التبيان», and the disputed places of the other two. They are the ordinary differences of prints and typings; Claude's own rule had been too strict. [The decisions](../handoff/copy/tasks/task-12-review.md) name the base of each
-book and settle each gap by one table. Open for the author: whether a «صلى الله عليه وسلم» that the typing dropped may be taken from another copy that has it at the same place. No text and no application changed.
+book and settle each gap by one table. The author agreed the same night («موافق») that a «صلى الله عليه وسلم» the typing dropped is taken from another copy that has it at the same place, each one listed. No text and no application changed.

@@ -32,3 +32,5 @@ asks for two new designs: one after the arrangement of his own printed mushaf, o
 
 The author finds **design ج** good (after his printed mushaf); it is recorded and not built now, on his word: there is no weekly usage left. Claude's review approves it, with seven small corrections for part B at the end of
 [the review](../handoff/copy/tasks/task-11-review.md). Open: the direction's colours, or the fixed blue and gold.
+
+**Decided the same day:** the application's colours, and ChatGPT builds design ج now, whole, with the seven corrections: [task 11, part B](../handoff/copy/tasks/task-11b.md). Claude reviews when the author says it is done.

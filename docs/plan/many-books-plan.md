@@ -12,11 +12,11 @@ Legend: **✔** done · **◐** partly · **☐** waits for the author's yes · 
 | --- | --- | --- |
 | Hadith (F13) | ✔ 19 collections of sunnah.com with the six books first, and HadeethEnc's encyclopedia; a search everywhere · ✔ Malik's Muwatta (Yahya al-Laythi) · ✔ Sunan al-Darimi (2026-12-27) | ☐ Musnad Ahmad whole, Sahih Ibn Khuzayma, al-Hakim's Mustadrak: sunnah.com's API gives none of their hadiths, or only some (Ahmad: 1,359) |
 | Names of Allah (F39) | ✔ al-Qahtani's explanation · ✔ the list in al-Tirmidhi 3507 · ✔ the list in Ibn Majah 3861 · ✔ al-Zajjaj (d. 311) «تفسير أسماء الله الحسنى» · ✔ al-Khattabi (d. 388) «شأن الدعاء», its part on the Names (2026-12-27) | later al-Bayhaqi «الأسماء والصفات» · ⏸ Ibn Uthaymin, al-Sa'di, al-Badr |
-| Adhkar (F12) | «حصن المسلم» · ✔ al-Nawawi (d. 676) «الأذكار» · ✔ Ibn Taymiyya (d. 728) «الكلم الطيب» · ✔ al-Nasa'i (d. 303) «عمل اليوم والليلة» (2026-12-27) · ✔ Ibn al-Sunni (d. 364) «عمل اليوم والليلة» (2026-12-28) | ☐ Ibn al-Qayyim «الوابل الصيب» |
-| Duas (F23) | «الدعاء من الكتاب والسنة» · ✔ al-Bayhaqi (d. 458) «الدعوات الكبير» (2026-12-27) | ☐ al-Tabarani «الدعاء» |
+| Adhkar (F12) | «حصن المسلم» · ✔ al-Nawawi (d. 676) «الأذكار» · ✔ Ibn Taymiyya (d. 728) «الكلم الطيب» · ✔ al-Nasa'i (d. 303) «عمل اليوم والليلة» (2026-12-27) · ✔ Ibn al-Sunni (d. 364) «عمل اليوم والليلة» (2026-12-28) | ⏸ Ibn al-Qayyim «الوابل الصيب» |
+| Duas (F23) | «الدعاء من الكتاب والسنة» · ✔ al-Bayhaqi (d. 458) «الدعوات الكبير» (2026-12-27) | ⏸ al-Tabarani «الدعاء» |
 | Ruqyah (F38) | «العلاج بالرقى من الكتاب والسنة» | ✔ Ibn al-Qayyim (d. 751) «الطب النبوي» |
-| Virtues (F29) | «حصن المسلم», «الجامع المختصر لفضائل الآيات والسور», HadeethEnc | ✔ Ibn Kathir (d. 774) «فضائل القرآن» · ✔ al-Nasa'i (d. 303) «فضائل القرآن» (2026-12-27) · ☐ al-Nawawi «التبيان» |
-| Stories of the prophets (F20), Companions (F21, F22) | none yet | ☐ Ibn Kathir «قصص الأنبياء» · al-Nasa'i «فضائل الصحابة» · Ibn Hajar «الإصابة» |
+| Virtues (F29) | «حصن المسلم», «الجامع المختصر لفضائل الآيات والسور», HadeethEnc | ✔ Ibn Kathir (d. 774) «فضائل القرآن» · ✔ al-Nasa'i (d. 303) «فضائل القرآن» (2026-12-27) · ⏸ al-Nawawi «التبيان» |
+| Stories of the prophets (F20), Companions (F21, F22) | none yet | ☐ Ibn Kathir «قصص الأنبياء» · ⏸ al-Nasa'i «المناقب» (parallel «فضائل الصحابة») · Ibn Hajar «الإصابة» |
 | Tafsir (F5), translations, dictionary (F52), reciters (F3) | ✔ several each | — |
 
 ## 2. What was read and checked
@@ -51,6 +51,8 @@ is in the `dua_*` tables with the kind `ADHKAR` (since 1.18.0). The hadith books
 decision: the `sunnah_*` tables belong to sunnah.com's sync, so they would get their own.
 
 ## 5. Order proposed
+
+2026-12-28 (ChatGPT) · [Task 12 source review](../sessions/2026-12-28-task-12-sources.md). The author held the next four books for Claude. Their order is unchanged.
 
 1. ✔ **al-Zajjaj and al-Khattabi**, 2026-12-27: `dua_*` tables, a private folder read at start (`PrivateBookImport`), never GitHub.
 2. ✔ al-Nawawi's «الأذكار» beside «حصن المسلم» (his yes to the download, 2026-12-27). Built 2026-12-27 [(session)](../sessions/2026-12-27-adhkar-nawawi.md).

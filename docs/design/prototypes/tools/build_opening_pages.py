@@ -155,12 +155,14 @@ def border(kind):
     corner = ("M-47 0Q-47-12-54-16Q-51-24-61-31Q-60-38-66-42Q-64-54-75-75"
               "Q-54-64-42-66Q-38-60-31-61Q-24-51-16-54Q-12-47 0-47")
     mantle = '<path fill="var(--ground)" stroke="none" d="' + edge + 'V0H-60Z"/>'
-    elbow = '<path fill="var(--ground)" stroke="none" d="' + corner + 'V0Z"/>'
+    # Bleed the two valley edges under the first and last repeats.
+    elbow = '<path fill="var(--ground)" stroke="none" d="' + corner + 'h3V3H-47Z"/>'
+
     if not fine:
         mantle += f"""<path fill="var(--sea)" d="{edge}V-25Q40-25 35-15Q20-18 17-7Q6-8 0 0Q-6-8-17-7Q-20-18-35-15Q-40-25-60-25Z"/>"""
         elbow += '<path fill="var(--sea)" d="' + corner + 'V-25Q-15-25-15-15Q-25-15-25 0Z"/>'
     mantle += '<path fill="url(#lace)" stroke="none" d="' + edge + 'V0H-60Z"/>'
-    mantle += washes(edge, EDGE) + use("ray", f"translate(0 {-78 if fine else -80}) scale(.86)")
+    mantle += washes(edge, EDGE) + use("ray", f"translate(0 {-78 if fine else -80}) scale(.65)")
     elbow += washes(corner, EDGE) + use("ray", "translate(-76 -76) rotate(-45) scale(1.28)")
     # Stems rise from the same baseline as the little valley palmettes.
     side = """<path d="M-60-3C-35-3-45-35-29-39Q-12-44-9-28"/>
@@ -242,7 +244,7 @@ def fringe(kind, name, length, count, depth, small):
     units = f'<rect y="-103" width="{120*count}" height="103" fill="url(#{kind}tile)" stroke="none"/>'
     units += "".join(f'<g transform="translate({120*i} 0)">{sprig}</g>' for i in range(1, count))
     if not small:
-        units += "".join(use("ray", f"translate({120*i} -49) scale(.61)") for i in range(1, count))
+        units += "".join(use("ray", f"translate({120*i} -49) scale(.54)") for i in range(1, count))
     return group(name, f'<g transform="scale({size(length/(120*count))} {depth})">{units}</g>')
 
 
@@ -255,15 +257,22 @@ def frame(x, y, width, height, layers):
 def register(kind, x):
     """Make a complete end panel, reused unchanged for the ayah count."""
     fine = kind == "c"
-    half = ("M0-66H147Q176-66 181-43Q205-42 206-21Q226-14 226 0Q226 14 206 21Q205 42 181 43Q176 66 147 66H0" if fine else
-            "M0-79Q18-64 64-65H117Q154-65 159-43Q193-48 196-23Q203-12 227 0Q203 12 196 23Q193 48 159 43Q154 65 117 65H64Q18 64 0 79")
     span = (316 if fine else 293) - x
     wing = use(kind+"wing", f"translate({x+10} -75) scale({size(span/195)} 1)")
     body = f'<rect x="{x}" y="-87" width="{1000-2*x}" height="174" fill="var(--mist)"/>'
     body += f'<rect x="{x}" y="-87" width="{1000-2*x}" height="174" fill="url(#lace)" opacity=".68" stroke="none"/>'
     body += frame(x+5, -82, 990-2*x, 164, (("blush", 6), ("milk", 3), ("edge", .9)))
     body += wing + f'<g transform="translate(1000 0) scale(-1 1)">{wing}</g>'
-    name = f'<path stroke="none" d="{half}" fill="var(--panel)"/>' + washes(half, RIM)
+    # A continuous contour, with the closing edge along the top of the tablet.
+    if fine:
+        path = ("M-147-66H147Q176-66 181-43Q205-42 206-21Q226-14 226 0Q226 14 206 21Q205 42 181 43"
+                "Q176 66 147 66H-147Q-176 66-181 43Q-205 42-206 21Q-226 14-226 0"
+                "Q-226-14-206-21Q-205-42-181-43Q-176-66-147-66Z")
+        name = f'<path stroke="none" d="{path}" fill="var(--panel)"/>' + washes(path, RIM)
+    else:
+        half = ("M0-79Q18-64 64-65H117Q154-65 159-43Q193-48 196-23Q203-12 227 0"
+                "Q203 12 196 23Q193 48 159 43Q154 65 117 65H64Q18 64 0 79")
+        name = reflected(f'<path stroke="none" d="{half}" fill="var(--panel)"/>' + washes(half, RIM))
     shrink = ".88 .94" if fine else "1 .97"
     body += f'<g transform="translate(500 0) scale({shrink})">' + reflected(name) + '</g>'
     return body
@@ -286,9 +295,13 @@ def drawing(kind, small):
     defs += group(k+"across", repeat(w-2*inset))
     defs += group(k+"along", repeat(h-2*inset))
     pair = use(k+"top") + use(k+"side", f"translate({w} 0) rotate(90)")
-    pair += use(kind+"corner", f"scale({depth} 1)") + use(kind+"corner", f"translate({w} 0) scale(-{depth} 1)")
+    pair = use(kind+"corner", f"scale({depth} 1)") + use(kind+"corner", f"translate({w} 0) scale(-{depth} 1)") + pair
     gap = 12 if small else 18
     bands = use(k+"across", f"translate({inset} {gap})") + use(k+"along", f"translate({w-gap} {inset}) rotate(90)")
+    # A little leaf terminates each pair of waves before the mitre.
+    tip = '<path fill="var(--blush)" stroke="var(--gold)" d="M-4-4Q7-4 4 4Q-4 7-4-4Z"/>'
+    bands += f'<g transform="translate({gap} {gap})">{tip}</g>'
+    bands += f'<g transform="translate({w-gap} {gap}) scale(-1 1)">{tip}</g>'
     art = f'<g transform="translate({x} {y})">{pair}<g transform="translate({w} {h}) rotate(180)">{pair}</g></g>'
     art += frame(x+gap, y+gap, w-2*gap, h-2*gap, (("mist", 11),))
     art += f'<g transform="translate({x} {y})">{bands}<g transform="translate({w} {h}) rotate(180)">{bands}</g></g>'
@@ -355,14 +368,14 @@ article+article:after{transform:scaleX(-1)}
 article+article .art{transform:scaleX(-1)}
 .art{fill:none;stroke:var(--edge);stroke-linejoin:round;stroke-linecap:round}
 .meta{position:absolute;translate:-50% -50%;left:50%;text-align:center;font:700 3.2cqw/1.2 Amiri,serif;white-space:nowrap}
-.juz{top:2.1cqw;font-size:2.8cqw}
+.juz{top:2.9cqw;font-size:2.8cqw}
 .title,.count{color:var(--lit);display:flex;align-items:center;gap:1.4cqw;direction:rtl}
 .title{top:25.2cqw;font-size:5.7cqw}
 .names .title{font:400 9.6cqw/1 Names;top:24.9cqw}
 .title span{display:inline-block;direction:ltr}
-.title small{font:400 3.5cqw/1 Plex;padding-top:1cqw}
+.title small{font:700 4.4cqw/1 Amiri,serif}
 .count{top:121.8cqw;font-size:5.65cqw}
-.folio{top:145cqw;font:3cqw/1 Plex,sans-serif}
+.folio{top:145.3cqw;font:3cqw/1 Plex,sans-serif}
 .lines{position:absolute;inset:36.75cqw 0 auto;display:grid;grid-template-rows:repeat(7,10.5cqw);direction:rtl;font:4.45cqw/1 Quran,serif}
 .line{display:flex;align-items:center;justify-content:center;white-space:nowrap}
 .fit{display:block;direction:rtl}
@@ -380,9 +393,10 @@ article+article .art{transform:scaleX(-1)}
  --blush:color-mix(in srgb,var(--edge) 40%,var(--paper));--ground:color-mix(in srgb,var(--gold) 34%,var(--paper));
  --mist:color-mix(in srgb,var(--gold) 18%,var(--paper));--bud:color-mix(in srgb,var(--gold) 54%,var(--paper));
  --sea:color-mix(in srgb,var(--edge) 80%,var(--paper));--panel:var(--edge);--lit:var(--t-onprimary)}
-:root[data-night=true]{--sea:color-mix(in srgb,var(--edge) 44%,var(--paper));--panel:color-mix(in srgb,var(--edge) 25%,var(--paper));--lit:var(--t-ink)}
+:root[data-night=true]{--sea:color-mix(in srgb,var(--edge) 44%,var(--paper));--panel:var(--t-dot);--lit:var(--t-page);--edge:color-mix(in srgb,var(--t-dot) 59%,var(--paper));--gold:color-mix(in srgb,var(--t-second) 68%,var(--paper))}
 .legend .play,.run.play:before{background:color-mix(in srgb,var(--t-second) 9%,var(--t-secondsoft))}
 .legend .mark,.run.mark:before{background:color-mix(in srgb,var(--marker) 15%,var(--t-page))}
+:root[data-night=true] .legend .mark,:root[data-night=true] .run.mark:before{background:color-mix(in srgb,color-mix(in srgb,var(--marker) 80%,var(--t-ink)) 44%,var(--t-page))}
 @media(min-width:1024px){
  article:first-child .mark:before,article+article .play:before{display:none}
 }

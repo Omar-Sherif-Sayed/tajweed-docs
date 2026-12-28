@@ -10,6 +10,14 @@ Section numbers are those of the parent [`AGENTS.md`](../../AGENTS.md), where th
 
 ### 8.1 F2 / F16 — Quran reader and search
 
+**Opening the printed mushaf (2026-12-28, [11B](../sessions/2026-12-28-opening-pages.md), ChatGPT).**
+Pages 1 and 2 use the approved ج illumination in the visitor's Design 7 colours. The mirrored leaves each
+have seven lines between two panels, the surah name and order above, the ayah count below. The juz and
+page number occupy the outer margins. Both basmalas have the same size. The first is numbered, the second
+a heading. At night the tablets keep the full accent, and the three markers and their rosettes are lifted
+on these two pages. A pending or failed QCF request keeps the Tanzil lines and plain surah title visible.
+Page 3 resumes the standard frame.
+
 **Reader (F2) — decision (author, 2026-11-17): a standard mushaf. One text colour, complete tashkeel, no coloured
 words.**
 

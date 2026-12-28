@@ -12,7 +12,7 @@ The product's wider list of open work is `tajweed-docs/AGENTS.md` §0 («Next ta
 | [09](tasks/task-09.md) | Design 7 on the web: Settings, «Why this design?», the first launch | — | ✔ Approved 2026-12-25 ([review](tasks/task-09-review.md)) |
 | [10](tasks/task-10.md) | Design 7 on the web: every other page, in three groups | — | ✔ 10A approved ([review](tasks/task-10-review.md)) · 10B ✔ approved (same review) · 10C ✔ done by Claude |
 | [11](tasks/task-11.md) | A new design for pages 1 and 2 of the mushaf only: A two designs in HTML, **[B](tasks/task-11b.md) design ج in Angular** | ChatGPT (GPT-6 Astra, the author's choice) | A ✔ approved: ج ([review](tasks/task-11-review.md)) · 🔎 [B ready for Claude](tasks/task-11b-report.md) |
-| [12](tasks/task-12.md) | The next books, one after the other: «الوابل الصيب», al-Tabarani's «الدعاء», «التبيان», then the text of al-Nasa'i's «المناقب» | ChatGPT (GPT-6.3 Astra, the author's choice) | ☐ the four questions are answered: [decisions](tasks/task-12-review.md) · goes on when the author sends it · [report](tasks/task-12-report.md) |
+| [12](tasks/task-12.md) | The next books, one after the other: «الوابل الصيب», al-Tabarani's «الدعاء», «التبيان», then the text of al-Nasa'i's «المناقب» | ChatGPT (GPT-6.3 Astra, the author's choice) | ◐ ChatGPT resumed with the [approved decisions](tasks/task-12-review.md) · Wabil Sayyib complete, al-Tabarani next · [report](tasks/task-12-report.md) |
 
 ## State on 2026-12-23 (Claude)
 

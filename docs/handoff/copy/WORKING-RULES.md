@@ -71,5 +71,5 @@ Exception: a file the author said not to commit stays local until he says otherw
 ## Never
 
 Print, log or commit a key; touch the author's running backend (8080), web (4201; 24201 when Windows has reserved 4201) or the `tajweed-postgres` database
-(read-only queries only); stop a program you did not start; download without the author's yes; disable certificate
+(read-only queries only) — except as a task's own file allows, today task 12: restarting the backend with its script, and the application's own import; stop a program you did not start; download without the author's yes; disable certificate
 checks; draw a person, a cross shape or the unseen (§8.10); type the Quran.

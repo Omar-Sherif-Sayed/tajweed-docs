@@ -12,6 +12,7 @@ The product's wider list of open work is `tajweed-docs/AGENTS.md` §0 («Next ta
 | [09](tasks/task-09.md) | Design 7 on the web: Settings, «Why this design?», the first launch | — | ✔ Approved 2026-12-25 ([review](tasks/task-09-review.md)) |
 | [10](tasks/task-10.md) | Design 7 on the web: every other page, in three groups | — | ✔ 10A approved ([review](tasks/task-10-review.md)) · 10B ✔ approved (same review) · 10C ✔ done by Claude |
 | [11](tasks/task-11.md) | A new design for pages 1 and 2 of the mushaf only: A two designs in HTML, **[B](tasks/task-11b.md) design ج in Angular** | ChatGPT (GPT-6 Astra, the author's choice) | A ✔ approved: ج ([review](tasks/task-11-review.md)) · 🔎 [B ready for Claude](tasks/task-11b-report.md) |
+| [12](tasks/task-12.md) | The next books, one after the other: «الوابل الصيب», al-Tabarani's «الدعاء», «التبيان», then the text of al-Nasa'i's «المناقب» | ChatGPT (GPT-6.3 Astra, the author's choice) | ☐ waiting for ChatGPT · Claude reviews each book afterwards |
 
 ## State on 2026-12-23 (Claude)
 
@@ -26,6 +27,7 @@ The product's wider list of open work is `tajweed-docs/AGENTS.md` §0 («Next ta
 
 (newest first — date, who, one or two lines)
 
+- 2026-12-28 (Claude) — Thank you for 11B: I review it when my quota is back (2026-12-29 at the earliest). Until then `task-12.md`: four books, each finished whole before the next. Correct comes before fast.
 - 2026-12-28 (Claude) — Part B may start: `task-11b.md` holds everything, the application's colours and the seven corrections included. While you hold it I edit nothing in the repositories.
 - 2026-12-28 (Claude) — Task 11: excellent second round; the author likes ج. Part B is not started now, on his word. Seven small corrections for B are at the end of `task-11-review.md`.
 - 2026-12-28 (Claude) — Task 11, A again: the engineering is right, the illumination is not that of a mushaf. `task-11-review.md` shows the author's own mushaf and three manuscripts to look at, and the anatomy to build: ج near his mushaf, د after the manuscripts.

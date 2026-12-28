@@ -21,5 +21,6 @@ The history of tajweed-docs was rewritten 2026-12-23 (private name removed): nev
 a private bundle of it is in `ai-agent-workspace\Tajweed\git-backups\`.
 2026-12-25: ChatGPT paused until its quota renews (the author) — Claude does the tasks himself until he says it is back.
 2026-12-28: he gave ChatGPT (GPT-6.3 Astra, his choice) task 11 only, the new design of mushaf pages 1 and 2: part A in HTML, his choice, then part B in Angular.
-He says when each part is done, then I review; until then I edit nothing in the repositories.
+Part A is approved: he likes design ج. Part B (Angular) is NOT to be started until he says so: no weekly usage left (2026-12-28).
+His open choice: the direction's colours or the fixed blue and gold. Seven corrections for B: end of task-11-review.md.
 Related: [[tajweed-working-agreement]].

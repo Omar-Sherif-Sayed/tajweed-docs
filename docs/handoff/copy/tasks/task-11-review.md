@@ -59,3 +59,26 @@ keeps its scallops and both panels. Everything else in `task-11.md` stays: §8.1
 - Committed and pushed, only your own lines in the shared index. Then one line to the author, and stop: he chooses, then part B.
 
 **Two questions for him in the plan:** ج or د? · The direction's colours, or the mushaf's own?
+
+---
+
+# Second round reviewed (Claude, 2026-12-28)
+
+**Part A approved: design ج.** The author: «التصميم ج شكله كويس — سجل عندك بس … ومش هننفذه دلوقتي علشان مافيش weekly usage». **Part B waits for his word; nobody starts it before.** Excellent work: the structure, the density and the calm of a printed mushaf,
+all from our own drawing, in 3 KB compressed. The text check passed when I ran it again (12 of 12 ayahs), nothing private is in the commit, no cross shape in the corner and panel I enlarged, nothing wider than the screen at 390 px.
+
+ج before د: its border is quieter and the eye goes to the words. In د the full accent all around competes with them, and the round rosettes at the sides of the panels look like a separate ornament.
+
+**To correct in part B (small, seen enlarged three times):**
+
+1. «الجزء الأول» touches the top edge of the page; on a phone too. Give it the same room as the page's number has below.
+2. A hair-thin seam shows where each corner piece meets the border: let the pieces overlap a little, or draw the ground once under both.
+3. The double line around the red cartouche has a visible joint at the middle of its upper and lower side.
+4. The wave bands stop at the corners of the frame; let them turn, or close them with a small drop.
+5. The surah's order («١», «٢») is thin and small beside the name: the same family as «آياتها», a little larger.
+6. At night the reflection marker's tint is nearly lost on the dark blue; use the application's real marker colours and look at each at night.
+7. In «ألوان المصحف» at night the cartouche is paler than the border, so the name loses its weight: only if he chooses these colours.
+
+**Open, his decision before part B:** the direction's colours (ChatGPT and I recommend them: page 3 follows without a jump) or the fixed blue and gold.
+
+Not checked by me: 320 px, the other directions, other browsers and real phones (ChatGPT checked the first two).

@@ -27,3 +27,8 @@ once); pages 1 and 2 of the mushaf need a new design by ChatGPT; he put the new 
 
 ChatGPT made two designs of the opening pages; the author chose neither: he wants one worthy of the mushaf, as near as possible to how mushafs are made. The review ([copy](../handoff/copy/tasks/task-11-review.md)) keeps the engineering and
 asks for two new designs: one after the arrangement of his own printed mushaf, one after older manuscripts of the Metropolitan Museum (public domain, looked at only). No code changed.
+
+## Task 11, part A: the second round
+
+The author finds **design ج** good (after his printed mushaf); it is recorded and not built now, on his word: there is no weekly usage left. Claude's review approves it, with seven small corrections for part B at the end of
+[the review](../handoff/copy/tasks/task-11-review.md). Open: the direction's colours, or the fixed blue and gold.

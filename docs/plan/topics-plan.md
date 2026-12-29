@@ -1,6 +1,6 @@
 # The topics — «أبواب العلم» (proposal, 2026-12-29)
 
-⏸ **A proposal under discussion. Nothing here is approved, no code and no table is changed.** The author, 2026-12-29: a new
+⏸ **A proposal under discussion. The author asked for the prototype (2026-12-29, «ممكن تبدأ تمام بالنموذج»); the rest is not approved, and no code of the applications and no table is changed.** The author, 2026-12-29: a new
 section in which every subject (prayer, the heavens, the Day of Judgement, Paradise, the Fire …) gathers what the Quran, the
 Sunnah, the Companions, the Caliphs and the scholars say of it, each with its source; subjects that meet are linked; every new
 book adds to it in its right place. Also more books of more scholars, a start on the four Lives, and a design with diagrams
@@ -43,3 +43,55 @@ another meaning, and some collections repeat others.
 
 The name of the section · which hadiths open first (proposed: the two Sahihs and what its source grades sahih or hasan, the rest
 with its grade by a button) · the Seerah as a fifth part of the Lives · the first books.
+
+## 5. The prototype (2026-12-29)
+
+`python -X utf8 docs/design/prototypes/tools/build_topics.py` fills [`topics.template.html`](../design/prototypes/topics.template.html)
+from the database. ⚠ The page holds the books' texts, so it is written to the private folder
+`ai-agent-workspace\Tajweed\prototypes\topics.html` and never to GitHub.
+
+Three subjects are real and linked: the Day of Judgement (13 stations, 153 hadiths), Paradise (35, 86) and the Fire (11, 74).
+
+- **The list of subjects** in 11 groups, a search, and «باب اليوم», the same for everyone on a day.
+- **A subject** is a path of stations. The Day of Judgement follows al-Bukhari's own order in «كتاب الرقاق», from «سكرات الموت» to
+  «الحوض»; «الشفاعة» comes after them from al-Tirmidhi, who has a chapter on it. Beside the path: the linked subjects as a branch, the
+  places of its names in the 114 surahs, and how much comes from each book.
+- **A station**: the ayahs with «التفسير الميسر», then each book under its own chapter title, one text of each chapter (the shortest) or
+  all of them. A hadith its source grades weak is folded away with its grade.
+- Larger letters, night, and the place reached is kept on the device.
+- Not in it: listening to a subject's ayahs, sharing, the children's form, English.
+
+**What it showed.** The chapters alone give the Day of Judgement only 11 places of the Quran, though its names alone stand in many
+more. The Quran part needs a printed index of its subjects by a known scholar (☐ to be found), or it stays thin.
+
+Checked: all 59 stations open and hold texts, nothing moves sideways at 320 px, no error in the console; looked at on 1440 and
+390 px, day and night.
+
+## 6. Every subject the sources can cover (74 in 11 groups)
+
+The number is that of the texts found by the names of the chapters and subjects, **raw, before any review**
+([the rules](../design/prototypes/tools/topics_subjects.py), [counted by](../design/prototypes/tools/count_topics.py)).
+
+| Group | Subjects |
+| --- | --- |
+| الإيمان | الله جل جلاله: أسماؤه وصفاته 437 · التوحيد 177 · الإيمان وشعبه 419 · الشرك والنفاق 184 · الملائكة 123 · الجن والشيطان 143 · الرسل والأنبياء 390 · القضاء والقدر 271 |
+| الخلق والكون | بدء الخلق 142 · السماوات 139 · الشمس والقمر والنجوم 333 · المطر والريح 314 · الأرض والبحر والجبال 117 · الحيوان والنبات 615 · خلق الإنسان 33 |
+| الموت والآخرة | الموت 155 · القبر والبرزخ 310 · علامات الساعة والفتن 556 · يوم القيامة 248 · الشفاعة 67 · الجنة 463 · النار 436 |
+| العبادات | الطهارة والوضوء 1109 · الصلاة 3428 · الجمعة والعيدان 746 · قيام الليل 802 · الزكاة والصدقة 666 · الصيام ورمضان 980 · الحج والعمرة 1591 · الذكر والدعاء 2309 · الجنائز 937 |
+| القرآن | فضل القرآن وأهله 938 · أسباب النزول 740 · قصص القرآن 100 · جمع القرآن والقراءات 509 |
+| القلب والتزكية | التوبة والاستغفار 333 · الإخلاص والنية 132 · الصبر والشكر 137 · التوكل واليقين 20 · الخوف والرجاء 68 · الزهد والدنيا 485 · محبة الله ورسوله 46 · اللسان والغيبة 244 |
+| الأخلاق والآداب | حسن الخلق 513 · الأخلاق المذمومة 226 · السلام والاستئذان 449 · الطعام والشراب 977 · اللباس والزينة 594 · النوم والرؤيا 530 · السفر 403 |
+| الأسرة والناس | بر الوالدين وصلة الرحم 175 · الزواج 564 · الأولاد وتربيتهم 386 · المرأة 1181 · الجار 55 · اليتيم والمسكين 87 · الأخوة والصحبة 283 · عيادة المريض 255 |
+| المال والحقوق | البيع والتجارة 1000 · الربا والدين 196 · الكسب والرزق 59 · الأيمان والنذور 430 · الميراث والوصية 499 · القضاء والشهادة 306 |
+| السيرة والتاريخ | السيرة النبوية 1905 · الهجرة والغزوات 645 · الشمائل 60 · الصحابة 898 · آل البيت وأمهات المؤمنين 195 · مكة والمدينة والأقصى 440 |
+| العلم والحياة | العلم 541 · الطب والرقية 298 · الأيام والشهور المباركة 172 · الدعوة والنصيحة 116 |
+
+**Thin today, waiting for books:** التوكل واليقين, خلق الإنسان, محبة الله ورسوله, الجار, الكسب والرزق.
+
+**Left for a qualified reviewer** (AGENTS §6.6, §8.11): the penalties, war and rule, the sects, the disputes between the Companions.
+The subjects of worship and dealings show what the books say; they are not fatwas.
+
+## 7. Tables — a draft for discussion, not a request yet
+
+One place for the subjects and their stations, one for the links between subjects, and one that says which chapter of which book, or
+which ayahs, belong to a station. No text is stored twice. The exact names and columns come with the request for the author's yes.

@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-night="false">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أبواب العلم — نموذج</title>
+<style>
+/*FONTS*/
+:root{--bg:#F3F0E8;--surface:#FBFAF6;--surface2:#E9E4D8;--border:#D6CDBB;--rule:#B5A88E;--text:#26211A;--muted:#5E5546;--ink:#1D1913;--primary:#3A3024;--onprimary:#FBFAF6;--dot:#8C5A2B;--dotsoft:#F1E3D0;--second:#5B6B3E;--secondsoft:#E2E7D3;--fs:1}
+[data-night=true]{--bg:#1A1814;--surface:#232019;--surface2:#2D2920;--border:#45403A;--rule:#615848;--text:#E9E3D6;--muted:#B3A994;--ink:#EDE7DA;--primary:#E3D8C2;--onprimary:#1D1913;--dot:#D5A574;--dotsoft:#3A2A1A;--second:#AEBB92;--secondsoft:#2A3020}
+*{box-sizing:border-box}html{color-scheme:light}[data-night=true]{color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1rem/1.75 'Plex',sans-serif;overflow-wrap:anywhere}
+button,input{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0;padding:0;text-align:start}a{color:inherit;text-decoration:none}
+:is(a,button,input,summary):focus-visible{outline:2px solid var(--dot);outline-offset:3px;border-radius:6px}
+.note{background:var(--surface2);color:var(--muted);font-size:.82rem;text-align:center;padding:5px 16px}
+header{border-bottom:1px solid var(--border)}header>div{display:flex;align-items:center;gap:14px;height:72px}
+.wrap{max-width:1180px;margin-inline:auto;padding-inline:24px}
+.logo{display:flex;align-items:center;gap:8px;font:700 1.5rem/1 'Amiri';color:var(--ink)}.logo svg{width:32px;height:32px}
+.grow{flex:1}.round{display:grid;place-items:center;min-width:44px;height:44px;border-radius:22px;padding-inline:8px}.round:hover{background:var(--surface2)}
+h1,h2,h3{font-family:'Amiri',serif;color:var(--ink);font-weight:700;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.4rem,6vw,4rem);line-height:1.3}h2{font-size:1.6rem;line-height:1.45;margin-bottom:14px}h3{font-size:1.3rem;line-height:1.5}
+.sub{color:var(--muted);margin:20px 0 0}.pill{display:inline-flex;align-items:center;min-height:44px;padding:6px 20px;border:1px solid var(--border);border-radius:24px}.pill:hover{background:var(--surface2)}
+.pill.on,.pill.main{background:var(--primary);color:var(--onprimary);border-color:var(--primary)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}main{padding-block:34px 90px}
+/* the index */
+.search{width:100%;max-width:560px;height:52px;border:1px solid var(--border);border-radius:26px;background:transparent;padding-inline:22px;margin-block:22px}
+.today{display:block;background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:26px 28px;margin-bottom:38px}.today:hover{border-color:var(--rule)}
+.today b{font:700 2.2rem/1.4 'Amiri';color:var(--ink);display:block}.today .q{margin:0;font-size:1.5rem}.today{display:grid;grid-template-columns:auto 1fr;gap:6px 60px;align-items:center}
+.group{display:grid;grid-template-columns:200px 1fr;gap:8px 30px;padding-block:22px;border-top:1px solid var(--border)}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));column-gap:28px}
+.sbj{display:flex;align-items:baseline;gap:10px;min-height:46px;padding:8px 2px;font-size:1.05rem}.sbj small{color:var(--muted);margin-inline-start:auto;font-size:.82rem}
+a.sbj{color:var(--ink);font-weight:600}a.sbj:hover{color:var(--dot)}a.sbj::before{content:'';width:8px;height:8px;border-radius:50%;background:var(--dot);flex:none;align-self:center}span.sbj{color:var(--text)}
+/* the subject */
+.hero{padding-bottom:30px;border-bottom:1px solid var(--border);margin-bottom:34px}.q{font-family:'AmiriQ','Amiri',serif;color:var(--ink);line-height:2.35;font-size:calc(1.6rem*var(--fs))}
+.hero .q{font-size:clamp(1.5rem,3.4vw,2.15rem);max-width:30em;margin:12px 0 0}.src{color:var(--muted);font-size:.86rem}
+.cols{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:56px;align-items:start}.side>section+section{margin-top:46px}
+.path{list-style:none;margin:0;padding:0}.path li{position:relative;padding-inline-start:44px}
+.path li::before{content:'';position:absolute;inset-inline-start:11px;top:0;bottom:0;width:2px;background:var(--border)}.path li:first-child::before{top:32px}.path li:last-child::before{bottom:calc(100% - 32px)}
+.path li.done::before{background:var(--dot)}
+.path li::after{content:'';position:absolute;inset-inline-start:4px;top:24px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:2px solid var(--rule)}.path li.done::after{background:var(--dot);border-color:var(--dot)}.path li.next::after{border-color:var(--dot);box-shadow:0 0 0 5px var(--dotsoft)}
+.path a{display:block;padding:14px 0 16px;border-bottom:1px solid var(--border)}.path li:last-child a{border:0}.path a:hover h3{color:var(--dot)}.path small{color:var(--muted);font-size:.86rem}
+.bars{display:block;width:100%;height:150px;touch-action:pan-y;cursor:crosshair}.read{min-height:1.75em;font-weight:600;color:var(--ink)}.ends{display:flex;justify-content:space-between;color:var(--muted);font-size:.8rem}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:var(--muted)}.tbl{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:.92rem;padding-bottom:8px}
+.map{display:grid;grid-template-columns:auto 70px 1fr;align-items:center}.map svg{width:70px;height:100%;display:block}.map .root{font:700 1.35rem/1.4 'Amiri';color:var(--ink);max-width:4.6em}
+.map ul{list-style:none;margin:0;padding:0}.map li{height:56px;display:flex;align-items:center}.map li>*{display:flex;gap:10px;align-items:baseline;width:100%;padding:6px 14px;border:1px solid var(--border);border-radius:20px;min-height:44px}.map a:hover{background:var(--surface2)}.map a{font-weight:600;color:var(--ink)}.map span.n{border-style:dashed;color:var(--muted)}.map small{color:var(--muted);margin-inline-start:auto;font-size:.8rem;font-weight:400}
+.hb{display:grid;grid-template-columns:8.2em 1fr 2.4em;gap:12px;align-items:center;min-height:36px}.hb i{display:block;height:14px;background:var(--dot);border-radius:0 0 0 0;border-start-end-radius:4px;border-end-end-radius:4px}
+/* one station */
+.prog{display:flex;gap:4px;margin:18px 0 26px}.prog a{flex:1;height:24px;display:flex;align-items:center}.prog a::before{content:'';height:5px;width:100%;border-radius:3px;background:var(--border)}.prog a.done::before{background:var(--dot)}.prog a.here::before{height:9px;background:var(--dot);border-radius:5px}
+.read-col{max-width:760px;margin-inline:auto}.ay{border-inline-start:3px solid var(--dot);padding-inline-start:20px;margin-block:22px}.ay .q{margin:0}
+.ay details p{margin:0 0 10px;font-size:calc(1.02rem*var(--fs))}
+.book{margin-top:40px}.book>h2{border-bottom:1px solid var(--border);padding-bottom:8px;margin-bottom:0;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}.book>h2 small{font:400 .86rem 'Plex';color:var(--muted)}
+.intro{background:var(--surface2);border-radius:14px;padding:14px 20px;margin-top:16px;font-size:calc(1.02rem*var(--fs));white-space:pre-line}.intro small{display:block;color:var(--muted)}
+.hd{padding:20px 0;border-bottom:1px solid var(--border)}.hd p{margin:0;font-size:calc(1.12rem*var(--fs));line-height:2.05;white-space:pre-line}.hd.long p{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:7;overflow:hidden}
+.hd .meta{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;color:var(--muted);font-size:.86rem;margin-top:8px}.gr{padding:1px 12px;border-radius:12px;background:var(--secondsoft);color:var(--text)}.gr.w{background:var(--surface2)}.more{min-height:44px;font-weight:600;color:var(--dot)}
+.nextst{display:block;margin-top:44px;background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:20px 26px}.nextst:hover{border-color:var(--rule)}
+@media(max-width:860px){.cols{grid-template-columns:minmax(0,1fr);gap:46px}.group{grid-template-columns:1fr}.wrap{padding-inline:16px}.list{grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr))}.today{padding:20px;grid-template-columns:1fr}}
+@media(prefers-reduced-motion:no-preference){.path li.next::after{animation:b 2.6s ease-in-out infinite}@keyframes b{50%{box-shadow:0 0 0 9px var(--dotsoft)}}}
+</style>
+</head>
+<body>
+<div class="note">نموذج للمناقشة. أرقام القائمة تقديرية قبل المراجعة، والأبواب المفتوحة: يوم القيامة والجنة والنار</div>
+<header><div class="wrap"><a class="logo" href="#/">/*LOGO*/<span>تجويد</span></a><span class="grow"></span>
+<button class="round" id="small" aria-label="خط أصغر">أ</button><button class="round" id="big" aria-label="خط أكبر" style="font-size:1.45rem">أ</button><button class="round" id="night" aria-label="الوضع الليلي"></button></div></header>
+<main class="wrap" id="app"></main>
+<script>
+const D=/*DATA*/;
+const $=s=>document.querySelector(s),app=$('#app');
+const ar=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+/** A counted noun in Arabic: one, two, a few, many. */
+const cnt=(n,one,two,few,many)=>n===1?one:n===2?two:(n%100>=3&&n%100<=10)?ar(n)+' '+few:(n%100>=11)?ar(n)+' '+many:ar(n)+' '+one.split(' ')[0];
+const had=n=>cnt(n,'حديث واحد','حديثان','أحاديث','حديثًا'),aya=n=>cnt(n,'آية واحدة','آيتان','آيات','آية'),sta=n=>cnt(n,'محطة واحدة','محطتان','محطات','محطة');
+const DOORS={qiyama:{name:'يوم القيامة',order:'المحطات بترتيب أبواب «كتاب الرقاق» في صحيح البخاري، ثم الشفاعة من جامع الترمذي',hero:[5,0],links:[['الموت',155],['القبر والبرزخ',310],['علامات الساعة والفتن',556],['الشفاعة',0,'qiyama/12'],['الجنة',0,'janna'],['النار',0,'nar']]},
+janna:{name:'الجنة',order:'أبواب البخاري، ثم مسلم، ثم الترمذي، كل كتاب بترتيبه',links:[['يوم القيامة',0,'qiyama'],['النار',0,'nar'],['الشفاعة',0,'qiyama/12']]},
+nar:{name:'النار',order:'أبواب البخاري، ثم مسلم، ثم الترمذي، كل كتاب بترتيبه',links:[['يوم القيامة',0,'qiyama'],['الجنة',0,'janna'],['التوبة والاستغفار',333]]}};
+const BUILT={'يوم القيامة':'qiyama','الجنة':'janna','النار':'nar'};
+let mem={};try{mem=JSON.parse(localStorage.getItem('tj-topics')||'{}')}catch{}
+const save=()=>{try{localStorage.setItem('tj-topics',JSON.stringify(mem))}catch{}};
+const done=(k,i)=>(mem[k]||[]).includes(i);
+const all=k=>D[k].flatMap(s=>s.ch.flatMap(c=>c.h));
+const st=s=>s.ch.reduce((n,c)=>n+c.h.length,0);
+const ref=a=>'سورة '+D.surahs[a.s-1].n+' '+ar(a.a)+(a.b>a.a?' – '+ar(a.b):'');
+const quran=a=>`<p class="q">﴿${esc(a.x)}﴾</p>`;
+
+function index(){
+ const k=['qiyama','janna','nar'][Math.floor(Date.now()/864e5)%3],ta=D[k].flatMap(s=>s.ayat).sort((a,b)=>a.x.length-b.x.length)[0];
+ app.innerHTML=`<h1>أبواب العلم</h1><p class="sub">كل موضوع: ما جاء فيه في القرآن والسنة وكلام الصحابة والعلماء، كل نص بمصدره</p>
+ <input class="search" type="search" placeholder="ابحث عن موضوع" aria-label="ابحث عن موضوع">
+ <a class="today" href="#/${k}"><span><span class="src">باب اليوم</span><b>${DOORS[k].name}</b><span class="src">${sta(D[k].length)} · ${had(all(k).length)}</span></span><span>${quran(ta).replace(/^<p/,'<span').replace(/p>$/,'span>')}<br><span class="src">${ref(ta)}</span></span></a>
+ <div id="groups"></div>`;
+ const draw=q=>{$('#groups').innerHTML=D.groups.map(g=>{const s=g.subjects.filter(x=>!q||x.name.includes(q)||g.group.includes(q));return s.length?`<section class="group"><h2>${g.group}</h2><div class="list">${s.map(x=>{const b=BUILT[x.name],n=b?all(b).length:x.texts;return b?`<a class="sbj" href="#/${b}">${x.name}<small>${ar(n)}</small></a>`:`<span class="sbj">${x.name}<small>${ar(n)}</small></span>`}).join('')}</div></section>`:''}).join('')||'<p>لا يوجد موضوع بهذا الاسم</p>'};
+ draw('');$('.search').oninput=e=>draw(e.target.value.trim());
+}
+function door(k){
+ const o=DOORS[k],S=D[k],nx=S.findIndex((_,i)=>!done(k,i)),h=o.hero&&S[o.hero[0]].ayat[o.hero[1]];
+ const by={};S.forEach(s=>s.ch.forEach(c=>by[c.c]=(by[c.c]||0)+c.h.length));const mx=Math.max(...Object.values(by));
+ const ay=S.reduce((n,s)=>n+s.ayat.length,0),read=(mem[k]||[]).length;
+ app.innerHTML=`<a class="pill" href="#/">كل المواضيع</a><div class="hero"><h1 style="margin-top:18px">${o.name}</h1>
+ ${h?quran(h)+`<span class="src">${ref(h)}</span>`:''}
+ <div class="row" style="margin-top:22px"><a class="pill main" href="#/${k}/${nx<0?0:nx}">${read&&nx>0?'كمّل: '+esc(S[nx].name):'ابدأ من أول محطة'}</a><span class="src">${sta(S.length)} · ${had(all(k).length)} · ${cnt(ay,'موضع قرآني واحد','موضعان من القرآن','مواضع من القرآن','موضعًا من القرآن')}</span></div></div>
+ <div class="cols"><section><h2>المحطات</h2><ol class="path">${S.map((s,i)=>`<li class="${done(k,i)?'done':i===nx?'next':''}"><a href="#/${k}/${i}"><h3>${esc(s.name)}</h3><small>${had(st(s))}${s.ayat.length?' · '+aya(s.ayat.length):''} · ${[...new Set(s.ch.map(c=>D.books[c.c]))].join('، ')}</small></a></li>`).join('')}</ol><p class="src">${o.order}</p></section>
+ <div class="side"><section><h2>أبواب متصلة</h2>${map(o)}</section>
+ ${k==='qiyama'?`<section><h2>أين ذُكر في المصحف</h2><div class="row" id="w"></div><p class="read" id="rd" aria-live="polite"></p><svg class="bars" id="bars" role="img" aria-label="عدد الآيات في كل سورة"></svg><div class="ends"><span>الفاتحة</span><span>الناس</span></div><details><summary>السور بالأرقام</summary><div class="tbl" id="tbl"></div></details></section>`:''}
+ <section><h2>من أي الكتب</h2>${Object.entries(by).map(([c,n])=>`<div class="hb"><span>${D.books[c]}</span><i style="width:${Math.max(3,n/mx*100)}%"></i><b>${ar(n)}</b></div>`).join('')}</section></div></div>`;
+ if(k==='qiyama')chart();
+}
+/** The linked subjects, as a branch from this one. */
+function map(o){const n=o.links.length,H=56*n;return `<div class="map"><span class="root">${o.name}</span><svg viewBox="0 0 70 ${H}" preserveAspectRatio="none" style="height:${H}px" aria-hidden="true">${o.links.map((l,i)=>`<path d="M70 ${H/2} C30 ${H/2} 40 ${i*56+28} 0 ${i*56+28}" fill="none" stroke="var(--${l[2]?'dot':'rule'})" stroke-width="${l[2]?2:1.3}" vector-effect="non-scaling-stroke" ${l[2]?'':'stroke-dasharray="4 4"'}/>`).join('')}</svg><ul>${o.links.map(l=>l[2]?`<li><a href="#/${l[2]}">${l[0]}<small>${ar(l[2].includes('/')?st(D.qiyama[12]):all(l[2]).length)}</small></a></li>`:`<li><span class="n">${l[0]}<small>${ar(l[1])}</small></span></li>`).join('')}</ul></div>`}
+/** In which surahs a word stands: 114 bars in the order of the mushaf, from the right. */
+function chart(){const ws=Object.keys(D.words).sort((a,b)=>D.words[b].reduce((x,y)=>x+y)-D.words[a].reduce((x,y)=>x+y));let w=ws[0];
+ const say=i=>{const v=D.words[w],t=v.reduce((a,b)=>a+b),c=v.filter(Boolean).length;$('#rd').textContent=i==null?`«${w}» في ${aya(t)}، في ${ar(c)} سورة`:`سورة ${D.surahs[i].n}: ${v[i]?aya(v[i]):'لم يُذكر فيها بهذا اللفظ'}`};
+ const draw=i=>{const v=D.words[w],m=Math.max(...v);$('#w').innerHTML=ws.map(x=>`<button class="pill ${x===w?'on':''}" aria-pressed="${x===w}">${x}</button>`).join('');[...$('#w').children].forEach((b,j)=>b.onclick=()=>{w=ws[j];draw()});
+  $('#bars').setAttribute('viewBox','0 0 1140 150');$('#bars').setAttribute('preserveAspectRatio','none');$('#bars').innerHTML=v.map((n,j)=>`<rect x="${1140-(j+1)*10+1.5}" width="7" y="${n?146-n/m*138:144}" height="${n?n/m*138:2}" fill="var(--${n?'dot':'border'})" ${i!=null&&i!==j?'opacity=".45"':''}/>`).join('');
+  $('#tbl').innerHTML=v.map((n,j)=>n?`<span>${D.surahs[j].n} ${ar(n)}</span>`:'').join('');say(i)};
+ const at=e=>{const r=$('#bars').getBoundingClientRect();draw(Math.min(113,Math.max(0,Math.floor((r.right-e.clientX)/r.width*114))))};
+ draw();$('#bars').onpointermove=at;$('#bars').onpointerdown=at;$('#bars').onpointerleave=e=>{if(e.pointerType==='mouse')draw()}}
+let every=false;
+function station(k,i){
+ const S=D[k],s=S[i],tot=st(s);
+ const weak=s.ch.reduce((n,c)=>n+c.h.filter(h=>h.g==='ضعيف').length,0);
+ const one=h=>`<article class="hd ${h.t.length>620?'long':''}"><p>${esc(h.t)}</p>${h.t.length>620?'<button class="more">اقرأه كاملًا</button>':''}<div class="meta"><span>${D.books[h.c]} ${ar(h.n)}</span>${h.g&&h.g!=='?'?`<span class="gr ${h.g==='ضعيف'?'w':''}">${h.g} · دار السلام</span>`:''}</div></article>`;
+ const body=()=>s.ch.map(c=>{const ok=c.h.filter(h=>h.g!=='ضعيف'),l=every?ok:[...ok].sort((a,b)=>a.t.length-b.t.length).slice(0,1);return l.length||c.i?`<section class="book"><h2>${D.books[c.c]}<small>${esc(c.t)}</small></h2>${c.i?`<div class="intro"><small>في أول الباب</small>${esc(c.i)}</div>`:''}${l.map(one).join('')}</section>`:''}).join('');
+ app.innerHTML=`<div class="read-col"><a class="pill" href="#/${k}">${DOORS[k].name}</a>
+ <nav class="prog" aria-label="المحطات">${S.map((x,j)=>`<a href="#/${k}/${j}" class="${j===i?'here':done(k,j)?'done':''}" aria-label="${esc(x.name)}"></a>`).join('')}</nav>
+ <span class="src">المحطة ${ar(i+1)} من ${ar(S.length)}</span><h1 style="font-size:clamp(2rem,5vw,3rem)">${esc(s.name)}</h1>
+ ${s.ayat.map(a=>`<div class="ay">${quran(a)}<span class="src">${ref(a)}</span>${a.m.length?`<details><summary>التفسير الميسر</summary>${a.m.map(m=>`<p>${esc(m.x)}</p>`).join('')}</details>`:''}</div>`).join('')}
+ ${tot>s.ch.length?`<div class="row" style="margin-top:28px"><button class="pill" id="o1">نص من كل باب</button><button class="pill" id="o2">كل النصوص ${ar(tot-weak)}</button></div>`:''}
+ <div id="b"></div><div id="wk"></div>
+ ${i+1<S.length?`<a class="nextst" href="#/${k}/${i+1}"><span class="src">المحطة التالية</span><h3>${esc(S[i+1].name)}</h3></a>`:`<a class="nextst" href="#/${k}"><span class="src">آخر محطة</span><h3>ارجع إلى باب ${DOORS[k].name}</h3></a>`}
+ ${s.name==='صفة الجنة والنار'?`<div class="row" style="margin-top:16px"><a class="pill" href="#/janna">باب الجنة</a><a class="pill" href="#/nar">باب النار</a></div>`:''}</div>`;
+ const wire=()=>document.querySelectorAll('.more').forEach(b=>b.onclick=()=>{b.closest('.hd').classList.remove('long');b.remove()});
+ const draw=()=>{$('#b').innerHTML=body();$('#o1')?.classList.toggle('on',!every);$('#o2')?.classList.toggle('on',every);
+  $('#wk').innerHTML=weak?`<details><summary>أحاديث حكم مصدرها بضعفها: ${ar(weak)}</summary>${s.ch.flatMap(c=>c.h.filter(h=>h.g==='ضعيف')).map(one).join('')}</details>`:'';wire()};
+ if($('#o1')){$('#o1').onclick=()=>{every=false;draw()};$('#o2').onclick=()=>{every=true;draw()}}
+ draw();mem[k]=[...new Set([...(mem[k]||[]),i])];save();
+}
+function go(){const [,k,i]=location.hash.split('/');if(D[k]&&DOORS[k])i!=null&&D[k][+i]?station(k,+i):door(k);else index();scrollTo(0,0)}
+addEventListener('hashchange',go);
+const icon=()=>{const n=document.documentElement.dataset.night==='true';$('#night').innerHTML=n?'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="9.5" stroke-dasharray="1 6.45" stroke-linecap="round" stroke-width="2.4"/></svg>':'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" stroke-linejoin="round"/></svg>'};
+$('#night').onclick=()=>{const r=document.documentElement;r.dataset.night=r.dataset.night!=='true';icon()};
+let fs=1;const size=d=>{fs=Math.min(1.6,Math.max(.9,fs+d));document.documentElement.style.setProperty('--fs',fs)};$('#big').onclick=()=>size(.15);$('#small').onclick=()=>size(-.15);
+icon();go();
+</script>
+</body></html>

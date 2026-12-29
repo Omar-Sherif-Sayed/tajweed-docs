@@ -16,7 +16,7 @@ Legend: **✔** done · **◐** partly · **☐** waits for the author's yes · 
 | Duas (F23) | «الدعاء من الكتاب والسنة» · ✔ al-Bayhaqi (d. 458) «الدعوات الكبير» (2026-12-27) · ✔ al-Tabarani (d. 360) «الدعاء» (2026-12-29) | — |
 | Ruqyah (F38) | «العلاج بالرقى من الكتاب والسنة» | ✔ Ibn al-Qayyim (d. 751) «الطب النبوي» |
 | Virtues (F29) | «حصن المسلم», «الجامع المختصر لفضائل الآيات والسور», HadeethEnc | ✔ Ibn Kathir (d. 774) «فضائل القرآن» · ✔ al-Nasa'i (d. 303) «فضائل القرآن» (2026-12-27) · ✔ al-Nawawi (d. 676) «التبيان في آداب حملة القرآن» (2026-12-29) |
-| Stories of the prophets (F20), Companions (F21, F22) | none yet | ☐ Ibn Kathir «قصص الأنبياء» · ⏸ al-Nasa'i «المناقب» (parallel «فضائل الصحابة») · Ibn Hajar «الإصابة» |
+| Stories of the prophets (F20), the Seerah (F55), Companions (F21, F22) | ✔ Ibn Hisham (d. 213) «السيرة النبوية» · ✔ Ibn al-Qayyim (d. 751) «زاد المعاد» · ✔ Ibn Kathir (d. 774) «قصص الأنبياء» (2026-12-30), in the library until the pages of the Lives are built | ⏸ al-Nasa'i «المناقب» (parallel «فضائل الصحابة») · Ibn Hajar «الإصابة» |
 | Tafsir (F5), translations, dictionary (F52), reciters (F3) | ✔ several each | — |
 
 ## 2. What was read and checked
@@ -89,7 +89,7 @@ the book, not more.
 
 ## 6. The next books (the author, 2026-12-29: «زاد المعاد» added by his word, «وعاوز تضيف كتب كتييير»)
 
-✔ The order was approved on 2026-12-29 («موافق، ابدأ»), and ✔ batch A is in the application (2026-12-29, [session](../sessions/2026-12-29-books-of-the-hereafter.md)). The later batches are told to him before they are downloaded. All were found in the OpenITI corpus on 2026-12-29; the number
+✔ The order was approved on 2026-12-29 («موافق، ابدأ»), and ✔ batch A is in the application (2026-12-29, [session](../sessions/2026-12-29-books-of-the-hereafter.md)), then ✔ batch B (2026-12-30, [session](../sessions/2026-12-30-books-of-the-prophets.md)). The later batches are told to him before they are downloaded. All were found in the OpenITI corpus on 2026-12-29; the number
 is the size of one copy's text in MB, then how many copies there are. Their editions are not chosen and nothing in them is checked yet.
 
 | Batch | Books | For |

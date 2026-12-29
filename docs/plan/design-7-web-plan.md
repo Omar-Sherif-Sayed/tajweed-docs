@@ -25,7 +25,7 @@ the database.
    number, and «a design choice, not an interpretation» on every card.
 3. **«All sections» is in groups; the home is not** (it keeps its icons side by side): the nine groups of the web's `sections.ts`, in the look of
    Design 7. Daily use first: Quran, listening, prayer, dhikr, memorising, knowledge, guides, the app, the Lives. In a group
-   what is ready comes first. The page has no large title, because the header already names it.
+   what is ready comes first. *(2026-12-29, the author: ten groups in a new order, and the home shows only what is ready — [session](../sessions/2026-12-29-topics.md).)* The page has no large title, because the header already names it.
 
 ## 3. The steps
 

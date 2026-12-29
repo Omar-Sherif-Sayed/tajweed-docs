@@ -1,6 +1,6 @@
 # The topics — «أبواب العلم» (proposal, 2026-12-29)
 
-⏸ **The author approved the look of the prototype (2026-12-29, «الشكل مناسب»). The tables of §8 wait for his yes; no code of the applications and no table is changed before it.** The author, 2026-12-29: a new
+⏸ **The author approved the look of the prototype (2026-12-29, «الشكل مناسب»). He approved the tables of §8 too (the same day, «موافق علي كله ولكن أنتظر نتناقش الأول») but wants to discuss first: no code and no table before he says start.** The author, 2026-12-29: a new
 section in which every subject (prayer, the heavens, the Day of Judgement, Paradise, the Fire …) gathers what the Quran, the
 Sunnah, the Companions, the Caliphs and the scholars say of it, each with its source; subjects that meet are linked; every new
 book adds to it in its right place. Also more books of more scholars, a start on the four Lives, and a design with diagrams
@@ -111,7 +111,7 @@ No printed index of the Quran's subjects by a known scholar, open to use, was fo
    Measured for the Day of Judgement: 587 ayahs in 82 surahs, among them 14 of at-Takwir, which a search of the Quran's own words misses.
    ⚠ Not a complete index and never called one: it misses al-Qari'ah, and some explanations name the day only in passing.
 
-## 8. The tables (⏸ waiting for the author's yes; one migration, `V1_21_0__topics.sql`)
+## 8. The tables (✔ approved 2026-12-29, ⏸ not started until the discussion ends; one migration, `V1_21_0__topics.sql`)
 
 Six new tables; no existing table changes, and no text is copied. Every table also has `created_at` and `updated_at`.
 
@@ -128,6 +128,9 @@ Six new tables; no existing table changes, and no text is copied. Every table al
   can be written again at any time: nothing here can be lost.
 - A chapter that sunnah.com removes takes its row of `topic_station_chapter` with it, and the import reports it.
 - The names of the subjects in the 22 languages are texts of the interface, kept with the others; the books' titles stay as they are.
+
+**Order inside a station** (the author asked, 2026-12-29): the ayahs first, each with its tafsir, then the hadiths, then the
+Companions and the scholars. «The two Sahihs first» below orders the hadiths among themselves only.
 
 **Proposed with it, unless the author says otherwise:** the name «أبواب العلم»; the two Sahihs and what its source grades sahih or
 hasan open first, the rest with its grade by a button. First release of it: the Day of Judgement, Paradise and the Fire.

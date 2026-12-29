@@ -82,7 +82,20 @@ decision: the `sunnah_*` tables belong to sunnah.com's sync, so they would get t
    - ✔ *Ibn al-Qayyim’s «الوابل الصيب»*, 2026-12-29 (ChatGPT), 160 chapters and 1033 paragraphs, including the treatise. [Source checks and results](../sessions/2026-12-29-wabil-sayyib.md).
    - ✔ *al-Tabarani's «الدعاء»*, 2026-12-29 (Claude), 346 chapters and 2,251 hadiths. [Source checks and results](../sessions/2026-12-29-dua-tabarani.md).
    - ✔ *al-Nawawi's «التبيان في آداب حملة القرآن»*, 2026-12-29 (Claude), 122 chapters. [Source checks and results](../sessions/2026-12-29-tibyan-nawawi.md).
-6. Then the rest.
+6. Then the rest: the batches of §6.
 
 A student of knowledge still has to read what is shown before the public release: a comparison proves that our copy equals
 the book, not more.
+
+## 6. The next books (the author, 2026-12-29: «زاد المعاد» added by his word, «وعاوز تضيف كتب كتييير»)
+
+☐ The order and the other books are proposed; nothing is downloaded. All were found in the OpenITI corpus on 2026-12-29; the number
+is the size of one copy's text in MB, then how many copies there are. Their editions are not chosen and nothing in them is checked yet.
+
+| Batch | Books | For |
+| --- | --- | --- |
+| A · the Hereafter | al-Qurtubi «التذكرة» 2.2, 3 · Ibn al-Qayyim «حادي الأرواح» 1.0, 3 · Ibn Rajab «التخويف من النار» 0.5, 3 · Ibn Rajab «أهوال القبور» 0.4, 3 · al-Bayhaqi «البعث والنشور» 0.6, 5 | the first three subjects |
+| B · the Prophet ﷺ and the prophets | **Ibn al-Qayyim «زاد المعاد»** 5.5, 2 · Ibn Kathir «قصص الأنبياء» 1.7, 2 · Ibn Hisham «السيرة النبوية» 2.7, 6 | F20, the Seerah, F48, prayer, fasting, Hajj, medicine |
+| C · the ayahs and the heart | al-Nawawi «رياض الصالحين» 1.3, 5, whose chapters open with ayahs · al-Marwazi «تعظيم قدر الصلاة» 1.2, 2 · Ibn al-Qayyim «عدة الصابرين» 0.7, 4, «الداء والدواء» 0.7, 5, «الفوائد» 0.5, 2 · Ibn Rajab «جامع العلوم والحكم» 1.8, 4 | the thin subjects, prayer |
+| D · the Companions and the Caliphs | al-Nasa'i «المناقب» (held) · al-Suyuti «تاريخ الخلفاء» 1.3, 3 | F21, F22 |
+| E · the large ones | al-Bayhaqi «شعب الإيمان» 9.1, 3 · Ibn al-Qayyim «مدارج السالكين» 3.9, 2 · Ibn Hajar «الإصابة» 10, 6 · al-Dhahabi «سير أعلام النبلاء» 22, 9 · Ibn Kathir «البداية والنهاية» 21, 16 | every subject, F21, F22, F51 |

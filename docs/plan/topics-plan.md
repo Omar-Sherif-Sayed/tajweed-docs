@@ -1,6 +1,6 @@
 # The topics — «أبواب العلم» (proposal, 2026-12-29)
 
-⏸ **A proposal under discussion. The author asked for the prototype (2026-12-29, «ممكن تبدأ تمام بالنموذج»); the rest is not approved, and no code of the applications and no table is changed.** The author, 2026-12-29: a new
+⏸ **The author approved the look of the prototype (2026-12-29, «الشكل مناسب»). The tables of §8 wait for his yes; no code of the applications and no table is changed before it.** The author, 2026-12-29: a new
 section in which every subject (prayer, the heavens, the Day of Judgement, Paradise, the Fire …) gathers what the Quran, the
 Sunnah, the Companions, the Caliphs and the scholars say of it, each with its source; subjects that meet are linked; every new
 book adds to it in its right place. Also more books of more scholars, a start on the four Lives, and a design with diagrams
@@ -26,8 +26,8 @@ another meaning, and some collections repeat others.
   belong to which subject; that list is ours, it is written in a file, and it is reviewed.
 - **Why not a word search:** Surat at-Takwir is about the Resurrection and has none of its usual names in it; and the root of
   «السماء» in our data is also the root of «اسم», so it brings the Basmala.
-- **Quran:** the ayahs the scholars quote in the chapters of the subject, and a named printed index of the Quran's subjects (☐ to be
-  found and its rights checked). Places of a word are shown apart, called what they are: places of the word.
+- **Quran:** the ayahs the scholars quote in the chapters of the subject, and a second shelf from the tafsir
+  (§7; no usable printed index was found). Places of a word are shown apart, called what they are: places of the word.
 - **Order inside a subject:** Quran · hadith · the Caliphs · the other Companions · their followers · the scholars by year of death.
 - **Nothing is copied:** a text stays in its book and the subject points to it, so a text may stand in several subjects.
 - **A new book:** sorting its chapters into the subjects becomes one more step of adding a book.
@@ -91,7 +91,43 @@ The number is that of the texts found by the names of the chapters and subjects,
 **Left for a qualified reviewer** (AGENTS §6.6, §8.11): the penalties, war and rule, the sects, the disputes between the Companions.
 The subjects of worship and dealings show what the books say; they are not fatwas.
 
-## 7. Tables — a draft for discussion, not a request yet
+## 7. The Quran part: what was looked for (2026-12-29)
 
-One place for the subjects and their stations, one for the links between subjects, and one that says which chapter of which book, or
-which ayahs, belong to a station. No text is stored twice. The exact names and columns come with the request for the author's yes.
+No printed index of the Quran's subjects by a known scholar, open to use, was found.
+
+| Looked at | Result |
+| --- | --- |
+| [Quranpedia's index](https://quranpedia.net/topics), 1,521 subjects, a file to download | Free to use in applications, but no page says who sorted the ayahs: not usable under AGENTS §6.10 |
+| [QUL's ayah topics](https://qul.tarteel.ai/resources/ayah-topics/45), CC BY 4.0 | The page names no source for the sorting: the same |
+| «تفصيل آيات القرآن الحكيم», Jules La Beaume, translated by Muhammad Fuad Abd al-Baqi | A French author, and a review says he forced ayahs into subjects and missed many. Not proposed |
+| «الفهرس الموضوعي لآيات القرآن الكريم» (Muhammad Mustafa Muhammad) and other modern ones | Their rights are not known to be open; a letter would be needed |
+
+**Proposed instead, from what we hold, as two shelves that are never mixed:**
+
+1. **The ayahs a scholar quotes in his chapter on the subject.** 512 chapter headings of al-Bukhari hold ayahs (793 different ones).
+   Riyad as-Salihin opens many chapters with ayahs, but sunnah.com's copy does not give them: its text would come from another copy
+   (☐ a download, when the author says).
+2. **The ayahs whose explanation in «التفسير الميسر» names the subject**, called exactly that, each beside its explanation.
+   Measured for the Day of Judgement: 587 ayahs in 82 surahs, among them 14 of at-Takwir, which a search of the Quran's own words misses.
+   ⚠ Not a complete index and never called one: it misses al-Qari'ah, and some explanations name the day only in passing.
+
+## 8. The tables (⏸ waiting for the author's yes; one migration, `V1_21_0__topics.sql`)
+
+Six new tables; no existing table changes, and no text is copied. Every table also has `created_at` and `updated_at`.
+
+| Table | Columns |
+| --- | --- |
+| `topic_group` — the 11 groups | `pk_id` smallint, key · `code` varchar(40), unique · `position` smallint, unique · `name_ar` text |
+| `topic` — a subject | `pk_id` smallint, key · `group_id` → `topic_group` · `code` varchar(60), unique · `position` smallint, unique in its group · `name_ar` text · `status` varchar(20): `DRAFT` or `REVIEWED`; only `REVIEWED` is shown |
+| `topic_station` — a station of its path | `pk_id` serial, key · `topic_id` → `topic` · `position` smallint, unique in its topic · `title` text, from the words of the scholar's chapter title |
+| `topic_station_chapter` — a book's chapter in a station | `pk_id` serial, key · `station_id` → `topic_station` · `position` smallint, unique in its station · exactly one of: `sunnah_chapter_id` → `sunnah_chapter`, `hadith_chapter_id` → `hadith_chapter`, `dua_chapter_id` → `dua_chapter`, `hadeethenc_category_id` → `hadeethenc_category` |
+| `topic_ayah` — a passage of the Quran in a subject | `pk_id` serial, key · `topic_id` → `topic` · `station_id` → `topic_station`, empty when it is of the whole subject · `surah_id` → `surah` · `ayah_from`, `ayah_to` smallint · `kind` varchar(20): `CHAPTER` (shelf 1) or `TAFSIR` (shelf 2) · `tafsir_id` → `tafsir`, filled only for `TAFSIR` |
+| `topic_link` — a link between two subjects | `pk_id` serial, key · `topic_id` → `topic` · `station_id` → `topic_station`, empty when it is of the whole subject · `linked_topic_id` → `topic`, never the same one · `position` smallint |
+
+- The rows come from one file of the backend holding keys only (collection, book, chapter number), so it can be on GitHub, and they
+  can be written again at any time: nothing here can be lost.
+- A chapter that sunnah.com removes takes its row of `topic_station_chapter` with it, and the import reports it.
+- The names of the subjects in the 22 languages are texts of the interface, kept with the others; the books' titles stay as they are.
+
+**Proposed with it, unless the author says otherwise:** the name «أبواب العلم»; the two Sahihs and what its source grades sahih or
+hasan open first, the rest with its grade by a button. First release of it: the Day of Judgement, Paradise and the Fire.

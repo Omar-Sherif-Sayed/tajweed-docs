@@ -338,9 +338,9 @@ Rules (in addition to §6):
    video; places only, and only as they were in that era (§8.10).
 4. **Honorifics** as the source writes them: ﷺ for the Prophet, «عليه السلام» for the prophets, «رضي الله عنه / عنها /
    عنهم» for the Companions; in the other languages too, never left out.
-5. **The Companions are spoken of with respect** (the creed of أهل السنة والجماعة). The disputes between Companions
-   (from the killing of Uthman to Siffin) are shown only as the chosen Sunni sources state them, and only after a
-   qualified reviewer signs them (§6.6); until then those chapters stay unpublished.
+5. **The Companions are spoken of with respect** (the creed of أهل السنة والجماعة). A text that touches the disputes between them is shown **with all
+   its sources** (the author, 2026-12-30, R20): each source verbatim and whole, none preferred, and no word of ours beside it. Before that day
+   such texts were left out until a reviewer signed them.
 6. **Languages:** the Arabic text always; another language only from a published translation by a named translator
    with permission (§6.10); otherwise the Arabic with a note. The interface is in all 22 languages (§8.9).
 7. Search inside these sections, a "report a mistake" button on every entry (§6.9), and the source of every entry in

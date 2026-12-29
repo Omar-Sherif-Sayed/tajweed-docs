@@ -1,7 +1,7 @@
 # The Lives «السير» — plan (2026-12-30)
 
 F20, F55, F22, F21, F51, in this order, under one page «السير». The rules of [§8.11](../product/feature-notes.md) hold.
-**The prototype was approved by the author on 2026-12-30 («ابدأ البناء»); the tables below wait for his yes, and nothing is built.** The prototype holds the texts of the books, so it stays
+**✔ Built on 2026-12-30 on the backend and the web** ([session](../sessions/2026-12-30-lives.md)): the prototype was approved by the author («ابدأ البناء»), then the tables («موافق تمام ممكن تبدأ»). The prototype holds the texts of the books, so it stays
 in the private folder (`ai-agent-workspace\Tajweed\prototypes\siyar.html`), never in a repository.
 
 Order on every page, as in [the subjects](topics-plan.md): the Quran, then the hadiths (the two Sahihs first), then the books by the years their authors died in.
@@ -14,7 +14,7 @@ Order on every page, as in [the subjects](topics-plan.md): the Quran, then the h
 | The Companions (F21) | 73 names: a name is there when a chapter's title names him or her; the ten, the Mothers of the Believers, his kin ﷺ | al-Bukhari, Muslim, al-Tirmidhi; Ibn Hisham | «الإصابة» (batch E) for the lives, and for all the other names |
 | The scholars (F51) | the 53 approved, by the order of their deaths, with their books in the library | the library; a year only where our records hold it | a book of biographies; al-Dhahabi's ends before the later ones |
 
-## The tables (☐ wait for the author's yes)
+## The tables (✔ approved by the author, 2026-12-30)
 
 Migration `V1_23_0__lives.sql`: eight new tables, no change to an existing one. As with the subjects, the rows are keys written by the application
 from a reviewed list (`content/reviewed/lives.json`), at start and daily, and can be written again at any time; no text of a book is copied.
@@ -33,9 +33,10 @@ Every table also has `pk_id`, `created_at` and `updated_at`.
 
 The ayahs quoted in a story or an event are not stored again: they are read from the book's own passages (`dua_quran_passage`).
 
-## To do after it
+## Done, and left
 
-1. The 1,174 hadiths of the 248 chapters are read before they are listed; what touches the disputes between the Companions stays out until a
-   reviewer signs it (§8.11, rule 5).
-2. The import, the endpoints and their tests.
-3. The pages in the 22 languages; the guide; «كل الأقسام» opens F20 and F55 first.
+- ✔ The 1,174 hadiths of the 248 chapters were read before they were listed. What touches the disputes between the Companions is shown with all its sources
+  (the author, 2026-12-30, [R20](decisions.md)).
+- ✔ The import, the endpoints and their tests; the pages and the guide in the 22 languages; the five parts on the home and in «كل الأقسام».
+- ☐ «تاريخ الخلفاء» (batch D) for the caliphates, «الإصابة» (batch E) for the lives and the other names, a book of biographies for the scholars.
+- ☐ A student of knowledge reads these pages before the public release (§6.6).

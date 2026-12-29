@@ -89,7 +89,7 @@ the book, not more.
 
 ## 6. The next books (the author, 2026-12-29: «زاد المعاد» added by his word, «وعاوز تضيف كتب كتييير»)
 
-✔ The order was approved on 2026-12-29 («موافق، ابدأ»), and batch A is downloaded (17 texts, in the private folder; ☐ not read or compared yet). The later batches are told to him before they are downloaded. All were found in the OpenITI corpus on 2026-12-29; the number
+✔ The order was approved on 2026-12-29 («موافق، ابدأ»), and ✔ batch A is in the application (2026-12-29, [session](../sessions/2026-12-29-books-of-the-hereafter.md)). The later batches are told to him before they are downloaded. All were found in the OpenITI corpus on 2026-12-29; the number
 is the size of one copy's text in MB, then how many copies there are. Their editions are not chosen and nothing in them is checked yet.
 
 | Batch | Books | For |

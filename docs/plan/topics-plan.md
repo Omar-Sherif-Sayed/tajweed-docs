@@ -1,6 +1,6 @@
 # The topics — «أبواب العلم» (proposal, 2026-12-29)
 
-✔ **The first three subjects are built (2026-12-29, the author: «موافق، ابدأ»): the Day of Judgement, Paradise and the Fire, on the backend and the web ([session](../sessions/2026-12-29-topics.md)). ☐ Next: prayer, then the heavens.** The author, 2026-12-29: a new
+✔ **The first three subjects are built (2026-12-29, the author: «موافق، ابدأ»): the Day of Judgement, Paradise and the Fire, on the backend and the web ([session](../sessions/2026-12-29-topics.md)). The scholars' chapters joined them the same day ([session](../sessions/2026-12-29-books-of-the-hereafter.md)). ☐ Next: prayer, then the heavens.** The author, 2026-12-29: a new
 section in which every subject (prayer, the heavens, the Day of Judgement, Paradise, the Fire …) gathers what the Quran, the
 Sunnah, the Companions, the Caliphs and the scholars say of it, each with its source; subjects that meet are linked; every new
 book adds to it in its right place. Also more books of more scholars, a start on the four Lives, and a design with diagrams

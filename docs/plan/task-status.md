@@ -29,7 +29,7 @@ complete; the repository `AGENTS.md` and `README.md` are updated; the author has
 | **5. Tajweed** | F6 full curriculum with memory words and audio examples, after the reviewer's sign-off | |
 | **6. Adhkar** | F12 with counters and reminders | |
 | **7. Hadith** | F13 in the agreed scope with references | |
-| **8. Books** | F14 reader | |
+| **8. Books** | F14 reader | ◐ 2026-12-29 `/books` with five books ([session](../sessions/2026-12-29-books-of-the-hereafter.md)); ☐ the other books held |
 | **9. Lives** | F20 prophets · F21 Companions · F22 Rightly Guided Caliphs (§8.11) | |
 | (added to phases 1, 2, 6, 7 — 2026-11-20) | F25 markers, F26 ayah actions, F28 offline listening (phase 1) · F27 Hijri date and clock (phase 2) · F23 duas, F24 misbaha (phase 6) · F29 virtues (phase 7) — §8.12 | |
 | **10. Study, worship tools, guides, device** | F30 – F50 (§8.13, §8.14) — added by the author, 2026-11-20 | |
@@ -78,7 +78,7 @@ reviewer). Task ids: `P<phase>-<area><n>`, areas **D** data · **B** backend · 
 | P1-W14 · 11B | F2 opening pages | ✔ 2026-12-28 (ChatGPT) · Design ج in the visitor's colours on pages 1 and 2 ([session](../sessions/2026-12-28-opening-pages.md)); [reviewed](../handoff/copy/tasks/task-11b-review.md) 2026-12-29. |
 | P1-B10, P1-W15 | F52: the Arabic dictionary, 53 books ([plan](dictionary-plan.md)) | ✔ 2026-12-25 on the backend (1.10.0) and the web ([session](../sessions/2026-12-25-dictionary.md)); all 53 books 2026-12-26 (1.11.0, [session](../sessions/2026-12-26-dictionary-53-books.md)); loaded on the author's computer; his look is left. ⚠ The tashkeel's rights before the public release. ✔ From a word of an ayah to its root, and back: 2026-12-26 (1.12.0, [plan](ayah-word-dictionary-plan.md), [session](../sessions/2026-12-26-ayah-word-dictionary.md)). ☐ Later: the phones |
 | P1-B11, P1-W16 | F34: the meanings of an ayah's words ([plan](ayah-short-meaning-plan.md)); F53: the user guide | ✔ 2026-12-26 on the backend (1.13.0) and the web ([session](../sessions/2026-12-26-word-meanings-and-guide.md)); loaded on the author's computer; ✔ his look 2026-12-26, both books open by default; ✔ pictures in the guide and the page `/how` ([session](../sessions/2026-12-26-how-it-works-books.md)). ☐ «أسباب النزول»; the question to IslamHouse on `arabic_seraj` before the public release; the phones |
-| P1-B12, P1-W17 | F54: «أبواب العلم» ([plan](topics-plan.md)); the sections' new order | ✔ 2026-12-29 the first three subjects on the backend (1.21.0) and the web ([session](../sessions/2026-12-29-topics.md)); ☐ prayer, the heavens and the others |
+| P1-B12, P1-W17 | F54: «أبواب العلم» ([plan](topics-plan.md)); the sections' new order | ✔ 2026-12-29 the first three subjects on the backend (1.21.0) and the web ([session](../sessions/2026-12-29-topics.md)); ✔ the scholars' chapters (1.22.0, [session](../sessions/2026-12-29-books-of-the-hereafter.md)); ☐ prayer, the heavens and the others |
 | P1-D6, P1-W9, P1-A7, P1-I7 | F19 "Why this design": content in both languages (§8.10), then the screen on each client | ☐ (after the design is chosen) |
 | P1-Q1 | Eight acceptance checks, tried by hand and recorded | ◐ **the web 2026-11-29** (`docs/quality/p1-q1-web-2026-11-29.md`): 1, 6, 8 ✔; 3 ✔ after the two fixes of 2026-12-01; 2 ⏸ the author; 4, 5 ☐ by hand; 7 Android |
 

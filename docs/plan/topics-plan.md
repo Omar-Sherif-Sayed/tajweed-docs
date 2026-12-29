@@ -1,6 +1,6 @@
 # The topics — «أبواب العلم» (proposal, 2026-12-29)
 
-✔ **The first three subjects are built (2026-12-29, the author: «موافق، ابدأ»): the Day of Judgement, Paradise and the Fire, on the backend and the web ([session](../sessions/2026-12-29-topics.md)). The scholars' chapters joined them the same day ([session](../sessions/2026-12-29-books-of-the-hereafter.md)). ☐ Next: prayer, then the heavens.** The author, 2026-12-29: a new
+✔ **The first three subjects are built (2026-12-29, the author: «موافق، ابدأ»): the Day of Judgement, Paradise and the Fire, on the backend and the web ([session](../sessions/2026-12-29-topics.md)). The scholars' chapters joined them the same day ([session](../sessions/2026-12-29-books-of-the-hereafter.md)). ✔ Prayer, the same day ([session](../sessions/2026-12-29-prayer.md)). ☐ Next: the heavens.** The author, 2026-12-29: a new
 section in which every subject (prayer, the heavens, the Day of Judgement, Paradise, the Fire …) gathers what the Quran, the
 Sunnah, the Companions, the Caliphs and the scholars say of it, each with its source; subjects that meet are linked; every new
 book adds to it in its right place. Also more books of more scholars, a start on the four Lives, and a design with diagrams
@@ -26,6 +26,8 @@ another meaning, and some collections repeat others.
   belong to which subject; that list is ours, it is written in a file, and it is reviewed.
 - **Why not a word search:** Surat at-Takwir is about the Resurrection and has none of its usual names in it; and the root of
   «السماء» in our data is also the root of «اسم», so it brings the Basmala.
+- **Where the scholars differ** (added with prayer, 2026-12-29), the chapters of every view are listed: look for the titles «من رأى», «من كره»,
+  «الرخصة في», «ترك ذلك» in every book before a subject is finished. A list with one side only would say which is right.
 - **Quran:** the ayahs the scholars quote in the chapters of the subject, and a second shelf from the tafsir
   (§7; no usable printed index was found). Places of a word are shown apart, called what they are: places of the word.
 - **Order inside a subject:** Quran · hadith · the Caliphs · the other Companions · their followers · the scholars by year of death.

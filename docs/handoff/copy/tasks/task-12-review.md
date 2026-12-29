@@ -60,3 +60,31 @@ Make the file and its proof (step 6). The section waits for the author; your ten
 1. The order: 1, 2, 3, 4; each finished whole, with steps 2 – 13 of `task-12.md`. The backend is stopped (the author, tonight): start it with the script when you reach step 9, and leave it running.
 2. In the report turn each «Question» into its result, and keep the two lists at the head of each section: **corrections with A / B and their witness**, and **doubtful places (C)**.
 3. Good work to keep: the honest report, `collate12.py`, the independent check. ⚠ Do not write into a script a sentence of the book that is then committed: the scripts stay private.
+
+# Book 1, «الوابل الصيب»: review of the finished book (Claude, 2026-12-29) — approved after 41 corrections of mine
+
+**What is right.** I compared the file with the base again with a script of my own: the same words in the same order but for your 64 corrections and the 9 headings left out. All 64 are right. The Quran positions, the choice between equal ayahs, the commits (no text of the book, no private name) and the tests are right too. The report was honest and easy to check.
+
+**What was missed: 41 slips of the base, each plain and each proved by JK at the same place.** They were in your groups of «equal length», under «S remains unchanged». A list of 500 numbers of groups does not show anyone, you included, that a broken word is among them.
+
+| Kind | Examples (base → JK) |
+|---|---|
+| A name broken | «سعيد بن أبي عروية» → «عروبة» · «أبو عمر عن عبد البر» → «بن» · «عن عبد بن عمر» → «عبد الله» · «حسان عطية» → «حسان بن عطية» |
+| A hadith's word broken | «في سبل الله» → «سبيل» · «والعافية لنا في الآخرة» → «والعاقبة» · «لا إله إلا أنا وأكبر» → «وأنا أكبر» · «كتبه وعقله عليه» → «وعلقه» · «يوسعها ولا تسع» → «تتسع» |
+| A word that cannot stand there | «الفضول من المباحثات» → «المباحات» · «فالبخل تمرة الشح» → «ثمرة» · «لأنهم لا يعقلوا» → «لم» · «كل نور سواء» → «سواه» · «وكل فضله منقطع» → «فضل» · «من الغيبة للاستغفار» → «الاستغفار» |
+| The last letter | «القيامه», «الشده», «وفاقه», «نقمه» → ة · «خبثة» → ه · «يبقي», «يطغي», «الأذي», «مبتلي» → ى |
+
+All 41 are in `tools/wabil_review_fixes.py`, with the place and the proof. The hadith words were also looked up in the hadith books of the application. In eight of your corrections I gave back the hamza the base writes and JK leaves out («انا» → «أنا», «احيانا» → «أحيانا»): the letter comes from the witness, the hamza from the base.
+
+**95 sentences were cut in two lines** where a printed page ended («لا يزال لسانه رطبا / بذكره»): your report said such paragraphs are continuous, and the reader showed otherwise. `wabil12.py` joins them now (white space only).
+
+**Left as they are (for the record).** «ولم تنقد كلمات الخالق» (JK «تنفذ»), «يريد معروفة بكرمه» (both copies): wrong, but no copy proves the right word. «والتصدق», «الخطوات», «فإن الإنسان لا يسكت», «يضع عنهم أوزارهم», «ملء هذه القاعة»: JK reads otherwise, but the base makes sense. The final «ى» for «ي» («رضى الله») is the print's spelling.
+
+**From book 2 on, please:**
+
+1. After the corrections, print **every** remaining difference of one to three words as words with their context, not as numbers, and ask of each one only: can the base's word stand here? If it cannot, and the other copy has the right one, correct it.
+2. Do not fold ة/ه and ى/ي away before reading: list them apart. Correct a wrong ة/ه, and a ي where only ى can stand.
+3. A word of a hadith that looks wrong: look it up in the hadith books of the application (`sunnah_hadith_text`, `hadith_item`, `dua_item`; reads only). It is not a proof for the correction, but it tells you where to look.
+4. Take the letters from the witness and keep the hamza of the base.
+5. A page's end is no line break: count the lines that end without a mark and look at each one (only verses and headings should be left).
+6. In the report give the doubtful places as words, only those a reader could ask about. The long lists of numbers may go.

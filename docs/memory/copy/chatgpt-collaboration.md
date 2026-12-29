@@ -22,6 +22,7 @@ a private bundle of it is in `ai-agent-workspace\Tajweed\git-backups\`.
 2026-12-25: ChatGPT paused until its quota renews (the author) — Claude does the tasks himself until he says it is back.
 2026-12-28: he gave ChatGPT (GPT-6.3 Astra, his choice) task 11 only, the new design of mushaf pages 1 and 2: part A in HTML, his choice, then part B in Angular.
 Part A approved: design ج, in the application's colours (his decision). Part B (Angular) given to ChatGPT (GPT-6 Astra) the same day: task-11b.md.
-11B is done by ChatGPT (2026-12-28) and NOT reviewed yet: I review it when the quota is back. Then task 12 (GPT-6.3 Astra): the next books, one after the other,
-as I did them; I review each book from task-12-report.md (doubtful places and corrections first). While ChatGPT works I edit nothing in the repositories.
+11B approved 2026-12-29. Task 12, book 1 («الوابل الصيب») approved the same day after I corrected 41 slips ChatGPT had left: it lists doubtful
+places by number and folds ة/ه, ى/ي away, so in each book I read every remaining difference of 1-3 words in its context and the lines cut by a page's end.
+Books 2-4 (al-Tabarani next) wait for the author's word on who goes on. While ChatGPT works I edit nothing in the repositories.
 Related: [[tajweed-working-agreement]].

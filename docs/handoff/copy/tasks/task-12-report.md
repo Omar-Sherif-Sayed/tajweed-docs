@@ -1,8 +1,8 @@
-**Book in work** 2 · Dua Tabarani
+**Book in work** 2 · Dua Tabarani · paused at the author’s request
 
-**Step** 2 · compare all four witnesses using the approved base
+**Step** 2 · initial numbering inventory only. Wabil passed and was pushed (ce94258, 18697fc, 79ca951).
 
-**Next** Check every same-print gap against the parallel copies.
+**Next** On resumption align the 2230 numbered headings and 3 dollar markers with the 2251 JK entries before any correction. No application edits for book 2.
 
 # Task 12 (ChatGPT)
 

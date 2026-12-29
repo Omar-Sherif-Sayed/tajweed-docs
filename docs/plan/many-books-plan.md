@@ -15,7 +15,7 @@ Legend: **✔** done · **◐** partly · **☐** waits for the author's yes · 
 | Adhkar (F12) | «حصن المسلم» · ✔ al-Nawawi (d. 676) «الأذكار» · ✔ Ibn Taymiyya (d. 728) «الكلم الطيب» · ✔ al-Nasa'i (d. 303) «عمل اليوم والليلة» (2026-12-27) · ✔ Ibn al-Sunni (d. 364) «عمل اليوم والليلة» (2026-12-28) · ✔ Ibn al-Qayyim «الوابل الصيب» (2026-12-29) | — |
 | Duas (F23) | «الدعاء من الكتاب والسنة» · ✔ al-Bayhaqi (d. 458) «الدعوات الكبير» (2026-12-27) · ✔ al-Tabarani (d. 360) «الدعاء» (2026-12-29) | — |
 | Ruqyah (F38) | «العلاج بالرقى من الكتاب والسنة» | ✔ Ibn al-Qayyim (d. 751) «الطب النبوي» |
-| Virtues (F29) | «حصن المسلم», «الجامع المختصر لفضائل الآيات والسور», HadeethEnc | ✔ Ibn Kathir (d. 774) «فضائل القرآن» · ✔ al-Nasa'i (d. 303) «فضائل القرآن» (2026-12-27) · ⏸ al-Nawawi «التبيان» |
+| Virtues (F29) | «حصن المسلم», «الجامع المختصر لفضائل الآيات والسور», HadeethEnc | ✔ Ibn Kathir (d. 774) «فضائل القرآن» · ✔ al-Nasa'i (d. 303) «فضائل القرآن» (2026-12-27) · ✔ al-Nawawi (d. 676) «التبيان في آداب حملة القرآن» (2026-12-29) |
 | Stories of the prophets (F20), Companions (F21, F22) | none yet | ☐ Ibn Kathir «قصص الأنبياء» · ⏸ al-Nasa'i «المناقب» (parallel «فضائل الصحابة») · Ibn Hajar «الإصابة» |
 | Tafsir (F5), translations, dictionary (F52), reciters (F3) | ✔ several each | — |
 
@@ -81,6 +81,7 @@ decision: the `sunnah_*` tables belong to sunnah.com's sync, so they would get t
    - ✔ *Ibn al-Sunni's «عمل اليوم والليلة»*, 2026-12-28, from its two copies: [the session](../sessions/2026-12-28-yawm-sunni.md).
    - ✔ *Ibn al-Qayyim’s «الوابل الصيب»*, 2026-12-29 (ChatGPT), 160 chapters and 1033 paragraphs, including the treatise. [Source checks and results](../sessions/2026-12-29-wabil-sayyib.md).
    - ✔ *al-Tabarani's «الدعاء»*, 2026-12-29 (Claude), 346 chapters and 2,251 hadiths. [Source checks and results](../sessions/2026-12-29-dua-tabarani.md).
+   - ✔ *al-Nawawi's «التبيان في آداب حملة القرآن»*, 2026-12-29 (Claude), 122 chapters. [Source checks and results](../sessions/2026-12-29-tibyan-nawawi.md).
 6. Then the rest.
 
 A student of knowledge still has to read what is shown before the public release: a comparison proves that our copy equals

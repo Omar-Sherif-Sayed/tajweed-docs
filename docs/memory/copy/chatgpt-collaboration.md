@@ -24,5 +24,5 @@ a private bundle of it is in `ai-agent-workspace\Tajweed\git-backups\`.
 Part A approved: design ج, in the application's colours (his decision). Part B (Angular) given to ChatGPT (GPT-6 Astra) the same day: task-11b.md.
 11B approved 2026-12-29. Task 12, book 1 («الوابل الصيب») approved the same day after I corrected 41 slips ChatGPT had left: it lists doubtful
 places by number and folds ة/ه, ى/ي away, so in each book I read every remaining difference of 1-3 words in its context and the lines cut by a page's end.
-Book 2 (al-Tabarani) he gave to me («كمّل أنت», 2026-12-29): done the same day. Books 3-4 («التبيان», then «المناقب») wait for his word on who goes on. While ChatGPT works I edit nothing in the repositories.
+Book 2 (al-Tabarani) he gave to me («كمّل أنت», 2026-12-29): done the same day. Book 3 («التبيان») too («كمل أنت», 2026-12-29). Book 4 («المناقب») waits for the plan of the topics and the Lives he opened the same day. While ChatGPT works I edit nothing in the repositories.
 Related: [[tajweed-working-agreement]].

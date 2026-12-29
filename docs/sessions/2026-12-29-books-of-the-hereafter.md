@@ -40,7 +40,7 @@ Quran passage of the base is in its file.
 - **«أهوال القبور»** has one chapter in a station, «سكرات الموت»: the grave is a subject of its own, not built yet.
 - **Web**: `/books`, the first step of the library (F14): the five books, their chapters, one search in one or all. The section «من كتب
   العلماء» closes a station. Three new texts and one changed in the 22 languages. F14 is now ready in «كل الأقسام», the home and the guide.
-- **Left of F14**: the other books held, each also in its own section, and «كمّل من حيث وقفت».
+- **Left of F14**: the other books held, each also in its own section, and «كمّل من حيث وقفت» — ✔ done the same day ([session](2026-12-29-library.md)).
 
 ## Checks
 

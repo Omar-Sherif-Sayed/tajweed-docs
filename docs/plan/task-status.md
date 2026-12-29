@@ -29,7 +29,7 @@ complete; the repository `AGENTS.md` and `README.md` are updated; the author has
 | **5. Tajweed** | F6 full curriculum with memory words and audio examples, after the reviewer's sign-off | |
 | **6. Adhkar** | F12 with counters and reminders | |
 | **7. Hadith** | F13 in the agreed scope with references | |
-| **8. Books** | F14 reader | ◐ 2026-12-29 `/books` with five books ([session](../sessions/2026-12-29-books-of-the-hereafter.md)); ☐ the other books held |
+| **8. Books** | F14 reader | ✔ 2026-12-29 `/books` with [five new books](../sessions/2026-12-29-books-of-the-hereafter.md), then [every book held](../sessions/2026-12-29-library.md); ☐ the books to come ([plan, §6](many-books-plan.md)) |
 | **9. Lives** | F20 prophets · F21 Companions · F22 Rightly Guided Caliphs (§8.11) | |
 | (added to phases 1, 2, 6, 7 — 2026-11-20) | F25 markers, F26 ayah actions, F28 offline listening (phase 1) · F27 Hijri date and clock (phase 2) · F23 duas, F24 misbaha (phase 6) · F29 virtues (phase 7) — §8.12 | |
 | **10. Study, worship tools, guides, device** | F30 – F50 (§8.13, §8.14) — added by the author, 2026-11-20 | |

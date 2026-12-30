@@ -1,8 +1,12 @@
 # The scholars of the other sciences (batch D2), 2026-12-30 (Claude)
 
 The author, 2026-12-30: «في علماء تانيين زي أبن سيناء والخوارزمي وغيرهم كتير عاوز سيرهم بكتبهم», then «والادريسي كمان». They join the scholars' part of
-[«السير»](lives-plan.md) (F51). **☐ The list of names waits for his yes; nothing is built.** The first books are downloaded ([R21](decisions.md)) and are in the
-private folder only.
+[«السير»](lives-plan.md) (F51). **✔ His yes to all of it the same day** («موافق علي كل شيء، الحاجات الناقصه حاول تلاقيها في نسخ تانية»): the old books of medicine are
+opened in the library too. ✔ [The lives are built](../sessions/2026-12-30-sciences-scholars.md), 35 scholars in fifteen books; ☐ their own books. The rest of this page is the list as he
+approved it.
+
+**What was found of the missing things**: «الجبر والمقابلة» in the corpus is only the first two fifths of the book; two whole copies are on Arabic Wikisource (the printings of London 1831 and
+Cairo 1937), and its figures are in the scan of the first, out of copyright. Maps of al-Idrisi from old manuscripts are on Wikimedia Commons, to be chosen. ابن ماجد: no life found.
 
 ## The names, and where the life of each was found
 

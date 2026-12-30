@@ -3,6 +3,8 @@
 The author, after [the review](2026-12-30-sunni-only-review.md): the book may be useful and its author is not a Shia, so could the ugly words alone be replaced by a line that says so? He was given my
 opinion and answered «تمام موافق علي كلامك رجعهم», and «خلي الزمخشري عندنا ماتشيلهوش» ([R23](../plan/decisions.md)). No table or endpoint changed.
 
+**⚠ Changed the same evening**: the author read the 30 passages and had four shown again; 26 are hidden now ([below](#the-author-read-them)). The counts between here and there are those of before.
+
 ## The rule
 
 - In place of a passage stands «[غير ظاهر لتعارضه مع سياسات الموقع]», the author's words. The passage is the shortest that can be taken out; every other word is the book's.
@@ -38,6 +40,20 @@ usual words for a town (429,000 of 798,000 characters), and these were searched 
 
 - «القاموس المحيط» stays as it is: its author wrote against the Rafida, and defines the sects as the Sunnis do. It was searched by words, not read whole.
 - الزمخشري stays («أساس البلاغة», «الفائق»): a Mu'tazili in creed, not a Shia, and his books here are of language. الجاحظ stays too. الطوسي, المسعودي, ابن النديم and الصاحب بن عباد stay out.
+
+## The author read them
+
+He asked for the 30 passages word by word, and answered that four are ordinary: 5:4 and 50:4 (a medicine, in a few words), 22:1 (a description) and 30:18 (a comparison with one who has drunk). They are shown again. **Now 26
+passages are hidden in 21 texts**, 2,734 characters.
+
+He also asked why the book speaks ill of the Sunnis (22:10, 37:52, both in this one book). What was found:
+
+- Ibn Taymiyya («مجموع الفتاوى», vol. 3): the first to use the word «حشوية» were the Mu'tazila, who call the community and the greater number of the people «الحشو».
+- **Al-Idrisi took both sentences from Ibn Hawqal**, whom he names among his sources. Ibn Hawqal, «صورة الأرض»: the people of al-Sus are two sects, «مالكيون أهل سنة وموسويون شيعة», and the Malikis are «من فظاظ
+  الحشوية»; and «والغالب على قم التشيع وعلى قاسان الحشو».
+- Both are hidden. No other place where the book blames the Sunnis was found.
+
+Checks: the API equals the file; on the pages of the web the four sentences are read and 26 labels are left; 138 unit and 90 integration tests, and the browser tests of the books.
 
 ## The web
 

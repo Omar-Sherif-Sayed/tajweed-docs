@@ -14,4 +14,4 @@ for wine, obscenity and mockery, not only for words of sex. Remove a person for 
 He left the review to me ([[review-by-agent]]).
 
 R23, the same day: in a useful book of science, geography or medicine by a Sunni, the ugly passage alone is replaced by «[غير ظاهر لتعارضه مع سياسات الموقع]» («تمام موافق علي كلامك رجعهم»);
-never in the Quran, hadith, tafsir or any religious book. Read the book before it enters: a word search missed passages twice. Mu'tazila whose books are of language stay (الزمخشري). See [[scholars-of-other-sciences]], [[only-the-books-words]].
+never in the Quran, hadith, tafsir or any religious book. Widened on 2026-12-31 («أخفيها»): in those same books a narration that hadith scholars judged false or baseless is hidden too; a weak or disputed one stays. Read the book before it enters: a word search missed passages twice. Mu'tazila whose books are of language stay (الزمخشري). See [[scholars-of-other-sciences]], [[only-the-books-words]].

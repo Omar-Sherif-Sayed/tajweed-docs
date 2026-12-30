@@ -186,7 +186,7 @@ and al-Darimi (2026-12-27) · the virtues in several books (2026-12-08 – 29).
 
 | Task | What | Priority | Status |
 | --- | --- | --- | --- |
-| P9-D5 | F51: the scholars of the other sciences with their books ([plan](sciences-scholars-plan.md)) | 2 | ◐ the lives, three books and 83 entries of «معجم البلدان» ✔; ☐ **next: the large books**, each read first for its author's sect, wine and indecent words (R22, R23) |
+| P9-D5 | F51: the scholars of the other sciences with their books ([plan](sciences-scholars-plan.md)) | 2 | ◐ the lives, three books and 90 entries of «معجم البلدان» ✔; ☐ **next: the large books**, each read first for its author's sect, wine and indecent words (R22, R23) |
 | Task 12 | al-Nasa'i's «المناقب» | 2 | ⏸ when the author says, by [the six points of the review](../handoff/copy/tasks/task-12-review.md) |
 | P9-D3 | «الإصابة» for the Companions (R12: all of them) | 2 | ☐ batch E |
 | P9-Q1 | A sample of each book compared with its printed edition | 1 | ☐ |

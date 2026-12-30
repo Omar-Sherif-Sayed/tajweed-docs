@@ -38,7 +38,7 @@ Looked up in our 45,350 hadiths and the private books, and on the pages of Dorar
 
 ## Left
 
-- The seven above, then the rest of the book.
+- ✔ [The seven above](2026-12-31-buldan-false-narrations.md) came the same day («أخفيها»); then the rest of the book.
 
 ## Checks
 

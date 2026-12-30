@@ -60,6 +60,13 @@ database means another structure, and a copy made since then does not fit the co
 
 <!-- changes: written by build_releases.py -->
 
+### 2026-12-31
+
+| In | Change | Backend | Web | Database |
+| --- | --- | --- | --- | --- |
+| web | e2e: 83 entries of Mu'jam al-Buldan | [`92290dd`](https://github.com/Omar-Sherif-Sayed/tajweed-backend/commit/92290dd2a3dc6fd6eb5a93291351ee88f8ce08a3) | **[`80a8372`](https://github.com/Omar-Sherif-Sayed/tajweed-frontend/commit/80a8372b18cd5d0eb72e85f2c26dcc06563818ca)** | 1.24.0 |
+| backend | Mu'jam al-Buldan: 23 large entries more, in the library and the stations of the lands | **[`92290dd`](https://github.com/Omar-Sherif-Sayed/tajweed-backend/commit/92290dd2a3dc6fd6eb5a93291351ee88f8ce08a3)** | [`c34c31c`](https://github.com/Omar-Sherif-Sayed/tajweed-frontend/commit/c34c31c120b5e0b8833c647569685a33aa9450a3) | 1.24.0 |
+
 ### 2026-12-30
 
 | In | Change | Backend | Web | Database |

@@ -4,7 +4,7 @@ The author chose it: «معجم البلدان». Stations 11 – 17 of the land
 
 ## The author of the book
 
-Yaqut (d. 626) is not a Shia; the opposite is told of him. «سير أعلام النبلاء», his life in the application, says «وتكلم في بعض الصحابة، فأهين وهرب إلى حلب»; the encyclopedias read say that it was Ali, may Allah be pleased with him, and that he had read books of the Kharijites. ⚠ The author is told of it: he decides whether the book stays.
+Yaqut (d. 626) is not a Shia; the opposite is told of him. «سير أعلام النبلاء», his life in the application, says «وتكلم في بعض الصحابة، فأهين وهرب إلى حلب»; the encyclopedias read say that it was Ali, may Allah be pleased with him, and that he had read books of the Kharijites. The author was told of it, and on 2026-12-31 he said: «يفضل» (it stays).
 
 ## What entered
 
@@ -33,7 +33,7 @@ Yaqut (d. 626) is not a Shia; the opposite is told of him. «سير أعلام �
 
 ## Left
 
-- The rest of the book, the large entries first: مكة، المدينة، بيت المقدس، دمشق، حلب، مصر، الإسكندرية، البصرة، الكوفة، أصبهان، صنعاء.
+- The rest of the book. ✔ [23 large entries](2026-12-31-buldan-large.md) came on 2026-12-31.
 - The private file is made by `tools/yq_*.py` of the private folder; the hidden sentences are there only.
 
 ## Checks

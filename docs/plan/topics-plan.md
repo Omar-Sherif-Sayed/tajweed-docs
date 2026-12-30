@@ -117,14 +117,14 @@ No printed index of the Quran's subjects by a known scholar, open to use, was fo
 
 ## 8. The tables (✔ approved and built 2026-12-29; one migration, `V1_21_0__topics.sql`)
 
-Six new tables; no existing table changes, and no text is copied. Every table also has `created_at` and `updated_at`.
+Six new tables; no existing table changed, and no text is copied. Every table also has `created_at` and `updated_at`.
 
 | Table | Columns |
 | --- | --- |
 | `topic_group` — the 11 groups | `pk_id` smallint, key · `code` varchar(40), unique · `position` smallint, unique · `name_ar` text |
 | `topic` — a subject | `pk_id` smallint, key · `group_id` → `topic_group` · `code` varchar(60), unique · `position` smallint, unique in its group · `name_ar` text · `status` varchar(20): `DRAFT` or `REVIEWED`; only `REVIEWED` is shown |
 | `topic_station` — a station of its path | `pk_id` serial, key · `topic_id` → `topic` · `position` smallint, unique in its topic · `title` text, from the words of the scholar's chapter title |
-| `topic_station_chapter` — a book's chapter in a station | `pk_id` serial, key · `station_id` → `topic_station` · `position` smallint, unique in its station · exactly one of: `sunnah_chapter_id` → `sunnah_chapter`, `hadith_chapter_id` → `hadith_chapter`, `dua_chapter_id` → `dua_chapter`, `hadeethenc_category_id` → `hadeethenc_category` |
+| `topic_station_chapter` — a book's chapter in a station | `pk_id` serial, key · `station_id` → `topic_station` · `position` smallint, unique in its station · exactly one of: `sunnah_chapter_id` → `sunnah_chapter`, `hadith_chapter_id` → `hadith_chapter`, `dua_chapter_id` → `dua_chapter`, `hadeethenc_category_id` → `hadeethenc_category` · since 1.24.0 (the author's yes, 2026-12-30, [session](../sessions/2026-12-30-topic-texts.md)) `item_from`, `item_to` smallint: the first and the last text meant of a scholar's chapter, both empty for the whole chapter |
 | `topic_ayah` — a passage of the Quran in a subject | `pk_id` serial, key · `topic_id` → `topic` · `station_id` → `topic_station`, empty when it is of the whole subject · `surah_id` → `surah` · `ayah_from`, `ayah_to` smallint · `kind` varchar(20): `CHAPTER` (shelf 1) or `TAFSIR` (shelf 2) · `tafsir_id` → `tafsir`, filled only for `TAFSIR` |
 | `topic_link` — a link between two subjects | `pk_id` serial, key · `topic_id` → `topic` · `station_id` → `topic_station`, empty when it is of the whole subject · `linked_topic_id` → `topic`, never the same one · `position` smallint |
 

@@ -39,4 +39,14 @@ The ayahs quoted in a story or an event are not stored again: they are read from
   (the author, 2026-12-30, [R20](decisions.md)).
 - ✔ The import, the endpoints and their tests; the pages and the guide in the 22 languages; the five parts on the home and in «كل الأقسام».
 - ☐ «تاريخ الخلفاء» (batch D) for the caliphates, «الإصابة» (batch E) for the lives and the other names, a book of biographies for the scholars.
+- ☐ **The scholars of the other sciences (the author, 2026-12-30, twice in one evening): Ibn Sina, al-Khwarizmi, al-Idrisi «وغيرهم كتير … عاوز سيرهم
+  بكتبهم ماتنساهمش»** — their lives with their books, in the scholars' part (F51). Medicine, mathematics, astronomy, geography, optics, chemistry, language.
+  Nothing is chosen or checked yet. How, by the same rules:
+  - *The lives* from the old books of biographies, several beside each other (R17), verbatim: to look for in the OpenITI corpus are Ibn Abi Usaybi'a
+    «عيون الأنباء في طبقات الأطباء», al-Qifti «إخبار العلماء بأخبار الحكماء», Ibn al-Nadim «الفهرست», Ibn Khallikan «وفيات الأعيان»,
+    al-Dhahabi «سير أعلام النبلاء», al-Safadi «الوافي بالوفيات».
+  - *Their books*: to look for are Ibn Sina «القانون في الطب», al-Khwarizmi «الجبر والمقابلة» and «صورة الأرض», al-Idrisi «نزهة المشتاق».
+    The figures and tables of such books may be missing from a text copy: said plainly when it is so, never redrawn from memory.
+  - Where the old scholars differ about a man's creed, every view stands with its source, none preferred, no word of ours (R17, R20).
+  - ⚠ The list of 53 was approved name by name: the new names are shown to him as a list with their sources before they are built.
 - ☐ A student of knowledge reads these pages before the public release (§6.6).

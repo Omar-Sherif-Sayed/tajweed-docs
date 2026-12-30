@@ -6,3 +6,4 @@
 - [Review by me](review-by-agent.md) — the author gave me his review tasks; compare every word, say honestly what it does not prove
 - [Many books](many-books.md) — several books in every section, chosen one or all; never one source
 - [Database backup only on request](database-backup-on-request.md) — no dump before imports or migrations; only when he asks
+- [Scholars of the other sciences](scholars-of-other-sciences.md) — he wants Ibn Sina, al-Khwarizmi, al-Idrisi and many others, their lives with their books; after «تاريخ الخلفاء»

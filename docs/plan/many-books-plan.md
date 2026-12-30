@@ -89,7 +89,7 @@ the book, not more.
 
 ## 6. The next books (the author, 2026-12-29: «زاد المعاد» added by his word, «وعاوز تضيف كتب كتييير»)
 
-✔ The order was approved on 2026-12-29 («موافق، ابدأ»), and ✔ batch A is in the application (2026-12-29, [session](../sessions/2026-12-29-books-of-the-hereafter.md)), then ✔ batch B (2026-12-30, [session](../sessions/2026-12-30-books-of-the-prophets.md)). The later batches are told to him before they are downloaded. All were found in the OpenITI corpus on 2026-12-29; the number
+✔ The order was approved on 2026-12-29 («موافق، ابدأ»), and ✔ batch A is in the application (2026-12-29, [session](../sessions/2026-12-29-books-of-the-hereafter.md)), then ✔ batch B (2026-12-30, [session](../sessions/2026-12-30-books-of-the-prophets.md)). **Since 2026-12-30 a book is downloaded without waiting for his yes** («نزل كتب تانية ماتستناش موافقتي», [R21](decisions.md)); the batches go on in this order. All were found in the OpenITI corpus on 2026-12-29; the number
 is the size of one copy's text in MB, then how many copies there are. Their editions are not chosen and nothing in them is checked yet.
 
 | Batch | Books | For |
@@ -98,4 +98,5 @@ is the size of one copy's text in MB, then how many copies there are. Their edit
 | B · the Prophet ﷺ and the prophets | **Ibn al-Qayyim «زاد المعاد»** 5.5, 2 · Ibn Kathir «قصص الأنبياء» 1.7, 2 · Ibn Hisham «السيرة النبوية» 2.7, 6 | F20, the Seerah, F48, prayer, fasting, Hajj, medicine |
 | C · the ayahs and the heart | al-Nawawi «رياض الصالحين» 1.3, 5, whose chapters open with ayahs · al-Marwazi «تعظيم قدر الصلاة» 1.2, 2 · Ibn al-Qayyim «عدة الصابرين» 0.7, 4, «الداء والدواء» 0.7, 5, «الفوائد» 0.5, 2 · Ibn Rajab «جامع العلوم والحكم» 1.8, 4 | the thin subjects, prayer |
 | D · the Companions and the Caliphs | al-Nasa'i «المناقب» (held) · al-Suyuti «تاريخ الخلفاء» 1.3, 3 | F21, F22 |
+| D2 · the scholars of the other sciences (his word, 2026-12-30) | the books of biographies, and the books of Ibn Sina, al-Khwarizmi, al-Idrisi and others: [the list to look for](lives-plan.md) | F51 |
 | E · the large ones | al-Bayhaqi «شعب الإيمان» 9.1, 3 · Ibn al-Qayyim «مدارج السالكين» 3.9, 2 · Ibn Hajar «الإصابة» 10, 6 · al-Dhahabi «سير أعلام النبلاء» 22, 9 · Ibn Kathir «البداية والنهاية» 21, 16 | every subject, F21, F22, F51 |

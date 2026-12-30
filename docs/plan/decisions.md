@@ -56,6 +56,7 @@ explicit yes** (it is public); R3 (permanent) and R10 (public) need the author's
 | R18 | Books whose words on the Attributes differ from al-Qahtani's (al-Zajjaj, al-Khattabi): with a condition? | ✔ **The author, 2026-12-27:** «ضيفهم من غير شرط» — shown like the other books and released with them, no caution of ours. The reading by a student of knowledge before the public release (§6.6) stays for all the content. |
 | R19 | Ibn Kathir's «فضائل القرآن» on the virtues page, though he quotes weak narrations too, often with his own word on them? | ✔ **The author, 2026-12-27:** «تمام موافق علي الكتابين» — the book whole, nothing taken out and nothing of ours beside it (R15). «Only authentic hadiths» is said of HadeethEnc's part alone. |
 | R20 | The texts that touch the disputes between the Companions: left out until a reviewer signs them? | ✔ **The author, 2026-12-30: written with all their sources** — «اللي فيه خلاف تقدر تكب كل مصادرة». Each source verbatim, none preferred, no word of ours (§8.11, rule 5). A student of knowledge still reads them before the public release (§6.6). |
+| R21 | Does the download of a book still wait for his yes? | ✔ **The author, 2026-12-30: no** — «نزل كتب تانية ماتستناش موافقتي». It is for the texts of books. What is downloaded, from where and how large is told to him afterwards; the rights rules (§3 of [the plan](many-books-plan.md)) and the private folder stay, and so does his yes for a change of the database's tables and for a program or tool. |
 
 ### 18.3 Original questions (2026-11-16, kept for reference)
 

@@ -17,10 +17,10 @@ limitation or risk the author must know about.
 | 7 | Data sources, reciters, muezzins, rights | [`docs/data-sources/sources.md`](docs/data-sources/sources.md) |
 | 8 | Notes and rules of each feature (reader, search, adhan, languages, **8.10 the drawing rules**, the Lives, 8.14 Dorar) | [`docs/product/feature-notes.md`](docs/product/feature-notes.md) |
 | 13 | The design system and the history of the designs | [`docs/design/design-system.md`](docs/design/design-system.md) |
-| 14, 14.1 | The phases and **the status of every task** | [`docs/plan/task-status.md`](docs/plan/task-status.md) |
+| 14, 14.1 | The phases and **the status of every task**: the backlog, by milestone | [`docs/plan/backlog.md`](docs/plan/backlog.md); before 2026-12-31: [`task-status.md`](docs/plan/task-status.md) |
 | 15 – 17 | Hosting and stores, risks, recommendations | [`docs/plan/release-and-risks.md`](docs/plan/release-and-risks.md) |
 | 18 | The author's decisions and open points | [`docs/plan/decisions.md`](docs/plan/decisions.md) |
-| 19 | The change log | [`docs/history/change-log.md`](docs/history/change-log.md) |
+| 19 | The change log · **the releases, and the commit of every change** | [`docs/history/change-log.md`](docs/history/change-log.md) · [`docs/history/releases.md`](docs/history/releases.md), written by a script |
 | — | What was done, task by task, before 2026-12-24 | [`docs/history/work-log.md`](docs/history/work-log.md) |
 
 Read a file above only when the task needs it, and search it before reading it whole.
@@ -32,7 +32,7 @@ Read a file above only when the task needs it, and search it before reading it w
 Everything needed to continue is in the files of this repository, never in a chat history or an agent's private memory
 (`~/.claude` is wiped on this machine).
 
-**Reading order:** (1) this file → (2) the task in [`task-status.md`](docs/plan/task-status.md) and its detail in
+**Reading order:** (1) this file → (2) the task in [`backlog.md`](docs/plan/backlog.md) and its detail in
 [`execution-plan.md`](docs/plan/execution-plan.md) → (3) the `AGENTS.md` of the repository the task touches → (4) the
 section the task names in the table above.
 
@@ -41,7 +41,7 @@ section the task names in the table above.
 | Date · phase | 2026-12-30 · phase 0 (foundations) and phase 1 (the Quran core) on the backend and the web |
 | Built | `tajweed-backend` (Spring Boot: Quran, search, reciters, radio, hadith, tafsir, translations, adhkar, duas and ruqyah, the Names of Allah, mosques, dictionary) and `tajweed-frontend` (Angular with SSR, 22 languages, Design 7 on every page). The two phone repositories hold no code yet |
 | Design | [Design 7](docs/design/prototypes/round-7.html) approved 2026-12-24. On every page of the web (2026-12-25). See [the plan](docs/plan/design-7-web-plan.md) and [Figma](https://www.figma.com/design/K5RXq2tO1sVE7RwlJ9dD1L) |
-| Last done | 2026-12-30 · [60 entries of «معجم البلدان» of Yaqut](docs/sessions/2026-12-30-buldan-yaqut.md), in the library and the stations of the lands (Claude) · before it [a station opens the text itself](docs/sessions/2026-12-30-topic-texts.md) · [earlier](docs/history/change-log.md) |
+| Last done | 2026-12-31 · [the backlog and the releases with their commits](docs/sessions/2026-12-31-releases-and-backlog.md) (Claude, session «review and production») · 2026-12-30 · [60 entries of «معجم البلدان» of Yaqut](docs/sessions/2026-12-30-buldan-yaqut.md), in the library and the stations of the lands (Claude) · before it [a station opens the text itself](docs/sessions/2026-12-30-topic-texts.md) · [earlier](docs/history/change-log.md) |
 | **Next task** | **(0) [The scholars of the other sciences](docs/plan/sciences-scholars-plan.md) (D2, approved): their lives and three of their books are done, and 60 entries of «معجم البلدان»; next the large ones, each read first for its author's sect, wine and indecent words (R22, R23); then batch C of [the books](docs/plan/many-books-plan.md)** and the other [topics](docs/plan/topics-plan.md); what is left is in [the plan of «السير»](docs/plan/lives-plan.md). **[Task 12](docs/handoff/copy/tasks/task-12.md)**, four books of [the plan](docs/plan/many-books-plan.md): [Wabil Sayyib](docs/sessions/2026-12-29-wabil-sayyib.md), [al-Tabarani](docs/sessions/2026-12-29-dua-tabarani.md) and [«التبيان»](docs/sessions/2026-12-29-tibyan-nawawi.md) done. Left is the text of «المناقب», when the author says, following [the decisions and the six points of the review](docs/handoff/copy/tasks/task-12-review.md). (1) The other books of the plan — no section relies on one source (R17); [Android](docs/plan/android-plan.md) (`P0-09`). (2) `P2-D1`: the countries left, when their timetables can be read. Kept in mind, not started: [two books he wants, and the dictionary's next steps](docs/data-sources/books-requested-2026-12-26.md) |
 | Waiting for the author | His yes to the Android plan above, with its questions · a trial of the web online now, or one complete release ([the guide](docs/deployment/README.md) is ready) · He listens to [the recordings that look wrong at mp3quran](docs/data-sources/recordings-to-check-2026-12-26.md) · at group 10C · ⚠ the rights of [the dictionary's tashkeel](docs/plan/dictionary-plan.md) before the public release · the lessons ([what was found](docs/data-sources/dictionary-lessons-hosting-2026-12-25.md)) · QuranicAudio and Islamic Network as second audio sources ([comparison](docs/data-sources/second-audio-sources-2026-12-14.md)) · Korean's empty surahs 14 – 35: a note on each ayah (as built) or shown only where translated · sending letters 07b, 14, 15, 20, 21 · his reading of `design-3-meanings.md` |
 | Waiting for others | The King Fahd Complex (01c, 01d), Dorar's API key, QuranEnc, Hisn al-Muslim and the other letters: [`docs/permissions/README.md`](docs/permissions/README.md) |
@@ -50,7 +50,7 @@ section the task names in the table above.
 | This machine | `C:\Programming\WorkSpaces\Tajweed - The Noble Quran and Its Sciences` — a plain folder with the five repositories side by side; open sessions there. ⚠ The path has spaces: quote it |
 
 **At the end of every session:** update the table above; the status in
-[`task-status.md`](docs/plan/task-status.md); one line in [`change-log.md`](docs/history/change-log.md); the session
+[`backlog.md`](docs/plan/backlog.md) (never in `task-status.md`); one line in [`change-log.md`](docs/history/change-log.md); the session
 record in [`docs/sessions/`](docs/sessions/); refresh the memory copy (`python -I docs/memory/sync_memory.py`, §1);
 commit as the author (§1). **Details go to those files, never into this one**: this file stays under 30 KB.
 

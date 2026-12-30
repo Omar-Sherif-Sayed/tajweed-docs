@@ -7,7 +7,7 @@ and the name of his other project. The script stops if either would still be wri
 
 Usage (from anywhere):  python -I docs/memory/sync_memory.py
 Run automatically by the pre-commit hook of this repository (see docs/memory/README.md); without the memory folder
-it prints a note and leaves the copy as it is.
+or its index MEMORY.md it prints a note and leaves the copy as it is.
 """
 import io
 import os
@@ -44,8 +44,8 @@ def clean(text):
 
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
-    if not os.path.isdir(SOURCE):
-        print("memory folder not found (%s): copy left as it is" % SOURCE)
+    if not os.path.isfile(os.path.join(SOURCE, "MEMORY.md")):
+        print("memory folder not found or wiped (%s): copy left as it is" % SOURCE)
         return
     os.makedirs(OUT, exist_ok=True)
     names = sorted(n for n in os.listdir(SOURCE) if n.endswith(".md"))

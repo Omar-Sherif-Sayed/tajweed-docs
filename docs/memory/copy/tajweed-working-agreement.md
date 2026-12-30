@@ -100,6 +100,6 @@ partial version.
 `C:\Programming\WorkSpaces\ai-agent-workspace\Tajweed\` (`session-notes.md`, `transcripts\`, `mushaf-photos\`).
 
 **`AGENTS.md` was split on 2026-12-24 (the author's yes) and stays under 30 KB:** state, rules and an index only;
-§ numbers unchanged, e.g. §14.1 = `docs/plan/task-status.md`, §19 = `docs/history/change-log.md`, §8 =
+§ numbers unchanged, e.g. §14.1 = `docs/plan/backlog.md` (since 2026-12-31 the only place of status; `task-status.md` is history), §19 = `docs/history/change-log.md`, §8 =
 `docs/product/feature-notes.md`. **Why:** it is loaded in every session and ate his usage. **How to apply:** details go to
 those files, one or two lines a row in §0.

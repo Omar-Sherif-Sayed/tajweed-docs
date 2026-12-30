@@ -1,0 +1,217 @@
+# Backlog — what is left, by milestone
+
+**The only place where the status of a task is kept** (since 2026-12-31; before: [`task-status.md`](task-status.md), kept as
+it stood, with the history of every task). What a task means, step by step: [`execution-plan.md`](execution-plan.md). What
+was released, and the commit of every change: [`releases.md`](../history/releases.md).
+
+**How it is kept.** Every session changes the row of its task in the same commit as the work, and the date below. A new wish
+of the author gets a row the day he says it. A finished row moves to «Done» of its milestone with its date, in a few words.
+The story of a task goes to its session record, never here: one or two lines a row.
+
+**Status:** ☐ not started · ◐ in progress · ✔ done · ⏸ waiting for someone.
+**Priority:** **1** before the web goes online · **2** soon after, or before the complete public release · **3** later. The priorities
+are Claude's proposal of 2026-12-31; the author changes any of them.
+**Task ids:** `P<phase>-<area><n>`: **D** data · **B** backend · **W** web · **A** Android · **I** iPhone · **Q** acceptance; `RT` release track; `LANG`
+languages; `DOC` documents.
+
+*Last changed: 2026-12-31.*
+
+---
+
+## 1. Where every milestone stands
+
+The milestones are the phases of the plan. «Web» stands for the backend and the web together.
+
+| Milestone | Web | Android | iPhone | What is left on the web |
+| --- | --- | --- | --- | --- |
+| [Production](#3-production--going-online-and-staying-online) | ◐ | ☐ | ☐ | the server, the domain, the author's decisions |
+| [0 · Foundations](#4-phase-0--foundations) | ◐ | ☐ | ☐ | answers to letters, the review of phase 0 |
+| [1 · The Quran core](#5-phase-1--the-quran-core) | ◐ | ☐ | ☐ | offline listening, «أسباب النزول», acceptance by hand |
+| [2 · Prayer](#6-phase-2--prayer) | ◐ | ☐ | ☐ | the adhan (recordings), five countries |
+| [3 · Radio](#7-phase-3--radio) | ◐ | ☐ | ☐ | national stations |
+| [4 · Understanding](#8-phase-4--understanding) | ✔ | ☐ | ☐ | — |
+| [5 · Tajweed](#9-phase-5--tajweed) | ⏸ | ☐ | ☐ | all of it: a source that permits, or a reviewer |
+| [6 · Adhkar and duas](#10-phase-6--adhkar-and-duas) | ✔ | ☐ | ☐ | — |
+| [7 · Hadith](#11-phase-7--hadith) | ◐ | ☐ | ☐ | Dorar (its key), three collections |
+| [8 · Books and subjects](#12-phase-8--books-and-subjects) | ◐ | ☐ | ☐ | the next books, the other subjects |
+| [9 · Lives](#13-phase-9--lives) | ◐ | ☐ | ☐ | «المناقب», «الإصابة», the scholars' books |
+| [10 · Study, worship, guides](#14-phase-10--study-worship-tools-guides) | ◐ | ☐ | ☐ | F40, F48, F49, F50 |
+| [Languages](#15-languages) | ◐ | ☐ | ☐ | Malay's translation |
+
+## 2. What waits for the author
+
+| # | What | Task | Priority |
+| --- | --- | --- | --- |
+| 1 | A trial of the web online now, or one complete release | RT-01 | 1 |
+| 2 | The domain and the server: which, and the payment | RT-01, RT-02 | 1 |
+| 3 | A student of knowledge to read the religious content before the public release (`AGENTS.md` §6.6) | RT-12 | 1 |
+| 4 | The rights still open: the tashkeel of the dictionary (R13), a question to the author of the Quranic roots (R14) | RT-11 | 1 |
+| 5 | His look at the last screens of Design 7 (group 10C), the seek bar, the mushaf's size and the dictionary | P0-11, P1 | 1 |
+| 6 | Pages 1, 604, 5, 263 and 545 compared with his printed mushaf | P1-Q1 | 1 |
+| 7 | Letters written and not sent: 07b mp3quran, 14 the Cairo radio, 15 Azure, 20 Islamic Network, 21 IslamHouse | P0-13 | 2 |
+| 8 | He listens to [the recordings that look wrong](../data-sources/recordings-to-check-2026-12-26.md) | P1-D4 | 2 |
+| 9 | Korean's empty surahs 14 – 35: a note on each ayah (as built), or shown only where translated | LANG-03 | 2 |
+| 10 | His yes to [the Android plan](android-plan.md), with its questions | P0-09 | 2 |
+| 11 | QuranicAudio and Islamic Network as second audio sources ([comparison](../data-sources/second-audio-sources-2026-12-14.md)) | P1-D4 | 2 |
+| 12 | His reading of `design-3-meanings.md` | P0-16 | 3 |
+| 13 | The lessons beside the dictionary ([what was found](../data-sources/dictionary-lessons-hosting-2026-12-25.md)) · the voice of the screen reader ([plan](read-aloud-plan.md) §8) | — | 3 |
+
+---
+
+## 3. Production — going online and staying online
+
+| Task | What | Priority | Status |
+| --- | --- | --- | --- |
+| RT-01 | Hosting | 1 | ◐ [the files and the guide](../deployment/README.md) ✔ 2026-12-26; ⏸ the author: the decision and the server |
+| RT-02 | The domain | 1 | ⏸ the author |
+| RT-03 | The stack tested and its images published, then the first deployment | 1 | ◐ last green test 2026-12-26, before many changes: ☐ run again on today's code; ⏸ RT-01, RT-02 |
+| RT-08 | The private books on the server: `NAME_BOOKS_FOLDER` is not in `compose.yaml`, `.env.example` or the guide, so a new book would not reach the server with an update | 1 | ☐ found 2026-12-31 |
+| RT-09 | Two known weaknesses in the web's production packages (`domutils`, high; `css-what`, moderate); both have a fix | 1 | ☐ found 2026-12-31 (`npm audit --omit=dev`) |
+| RT-04 | The privacy policy and the sources pages on the domain | 1 | ◐ both pages are on the web; ⏸ the host's name and the date in the policy |
+| RT-10 | The product goes on without the author: who holds the keys, payment for years, copies in several places, a guide for whoever continues | 1 | ◐ the first findings given to the author 2026-12-30; ☐ the detailed plan with its costs, his decisions |
+| RT-11 | The rights that must be closed before the public release: R13, R14, `arabic_seraj` (a question to IslamHouse) | 1 | ⏸ the author |
+| RT-12 | A student of knowledge reads the religious content | 1 | ⏸ the author finds him |
+| RT-13 | Someone is told when the site stops (a free uptime service) | 1 | ☐ needs the domain |
+| RT-14 | The day's work before a release: QuranEnc's translations refreshed (IslamHouse's condition), the checks of the guide | 1 | ☐ at every release |
+| RT-05 | Google Play: the account, 12 testers for 14 days, the declarations | 2 | ☐ after Android |
+| RT-06 | App Store: the programme, TestFlight, the review | 3 | ☐ after iPhone; needs a Mac |
+| RT-07 | The store pages in the languages | 2 | ☐ |
+
+**Done:** DOC-01 this backlog and [the releases with their commits](../history/releases.md), 2026-12-31.
+
+## 4. Phase 0 — Foundations
+
+| Task | What | Priority | Status |
+| --- | --- | --- | --- |
+| P0-11 | The design: Design 7 on the whole web | 1 | ◐ ✔ built 2026-12-25; ⏸ the author's look at group 10C, then the changes he asks |
+| P0-13 | The permission letters | 2 | ◐ [the table of every letter](../permissions/README.md); ⏸ the King Fahd Complex (01c, 01d), Dorar, Hisn al-Muslim, Ibn Uthaymeen, al-Badr, EveryAyah and others |
+| P0-12 | The register of sources; the Quran's text, layout and fonts | 2 | ◐ on the backend and the web; ☐ Makki and Madani compared with the printed index |
+| P0-15 | The review of phase 0 with the author | 2 | ☐ |
+| P0-06 | Every version checked on its scaffold day | 2 | ◐ backend, web ✔; Android, iPhone on their days |
+| P0-09 | The Android project | 2 | ◐ [the plan](android-plan.md) ✔ 2026-12-26; ⏸ the author's yes |
+| P0-10 | The iPhone project | 3 | ☐ |
+| P0-16 | The reason of every colour and icon | 3 | ◐ written; ⏸ the author reads it; ☐ the gradings and tafsir quotes from their sources |
+| P0-17 | The icons and pictures exported for the phones and the stores | 2 | ☐ |
+
+**Done:** P0-01 – P0-05 (2026-11-17) · P0-07 (2026-11-21) · P0-14 (2026-11-22) · P0-08 (2026-11-26).
+
+## 5. Phase 1 — The Quran core
+
+| Task | What | Priority | Status |
+| --- | --- | --- | --- |
+| P1-Q1 | Eight checks by hand ([the web's](../quality/p1-q1-web-2026-11-29.md)) | 1 | ◐ 1, 3, 6, 8 ✔; 2 ⏸ the author; ☐ 4 (the network off for two minutes) and 5 (a source blocked) by hand; 7 is Android's |
+| P1-B11 | F34: «أسباب النزول», beside the meanings of the words | 2 | ☐ |
+| P1-W12 | F28: listening offline | 2 | ⏸ the permission of each source |
+| P1-D3 | The common spellings of the surahs' names, from a named source | 3 | ☐ |
+| P1-B9 | The seek bar for EveryAyah's files too | 3 | ☐ |
+| P1-B10 | The dictionary's open points ([list](../data-sources/books-requested-2026-12-26.md) §3) | 3 | ☐ |
+| P1-A1 … A10 | Android: the reader, the playback, the markers, offline | 2 | ☐ after P0-09 |
+| P1-I1 … I10 | iPhone: the same | 3 | ☐ after Android |
+
+**Done on the backend and the web:** the text, the search, the reciters, the audio engine, the modes, About and Sources (2026-11-21 – 27) ·
+the printed pages (2026-11-27) · markers and actions, P1-W10, W11 (2026-11-26) · F19, P1-W9 (2026-12-25) · the seek bar, P1-B9
+(2026-12-25) · the constant page and the index, P1-W14 (2026-12-25) · the dictionary, 53 books, P1-B10 (2026-12-26) · the meanings
+of the words and the guide, P1-B11 (2026-12-26) · the opening pages, 11B (2026-12-28).
+
+## 6. Phase 2 — Prayer
+
+| Task | What | Priority | Status |
+| --- | --- | --- | --- |
+| P2-D1 | The official method of each country ([list](../data-sources/prayer-methods.md)) | 2 | ◐ ten countries ✔; ☐ Jordan, Morocco, Bahrain, Libya, Kuwait (their timetables could not be read), and high cities |
+| P2-D3 | Muezzins' recordings with a known origin and permission | 2 | ⏸ letter 14, and others |
+| P2-W3 | F9: the adhan on the web | 2 | ⏸ P2-D3 |
+| P2-D2 | A search for a city, for who does not share the location | 3 | ☐ the source and licence of the list |
+| P2-Q1 | The times compared for ten cities and four dates with the official ones | 1 | ☐ |
+| P2-A, P2-I | The phones: times, adhan, Qibla, Hijri date | 2 · 3 | ☐ |
+
+**Done on the web:** the times and their settings, the Qibla, the Hijri date and the clock (2026-11-26).
+
+## 7. Phase 3 — Radio
+
+| Task | What | Priority | Status |
+| --- | --- | --- | --- |
+| P3-D1 | National stations from their broadcasters' own pages, the Saudi Quran radio first | 3 | ☐ |
+| P3-A, P3-I | The phones | 2 · 3 | ☐ |
+
+**Done:** 133 stations of mp3quran with a daily check (2026-11-23), the web (2026-11-26).
+
+## 8. Phase 4 — Understanding
+
+| Task | What | Priority | Status |
+| --- | --- | --- | --- |
+| P4-A, P4-I | The phones: the tafsirs of an ayah, the muallim mushaf | 2 · 3 | ☐ |
+
+**Done on the backend and the web:** seven tafsirs beside every ayah (2026-11-26) · the muallim recitation, with F41 (2026-11-27).
+
+## 9. Phase 5 — Tajweed
+
+| Task | What | Priority | Status |
+| --- | --- | --- | --- |
+| P5-D1 … D4, P5-B1, P5-W1 | The lessons: the classical texts, the rules, the examples | 2 | ⏸ «التجويد الميسر» (letter 01d), or a qualified reviewer (`AGENTS.md` §6.10) |
+| P5-A, P5-I | The phones | 3 | ☐ |
+
+## 10. Phase 6 — Adhkar and duas
+
+| Task | What | Priority | Status |
+| --- | --- | --- | --- |
+| P6-A, P6-I | The phones: adhkar, duas, ruqyah, misbaha | 2 · 3 | ☐ |
+
+**Done on the backend and the web:** «حصن المسلم» (2026-12-08) and five books beside it (2026-12-27 – 29) · the duas and the ruqyah, with al-Bayhaqi,
+al-Tabarani and «الطب النبوي» (2026-12-26 – 29) · the misbaha (2026-11-29).
+
+## 11. Phase 7 — Hadith
+
+| Task | What | Priority | Status |
+| --- | --- | --- | --- |
+| P7-B2 | Dorar: the rulings, and with it F49 and F50 | 2 | ⏸ Dorar's key (asked 2026-11-20) |
+| P7-D1 | Musnad Ahmad whole, Ibn Khuzayma, al-Hakim: not whole in sunnah.com's API ([plan](many-books-plan.md) §1) | 3 | ☐ |
+| P7-A, P7-I | The phones | 2 · 3 | ☐ |
+
+**Done on the backend and the web:** HadeethEnc (2026-11-26) · sunnah.com's collections (2026-12-07, the six books whole 2026-12-26) · al-Muwatta
+and al-Darimi (2026-12-27) · the virtues in several books (2026-12-08 – 29).
+
+## 12. Phase 8 — Books and subjects
+
+| Task | What | Priority | Status |
+| --- | --- | --- | --- |
+| P8-D1 | The next books, [batch by batch](many-books-plan.md) (§6): C the ayahs and the heart, then E the large ones | 2 | ◐ A, B ✔; ☐ C, E |
+| P1-B12 | F54 «أبواب العلم»: the other subjects ([plan](topics-plan.md)) | 2 | ◐ eight subjects ✔; ☐ the others |
+| P8-D2 | Two books the author wants: «دلائل الخيرات» (the names of the Prophet ﷺ) and al-Qahtani's ([note](../data-sources/books-requested-2026-12-26.md)) | 3 | ◐ al-Qahtani's duas and ruqyah ✔; ☐ «دلائل الخيرات» |
+| P8-A, P8-I | The phones | 2 · 3 | ☐ |
+
+**Done on the backend and the web:** the library (2026-12-29) · «زاد المعاد», Ibn Hisham, «قصص الأنبياء» (2026-12-30) · a station opens the text itself
+(2026-12-30).
+
+## 13. Phase 9 — Lives
+
+| Task | What | Priority | Status |
+| --- | --- | --- | --- |
+| P9-D5 | F51: the scholars of the other sciences with their books ([plan](sciences-scholars-plan.md)) | 2 | ◐ the lives, three books and 60 entries of «معجم البلدان» ✔; ☐ **next: the large books**, each read first for its author's sect, wine and indecent words (R22, R23) |
+| Task 12 | al-Nasa'i's «المناقب» | 2 | ⏸ when the author says, by [the six points of the review](../handoff/copy/tasks/task-12-review.md) |
+| P9-D3 | «الإصابة» for the Companions (R12: all of them) | 2 | ☐ batch E |
+| P9-Q1 | A sample of each book compared with its printed edition | 1 | ☐ |
+| P9-A, P9-I | The phones | 2 · 3 | ☐ |
+
+**Done on the backend and the web:** «السير» in five parts, «تاريخ الخلفاء», the review «Sunni only» (2026-12-30).
+
+## 14. Phase 10 — Study, worship tools, guides
+
+| Task | What | Priority | Status |
+| --- | --- | --- | --- |
+| P10-W7 | F40: the guides (wudu, prayer, Hajj and Umrah) | 2 | ⏸ a permission: Ibn Baz (letter 13), «رسالة الحرمين» (letter 12); al-Qahtani's own books may open it |
+| P10-W6 | F48: the names of the Prophet ﷺ | 2 | ⏸ an edition |
+| P10-W11 | F49 ethics, F50 manners | 2 | ⏸ Dorar's key (P7-B2) |
+| P10-D1 | F39: more books of the Names | 3 | ◐ five books and lists ✔; ⏸ Ibn Uthaymeen, al-Badr |
+| P10-W3 | F33: an ayah shared as a picture | 3 | ⏸ the font's permission (letter 01c) |
+| P10-W12 | The screen read aloud ([plan](read-aloud-plan.md)) | 3 | ⏸ the voice |
+| P10-A9, P10-I9 | F43 widgets, F44 watch, F45 car | 3 | ☐ |
+| P10-A, P10-I | The phones: everything above | 2 · 3 | ☐ |
+
+**Done on the web:** F30, F31, F32, F33 as text, F37, F41, F42, F47 (2026-11-27) · F36 (2026-11-26) · F35, F46 (2026-11-29) · F39 (2026-12-26).
+
+## 15. Languages
+
+| Task | What | Priority | Status |
+| --- | --- | --- | --- |
+| LANG-03 | The translation of the meanings in each language | 2 | ◐ on the web with its source; ⏸ Malay (48:10, letter 21) · Korean's empty surahs (§2, 9) |
+| LANG-01, 02, 04 | The interface in 22 languages, the fonts and directions | 2 | ◐ complete on the web; mistakes are corrected from users' reports; ☐ the phones, the store pages |

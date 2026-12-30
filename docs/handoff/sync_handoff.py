@@ -6,19 +6,25 @@
    docs/memory/copy/) into docs/handoff/copy/ of this repository, removing e-mail addresses, phone numbers and the
    name of the author's other project (this repository is public).
 
-Run from the root of tajweed-docs: python -I docs/handoff/sync_handoff.py (the pre-commit hook runs it too, then\n--check-staged, which blocks a commit that adds a private name). The private names are kept outside every repository,\nin ai-agent-workspace/Tajweed/private-redactions.txt.
+Run from the root of tajweed-docs: python -I docs/handoff/sync_handoff.py (the pre-commit hook runs it too, then
+--check-staged, which blocks a commit that adds a private name). With --memory only the first part is done: Claude Code
+runs that by itself after every change of a file and at the end of every turn (docs/memory/README.md). The private names
+are kept outside every repository, in ai-agent-workspace/Tajweed/private-redactions.txt.
 """
 import io
 import os
 import re
-import sys
 import shutil
+import sys
+import time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 HANDOFF = os.path.normpath(os.path.join(HERE, "..", "..", "..", "..", "ai-agent-workspace", "Handoff", "Tajweed"))
 CLAUDE_MEMORY = os.path.join(os.path.expanduser("~"), ".claude", "projects",
                              "C--Programming-WorkSpaces-Tajweed---The-Noble-Quran-and-Its-Sciences", "memory")
 COPY = os.path.join(HERE, "copy")
+# where a memory that left the agent's folder is moved, so that a wiped folder can never empty the copy
+REMOVED = os.path.normpath(os.path.join(HERE, "..", "..", "..", "..", "ai-agent-workspace", "Tajweed", "memory-removed"))
 
 EMAIL = re.compile(r"[A-Za-z0-9._%+-]+@(?!anthropic\.com)[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
 PHONE = re.compile(r"(?<![\w.])\+?\d[\d \-]{9,}\d(?![\w.])")
@@ -53,19 +59,30 @@ def write(path, text):
         f.write(text)
 
 
+def copy_memory():
+    """Copies Claude's memory into the handoff folder. A memory that is gone from the source is moved to REMOVED, never
+    deleted, and a source without its index MEMORY.md (a wiped folder) changes nothing."""
+    if not os.path.isdir(HANDOFF):
+        return
+    if not os.path.isfile(os.path.join(CLAUDE_MEMORY, "MEMORY.md")):
+        print("memory: no MEMORY.md in %s: the copy is left as it is" % CLAUDE_MEMORY)
+        return
+    target = os.path.join(HANDOFF, "memory", "claude")
+    os.makedirs(target, exist_ok=True)
+    names = {n for n in os.listdir(CLAUDE_MEMORY) if n.endswith(".md")}
+    for n in names:
+        shutil.copyfile(os.path.join(CLAUDE_MEMORY, n), os.path.join(target, n))
+    for n in os.listdir(target):
+        if n.endswith(".md") and n not in names:
+            os.makedirs(REMOVED, exist_ok=True)
+            os.replace(os.path.join(target, n), os.path.join(REMOVED, time.strftime("%Y-%m-%d-%H%M%S-") + n))
+
+
 def main():
     if not os.path.isdir(HANDOFF):
         print("handoff folder not found (%s): nothing done" % HANDOFF)
         return
-    if os.path.isdir(CLAUDE_MEMORY):
-        target = os.path.join(HANDOFF, "memory", "claude")
-        os.makedirs(target, exist_ok=True)
-        names = {n for n in os.listdir(CLAUDE_MEMORY) if n.endswith(".md")}
-        for n in names:
-            shutil.copyfile(os.path.join(CLAUDE_MEMORY, n), os.path.join(target, n))
-        for n in os.listdir(target):
-            if n.endswith(".md") and n not in names:
-                os.remove(os.path.join(target, n))
+    copy_memory()
     wanted = {}
     for root, _, files in os.walk(HANDOFF):
         rel = os.path.relpath(root, HANDOFF).replace("\\", "/")
@@ -99,5 +116,7 @@ def check_staged():
 if __name__ == "__main__":
     if sys.argv[1:] == ["--check-staged"]:
         check_staged()
+    elif sys.argv[1:] == ["--memory"]:
+        copy_memory()
     else:
         main()

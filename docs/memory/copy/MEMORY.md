@@ -8,3 +8,4 @@
 - [Database backup only on request](database-backup-on-request.md) — no dump before imports or migrations; only when he asks
 - [Scholars of the other sciences](scholars-of-other-sciences.md) — he wants Ibn Sina, al-Khwarizmi, al-Idrisi and many others, their lives with their books; after «تاريخ الخلفاء»
 - [Sunni only, no wine](sunni-only-no-wine.md) — no Shia scholar or author, nothing that encourages wine; prove Shiism from many sources before removing anyone
+- [Two sessions at once](review-and-production-session.md) — features builds, "review and production" reviews and goes live; worktree, tell him what changed, backlog.md is the status

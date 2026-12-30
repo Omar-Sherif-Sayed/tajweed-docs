@@ -1,6 +1,6 @@
 # Phases and task status
 
-**The only place where the status of a task is kept.** The detail of each task: [`execution-plan.md`](execution-plan.md).
+**⚠ History since 2026-12-31: the status of a task is kept in [`backlog.md`](backlog.md) only; change nothing here.** The detail of each task: [`execution-plan.md`](execution-plan.md).
 Section numbers are those of the parent [`AGENTS.md`](../../AGENTS.md), where this text stood until 2026-12-24. A path in
 `code` is relative to the repository.
 

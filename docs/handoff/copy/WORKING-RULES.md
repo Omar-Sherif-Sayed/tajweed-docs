@@ -51,7 +51,7 @@ Update its row when you start and when you finish.
   what a future ChatGPT session must know and the repository does not already say. **Claude reads it, never changes it.**
   Nothing private there or anywhere in this folder: no key, no e-mail, no phone number — it is mirrored to GitHub.
 - **The shared memory of the product** is `tajweed-docs/AGENTS.md` and each repository's `AGENTS.md`: update them at
-  the end of a task exactly as §0 of the parent file says (its §0 table in one or two lines a row, never the details; §14.1 = `docs/plan/task-status.md`; §19 =
+  the end of a task exactly as §0 of the parent file says (its §0 table in one or two lines a row, never the details; §14.1 = `docs/plan/backlog.md`, the only place of status since 2026-12-31; §19 =
   `docs/history/change-log.md`; the session record in
   `docs/sessions/` — ChatGPT names its records `<date>-<topic>.md` and marks its sections «(ChatGPT)»).
 - At the end of every task run, from `tajweed-docs`: `python -I docs/handoff/sync_handoff.py` (it also refreshes

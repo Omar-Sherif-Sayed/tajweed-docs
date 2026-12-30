@@ -64,9 +64,7 @@ The milestones are the phases of the plan. «Web» stands for the backend and th
 | --- | --- | --- | --- |
 | RT-01 | Hosting | 1 | ◐ [the files and the guide](../deployment/README.md) ✔ 2026-12-26; ⏸ the author: the decision and the server |
 | RT-02 | The domain | 1 | ⏸ the author |
-| RT-03 | The stack tested and its images published, then the first deployment | 1 | ◐ last green test 2026-12-26, before many changes: ☐ run again on today's code; ⏸ RT-01, RT-02 |
-| RT-08 | The private books on the server: `NAME_BOOKS_FOLDER` is not in `compose.yaml`, `.env.example` or the guide, so a new book would not reach the server with an update | 1 | ☐ found 2026-12-31 |
-| RT-09 | Two known weaknesses in the web's production packages (`domutils`, high; `css-what`, moderate); both have a fix | 1 | ☐ found 2026-12-31 (`npm audit --omit=dev`) |
+| RT-03 | The stack tested and its images published, then the first deployment | 1 | ◐ the whole server tried with the real texts ✔ 2026-12-31 ([record](../sessions/2026-12-31-server-fixes.md)); ☐ the images published; ⏸ RT-01, RT-02 |
 | RT-04 | The privacy policy and the sources pages on the domain | 1 | ◐ both pages are on the web; ⏸ the host's name and the date in the policy |
 | RT-10 | The product goes on without the author: who holds the keys, payment for years, copies in several places, a guide for whoever continues | 1 | ◐ the first findings given to the author 2026-12-30; ☐ the detailed plan with its costs, his decisions |
 | RT-11 | The rights that must be closed before the public release: R13, R14, `arabic_seraj` (a question to IslamHouse) | 1 | ⏸ the author |
@@ -77,7 +75,8 @@ The milestones are the phases of the plan. «Web» stands for the backend and th
 | RT-06 | App Store: the programme, TestFlight, the review | 3 | ☐ after iPhone; needs a Mac |
 | RT-07 | The store pages in the languages | 2 | ☐ |
 
-**Done:** DOC-01 this backlog and [the releases with their commits](../history/releases.md), 2026-12-31.
+**Done, 2026-12-31:** DOC-01 this backlog and [the releases with their commits](../history/releases.md) · RT-08 the private books on the server · RT-09 the two
+weak packages of the web ([record](../sessions/2026-12-31-server-fixes.md)).
 
 ## 4. Phase 0 — Foundations
 

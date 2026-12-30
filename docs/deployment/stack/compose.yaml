@@ -48,6 +48,12 @@ services:
       QURANENC_SYNC_ENABLED: ${QURANENC_SYNC_ENABLED:-true}
       AUDIO_HEALTH_ENABLED: ${AUDIO_HEALTH_ENABLED:-true}
       WAVEFORM_ENABLED: ${WAVEFORM_ENABLED:-true}
+      # The books that are never in a repository: each is read once, when it is new or its file was corrected.
+      # Set `NAME_BOOKS_FOLDER=` (empty) in `.env` to read none; the books already in the database stay.
+      NAME_BOOKS_FOLDER: ${NAME_BOOKS_FOLDER-/private-books}
+    volumes:
+      # Copied to the server by hand (../README.md, §4), never in an image or a repository.
+      - ./private-books:/private-books:ro
     healthcheck:
       test: ['CMD', 'bash', '-c', 'exec 3<>/dev/tcp/127.0.0.1/8080 && printf "GET /actuator/health HTTP/1.0\r\n\r\n" >&3 && grep -q UP <&3']
       interval: 10s

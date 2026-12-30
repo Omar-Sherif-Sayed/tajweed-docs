@@ -44,9 +44,12 @@ cp .env.example .env && chmod 600 .env && nano .env
 chmod +x backup.sh restore.sh
 ```
 
-From the author's computer, two things that are never on GitHub because of their owners' terms, straight to the server:
+From the author's computer, three things that are never on GitHub because of their owners' terms, straight to the server. The first
+line gathers the private books (only the files the backend names, each checked by its SHA-256: 42 books, 39 MB, on 2026-12-31):
 
 ```powershell
+python -I tajweed-docs\docs\deployment\pack-books.py
+scp -r "..\ai-agent-workspace\Tajweed\private-books" user@SERVER:/srv/tajweed/
 scp -r "tajweed-frontend\public\qf-fonts" user@SERVER:/srv/tajweed/
 scp "..\ai-agent-workspace\Tajweed\db-backups\tajweed-<newest>.dump" user@SERVER:/srv/tajweed/
 ```
@@ -65,7 +68,9 @@ over days. **The firewall:** open 22, 80 and 443 only (443 also over UDP).
 
 - **A copy every night:** the line for `crontab` is at the top of [`backup.sh`](stack/backup.sh). It reads each copy back and keeps seven. ⚠ A
   copy on the same server is lost with the server: take one to the author's computer every week (`scp`), never to a public place.
-- **A new version:** publish the images (§3), then `./backup.sh && docker compose pull && docker compose up -d --wait`.
+- **A new version:** publish the images (§3), then `./backup.sh && docker compose pull && docker compose up -d --wait`. ⚠ **When it brings a
+  new or a corrected private book, copy the books first** (the first two lines of the box in §4): the backend reads what is new when it
+  starts. `docker compose logs backend | grep -i "was not read"` must print nothing.
 - **Going back:** write the day's tag instead of `latest` in `.env`, then `docker compose up -d --wait`. If the new version had
   changed the database, put that day's copy back first: `./restore.sh backups/<copy>.dump --replace` (⚠ what came after it is lost).
 - **Looking:** `docker compose logs --tail 100 backend`.
@@ -73,7 +78,7 @@ over days. **The firewall:** open 22, 80 and 443 only (443 also over UDP).
 ## 6. What GitHub checks on every change of these files
 
 The images build; the four containers start healthy; the 114 surahs come from the API; the page of al-Fatihah arrives in Arabic
-with its ayahs, rendered by the server; the fonts' folder is served; the health check and the ports of the database, the
+with its ayahs, rendered by the server; the fonts' folder is served and the books' folder can be read; the health check and the ports of the database, the
 backend and the web are closed to the outside; the security headers and CORS; **each visitor has their own limit of requests,
 also for the pages the server renders**; a copy is made, refused over a full database, put back, and put into an empty one.
 

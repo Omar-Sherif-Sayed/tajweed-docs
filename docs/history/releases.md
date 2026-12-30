@@ -64,6 +64,7 @@ database means another structure, and a copy made since then does not fit the co
 
 | In | Change | Backend | Web | Database |
 | --- | --- | --- | --- | --- |
+| web | Packages: domutils and css-what with their security fixes | [`b6f6ca6`](https://github.com/Omar-Sherif-Sayed/tajweed-backend/commit/b6f6ca69ff2b99247c20fe3d5062930502e20218) | **[`503c65e`](https://github.com/Omar-Sherif-Sayed/tajweed-frontend/commit/503c65e82a6d9ed1edea46efa2050fdb06c86364)** | 1.24.0 |
 | web | e2e: 90 entries of Mu'jam al-Buldan | [`b6f6ca6`](https://github.com/Omar-Sherif-Sayed/tajweed-backend/commit/b6f6ca69ff2b99247c20fe3d5062930502e20218) | **[`89227f4`](https://github.com/Omar-Sherif-Sayed/tajweed-frontend/commit/89227f4e946b4286dca345fe7c8c94e73e07997d)** | 1.24.0 |
 | backend | Mu'jam al-Buldan: Mecca, Medina, Jerusalem and four more, and the narrations judged false are hidden | **[`b6f6ca6`](https://github.com/Omar-Sherif-Sayed/tajweed-backend/commit/b6f6ca69ff2b99247c20fe3d5062930502e20218)** | [`80a8372`](https://github.com/Omar-Sherif-Sayed/tajweed-frontend/commit/80a8372b18cd5d0eb72e85f2c26dcc06563818ca) | 1.24.0 |
 | web | e2e: 83 entries of Mu'jam al-Buldan | [`92290dd`](https://github.com/Omar-Sherif-Sayed/tajweed-backend/commit/92290dd2a3dc6fd6eb5a93291351ee88f8ce08a3) | **[`80a8372`](https://github.com/Omar-Sherif-Sayed/tajweed-frontend/commit/80a8372b18cd5d0eb72e85f2c26dcc06563818ca)** | 1.24.0 |

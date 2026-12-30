@@ -11,3 +11,6 @@ On 2026-12-30 the author asked, and said not to forget: scholars such as Ibn Sin
 **How to apply:** after «تاريخ الخلفاء». Lives from several old books of biographies, verbatim ([[many-books]], [[only-the-books-words]]); show him the
 list of names before building. The candidates are in `tajweed-docs/docs/plan/lives-plan.md`. In the same message: when the weekly quota cuts the work,
 continue from the files when it is back.
+
+2026-12-30: the lives of 33 are built, and two of their books. الطوسي, المسعودي, «الفهرست» and the dictionary «المحيط في اللغة» were taken out for Shiism, «الأرجوزة في الطب» never enters
+(نبيذ). Next «المناظر», then the large ones, each read first as [[sunni-only-no-wine]] says; the plan is `tajweed-docs/docs/plan/sciences-scholars-plan.md`.

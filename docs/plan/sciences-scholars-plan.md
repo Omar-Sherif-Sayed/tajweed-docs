@@ -5,6 +5,9 @@ The author, 2026-12-30: «في علماء تانيين زي أبن سيناء و
 opened in the library too. ✔ [The lives are built](../sessions/2026-12-30-sciences-scholars.md), 35 scholars in fifteen books; their own books: ✔ [«الجبر والمقابلة» and «نزهة المشتاق»](../sessions/2026-12-30-khwarizmi-idrisi.md), ☐ the others. The rest of this page is the list as he
 approved it.
 
+**⚠ Changed the same day by [the review](../sessions/2026-12-30-sunni-only-review.md)** (R22): الطوسي and المسعودي are out, «الفهرست» too, and 8 parts of «نزهة المشتاق». **«الأرجوزة في الطب» does not enter**: it advises drinking نبيذ. The books
+left are read first for wine, indecent words and creed; «القانون», «الحاوي», «المنصوري» and «التيسير» most of all.
+
 **What was found of the missing things**: ✔ the whole «الجبر والمقابلة» with its 18 figures, and 31 maps of «نزهة المشتاق» ([session](../sessions/2026-12-30-khwarizmi-idrisi.md)). «الأرجوزة في الطب» waits: the text in the
 corpus of Würzburg has many typing faults, and two old manuscripts to correct it against are at the Wellcome Collection (MS Arabic 7 and 129). **Not found**: the maps of climates 4 – 7 in a
 form that may be taken, and a life of ابن ماجد.
@@ -78,5 +81,5 @@ scholars. The editions of the bases:
 ## The order, after his yes
 
 1. The lives: only the chapters of the names chosen, from each book, compared with the other copies and written with their corrections, as in every book.
-2. The books, the short ones first: ✔ «الجبر والمقابلة», ☐ «الأرجوزة في الطب», ✔ «نزهة المشتاق», then «المناظر», then the large ones.
+2. The books, the short ones first: ✔ «الجبر والمقابلة», «الأرجوزة في الطب» (left out), ✔ «نزهة المشتاق», then «المناظر», then the large ones.
 3. The new groups of the scholars' part, their names in the 22 languages, the guide, the tests.

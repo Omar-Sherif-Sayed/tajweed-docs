@@ -42,7 +42,7 @@ The ayahs quoted in a story or an event are not stored again: they are read from
 - ☐ «الإصابة» (batch E) for the lives and the other names, a book of biographies for the scholars.
 - ☐ **The scholars of the other sciences (the author, 2026-12-30, twice in one evening): Ibn Sina, al-Khwarizmi, al-Idrisi «وغيرهم كتير … عاوز سيرهم
   بكتبهم ماتنساهمش»** — their lives with their books, in the scholars' part (F51). Medicine, mathematics, astronomy, geography, optics, chemistry, language.
-  ✔ **[The lives of 35 of them](../sessions/2026-12-30-sciences-scholars.md)** (2026-12-30), their own books: ✔ [the first two](../sessions/2026-12-30-khwarizmi-idrisi.md), ☐ [the others](sciences-scholars-plan.md). How, by the same rules:
+  ✔ **[The lives of 35 of them](../sessions/2026-12-30-sciences-scholars.md)** (2026-12-30; 33 since [the review](../sessions/2026-12-30-sunni-only-review.md)), their own books: ✔ [the first two](../sessions/2026-12-30-khwarizmi-idrisi.md), ☐ [the others](sciences-scholars-plan.md). How, by the same rules:
   - *The lives* from the old books of biographies, several beside each other (R17), verbatim: to look for in the OpenITI corpus are Ibn Abi Usaybi'a
     «عيون الأنباء في طبقات الأطباء», al-Qifti «إخبار العلماء بأخبار الحكماء», Ibn al-Nadim «الفهرست», Ibn Khallikan «وفيات الأعيان»,
     al-Dhahabi «سير أعلام النبلاء», al-Safadi «الوافي بالوفيات».

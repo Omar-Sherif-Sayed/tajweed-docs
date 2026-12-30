@@ -16,7 +16,7 @@ Legend: **✔** done · **◐** partly · **☐** waits for the author's yes · 
 | Duas (F23) | «الدعاء من الكتاب والسنة» · ✔ al-Bayhaqi (d. 458) «الدعوات الكبير» (2026-12-27) · ✔ al-Tabarani (d. 360) «الدعاء» (2026-12-29) | — |
 | Ruqyah (F38) | «العلاج بالرقى من الكتاب والسنة» | ✔ Ibn al-Qayyim (d. 751) «الطب النبوي» |
 | Virtues (F29) | «حصن المسلم», «الجامع المختصر لفضائل الآيات والسور», HadeethEnc | ✔ Ibn Kathir (d. 774) «فضائل القرآن» · ✔ al-Nasa'i (d. 303) «فضائل القرآن» (2026-12-27) · ✔ al-Nawawi (d. 676) «التبيان في آداب حملة القرآن» (2026-12-29) |
-| Stories of the prophets (F20), the Seerah (F55), Companions (F21, F22) | ✔ Ibn Hisham (d. 213) «السيرة النبوية» · ✔ Ibn al-Qayyim (d. 751) «زاد المعاد» · ✔ Ibn Kathir (d. 774) «قصص الأنبياء» (2026-12-30), in the library until the pages of the Lives are built | ⏸ al-Nasa'i «المناقب» (parallel «فضائل الصحابة») · Ibn Hajar «الإصابة» |
+| Stories of the prophets (F20), the Seerah (F55), Companions (F21, F22) | ✔ Ibn Hisham (d. 213) «السيرة النبوية» · ✔ Ibn al-Qayyim (d. 751) «زاد المعاد» · ✔ Ibn Kathir (d. 774) «قصص الأنبياء» (2026-12-30), ✔ al-Suyuti (d. 911) «تاريخ الخلفاء» (2026-12-30), all in the library and in the Lives | ⏸ al-Nasa'i «المناقب» (parallel «فضائل الصحابة») · Ibn Hajar «الإصابة» |
 | Tafsir (F5), translations, dictionary (F52), reciters (F3) | ✔ several each | — |
 
 ## 2. What was read and checked
@@ -97,6 +97,6 @@ is the size of one copy's text in MB, then how many copies there are. Their edit
 | A · the Hereafter | al-Qurtubi «التذكرة» 2.2, 3 · Ibn al-Qayyim «حادي الأرواح» 1.0, 3 · Ibn Rajab «التخويف من النار» 0.5, 3 · Ibn Rajab «أهوال القبور» 0.4, 3 · al-Bayhaqi «البعث والنشور» 0.6, 5 | the first three subjects |
 | B · the Prophet ﷺ and the prophets | **Ibn al-Qayyim «زاد المعاد»** 5.5, 2 · Ibn Kathir «قصص الأنبياء» 1.7, 2 · Ibn Hisham «السيرة النبوية» 2.7, 6 | F20, the Seerah, F48, prayer, fasting, Hajj, medicine |
 | C · the ayahs and the heart | al-Nawawi «رياض الصالحين» 1.3, 5, whose chapters open with ayahs · al-Marwazi «تعظيم قدر الصلاة» 1.2, 2 · Ibn al-Qayyim «عدة الصابرين» 0.7, 4, «الداء والدواء» 0.7, 5, «الفوائد» 0.5, 2 · Ibn Rajab «جامع العلوم والحكم» 1.8, 4 | the thin subjects, prayer |
-| D · the Companions and the Caliphs | al-Nasa'i «المناقب» (held) · al-Suyuti «تاريخ الخلفاء» 1.3, 3 | F21, F22 |
+| D · the Companions and the Caliphs | al-Nasa'i «المناقب» (held) · ✔ al-Suyuti «تاريخ الخلفاء» (2026-12-30, [session](../sessions/2026-12-30-tarikh-khulafa.md)) | F21, F22 |
 | D2 · the scholars of the other sciences (his word, 2026-12-30) | the books of biographies, and the books of Ibn Sina, al-Khwarizmi, al-Idrisi and others: [the list to look for](lives-plan.md) | F51 |
 | E · the large ones | al-Bayhaqi «شعب الإيمان» 9.1, 3 · Ibn al-Qayyim «مدارج السالكين» 3.9, 2 · Ibn Hajar «الإصابة» 10, 6 · al-Dhahabi «سير أعلام النبلاء» 22, 9 · Ibn Kathir «البداية والنهاية» 21, 16 | every subject, F21, F22, F51 |

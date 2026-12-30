@@ -10,7 +10,7 @@ Order on every page, as in [the subjects](topics-plan.md): the Quran, then the h
 | --- | --- | --- | --- |
 | Stories of the prophets (F20) | 24 prophets and Muhammad ﷺ, each with the surahs his name stands in; the kinship the Quran states, each link with its ayah | the shipped text, by the name itself; al-Bukhari «أحاديث الأنبياء», Muslim «الفضائل»; Ibn Kathir «قصص الأنبياء», in his order. The places of a story are those Ibn Kathir quotes in it, not a choice of ours | — |
 | The Prophet's biography (F55) | 54 stations in 13 stages, all 264 chapters of Ibn Hisham under them | Ibn Hisham; al-Bukhari «المغازي» and «مناقب الأنصار»; Ibn al-Qayyim «زاد المعاد». A date is in the book's own words; where two books differ both stand, with no word of ours | — |
-| The Caliphs (F22) | the thirty years, drawn from Safina's words in Abu Dawud 4646, with the hadith 4647 | the chapters of their virtues; Ibn Hisham | «تاريخ الخلفاء» (batch D) for each caliphate |
+| The Caliphs (F22) | the thirty years, drawn from Safina's words in Abu Dawud 4646, with the hadith 4647 | the chapters of their virtues; Ibn Hisham | ✔ «تاريخ الخلفاء» for each caliphate (2026-12-30) |
 | The Companions (F21) | 73 names: a name is there when a chapter's title names him or her; the ten, the Mothers of the Believers, his kin ﷺ | al-Bukhari, Muslim, al-Tirmidhi; Ibn Hisham | «الإصابة» (batch E) for the lives, and for all the other names |
 | The scholars (F51) | the 53 approved, by the order of their deaths, with their books in the library | the library; a year only where our records hold it | a book of biographies; al-Dhahabi's ends before the later ones |
 
@@ -38,7 +38,8 @@ The ayahs quoted in a story or an event are not stored again: they are read from
 - ✔ The 1,174 hadiths of the 248 chapters were read before they were listed. What touches the disputes between the Companions is shown with all its sources
   (the author, 2026-12-30, [R20](decisions.md)).
 - ✔ The import, the endpoints and their tests; the pages and the guide in the 22 languages; the five parts on the home and in «كل الأقسام».
-- ☐ «تاريخ الخلفاء» (batch D) for the caliphates, «الإصابة» (batch E) for the lives and the other names, a book of biographies for the scholars.
+- ✔ «تاريخ الخلفاء» for the caliphates (2026-12-30, [session](../sessions/2026-12-30-tarikh-khulafa.md)): 68 of its chapters in seven lives.
+- ☐ «الإصابة» (batch E) for the lives and the other names, a book of biographies for the scholars.
 - ☐ **The scholars of the other sciences (the author, 2026-12-30, twice in one evening): Ibn Sina, al-Khwarizmi, al-Idrisi «وغيرهم كتير … عاوز سيرهم
   بكتبهم ماتنساهمش»** — their lives with their books, in the scholars' part (F51). Medicine, mathematics, astronomy, geography, optics, chemistry, language.
   Nothing is chosen or checked yet. How, by the same rules:

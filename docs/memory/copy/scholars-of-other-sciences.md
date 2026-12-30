@@ -13,4 +13,4 @@ list of names before building. The candidates are in `tajweed-docs/docs/plan/liv
 continue from the files when it is back.
 
 2026-12-30: the lives of 33 are built, and two of their books. الطوسي, المسعودي, «الفهرست» and the dictionary «المحيط في اللغة» were taken out for Shiism, «الأرجوزة في الطب» never enters
-(نبيذ). Next «المناظر», then the large ones, each read first as [[sunni-only-no-wine]] says; the plan is `tajweed-docs/docs/plan/sciences-scholars-plan.md`.
+(نبيذ). «نزهة المشتاق» is whole again with passages hidden. Next «المناظر», then the large ones, each read first as [[sunni-only-no-wine]] says; the plan is `tajweed-docs/docs/plan/sciences-scholars-plan.md`.

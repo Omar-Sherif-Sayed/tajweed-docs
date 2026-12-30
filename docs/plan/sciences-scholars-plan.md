@@ -2,7 +2,7 @@
 
 The author, 2026-12-30: «في علماء تانيين زي أبن سيناء والخوارزمي وغيرهم كتير عاوز سيرهم بكتبهم», then «والادريسي كمان». They join the scholars' part of
 [«السير»](lives-plan.md) (F51). **✔ His yes to all of it the same day** («موافق علي كل شيء، الحاجات الناقصه حاول تلاقيها في نسخ تانية»): the old books of medicine are
-opened in the library too. ✔ [The lives are built](../sessions/2026-12-30-sciences-scholars.md), 35 scholars in fifteen books; their own books: ✔ [«الجبر والمقابلة» and «نزهة المشتاق»](../sessions/2026-12-30-khwarizmi-idrisi.md), ☐ the others. The rest of this page is the list as he
+opened in the library too. ✔ [The lives are built](../sessions/2026-12-30-sciences-scholars.md), 35 scholars in fifteen books; their own books: ✔ [«الجبر والمقابلة» and «نزهة المشتاق»](../sessions/2026-12-30-khwarizmi-idrisi.md), ✔ [«المناظر», its first three books](../sessions/2026-12-30-manazir-lands.md), ☐ the others. The rest of this page is the list as he
 approved it.
 
 **⚠ Changed the same day by [the review](../sessions/2026-12-30-sunni-only-review.md)** (R22): الطوسي and المسعودي are out, «الفهرست» too, and 8 parts of «نزهة المشتاق». **«الأرجوزة في الطب» does not enter**: it advises drinking نبيذ. The books
@@ -81,5 +81,5 @@ scholars. The editions of the bases:
 ## The order, after his yes
 
 1. The lives: only the chapters of the names chosen, from each book, compared with the other copies and written with their corrections, as in every book.
-2. The books, the short ones first: ✔ «الجبر والمقابلة», «الأرجوزة في الطب» (left out), ✔ «نزهة المشتاق», then «المناظر», then the large ones.
+2. The books, the short ones first: ✔ «الجبر والمقابلة», «الأرجوزة في الطب» (left out), ✔ «نزهة المشتاق», ✔ «المناظر», then the large ones.
 3. The new groups of the scholars' part, their names in the 22 languages, the guide, the tests.

@@ -29,7 +29,7 @@ Eight of these texts (3:1, 5:4, 11:18, 13:3, 25:81, 30:18, 31:13, 37:52) are in 
 - The names the Christians give to their places in Jerusalem and Rome, and what they believe of them, told as theirs (26:62 – 26:68, 43:47 – 43:52).
 - Adultery told as a fault (32:22, 49:16, 51:2), the nakedness of some peoples, idols and beliefs told as those of their people, a husband and his wife in plain words (65:20), what the Brahmans drink and leave (11:15).
 - The praise of King Roger. The names «خوارج» and «حشيشية» for the sects he met.
-- ذو القرنين is الإسكندر in this book, which Ibn Taymiyya and Ibn Kathir do not accept; its stories of far islands are reports. **So the book is in the library and on al-Idrisi's page, and is not a source for «أبواب العلم».**
+- ذو القرنين is الإسكندر in this book, which Ibn Taymiyya and Ibn Kathir do not accept; its stories of far islands are reports. **So the book is in the library and on al-Idrisi's page, and is not a source for «أبواب العلم».** ⚠ Changed later the same day: [the author wants it there](2026-12-30-manazir-lands.md), by the titles of its parts.
 
 ## How it was read
 

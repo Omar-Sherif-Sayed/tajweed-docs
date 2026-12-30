@@ -40,7 +40,7 @@ Section numbers are those of the parent [`AGENTS.md`](../../AGENTS.md), where th
 | Adhkar | The book حصن المسلم (سعيد بن علي بن وهف القحطاني) — text checked against the printed book, item by item. |
 | Duas, ruqyah | «الدعاء من الكتاب والسنة» and «العلاج بالرقى من الكتاب والسنة» (سعيد بن علي بن وهف القحطاني): the digital text of the printed editions on al-Maktaba al-Shamela, checked against the print ([plan, §9](../plan/duas-ruqyah-plan.md)); files, checksums and corrections in the backend. |
 | Hadith collections | Verified digital editions of صحيح البخاري and صحيح مسلم (numbering stated), with Dorar links for grading and explanation. |
-| Books | المكتبة الشاملة (`shamela.ws`) editions — the classical texts are old, but a modern verified edition (تحقيق) can have rights. |
+| Books | المكتبة الشاملة (`shamela.ws`) editions — the classical texts are old, but a modern verified edition (تحقيق) can have rights. Also in use since 2026-12-30: Arabic Wikisource (CC BY-SA 4.0), a scan at archive.org, and pictures of two manuscripts at Wikimedia Commons ([session](../sessions/2026-12-30-khwarizmi-idrisi.md)). |
 | Tajweed | Classical texts: تحفة الأطفال (الجمزوري), المقدمة الجزرية (ابن الجزري); reference: Dr. Ayman Suwayd's lessons and التجويد المصور — cited, not copied (book and figures are copyrighted). |
 | Radio stations | mp3quran `radios`; each national station's own published stream; Radio Browser (community list) for discovery only. |
 | Adhan recordings | Source and permission for each muezzin — none verified yet (§7.4). |

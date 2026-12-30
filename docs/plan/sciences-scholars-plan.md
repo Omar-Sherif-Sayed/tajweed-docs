@@ -2,11 +2,12 @@
 
 The author, 2026-12-30: «في علماء تانيين زي أبن سيناء والخوارزمي وغيرهم كتير عاوز سيرهم بكتبهم», then «والادريسي كمان». They join the scholars' part of
 [«السير»](lives-plan.md) (F51). **✔ His yes to all of it the same day** («موافق علي كل شيء، الحاجات الناقصه حاول تلاقيها في نسخ تانية»): the old books of medicine are
-opened in the library too. ✔ [The lives are built](../sessions/2026-12-30-sciences-scholars.md), 35 scholars in fifteen books; ☐ their own books. The rest of this page is the list as he
+opened in the library too. ✔ [The lives are built](../sessions/2026-12-30-sciences-scholars.md), 35 scholars in fifteen books; their own books: ✔ [«الجبر والمقابلة» and «نزهة المشتاق»](../sessions/2026-12-30-khwarizmi-idrisi.md), ☐ the others. The rest of this page is the list as he
 approved it.
 
-**What was found of the missing things**: «الجبر والمقابلة» in the corpus is only the first two fifths of the book; two whole copies are on Arabic Wikisource (the printings of London 1831 and
-Cairo 1937), and its figures are in the scan of the first, out of copyright. Maps of al-Idrisi from old manuscripts are on Wikimedia Commons, to be chosen. ابن ماجد: no life found.
+**What was found of the missing things**: ✔ the whole «الجبر والمقابلة» with its 18 figures, and 31 maps of «نزهة المشتاق» ([session](../sessions/2026-12-30-khwarizmi-idrisi.md)). «الأرجوزة في الطب» waits: the text in the
+corpus of Würzburg has many typing faults, and two old manuscripts to correct it against are at the Wellcome Collection (MS Arabic 7 and 129). **Not found**: the maps of climates 4 – 7 in a
+form that may be taken, and a life of ابن ماجد.
 
 ## The names, and where the life of each was found
 
@@ -77,5 +78,5 @@ scholars. The editions of the bases:
 ## The order, after his yes
 
 1. The lives: only the chapters of the names chosen, from each book, compared with the other copies and written with their corrections, as in every book.
-2. The books, the short ones first: «الجبر والمقابلة», «الأرجوزة في الطب», «نزهة المشتاق», then «المناظر», then the large ones.
+2. The books, the short ones first: ✔ «الجبر والمقابلة», ☐ «الأرجوزة في الطب», ✔ «نزهة المشتاق», then «المناظر», then the large ones.
 3. The new groups of the scholars' part, their names in the 22 languages, the guide, the tests.

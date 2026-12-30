@@ -28,7 +28,7 @@ The author: «تمام أبدأ في كتاب المناظر لأبن الهيث
   islands) explain nothing.
 - The hadiths of every chapter listed were read first. Every ayah that the words looked for in the tafsir bring was read. Six passages that al-Bukhari quotes without a mark
   are given by hand (`quoted`), each compared with his words.
-- ⚠ **Stations 11 – 17 of the lands** (Khurasan, India and China, Ghana, the Maghrib, al-Andalus, Sicily and the Romans, the Franks) **have al-Idrisi alone**, against R17: no other book of geography is here yet. «معجم البلدان» would be the second.
+- ⚠ **Stations 11 – 17 of the lands** (Khurasan, India and China, Ghana, the Maghrib, al-Andalus, Sicily and the Romans, the Franks) **have al-Idrisi alone**, against R17: no other book of geography is here yet. «معجم البلدان» would be the second. ✔ [It came the same day](2026-12-30-buldan-yaqut.md).
 - ⚠ **His parts are whole parts.** Minerals, crafts and trade are scattered in them, and a station can point to a chapter only, not to a text in it. To point to the texts, `topic_station_chapter` needs two columns,
   the first and the last text; it waits for the author's yes. ✔ He said yes the same day: [done](2026-12-30-topic-texts.md).
 - Left out: the prophecies of the ruin of towns (weak), the chapters of war and land tax.

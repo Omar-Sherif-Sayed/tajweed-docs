@@ -45,7 +45,7 @@ not yet read whole.
 | | ابن رشد | U S V | ☐ |
 | Geography, history | المسعودي | S V | ☐ |
 | | الإدريسي | V, about a page | ✔ «نزهة المشتاق» |
-| | ياقوت الحموي | W | «معجم البلدان», «معجم الأدباء» |
+| | ياقوت الحموي | W | ✔ [60 entries of «معجم البلدان»](../sessions/2026-12-30-buldan-yaqut.md), ☐ the rest; lives from «معجم الأدباء» |
 | Language, letters | الخليل بن أحمد | F W S V | ☐ |
 | | سيبويه | F W S | ☐ |
 | | الجاحظ | W S | ☐ |
@@ -81,5 +81,5 @@ scholars. The editions of the bases:
 ## The order, after his yes
 
 1. The lives: only the chapters of the names chosen, from each book, compared with the other copies and written with their corrections, as in every book.
-2. The books, the short ones first: ✔ «الجبر والمقابلة», «الأرجوزة في الطب» (left out), ✔ «نزهة المشتاق», ✔ «المناظر», then the large ones.
+2. The books, the short ones first: ✔ «الجبر والمقابلة», «الأرجوزة في الطب» (left out), ✔ «نزهة المشتاق», ✔ «المناظر», ✔ [60 entries of «معجم البلدان»](../sessions/2026-12-30-buldan-yaqut.md), then the large ones.
 3. The new groups of the scholars' part, their names in the 22 languages, the guide, the tests.

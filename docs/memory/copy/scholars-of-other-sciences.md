@@ -14,5 +14,5 @@ continue from the files when it is back.
 
 2026-12-30: the lives of 33 are built, and three of their books («الجبر والمقابلة», «نزهة المشتاق», «المناظر» books 1 – 3). الطوسي, المسعودي, «الفهرست» and the dictionary «المحيط في اللغة» were taken out for Shiism, «الأرجوزة في الطب» never enters
 (نبيذ). «نزهة المشتاق» is whole again with passages hidden,
-and he wants it used in «أبواب العلم» too: lands, earth, trade, with its maps (built the same day). Next the large books, each read first as [[sunni-only-no-wine]] says; the plan is
+and he wants it used in «أبواب العلم» too: lands, earth, trade, with its maps (built the same day). «معجم البلدان»: 60 entries read and in; the rest later, the large ones first. Next the large books, each read first as [[sunni-only-no-wine]] says; the plan is
 `tajweed-docs/docs/plan/sciences-scholars-plan.md`.

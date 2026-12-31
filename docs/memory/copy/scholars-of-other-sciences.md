@@ -14,5 +14,5 @@ continue from the files when it is back.
 
 2026-12-30: the lives of 33 are built, and three of their books («الجبر والمقابلة», «نزهة المشتاق», «المناظر» books 1 – 3). الطوسي, المسعودي, «الفهرست» and the dictionary «المحيط في اللغة» were taken out for Shiism, «الأرجوزة في الطب» never enters
 (نبيذ). «نزهة المشتاق» is whole again with passages hidden,
-and he wants it used in «أبواب العلم» too: lands, earth, trade, with its maps (built the same day). «معجم البلدان»: the author said on 2026-12-31 that Yaqut stays («يفضل»); 90 entries read and in, Mecca, Medina and Jerusalem among them; the rest later. He wants the hadiths of such a book looked up in our hadith books and online, and told to him with who graded them. Next the large books, each read first as [[sunni-only-no-wine]] says; the plan is
+and he wants it used in «أبواب العلم» too: lands, earth, trade, with its maps (built the same day). «معجم البلدان»: the author said on 2026-12-31 that Yaqut stays («يفضل»); it was cleaned the same day and stops at 84 entries ([[yaqut-buldan-decision]]). He wants the hadiths of such a book looked up in our hadith books and online, and told to him with who graded them. Next the large books, each read first as [[sunni-only-no-wine]] says; the plan is
 `tajweed-docs/docs/plan/sciences-scholars-plan.md`.

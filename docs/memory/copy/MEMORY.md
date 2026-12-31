@@ -9,3 +9,4 @@
 - [Scholars of the other sciences](scholars-of-other-sciences.md) — he wants Ibn Sina, al-Khwarizmi, al-Idrisi and many others, their lives with their books; after «تاريخ الخلفاء»
 - [Sunni only, no wine](sunni-only-no-wine.md) — no Shia scholar or author, nothing that encourages wine; prove Shiism from many sources before removing anyone
 - [Two sessions at once](review-and-production-session.md) — features builds, "review and production" reviews and goes live; worktree, tell him what changed, backlog.md is the status
+- [Yaqut and Mu'jam al-Buldan](yaqut-buldan-decision.md) — cleaned to 84 entries and stopped; what is hidden in such books; scholars' opinion of an author first

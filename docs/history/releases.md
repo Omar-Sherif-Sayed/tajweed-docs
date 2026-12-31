@@ -60,10 +60,17 @@ database means another structure, and a copy made since then does not fit the co
 
 <!-- changes: written by build_releases.py -->
 
+### 2027-01-01
+
+| In | Change | Backend | Web | Database |
+| --- | --- | --- | --- | --- |
+| backend | feat: the commentaries on at-Tirmidhi, Abu Dawud, Ibn Majah and an-Nasa'i, compared with their printed editions | **[`06f08e4`](https://github.com/Omar-Sherif-Sayed/tajweed-backend/commit/06f08e499e692404622181f69307caf2f967c205)** | [`6b40d10`](https://github.com/Omar-Sherif-Sayed/tajweed-frontend/commit/6b40d100e1754b52cc38624598822a0ba385a5ca) | 1.25.0 |
+
 ### 2026-12-31
 
 | In | Change | Backend | Web | Database |
 | --- | --- | --- | --- | --- |
+| backend | feat: the commentaries on al-Bukhari and Muslim, compared word by word with their printed editions | **[`8c51bd2`](https://github.com/Omar-Sherif-Sayed/tajweed-backend/commit/8c51bd281dbccf8c6ce99c6fef2d9dd5ddb0a53c)** | [`6b40d10`](https://github.com/Omar-Sherif-Sayed/tajweed-frontend/commit/6b40d100e1754b52cc38624598822a0ba385a5ca) | 1.25.0 |
 | web | A page is drawn once and kept ready for every visitor, ten minutes at most; number formats are made once (RT-20) | [`42e87b2`](https://github.com/Omar-Sherif-Sayed/tajweed-backend/commit/42e87b2dc5933ee66bfce4713b1f856ef57236e6) | **[`6b40d10`](https://github.com/Omar-Sherif-Sayed/tajweed-frontend/commit/6b40d100e1754b52cc38624598822a0ba385a5ca)** | 1.25.0 |
 | web | feat: the letters of the printed books: Amiri for headings and books, Noto Naskh Arabic for the interface | [`42e87b2`](https://github.com/Omar-Sherif-Sayed/tajweed-backend/commit/42e87b2dc5933ee66bfce4713b1f856ef57236e6) | **[`fc1bcbd`](https://github.com/Omar-Sherif-Sayed/tajweed-frontend/commit/fc1bcbdaed437198e5d2279b8084c8a9457d9073)** | 1.25.0 |
 | backend | The basmala's question names the page, so the index of the pages answers it (RT-21) | **[`42e87b2`](https://github.com/Omar-Sherif-Sayed/tajweed-backend/commit/42e87b2dc5933ee66bfce4713b1f856ef57236e6)** | [`739624f`](https://github.com/Omar-Sherif-Sayed/tajweed-frontend/commit/739624f69909bc12da269b2b308a08976ecdfe60) | 1.25.0 |

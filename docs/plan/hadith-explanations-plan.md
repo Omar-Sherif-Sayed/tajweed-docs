@@ -1,6 +1,6 @@
 # An explanation under every hadith — the plan (2026-12-31)
 
-**Status: ◐ his yes on 2026-12-31. Steps 1 and 2 are built ([session](../sessions/2026-12-31-hadith-explanations.md)): HadeethEnc's explanations, «فتح الباري» and «المنهاج». Steps 3 and 4 are left.** His idea: as every ayah has its tafsir, every hadith has its explanation by a scholar.
+**Status: ◐ his yes on 2026-12-31. Steps 1 and 2 are built ([session](../sessions/2026-12-31-hadith-explanations.md)): HadeethEnc's explanations, «فتح الباري» and «المنهاج». Step 3 is built too ([session](../sessions/2027-01-01-four-sunan-explanations.md)). Step 4 is left.** His idea: as every ayah has its tafsir, every hadith has its explanation by a scholar.
 
 ## 1. Before it
 

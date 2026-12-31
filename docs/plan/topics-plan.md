@@ -71,6 +71,9 @@ more. The Quran part needs a printed index of its subjects by a known scholar (�
 Checked: all 59 stations open and hold texts, nothing moves sideways at 320 px, no error in the console; looked at on 1440 and
 390 px, day and night.
 
+- **The number in a key** (2026-12-31, [session](../sessions/2026-12-31-tashrih-human-medicine.md)): for «سنن الدارمي» and the «الموطأ» the second number is `hadith_section.number_in_book`,
+  not `position`. Six keys had it wrong; every key of the two books is compared by the title of its chapter.
+
 ## 6. Every subject the sources can cover (74 in 11 groups)
 
 The number is that of the texts found by the names of the chapters and subjects, **raw, before any review**
@@ -90,7 +93,9 @@ The number is that of the texts found by the names of the chapters and subjects,
 | السيرة والتاريخ | السيرة النبوية 1905 · الهجرة والغزوات 645 · الشمائل 60 · الصحابة 898 · آل البيت وأمهات المؤمنين 195 · مكة والمدينة والأقصى 440 |
 | العلم والحياة | العلم 541 · الطب والرقية 298 · الأيام والشهور المباركة 172 · الدعوة والنصيحة 116 |
 
-**Thin today, waiting for books:** التوكل واليقين, خلق الإنسان, محبة الله ورسوله, الجار, الكسب والرزق.
+✔ Added 2026-12-31: «خلق الإنسان» and «الطب والمرض» ([session](../sessions/2026-12-31-tashrih-human-medicine.md)).
+
+**Thin today, waiting for books:** التوكل واليقين, محبة الله ورسوله, الجار, الكسب والرزق.
 
 **Left for a qualified reviewer** (AGENTS §6.6, §8.11): the penalties, war and rule, the sects, the disputes between the Companions.
 The subjects of worship and dealings show what the books say; they are not fatwas.

@@ -179,7 +179,7 @@ and al-Darimi (2026-12-27) · the virtues in several books (2026-12-08 – 29).
 | Task | What | Priority | Status |
 | --- | --- | --- | --- |
 | P8-D1 | The next books, [batch by batch](many-books-plan.md) (§6): C the ayahs and the heart, then E the large ones | 2 | ◐ A, B ✔; ☐ C, E |
-| P1-B12 | F54 «أبواب العلم»: the other subjects ([plan](topics-plan.md)) | 2 | ◐ eight subjects ✔; ☐ the others |
+| P1-B12 | F54 «أبواب العلم»: the other subjects ([plan](topics-plan.md)) | 2 | ◐ ten subjects ✔; ☐ the others |
 | P8-D2 | Two books the author wants: «دلائل الخيرات» (the names of the Prophet ﷺ) and al-Qahtani's ([note](../data-sources/books-requested-2026-12-26.md)) | 3 | ◐ al-Qahtani's duas and ruqyah ✔; ☐ «دلائل الخيرات» |
 | P8-A, P8-I | The phones | 2 · 3 | ☐ |
 
@@ -190,7 +190,7 @@ and al-Darimi (2026-12-27) · the virtues in several books (2026-12-08 – 29).
 
 | Task | What | Priority | Status |
 | --- | --- | --- | --- |
-| P9-D5 | F51: the scholars of the other sciences with their books ([plan](sciences-scholars-plan.md)) | 2 | ◐ the lives, three books and 84 entries of «معجم البلدان» ✔ (cleaned, no more for now); ⏸ «التيسير» [waits for a scanned copy](../sessions/2026-12-31-taysir-read.md); ☐ **next: the large books**, each read first for its author's sect, wine and indecent words (R22, R23) |
+| P9-D5 | F51: the scholars of the other sciences with their books ([plan](sciences-scholars-plan.md)) | 2 | ◐ the lives, four books and 84 entries of «معجم البلدان» ✔ (cleaned, no more for now); ⏸ «التيسير» [waits for a scanned copy](../sessions/2026-12-31-taysir-read.md); ☐ **next: the large books**, each read first for its author's sect, wine and indecent words (R22, R23) |
 | Task 12 | al-Nasa'i's «المناقب» | 2 | ⏸ when the author says, by [the six points of the review](../handoff/copy/tasks/task-12-review.md) |
 | P9-D3 | «الإصابة» for the Companions (R12: all of them) | 2 | ☐ batch E |
 | P9-Q1 | A sample of each book compared with its printed edition | 1 | ☐ |

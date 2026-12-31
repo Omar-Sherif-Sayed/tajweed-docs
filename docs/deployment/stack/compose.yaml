@@ -3,10 +3,25 @@
 # never committed. The guide: ../README.md.
 name: tajweed
 
+# The limits of memory below add up to 3.2 GB, for a server of 4 GB: tried with the real texts on 2026-12-31 (README.md, §1).
+# A line in `.env`, such as BACKEND_MEMORY=2g, changes one.
+
+# What the containers print is kept on the disk: at most 5 files of 10 MB for each one. Without a limit Docker keeps
+# everything for ever, and in time the disk is full and the site stops.
+x-logging: &logs
+  driver: local
+  options:
+    max-size: 10m
+    max-file: '5'
+
 services:
   postgres:
-    image: postgres:18
+    # The small updates of version 18 come by themselves (update.sh). The system inside stays Debian «trixie»: another one
+    # could sort the texts in another order than the database's indexes were built with.
+    image: postgres:18-trixie
     restart: unless-stopped
+    logging: *logs
+    mem_limit: ${POSTGRES_MEMORY:-1g}
     shm_size: 256m
     environment:
       POSTGRES_DB: tajweed
@@ -24,11 +39,14 @@ services:
   backend:
     image: ${BACKEND_IMAGE:?set it in .env}
     restart: unless-stopped
-    mem_limit: ${BACKEND_MEMORY:-2g}
+    logging: *logs
+    mem_limit: ${BACKEND_MEMORY:-1536m}
     depends_on:
       postgres:
         condition: service_healthy
     environment:
+      # Out of memory, Java ends instead of staying half alive, and Docker starts it again.
+      JAVA_TOOL_OPTIONS: -XX:+ExitOnOutOfMemoryError
       SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/tajweed
       SPRING_DATASOURCE_USERNAME: tajweed
       SPRING_DATASOURCE_PASSWORD: ${DB_PASSWORD}
@@ -64,7 +82,8 @@ services:
   web:
     image: ${WEB_IMAGE:?set it in .env}
     restart: unless-stopped
-    mem_limit: ${WEB_MEMORY:-1g}
+    logging: *logs
+    mem_limit: ${WEB_MEMORY:-512m}
     depends_on:
       backend:
         condition: service_healthy
@@ -82,8 +101,10 @@ services:
       retries: 12
 
   caddy:
-    image: caddy:2.11
+    image: caddy:2
     restart: unless-stopped
+    logging: *logs
+    mem_limit: ${CADDY_MEMORY:-128m}
     depends_on:
       web:
         condition: service_healthy
@@ -99,13 +120,37 @@ services:
       - ./Caddyfile:/etc/caddy/Caddyfile:ro
       - caddy-data:/data
       - caddy-config:/config
+    healthcheck:
+      # Its own door for commands, open inside the container only, answers once the Caddyfile is read. Without this check a
+      # Caddy that falls at every start would look well for a moment, and update.sh would keep it.
+      test: ['CMD', 'wget', '-q', '-O', '/dev/null', 'http://127.0.0.1:2019/config/']
+      interval: 10s
+      timeout: 5s
+      retries: 6
     networks:
       default:
         # The web's server reaches the backend at its public address without leaving this computer.
         aliases:
           - ${API_HOST}
 
+  # Not a server: offsite.sh starts it for a moment to send the encrypted copy to a store outside this server, or to
+  # bring it back. What leaves is already encrypted with RESTIC_PASSWORD; the store sees neither names nor texts.
+  offsite:
+    image: restic/restic:0.20.0
+    profiles: [offsite]
+    logging: *logs
+    environment:
+      RESTIC_REPOSITORY: ${RESTIC_REPOSITORY:-}
+      RESTIC_PASSWORD: ${RESTIC_PASSWORD:-}
+      AWS_ACCESS_KEY_ID: ${OFFSITE_KEY_ID:-}
+      AWS_SECRET_ACCESS_KEY: ${OFFSITE_KEY_SECRET:-}
+    volumes:
+      - ./private-books:/data/private-books:ro
+      - ./qf-fonts:/data/qf-fonts:ro
+      - offsite-cache:/root/.cache/restic
+
 volumes:
   postgres:
   caddy-data:
   caddy-config:
+  offsite-cache:

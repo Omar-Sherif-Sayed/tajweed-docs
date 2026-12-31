@@ -67,14 +67,15 @@ The milestones are the phases of the plan. «Web» stands for the backend and th
 | RT-03 | The stack tested and its images published, then the first deployment | 1 | ◐ the whole server tried with the real texts ✔ 2026-12-31 ([record](../sessions/2026-12-31-server-fixes.md)); ☐ the images published; ⏸ RT-01, RT-02 |
 | RT-04 | The privacy policy and the sources pages on the domain | 1 | ◐ both pages are on the web; ⏸ the host's name and the date in the policy |
 | RT-10 | The product goes on without the author: who holds the keys, payment for years, copies in several places, a guide for whoever continues | 1 | ◐ [the plan and its costs](../deployment/continuity-plan.md) ✔ 2026-12-31; ⏸ his decisions (its §8) |
-| RT-15 | The server looks after itself: limits on the logs (without them they fill the disk), automatic updates, an encrypted copy outside the server; and the whole stack tried under 4 GB ([why](../deployment/continuity-plan.md#4-the-costs)) | 1 | ☐ needs nothing; his yes to begin |
+| RT-15 | The server looks after itself: limits on the logs (without them they fill the disk), automatic updates, an encrypted copy outside the server; and the whole stack tried under 4 GB ([why](../deployment/continuity-plan.md#4-the-costs)) | 1 | ✔ 2026-12-31 the files, tried here and on GitHub ([record](../sessions/2026-12-31-self-running-server.md)); the store outside and its key wait for the author, with the server |
+| RT-20 | The pages come faster when many visitors come at once: the server renders about 3 new pages a second, each one again for each visitor. To keep a ready copy of a page for some minutes (web; to be studied) | 1 | ☐ his yes |
 | RT-16 | The GitHub organisation with two owners, before the first images are published | 1 | ⏸ the author |
 | RT-17 | One switch that removes the Quran Foundation's content everywhere if the access ends (backend) | 2 | ☐ his yes |
 | RT-18 | The light copy of the Quran text on GitHub's free pages: the study | 2 | ⏸ the author |
 | RT-19 | The guide for whoever continues, the empty private sheet, the rehearsal by the second person | 1 | ☐ after the server is up |
 | RT-11 | The rights that must be closed before the public release: R13, R14, `arabic_seraj` (a question to IslamHouse) | 1 | ⏸ the author |
 | RT-12 | A student of knowledge reads the religious content | 1 | ⏸ the author finds him |
-| RT-13 | Someone is told when the site stops (a free uptime service) | 1 | ☐ needs the domain |
+| RT-13 | Someone is told when the site stops (a free uptime service), and when a nightly copy or an update fails | 1 | ☐ needs the domain |
 | RT-14 | The day's work before a release: QuranEnc's translations refreshed (IslamHouse's condition), the checks of the guide | 1 | ☐ at every release |
 | RT-05 | Google Play: the account, 12 testers for 14 days, the declarations | 2 | ☐ after Android |
 | RT-06 | App Store: the programme, TestFlight, the review | 3 | ☐ after iPhone; needs a Mac |

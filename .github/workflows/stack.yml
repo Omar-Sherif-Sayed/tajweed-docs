@@ -6,7 +6,8 @@ name: stack
 
 on:
   push:
-    branches: [main]
+    # A branch «stack/…» tries a change of these files before it reaches main.
+    branches: [main, 'stack/**']
     paths:
       - 'docs/deployment/stack/**'
       - '.github/workflows/stack.yml'
@@ -28,7 +29,7 @@ permissions:
 jobs:
   stack:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 50
     env:
       SITE: http://tajweed.test
       API: http://api.tajweed.test
@@ -70,6 +71,8 @@ jobs:
           WAVEFORM_ENABLED=false
           NAME_BOOKS_FOLDER=
           END
+          # Only http is tried here, and GitHub's own computer sometimes holds 443 for itself.
+          printf 'services:\n  caddy:\n    ports: !override ["80:80"]\n' > compose.override.yaml
           # the private books never go to GitHub: a file of our own shows that the backend can read their folder
           mkdir -p qf-fonts private-books && echo font > qf-fonts/probe.txt && echo book > private-books/probe.txt
           sudo ss -ltnup '( sport = :80 or sport = :443 )'
@@ -115,6 +118,73 @@ jobs:
           docker compose down -v
           ./restore.sh "$copy"
           curl -sf "$SITE/ar/quran/1" | grep -q 'ٱلْحَمْدُ' || fail 'the site after the first restore'
+
+      - name: The encrypted copy outside the server, and its way back
+        working-directory: docs/deployment/stack
+        run: |
+          fail() { echo "::error::$1"; exit 1; }
+          ./backup.sh 2>&1 | tee said.txt
+          grep -q 'NO copy is kept outside' said.txt || fail 'a server without a store does not say so'
+          # a store of our own, outside the stack (172.17.0.1 is this computer, as the containers see it)
+          docker run -d --name store --restart unless-stopped -p 8000:8000 -e DISABLE_AUTHENTICATION=1 restic/rest-server
+          printf 'RESTIC_REPOSITORY=rest:http://172.17.0.1:8000/tajweed\nRESTIC_PASSWORD=%s\n' "$(openssl rand -hex 32)" >> .env
+          ./backup.sh && ./offsite.sh && ./offsite.sh check
+          docker exec store sh -c 'grep -rlE "PGDMP|font|book" /data' && fail 'the store can read the copy'
+          # a database that cannot be read must not leave a copy that looks whole
+          before=$(./offsite.sh list | grep -c whole)
+          docker compose stop postgres
+          ./offsite.sh && fail 'a failed copy was called good'
+          docker compose up -d --wait
+          [ "$(./offsite.sh list | grep -c whole)" = "$before" ] || fail 'the failed copy stayed among the good ones'
+          # the server is lost: only `.env` and the files of this folder are left
+          docker compose --profile offsite down -v
+          rm -rf backups private-books qf-fonts
+          ./offsite.sh fetch
+          [ "$(cat backups/offsite/data/private-books/probe.txt)" = book ] || fail 'the private books did not come back'
+          cp -r backups/offsite/data/. .
+          ./restore.sh backups/offsite/tajweed.dump
+          curl -sf "$SITE/ar/quran/1" | grep -q 'ٱلْحَمْدُ' || fail 'the site from the copy outside'
+          [ "$(curl -s "$SITE/qf-fonts/probe.txt")" = font ] || fail 'the fonts from the copy outside'
+
+      - name: The server looks after itself
+        working-directory: docs/deployment/stack
+        run: |
+          fail() { echo "::error::$1"; exit 1; }
+          sudo ./setup-server.sh > setup.txt 2>&1 || fail "the setup: $(tail -4 setup.txt | tr '\n' ' ')"
+          # again, while another program holds the lists of packages for a while
+          sudo python3 -c 'import fcntl, time; f = open("/var/lib/apt/lists/lock", "w"); fcntl.lockf(f, fcntl.LOCK_EX); time.sleep(20)' &
+          sleep 2; sudo ./setup-server.sh > setup.txt 2>&1 || fail "the setup again: $(tail -4 setup.txt | tr '\n' ' ')"
+          grep -q 'Waiting for the update' setup.txt || fail 'the setup did not wait for its turn'
+          for unit in backup offsite-check update; do
+            systemctl is-enabled "tajweed-$unit.timer" || fail "the timer of $unit"
+            sudo systemctl start "tajweed-$unit.service" || { sudo journalctl -u "tajweed-$unit" | tail -20; fail "the job $unit"; }
+          done
+          sudo journalctl -u tajweed-backup -u tajweed-offsite-check -u tajweed-update --no-pager | tail -20
+          sudo unattended-upgrade --dry-run -v > upgrades.txt 2>&1 || fail "the trial of the updates: $(tail -3 upgrades.txt)"
+          grep -q "o=Docker,a=" upgrades.txt || fail "the updates of Docker are not allowed: $(grep -i origins upgrades.txt)"
+          grep -q -- '-security' upgrades.txt || fail 'the security updates of Ubuntu are not allowed'
+          apt-config dump | grep -q 'Automatic-Reboot "true"' || fail 'the restart after an update'
+          for service in postgres backend web caddy; do
+            docker inspect -f '{{.HostConfig.LogConfig.Type}} {{index .HostConfig.LogConfig.Config "max-size"}}' "$(docker compose ps -q $service)" | grep -qx 'local 10m' || fail "the logs of $service have no limit"
+          done
+
+      - name: A bad update goes back by itself, and the site comes back after a restart
+        working-directory: docs/deployment/stack
+        run: |
+          fail() { echo "::error::$1"; exit 1; }
+          good=$(docker inspect -f '{{.Image}}' "$(docker compose ps -q caddy)")
+          # A `docker` of our own that brings a Caddy that cannot start, in place of the pull.
+          mkdir -p fake && cat > fake/docker <<'END'
+          #!/usr/bin/env bash
+          if [ "$1 $2" = 'compose pull' ]; then echo 'FROM busybox
+          CMD ["false"]' | /usr/bin/docker build -q -t caddy:2 -; else exec /usr/bin/docker "$@"; fi
+          END
+          chmod +x fake/docker
+          PATH="$PWD/fake:$PATH" ./update.sh && fail 'a bad update was called good'
+          [ "$(docker inspect -f '{{.Image}}' "$(docker compose ps -q caddy)")" = "$good" ] || fail 'the old Caddy was not put back'
+          curl -sf "$API/v1/surahs" | jq -e '.data | length == 114' || fail 'the site after a bad update'
+          sudo systemctl restart docker
+          timeout 240 bash -c 'until curl -sf "$SITE/ar/quran/1" | grep -q "ٱلْحَمْدُ"; do sleep 3; done' || fail 'the site after a restart of Docker'
 
       - name: The logs of a failure
         if: failure()

@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Copies the server's database into one compressed file in ./backups, reads the whole copy back to check it, and keeps the
-# newest KEEP copies (7). For every night, in `crontab -e`:
-#   15 1 * * * /srv/tajweed/backup.sh >> /srv/tajweed/backups/backup.log 2>&1
+# newest KEEP copies (7). Then offsite.sh sends an encrypted copy outside the server, when `.env` names a store.
+# setup-server.sh makes it run every night; `journalctl -u tajweed-backup` shows what it said.
 # The copy holds texts that may live in the database only: it never goes into a repository or a public place.
 set -euo pipefail
 cd "$(dirname "$0")"
@@ -14,3 +14,4 @@ docker compose exec -T postgres pg_restore --file=/dev/null < "$file.part"
 mv "$file.part" "$file"
 ls -1 backups/tajweed-*.dump | sort -r | tail -n +"$((${KEEP:-7} + 1))" | xargs -r rm --
 echo "$(date -Is) $file $(du -h "$file" | cut -f1)"
+./offsite.sh

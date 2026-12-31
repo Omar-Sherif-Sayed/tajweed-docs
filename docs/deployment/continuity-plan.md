@@ -27,7 +27,7 @@ the day of paying. This is a technical plan, not legal advice: inheritance and w
 | GitHub | No rule found that deletes an account for being unused. Timed workflows of a public repository stop after 60 days without activity | [GitHub, workflows](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/disable-and-enable-workflows) |
 | Security fixes of the server's system | Ubuntu 24.04: May 2029. **Ubuntu 26.04: May 2031**; to 2036 with Ubuntu Pro, free for up to 5 personal machines | [Ubuntu's cycle](https://ubuntu.com/about/release-cycle), [Pro](https://ubuntu.com/pricing/pro) |
 | Fixes of PostgreSQL 18 | 14 November 2030 | [PostgreSQL, versions](https://www.postgresql.org/support/versioning/) |
-| The server's disk | ⚠ Found today: our containers' logs have no limit, and Docker does not limit them by itself, so in time they fill the disk. To correct (`RT-15`) | [Docker, logs](https://docs.docker.com/engine/logging/configure/) |
+| The server's disk | Corrected 2026-12-31 (`RT-15`): the containers' logs had no limit, and Docker does not limit them by itself. Now 50 MB each | [Docker, logs](https://docs.docker.com/engine/logging/configure/) |
 | The HTTPS certificate | Caddy renews it by itself, while the domain points to the server | [the guide](README.md) §1 |
 | The iPhone application (later) | When the yearly membership ends, nobody new can download it; it goes on working for those who have it | [Apple, renewal](https://developer.apple.com/help/account/membership/renewal/) |
 | The Android application (later) | It stays, but it is hidden from new users on newer Android versions when it is not updated for them | [Google Play, target level](https://support.google.com/googleplay/android-developer/answer/11926878?hl=en) |
@@ -62,7 +62,8 @@ switch yet that removes the Quran Foundation's content everywhere in one step (`
 
 **Is 4 GB enough?** What was measured says yes: with nobody visiting the backend holds 650 MB, the web 64, Caddy 15; PostgreSQL's 1.4 GB is almost all
 the system's cache of files, given back when it is asked for (its own memory, read on 2026-12-31: about 0.2 GB). So about 1 GB of 4 is really held.
-☐ To be proved before paying: the whole stack run under a limit of 4 GB, with many visitors at once.
+✔ Proved the same day with the real texts: 1.3 GB at most, with 40 visitors at once, and with the nightly copy while others browse ([record](../sessions/2026-12-31-self-running-server.md)). The processor is
+the limit, about 3 new pages a second; the web is one process, so more processors alone would not change that much (`RT-20`).
 
 **Oracle's free server, in its own words:** «unlimited period of time», yet an account left idle for 30 days or more may be suspended or ended; no support; no prepaid
 card ([FAQ](https://www.oracle.com/cloud/free/faq/)). A server that looks idle for 7 days (processor, network **and** memory all under 20%) may be taken back; and there may be no room to create one. In June 2026 the free
@@ -135,7 +136,7 @@ accept · the recovery codes tried · the dates of §2 read again · the sheet r
 | --- | --- | --- |
 | 1 | The two people | The most important of all, and his alone. The plan starts without them, but it is not a continuity plan until they accept |
 | 2 | GitHub: an organisation with two owners, or only a successor | **The organisation, before the first images are published**: the images carry the owner's name in their address, so a later move means changing them. The old links are [redirected](https://docs.github.com/en/repositories/creating-and-managing-repositories/transferring-a-repository). The application's id does not change |
-| 3 | The server | The trial on Oracle's free server; the release on **OVH VPS-1** (4 GB, about 55 USD a year) once the trial under 4 GB passes; VPS-2 only if visitors need it |
+| 3 | The server | The trial on Oracle's free server; the release on **OVH VPS-1** (4 GB, about 55 USD a year) (the trial under 4 GB passed); VPS-2 only if visitors need it |
 | 4 | How many years are put in afterwards | 5 years (about 273 USD on VPS-1), then one more every year, so that five always remain |
 | 5 | The domain's name and ending | One name for 10 years; `.org` tells people that it is not a business, and costs almost the same. If a visitor might type `.com` by habit, both can be taken: 12 USD more a year |
 | 6 | The light copy | Yes, studied first |
@@ -145,7 +146,7 @@ accept · the recovery codes tried · the dates of §2 read again · the sheet r
 
 | Task | What | Waits for |
 | --- | --- | --- |
-| `RT-15` | The server looks after itself: limits on the logs, automatic updates, the encrypted copy outside the server | nothing: the files can be written and tested now |
+| `RT-15` | The server looks after itself: limits on the logs, automatic updates, the encrypted copy outside the server | ✔ 2026-12-31, the files ([guide](README.md), §5); the store and its key: the author, with the server |
 | `RT-16` | The GitHub organisation, and the names in the files and the workflow | decision 2 |
 | `RT-01`, `RT-02` | The domain and the server | decisions 3 and 5 |
 | `RT-17` | One switch that removes the Quran Foundation's content everywhere if the access ends | his yes: it touches the backend (session «features») |

@@ -13,11 +13,13 @@ One small server with Docker, and four containers ([`stack/compose.yaml`](stack/
 | Container | What it does | Memory |
 | --- | --- | --- |
 | `caddy` | the one door: HTTPS certificates by itself, compression, security headers | little |
-| `web` | the Angular server: it renders each page before sending it | up to 1 GB |
-| `backend` | the API under `/v1/`; its health check and its documentation page are not public | up to 2 GB |
-| `postgres` | the database, in a Docker volume | the rest |
+| `web` | the Angular server: it renders each page before sending it | up to 512 MB |
+| `backend` | the API under `/v1/`; its health check and its documentation page are not public | up to 1.5 GB |
+| `postgres` | the database, in a Docker volume | up to 1 GB |
 
-**Recommended: 8 GB of memory, 2 processors, 80 GB of disk, Ubuntu 24.04 or newer.** The recitations are not stored: they play
+**Recommended: 4 GB of memory, 2 processors, 40 GB of disk, Ubuntu 26.04.** Tried on 2026-12-31 with the real texts: 40 visitors at once, and the
+nightly copy while others browse, took 1.3 GB at most in all the containers. ⚠ The limit is the processor, not the memory: about **3 new pages a second**
+([what was measured](../sessions/2026-12-31-self-running-server.md), `RT-20`). The recitations are not stored: they play
 from their sources. Prices and offers: [the findings of 2026-12-25](../data-sources/dictionary-lessons-hosting-2026-12-25.md), §3.
 
 ## 2. What only the author can do
@@ -41,9 +43,9 @@ hold, no key and no page font), or log the server in with a token that can only 
 ```bash
 # Docker, from Docker's own repository: https://docs.docker.com/engine/install/ubuntu/
 sudo mkdir -p /srv/tajweed && sudo chown "$USER" /srv/tajweed && cd /srv/tajweed
-# Copy here the files of docs/deployment/stack: compose.yaml, Caddyfile, .env.example, backup.sh, restore.sh
+# Copy here the files of docs/deployment/stack: compose.yaml, Caddyfile, .env.example and the five *.sh
 cp .env.example .env && chmod 600 .env && nano .env
-chmod +x backup.sh restore.sh
+chmod +x *.sh
 ```
 
 From the author's computer, three things that are never on GitHub because of their owners' terms, straight to the server. The first
@@ -61,15 +63,34 @@ Then the copy goes into the empty database and everything starts:
 ```bash
 ./restore.sh tajweed-<newest>.dump
 docker compose ps        # four containers, all «healthy» or «running»
+sudo ./setup-server.sh   # from now on the server looks after itself (§5)
+sudo systemctl start tajweed-backup tajweed-offsite-check   # the first copy, inside and outside, now and not tonight
 ```
 
 Without a copy the server starts too, but its tafsirs, hadiths, translations and dictionary would have to be fetched again
 over days. **The firewall:** open 22, 80 and 443 only (443 also over UDP).
 
-## 5. Every night, and every new version
+## 5. What the server does alone, and what a person does
 
-- **A copy every night:** the line for `crontab` is at the top of [`backup.sh`](stack/backup.sh). It reads each copy back and keeps seven. ⚠ A
-  copy on the same server is lost with the server: take one to the author's computer every week (`scp`), never to a public place.
+**Alone**, after [`setup-server.sh`](stack/setup-server.sh) (hours of the server, UTC on most):
+
+| When | What | Where to look |
+| --- | --- | --- |
+| Every night, 01:15 | A copy of the database, read back; seven are kept ([`backup.sh`](stack/backup.sh)). Then an **encrypted** copy of the database, the private books and the fonts leaves for the store outside ([`offsite.sh`](stack/offsite.sh)): 7 days, 4 weeks and 6 months are kept | `journalctl -u tajweed-backup` |
+| Every Sunday, 02:15 | The newest copy outside is brought back and read whole | `journalctl -u tajweed-offsite-check` |
+| Every Sunday, 03:00 | The small updates of PostgreSQL and Caddy, after a copy; if they do not start, the old ones are put back ([`update.sh`](stack/update.sh)) | `journalctl -u tajweed-update` |
+| Every day | The security updates of Ubuntu and of Docker; a restart at 04:30 only when one needs it | `/var/log/unattended-upgrades/` |
+| Always | The logs stay small: 50 MB for each container, 300 MB for the system | |
+
+`systemctl --failed` names a job that failed. ⚠ Nobody is told of it yet: `RT-13`.
+
+**The store outside** (the author opens it, an account of his own): a bucket at Cloudflare R2 or Backblaze B2, 10 GB free at each, and a key for that bucket only; the four
+lines at the end of [`.env.example`](stack/.env.example). ⚠ **`RESTIC_PASSWORD` opens the copies, and nothing else does**: it goes on the private sheet too. The keys of `.env` are not in the copy.
+
+**When the server is lost:** a new one as in §4, with the same four lines in `.env`; then `./offsite.sh fetch`, and the command it prints.
+
+**By a person:**
+
 - **A new version:** publish the images (§3), then `./backup.sh && docker compose pull && docker compose up -d --wait`. ⚠ **When it brings a
   new or a corrected private book, copy the books first** (the first two lines of the box in §4): the backend reads what is new when it
   starts. `docker compose logs backend | grep -i "was not read"` must print nothing.
@@ -82,9 +103,10 @@ over days. **The firewall:** open 22, 80 and 443 only (443 also over UDP).
 The images build; the four containers start healthy; the 114 surahs come from the API; the page of al-Fatihah arrives in Arabic
 with its ayahs, rendered by the server; the fonts' folder is served and the books' folder can be read; the health check and the ports of the database, the
 backend and the web are closed to the outside; the security headers and CORS; **each visitor has their own limit of requests,
-also for the pages the server renders**; a copy is made, refused over a full database, put back, and put into an empty one.
+also for the pages the server renders**; a copy is made, refused over a full database, put back, and put into an empty one; **an encrypted copy leaves, the store cannot read it, a failed one is not
+kept, and the whole site comes back from it alone**; the jobs of §5 run on a real Ubuntu; a bad update goes back; the site returns after Docker restarts.
 
-Not checked before the real day: the certificates (they need the domain), the load of many visitors, and the syncs with the keys.
+Not checked before the real day: the certificates (they need the domain), the syncs with the keys (and their memory), and a real store at R2 or B2.
 
 ## 7. ☐ Before the public release, not the trial
 

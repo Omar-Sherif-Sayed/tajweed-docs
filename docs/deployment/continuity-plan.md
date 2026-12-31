@@ -11,8 +11,8 @@ the day of paying. This is a technical plan, not legal advice: inheritance and w
 1. **Nothing online lasts for ever untouched.** With the money paid ahead, a server can stay up for years alone, but its programs
    stop receiving security fixes about 2030 – 2031 (§2). What truly lasts is **two people who can enter, money already paid, and
    copies in several places**.
-2. **The cost of the web is about 114 USD a year**: 102 for the server, 12 for the domain. Ten years at today's prices:
-   **about 1,140 USD**; with half as much again on the server for rising prices, about 1,650 (§4).
+2. **The cost of the web is about 67 USD a year** on the smaller server (4 GB): 55 for the server, 12 for the domain; ten years, **about 663 USD** at
+   today's prices. On the server of 8 GB: about 114 a year, 1,140 for ten. A server that costs nothing exists (Oracle), with risks (§4).
 3. **The weakest point today is not the server: it is that every account is one person's.** A closed bank card or a lost e-mail
    would stop everything, whatever was paid.
 4. **One part can cost nothing and need nobody:** a light copy of the Quran text on GitHub's free pages (§5, layer 6). It is to be studied first.
@@ -50,11 +50,30 @@ switch yet that removes the Quran Foundation's content everywhere in one step (`
 
 ## 4. The costs
 
+### Cheaper, asked by the author on 2026-12-31 («حاسس OVH غالي جداً»)
+
+| Choice | A year, with the domain | What it means |
+| --- | --- | --- |
+| **Oracle Cloud, Always Free** | 12 USD | 2 ARM processors, 12 GB, 200 GB ([page](https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier_topic-Always_Free_Resources.htm)). «Unlimited period of time», but **not a promise for life**: see below |
+| **OVH VPS-1** (recommended for the release) | **67 USD** | 2 processors, **4 GB**, 40 GB, weekly copy: 5.35 USD a month, 4.54 with 12 months ([page](https://www.ovhcloud.com/en/vps/)); it grows to VPS-2 when needed |
+| OVH VPS-2 | 114 USD | 4 processors, 8 GB, 75 GB |
+| IONOS, 4 GB | 180 USD | 14 USD a month ([page](https://www.ionos.com/servers/vps)) |
+| AWS Lightsail, 4 GB | 300 USD | 24 USD a month; 8 GB is 44 ([page](https://aws.amazon.com/lightsail/pricing/)). AWS is free for **6 months** only, with up to 200 USD of credit ([page](https://aws.amazon.com/free/free-tier-faqs/)) |
+
+**Is 4 GB enough?** What was measured says yes: with nobody visiting the backend holds 650 MB, the web 64, Caddy 15; PostgreSQL's 1.4 GB is almost all
+the system's cache of files, given back when it is asked for (its own memory, read on 2026-12-31: about 0.2 GB). So about 1 GB of 4 is really held.
+☐ To be proved before paying: the whole stack run under a limit of 4 GB, with many visitors at once.
+
+**Oracle's free server, in its own words:** «unlimited period of time», yet an account left idle for 30 days or more may be suspended or ended; no support; no prepaid
+card ([FAQ](https://www.oracle.com/cloud/free/faq/)). A server that looks idle for 7 days (processor, network **and** memory all under 20%) may be taken back; and there may be no room to create one. In June 2026 the free
+server was cut by half, from 4 processors and 24 GB, without an announcement ([InfoQ](https://www.infoq.com/news/2026/07/oracle-cloud-free-tier-limits/)). **So: good for the trial; not as
+the only home of a product that must stay when nobody watches it.** The base images we build on exist for ARM; ☐ our own two are not built for it yet.
+
 ### The server: 8 GB of memory, the size of our guide
 
 | Host | Plan | Price read 2026-12-31 | Can years be paid ahead? |
 | --- | --- | --- | --- |
-| **OVH** (recommended) | VPS-2: 4 processors, 8 GB, 75 GB, weekly copy included | 10.00 USD a month, or **8.50 when 12 months are paid at once: 102 USD a year** ([page](https://www.ovhcloud.com/en/vps/), and OVH's public price list for the region «World»; tax may be added by country) | ✔ **A prepaid account**, used first for the renewals until it is empty ([page](https://docs.ovhcloud.com/en/guides/account-and-service-management/managing-billing-payments-and-services/manage-payment-methods)) |
+| **OVH** | VPS-2: 4 processors, 8 GB, 75 GB, weekly copy included | 10.00 USD a month, or **8.50 when 12 months are paid at once: 102 USD a year** ([page](https://www.ovhcloud.com/en/vps/), and OVH's public price list for the region «World»; tax may be added by country) | ✔ **A prepaid account**, used first for the renewals until it is empty ([page](https://docs.ovhcloud.com/en/guides/account-and-service-management/managing-billing-payments-and-services/manage-payment-methods)) |
 | Contabo | Cloud VPS 4: 4 processors, 8 GB, 100 GB | 5.76 € a month before tax, **for the first 24 months only** ([page](https://contabo.com/en/vps/)); the price after them was not found | ◐ The account has a balance that can be filled ([page](https://help.contabo.com/en/support/solutions/articles/103000327414-how-do-i-top-up-my-account-balance-)); nothing found about years |
 | netcup | VPS 1000: 4 processors, 8 GB, 128 GB | 14.50 € a month before tax, on 12 months ([page](https://www.netcup.com/en/server/vps)) | ☐ Not found |
 | Hetzner | CX33: 8 GB, 80 GB | 8.99 € before tax, but **«not available»** ([page](https://www.hetzner.com/cloud/cost-optimized)) | ◐ Credit by card only ([page](https://docs.hetzner.com/general/billing-and-account-management/billing-at-hetzner/payment-overview/)) |
@@ -63,7 +82,7 @@ switch yet that removes the Quran Foundation's content everywhere in one step (`
 database takes 1.4 GB, a nightly copy 0.5 GB and seven are kept. ☐ To ask OVH in writing before a large deposit: what becomes of the
 account and its balance when its holder dies, and whether a renewal of 12 months is taken from the prepaid account with no card on file.
 
-### Everything, in USD at today's prices
+### Everything, in USD at today's prices, on the server of 8 GB (on 4 GB: 55 and 545 in the first line)
 
 | | The first year | 10 years |
 | --- | --- | --- |
@@ -78,6 +97,9 @@ account and its balance when its holder dies, and whether a renewal of 12 months
 | Later: Google Play, [once](https://support.google.com/googleplay/android-developer/answer/6112435?hl=en) | 25 | 25 |
 | Later: Apple, [every year](https://developer.apple.com/help/account/membership/program-enrollment/) | 99 | 990 |
 
+- **A domain is never bought once for life.** It is registered by the year, and never more than ten years ahead ([ICANN](https://www.icann.org/resources/pages/faqs-2014-01-21-en)). Each year one more can be
+  added. **`.org` or `.com`:** almost one price. The registry of `.com` raised its price on 2026-11-01 from 10.26 to 10.97 and may again by up to 7% in some years
+  ([page](https://www.openprovider.com/blog/com-price-increase-domain-resellers)); that of `.org` raised it on 2026-06-01 from 9.93 to 11.00, the first time in ten years ([page](https://domainnamewire.com/2026/03/12/org-prices-to-increase-on-june-1/)). Endings that begin at 2 USD (`.online`, `.site`) renew at about 29.
 - **Why a margin for rising prices:** one site that follows Hetzner's prices [shows](https://trackvps.com/hetzner-price-increase) the plan of 8 GB going from 6.49 to 8.49 € in
   June 2026 alone.
 - **The iPhone would cost almost as much as the server,** and of the two applications it is the one that leaves its store when a year is not paid. Apple
@@ -92,7 +114,7 @@ account and its balance when its holder dies, and whether a renewal of 12 months
 | **3 · Money** | The domain for 10 years at once, and one more year each year. The server for the first year by card; when one renewal has been seen to come out of the prepaid account, the years he chooses are put in it | the author | §4 |
 | **4 · Copies** | Three places: the server (every night, seven kept) · a private store outside it, **encrypted before it leaves**, by itself every night · a disk at home with the second person, twice a year. They hold the database, the private books and the page fonts. The code and the documents: GitHub, and [Software Heritage](https://www.softwareheritage.org/faq/), which keeps public code for the long term. ⚠ The database is **never** put in a public archive: the owners' terms | Claude builds it | 0 |
 | **5 · A server that looks after itself** | Ubuntu 26.04 with its [automatic security updates](https://ubuntu.com/server/docs/how-to/software/automatic-updates/) and a restart when they need one; limits on the logs; small updates of PostgreSQL and Caddy by themselves; the alarm goes to both people | Claude builds and tests it | 0 |
-| **6 · The light copy** | The Quran text as ready pages on [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits) (free; up to 1 GB, about 100 GB of traffic a month): no server, no database, no payment. If all else stops, this stays as long as GitHub does. Only texts that may be copied without being refreshed enter: Tanzil's first, every other source checked one by one; **never** the Quran Foundation's, whose terms refuse «a website generated once and never refreshed» | Claude studies it, then asks | 0 |
+| **6 · The light copy** | The Quran text as ready pages on [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits) (free; up to 1 GB, about 100 GB of traffic a month): no server, no database, no payment. If all else stops, this stays as long as GitHub does. Only texts that may be copied without being refreshed enter: Tanzil's first, every other source checked one by one; **never** the Quran Foundation's, whose terms refuse «a website generated once and never refreshed». Measured 2026-12-31: the whole Uthmani text is 1.4 MB, 0.3 MB compressed, so 100 GB is about 330,000 full readings a month | Claude studies it, then asks | 0 |
 | **7 · The guide for whoever continues** | One page in Arabic and English: what the product is, its rules of religious content, where everything is, the first day, every month, every year. Then **a rehearsal**: the second person puts the server up from the copies with the guide alone. What was not rehearsed is not counted as done | Claude writes; the second person tries | 0 |
 
 ## 6. The private sheet
@@ -113,9 +135,9 @@ accept · the recovery codes tried · the dates of §2 read again · the sheet r
 | --- | --- | --- |
 | 1 | The two people | The most important of all, and his alone. The plan starts without them, but it is not a continuity plan until they accept |
 | 2 | GitHub: an organisation with two owners, or only a successor | **The organisation, before the first images are published**: the images carry the owner's name in their address, so a later move means changing them. The old links are [redirected](https://docs.github.com/en/repositories/creating-and-managing-repositories/transferring-a-repository). The application's id does not change |
-| 3 | The server | OVH VPS-2, one year first |
-| 4 | How many years are put in afterwards | 5 years (510 USD), then one more every year, so that five always remain |
-| 5 | The domain's name and ending | One name for 10 years; `.org` suits a free project and costs the same as `.com` |
+| 3 | The server | The trial on Oracle's free server; the release on **OVH VPS-1** (4 GB, about 55 USD a year) once the trial under 4 GB passes; VPS-2 only if visitors need it |
+| 4 | How many years are put in afterwards | 5 years (about 273 USD on VPS-1), then one more every year, so that five always remain |
+| 5 | The domain's name and ending | One name for 10 years; `.org` tells people that it is not a business, and costs almost the same. If a visitor might type `.com` by habit, both can be taken: 12 USD more a year |
 | 6 | The light copy | Yes, studied first |
 | 7 | The iPhone's 99 USD a year for ever | Decided when its phase comes; not needed for the web |
 

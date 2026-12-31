@@ -19,6 +19,13 @@ continuity plan comes before the review of the designs. Nothing was bought, open
 - [The answer to letter 17](../permissions/answers/17-quran-foundation-2026-12-06.md) ends with a piece of a command, left there by mistake when the file was written (commit `44b45ad`). It was not run
   and not removed: ☐ the author's yes to clean the file.
 
+## Later the same day: a cheaper server
+
+The author: OVH feels very dear for a project with no profit; what of AWS and Oracle, is anything for life, why `.org`, is the light copy useful?
+Read on the owners' pages and written in §4 of the plan: OVH's smaller server (4 GB, about 55 USD a year) is enough by what was measured, ☐ to prove under a limit
+of 4 GB; Oracle's free server is real but can be taken back; AWS is free for six months; no domain is sold for life; the light copy fits easily.
+Nothing was bought or opened. His decisions are still open.
+
 ## Not verified
 
 Listed in §10 of the plan: what OVH does with an account after a death, tax in his country, Cloudflare's own price of the domain, and others.

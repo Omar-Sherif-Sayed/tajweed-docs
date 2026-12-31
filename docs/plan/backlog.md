@@ -67,7 +67,7 @@ The milestones are the phases of the plan. «Web» stands for the backend and th
 | RT-03 | The stack tested and its images published, then the first deployment | 1 | ◐ the whole server tried with the real texts ✔ 2026-12-31 ([record](../sessions/2026-12-31-server-fixes.md)); ☐ the images published; ⏸ RT-01, RT-02 |
 | RT-04 | The privacy policy and the sources pages on the domain | 1 | ◐ both pages are on the web; ⏸ the host's name and the date in the policy |
 | RT-10 | The product goes on without the author: who holds the keys, payment for years, copies in several places, a guide for whoever continues | 1 | ◐ [the plan and its costs](../deployment/continuity-plan.md) ✔ 2026-12-31; ⏸ his decisions (its §8) |
-| RT-15 | The server looks after itself: limits on the logs (without them they fill the disk), automatic updates, an encrypted copy outside the server | 1 | ☐ needs nothing; his yes to begin |
+| RT-15 | The server looks after itself: limits on the logs (without them they fill the disk), automatic updates, an encrypted copy outside the server; and the whole stack tried under 4 GB ([why](../deployment/continuity-plan.md#4-the-costs)) | 1 | ☐ needs nothing; his yes to begin |
 | RT-16 | The GitHub organisation with two owners, before the first images are published | 1 | ⏸ the author |
 | RT-17 | One switch that removes the Quran Foundation's content everywhere if the access ends (backend) | 2 | ☐ his yes |
 | RT-18 | The light copy of the Quran text on GitHub's free pages: the study | 2 | ⏸ the author |

@@ -96,7 +96,7 @@ The number is that of the texts found by the names of the chapters and subjects,
 | السيرة والتاريخ | السيرة النبوية 1905 · الهجرة والغزوات 645 · الشمائل 60 · الصحابة 898 · آل البيت وأمهات المؤمنين 195 · مكة والمدينة والأقصى 440 |
 | العلم والحياة | العلم 541 · الطب والرقية 298 · الأيام والشهور المباركة 172 · الدعوة والنصيحة 116 |
 
-✔ Added 2026-12-31: «خلق الإنسان» and «الطب والمرض» ([session](../sessions/2026-12-31-tashrih-human-medicine.md)); «الإخلاص والنية», «التوبة والاستغفار», «الزهد والدنيا» and «حسن الخلق» ([session](../sessions/2026-12-31-jami-ulum-heart.md)); «الصبر والشكر» ([session](../sessions/2026-12-31-patience-samt.md)).
+✔ Added 2026-12-31: «خلق الإنسان» and «الطب والمرض» ([session](../sessions/2026-12-31-tashrih-human-medicine.md)); «الإخلاص والنية», «التوبة والاستغفار», «الزهد والدنيا» and «حسن الخلق» ([session](../sessions/2026-12-31-jami-ulum-heart.md)); «الصبر والشكر» ([session](../sessions/2026-12-31-patience-samt.md)); «حفظ اللسان» ([session](../sessions/2026-12-31-tongue-enemy.md)).
 
 **Thin today, waiting for books:** التوكل واليقين, محبة الله ورسوله, الجار, الكسب والرزق.
 

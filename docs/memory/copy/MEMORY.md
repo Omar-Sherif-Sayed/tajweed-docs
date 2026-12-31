@@ -10,3 +10,4 @@
 - [Sunni only, no wine](sunni-only-no-wine.md) — no Shia scholar or author, nothing that encourages wine; prove Shiism from many sources before removing anyone
 - [Two sessions at once](review-and-production-session.md) — features builds, "review and production" reviews and goes live; worktree, tell him what changed, backlog.md is the status
 - [Yaqut and Mu'jam al-Buldan](yaqut-buldan-decision.md) — cleaned to 84 entries and stopped; what is hidden in such books; scholars' opinion of an author first
+- [Established hadiths only](established-hadiths-only.md) — «الصمت» stays out; no doubtful hadiths, no subject on rulers; offer another scholar's book instead

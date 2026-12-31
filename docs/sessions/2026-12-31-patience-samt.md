@@ -6,7 +6,7 @@ The third part of the author's word before sleeping ([second part](2026-12-31-ja
 
 - 15 stations, 129 hadiths shown in them, opened by 39:10. From patience at the first blow and what is said in a misfortune, to thanking who did you good and the prostration of thanks. The titles are the scholars' own words or shortened from them.
 - The chapters' hadiths were read against the titles. Ayahs quoted without a mark in the source were searched for by letters and listed in `quoted` (2:45, 2:155, 2:156-157, 2:260, 3:128, 4:123, 12:86, 39:10).
-- Left out, for a qualified reviewer as the plan says: patience when meeting an enemy, and patience under unjust rulers. Nothing is wrong with their hadiths, which are in the two Sahihs: the reason is the plan's rule on war and rule. The author asked about it, and the choice is before him.
+- Left out, for a qualified reviewer as the plan says: patience when meeting an enemy, and patience under unjust rulers. Nothing is wrong with their hadiths, which are in the two Sahihs: the reason is the plan's rule on war and rule. The author asked about it: the first [was added](2026-12-31-tongue-enemy.md), the second was not.
 - «كفارة المرض» also stands in «الطب والمرض».
 - The page shows 15 subjects, 251 stations and 2,022 chapters.
 
@@ -28,6 +28,7 @@ The third part of the author's word before sleeping ([second part](2026-12-31-ja
 
   So at least 47 of the book's 242 are weak or worse, about a fifth; the grades of the 131 found by words were not counted. The sorting is ours, from the critics' words; a student of knowledge has not looked at it. The five books, 35 MB from OpenITI, and the list with its texts stay on this machine.
 - **Why it waits:** the author asked that the books go in when their hadiths are in order. R19 lets a religious book in whole with its weak narrations, but here the share not found is large, so the choice is his: whole, or absent.
+- **Decided the same day:** [it stays out](2026-12-31-tongue-enemy.md).
 - Nothing about it is in the code.
 
 ## Also

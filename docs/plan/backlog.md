@@ -179,7 +179,7 @@ and al-Darimi (2026-12-27) · the virtues in several books (2026-12-08 – 29).
 | Task | What | Priority | Status |
 | --- | --- | --- | --- |
 | P8-D1 | The next books, [batch by batch](many-books-plan.md) (§6): C the ayahs and the heart, then E the large ones | 2 | ◐ A, B ✔; ☐ C, E |
-| P1-B12 | F54 «أبواب العلم»: the other subjects ([plan](topics-plan.md)) | 2 | ◐ fifteen subjects ✔; ☐ the others |
+| P1-B12 | F54 «أبواب العلم»: the other subjects ([plan](topics-plan.md)) | 2 | ◐ sixteen subjects ✔; ☐ the others |
 | P8-D2 | Two books the author wants: «دلائل الخيرات» (the names of the Prophet ﷺ) and al-Qahtani's ([note](../data-sources/books-requested-2026-12-26.md)) | 3 | ◐ al-Qahtani's duas and ruqyah ✔; ☐ «دلائل الخيرات» |
 | P8-A, P8-I | The phones | 2 · 3 | ☐ |
 

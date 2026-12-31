@@ -5,9 +5,11 @@ metadata:
   type: project
 ---
 
-On 2026-12-31 he approved every subject I proposed for «أبواب العلم», in this order: 1 العلم وفضله (done) · 2 بر الوالدين وصلة الرحم (done) · 3 الذكر والدعاء · 4 الصيام والزكاة والحج · 5 الموت والجنائز · 6 عيادة المريض · 7 الطعام والشراب، والنوم، والسفر · 8 أسباب النزول وعلوم القرآن.
+On 2026-12-31 he approved every subject I proposed for «أبواب العلم», in this order: 1 العلم وفضله (done) · 2 بر الوالدين وصلة الرحم (done) · 3 الذكر والدعاء (done) · 4 الصيام والزكاة والحج (three subjects: fasting done; zakat, then the hajj) · 5 الموت والجنائز · 6 عيادة المريض · 7 الطعام والشراب، والنوم، والسفر · 8 أسباب النزول وعلوم القرآن.
 
-Televisions: he asked for a new repository `tajweed-tv`. His own television is a TCL of about 2024 on Google's Android, so Google TV comes first. What the first version holds still waits for his word; no code before it.
+Televisions: he asked for a new repository `tajweed-tv`; it is on GitHub since 2026-12-31 (made in his signed-in Chrome: I can create repositories, never hand that to him). His own television is a TCL of about 2024 on Google's Android, so Google TV comes first. What the first version holds still waits for his word; no code before it.
+
+The penalties and greeting non-Muslims stay in their book («الكبائر») and enter no subject, unless a context needs them later (his word, 2026-12-31). He wants an explanation under every hadith, like the tafsir under an ayah: docs/plan/hadith-explanations-plan.md, waits for his yes to three tables.
 
 He does not want a word beside the magnifier of the header, only the icon.
 

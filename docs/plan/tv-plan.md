@@ -1,6 +1,6 @@
 # The application on televisions (2026-12-31)
 
-**Status: the repository `tajweed-tv` is decided and made; no code is written** ([session](../sessions/2026-12-31-knowledge-kin-tv.md)). Nothing here was tried on a television.
+**Status: the repository [`tajweed-tv`](https://github.com/Omar-Sherif-Sayed/tajweed-tv) is made and on GitHub; no code is written** ([session](../sessions/2026-12-31-knowledge-kin-tv.md)). Nothing here was tried on a television.
 
 **The author's answers (2026-12-31):** a new repository, `tajweed-tv`. His television is a TCL of about 2024 with Google's Android: Google TV is the first system. ☐ Its exact Android version, from the television's own settings. ⏸ What the first version holds (§5).
 

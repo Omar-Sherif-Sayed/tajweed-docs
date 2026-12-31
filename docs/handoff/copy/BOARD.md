@@ -13,7 +13,7 @@ The product's wider list of open work is `tajweed-docs/AGENTS.md` §0 («Next ta
 | [10](tasks/task-10.md) | Design 7 on the web: every other page, in three groups | — | ✔ 10A approved ([review](tasks/task-10-review.md)) · 10B ✔ approved (same review) · 10C ✔ done by Claude |
 | [11](tasks/task-11.md) | A new design for pages 1 and 2 of the mushaf only: A two designs in HTML, **[B](tasks/task-11b.md) design ج in Angular** | ChatGPT (GPT-6 Astra, the author's choice) | ✔ A: ج ([review](tasks/task-11-review.md)) · ✔ B approved 2026-12-29 ([review](tasks/task-11b-review.md)) |
 | [12](tasks/task-12.md) | The next books, one after the other: «الوابل الصيب», al-Tabarani's «الدعاء», «التبيان», then the text of al-Nasa'i's «المناقب» | ChatGPT (GPT-6.3 Astra, the author's choice) | ◐ ChatGPT resumed with the [approved decisions](tasks/task-12-review.md) · ✔ Wabil Sayyib reviewed 2026-12-29 (41 more slips corrected by Claude) · ✔ al-Tabarani done by Claude 2026-12-29 (`docs/sessions/2026-12-29-dua-tabarani.md`) · ✔ «التبيان» done by Claude 2026-12-29 (`docs/sessions/2026-12-29-tibyan-nawawi.md`) · «المناقب» waits for the author's word; ChatGPT waits · [report](tasks/task-12-report.md) |
-| [13](tasks/task-13.md) | The fonts of the web outside the Quran: a second prototype, for the author's choice. No repository is touched | ChatGPT (GPT-6.3 Astra, the author's choice) | ☐ ready to start (2026-12-31) |
+| [13](tasks/task-13.md) | The fonts of the web outside the Quran: a second prototype, for the author's choice. No repository is touched | ChatGPT (GPT-6.3 Astra, the author's choice) | 🔎 [Report](tasks/task-13-report.md) · Claude reviews before the author chooses |
 
 ## State on 2026-12-23 (Claude)
 

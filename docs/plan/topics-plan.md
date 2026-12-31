@@ -98,6 +98,8 @@ The number is that of the texts found by the names of the chapters and subjects,
 
 ✔ Added 2026-12-31: «خلق الإنسان» and «الطب والمرض» ([session](../sessions/2026-12-31-tashrih-human-medicine.md)); «الإخلاص والنية», «التوبة والاستغفار», «الزهد والدنيا» and «حسن الخلق» ([session](../sessions/2026-12-31-jami-ulum-heart.md)); «الصبر والشكر» ([session](../sessions/2026-12-31-patience-samt.md)); «حفظ اللسان» ([session](../sessions/2026-12-31-tongue-enemy.md)); «السلام والاستئذان» ([session](../sessions/2026-12-31-kabair-greeting.md)); «تلاوة القرآن وتجويده» ([session](../sessions/2026-12-31-recitation-search.md)); «العلم وفضله» and «بر الوالدين وصلة الرحم» ([session](../sessions/2026-12-31-knowledge-kin-tv.md)); «الذكر والدعاء» and «الصيام ورمضان» ([session](../sessions/2026-12-31-remembrance-explanations.md)); the station «تحريم سب الصحابة» ([session](../sessions/2026-12-31-hadith-explanations.md)).
 
+✔ Added 2027-01-01: «الزكاة والصدقة», «الحج والعمرة», «الموت والجنائز», «عيادة المريض», «الطعام والشراب», «النوم», «السفر», «أسباب النزول وعلوم القرآن» ([session](../sessions/2027-01-01-second-commentaries-subjects.md)).
+
 **Thin today, waiting for books:** التوكل واليقين, محبة الله ورسوله, الجار, الكسب والرزق.
 
 **Left for a qualified reviewer** (AGENTS §6.6, §8.11): the penalties, war and rule, the sects, the disputes between the Companions.

@@ -12,4 +12,4 @@
 - [Yaqut and Mu'jam al-Buldan](yaqut-buldan-decision.md) — cleaned to 84 entries and stopped; what is hidden in such books; scholars' opinion of an author first
 - [Established hadiths only](established-hadiths-only.md) — «الصمت» stays out; no doubtful hadiths, no subject on rulers; offer another scholar's book instead
 - [Modern sheikhs](modern-sheikhs.md) — he wants Tantawi's and al-Sha'rawi's books; only with written permission, al-Wasit is already in
-- [Approved subjects and the TV](approved-subjects-and-tv.md) — eight subjects approved in order (three done, fasting of the fourth), tajweed-tv on GitHub with Google TV first, penalties stay out of the subjects, search icon without a word
+- [Approved subjects and the TV](approved-subjects-and-tv.md) — the eight approved subjects are built, «الرؤيا» waits for his word, tajweed-tv on GitHub with Google TV first, penalties stay out of the subjects, search icon without a word

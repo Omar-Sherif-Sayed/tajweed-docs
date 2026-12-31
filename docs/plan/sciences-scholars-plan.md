@@ -22,7 +22,7 @@ not yet read whole.
 | Medicine | أبو بكر الرازي | F Q U W S | ✔ «الحاوي», «المنصوري» |
 | | الزهراوي | U V, a few lines | ✔ «التصريف», a part of it |
 | | ابن سينا | Q U W S | ✔ «القانون في الطب», «الأرجوزة», «الأدوية القلبية» |
-| | ابن زهر (the family) | U W S V | «التيسير» |
+| | ابن زهر (the family) | U W S V | ⏸ «التيسير»: [looked into, waits for a scanned copy](../sessions/2026-12-31-taysir-read.md) |
 | | عبد اللطيف البغدادي | S V | ☐ |
 | | ابن البيطار | U S | ✔ «الجامع لمفردات الأدوية والأغذية» |
 | | ابن أبي أصيبعة | V | ✔ «عيون الأنباء» |

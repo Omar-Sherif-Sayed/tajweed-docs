@@ -33,6 +33,7 @@ C:\Programming\WorkSpaces\Tajweed - The Noble Quran and Its Sciences\     a plai
   tajweed-frontend\      Angular web application         -> github.com/Omar-Sherif-Sayed/tajweed-frontend
   tajweed-android\       Android application             -> github.com/Omar-Sherif-Sayed/tajweed-android
   tajweed-ios\           iPhone application              -> github.com/Omar-Sherif-Sayed/tajweed-ios
+  tajweed-tv\            Television application            -> github.com/Omar-Sherif-Sayed/tajweed-tv
 ```
 
 | Repository | Holds | Does not hold |
@@ -42,6 +43,7 @@ C:\Programming\WorkSpaces\Tajweed - The Noble Quran and Its Sciences\     a plai
 | `tajweed-frontend` | The Angular web application | Content files (it reads the API) |
 | `tajweed-android` | The Android application (Kotlin, Compose) with the Quran database shipped inside it | — |
 | `tajweed-ios` | The iPhone application (Swift, SwiftUI) with the same Quran database | — |
+| `tajweed-tv` (2026-12-31) | The application on televisions: `google-tv/` first, `web-tv/` for Samsung and LG later ([plan](../plan/tv-plan.md)); no code yet | The iPhone's television, which would be part of `tajweed-ios` |
 
 Each application repository also has its own `AGENTS.md`, `README.md` and `docs/` — only about that codebase; anything
 that concerns more than one application is written here.

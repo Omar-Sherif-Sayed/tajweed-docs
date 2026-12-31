@@ -55,7 +55,7 @@ The milestones are the phases of the plan. «Web» stands for the backend and th
 | 11 | QuranicAudio and Islamic Network as second audio sources ([comparison](../data-sources/second-audio-sources-2026-12-14.md)) | P1-D4 | 2 |
 | 12 | His reading of `design-3-meanings.md` | P0-16 | 3 |
 | 13 | The lessons beside the dictionary ([what was found](../data-sources/dictionary-lessons-hosting-2026-12-25.md)) · the voice of the screen reader ([plan](read-aloud-plan.md) §8) | — | 3 |
-| 14 | Which pair of fonts, from [the prototype](../sessions/2026-12-31-recitation-search.md) he has · the three questions of [the television](tv-plan.md) | P10-W13, TV-01 | 2 |
+| 14 | A station that shows every view on greeting non-Muslims ([why](../sessions/2026-12-31-knowledge-kin-tv.md)) · what the first version of [the television](tv-plan.md) holds | P1-B12, TV-01 | 2 |
 
 ---
 
@@ -181,7 +181,7 @@ and al-Darimi (2026-12-27) · the virtues in several books (2026-12-08 – 29).
 | Task | What | Priority | Status |
 | --- | --- | --- | --- |
 | P8-D1 | The next books, [batch by batch](many-books-plan.md) (§6): C the ayahs and the heart, then E the large ones | 2 | ◐ A, B ✔; ☐ C, E |
-| P1-B12 | F54 «أبواب العلم»: the other subjects ([plan](topics-plan.md)) | 2 | ◐ eighteen subjects ✔; ☐ the others |
+| P1-B12 | F54 «أبواب العلم»: the other subjects ([plan](topics-plan.md)) | 2 | ◐ twenty subjects ✔; ☐ six more approved in order ([list](../sessions/2026-12-31-knowledge-kin-tv.md)), then the others |
 | P8-D2 | Two books the author wants: «دلائل الخيرات» (the names of the Prophet ﷺ) and al-Qahtani's ([note](../data-sources/books-requested-2026-12-26.md)) | 3 | ◐ al-Qahtani's duas and ruqyah ✔; ☐ «دلائل الخيرات» |
 | P8-A, P8-I | The phones | 2 · 3 | ☐ |
 
@@ -211,8 +211,8 @@ and al-Darimi (2026-12-27) · the virtues in several books (2026-12-08 – 29).
 | P10-W3 | F33: an ayah shared as a picture | 3 | ⏸ the font's permission (letter 01c) |
 | P10-W12 | The screen read aloud ([plan](read-aloud-plan.md)) | 3 | ⏸ the voice |
 | P10-A9, P10-I9 | F43 widgets, F44 watch, F45 car | 3 | ☐ |
-| P10-W13 | The fonts of the web outside the Quran, from the pair the author chooses | 2 | ⏸ his choice |
-| TV-01 | The application on televisions ([draft](tv-plan.md)) | 3 | ⏸ to discuss with the author; nothing is built |
+| P10-W13 | The fonts of the web outside the Quran | 2 | ◐ task 13 of the board: a second prototype by ChatGPT, reviewed by Claude, then his choice |
+| TV-01 | The application on televisions ([plan](tv-plan.md)) | 3 | ◐ the repository is made; no code; ⏸ his word on the first version |
 | P10-A, P10-I | The phones: everything above | 2 · 3 | ☐ |
 
 **Done on the web:** F30, F31, F32, F33 as text, F37, F41, F42, F47 (2026-11-27) · F36 (2026-11-26) · F35, F46 (2026-11-29) · F39 (2026-12-26).

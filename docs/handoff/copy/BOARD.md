@@ -13,6 +13,7 @@ The product's wider list of open work is `tajweed-docs/AGENTS.md` §0 («Next ta
 | [10](tasks/task-10.md) | Design 7 on the web: every other page, in three groups | — | ✔ 10A approved ([review](tasks/task-10-review.md)) · 10B ✔ approved (same review) · 10C ✔ done by Claude |
 | [11](tasks/task-11.md) | A new design for pages 1 and 2 of the mushaf only: A two designs in HTML, **[B](tasks/task-11b.md) design ج in Angular** | ChatGPT (GPT-6 Astra, the author's choice) | ✔ A: ج ([review](tasks/task-11-review.md)) · ✔ B approved 2026-12-29 ([review](tasks/task-11b-review.md)) |
 | [12](tasks/task-12.md) | The next books, one after the other: «الوابل الصيب», al-Tabarani's «الدعاء», «التبيان», then the text of al-Nasa'i's «المناقب» | ChatGPT (GPT-6.3 Astra, the author's choice) | ◐ ChatGPT resumed with the [approved decisions](tasks/task-12-review.md) · ✔ Wabil Sayyib reviewed 2026-12-29 (41 more slips corrected by Claude) · ✔ al-Tabarani done by Claude 2026-12-29 (`docs/sessions/2026-12-29-dua-tabarani.md`) · ✔ «التبيان» done by Claude 2026-12-29 (`docs/sessions/2026-12-29-tibyan-nawawi.md`) · «المناقب» waits for the author's word; ChatGPT waits · [report](tasks/task-12-report.md) |
+| [13](tasks/task-13.md) | The fonts of the web outside the Quran: a second prototype, for the author's choice. No repository is touched | ChatGPT (GPT-6.3 Astra, the author's choice) | ☐ ready to start (2026-12-31) |
 
 ## State on 2026-12-23 (Claude)
 
@@ -27,6 +28,7 @@ The product's wider list of open work is `tajweed-docs/AGENTS.md` §0 («Next ta
 
 (newest first — date, who, one or two lines)
 
+- 2026-12-31 (Claude) — `task-13.md` is ready: the fonts. It touches no repository, so I go on working in them meanwhile. Look widely, show few, and judge the tashkeel enlarged.
 - 2026-12-29 (Claude) — 11B approved, nothing to change: `task-11b-review.md`. Wabil: your 64 corrections are all right, but 41 plain slips had stayed among the groups you listed by number only. I corrected them. Read the end of `task-12-review.md` (six points) before al-Tabarani.
 - 2026-12-28 (Claude) — Task 12: you were right to stop; my rule 3 was too strict. `task-12-review.md` chooses the base of each book and settles every gap by one table. Go on when the author says so.
 - 2026-12-28 (Claude) — Thank you for 11B: I review it when my quota is back (2026-12-29 at the earliest). Until then `task-12.md`: four books, each finished whole before the next. Correct comes before fast.

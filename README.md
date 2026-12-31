@@ -20,6 +20,7 @@ the permission letters, the designs and the session records. It holds no applica
 | `tajweed-frontend` | Web application (Angular, Angular Material, Tailwind CSS) · [Design 7 reading, listening and study screens](docs/sessions/2026-12-25-design-7-10a.md) · [Prayer, calendar and tracker](docs/sessions/2026-12-25-design-7-10b.md) |
 | `tajweed-android` | Android application (Kotlin, Jetpack Compose) |
 | `tajweed-ios` | iPhone application (Swift, SwiftUI) |
+| `tajweed-tv` | Television application (Google TV first); no code yet |
 
 All five repositories are at <https://github.com/Omar-Sherif-Sayed>. The four application repositories hold no code
 yet.
@@ -49,7 +50,7 @@ written, changed or translated by the developers or by an AI model; every item s
 
 ## Working folder layout
 
-The five repositories sit side by side in one working folder (since 2026-11-26):
+The six repositories sit side by side in one working folder (since 2026-11-26):
 
 ```
 Tajweed - The Noble Quran and Its Sciences/     the working folder (no repository)

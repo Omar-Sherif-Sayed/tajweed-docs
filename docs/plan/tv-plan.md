@@ -1,6 +1,8 @@
-# The application on televisions — a draft to discuss (2026-12-31)
+# The application on televisions (2026-12-31)
 
-**Status: ⏸ to discuss with the author. No repository is made and no code is written** (his word: «نقاش الأول»). Nothing here was tried on a television.
+**Status: the repository `tajweed-tv` is decided and made; no code is written** ([session](../sessions/2026-12-31-knowledge-kin-tv.md)). Nothing here was tried on a television.
+
+**The author's answers (2026-12-31):** a new repository, `tajweed-tv`. His television is a TCL of about 2024 with Google's Android: Google TV is the first system. ☐ Its exact Android version, from the television's own settings. ⏸ What the first version holds (§5).
 
 ## 1. Can one application run on every television?
 
@@ -25,22 +27,20 @@ The age of the television decides what its web engine can do. Samsung publishes 
 - **What suits it:** the recitation with its ayah large on the screen, the radio, the prayer times and the adhan's screen, the adhkar of the morning and evening, a page of the mushaf. Long books, notes and the dictionary stay on the phone and the computer.
 - Typing with a remote is slow: lists before search.
 
-## 3. A new repository or not — the proposal
+## 3. Where each part lives
 
 | Part | Where | Why |
 | --- | --- | --- |
-| Samsung and LG | **a new repository, `tajweed-tv`** | its own pages, packages and store files; it shares the backend, the texts and the drawings, not the pages |
-| Android TV, Google TV, Fire TV | no new repository: a module of `tajweed-android` | the same Kotlin code for the data and the sound; only the screens differ |
+| Google TV, Android TV, Fire TV | `tajweed-tv`, folder `google-tv/`, **the first** | Kotlin and Compose for TV; the author's television. It does not wait for the phone's application |
+| Samsung and LG | `tajweed-tv`, folder `web-tv/`, later | its own pages, packages and store files; it shares the backend, the texts and the drawings, not the pages |
 | Apple TV | no new repository: a target of `tajweed-ios` | the same reason |
 
 **Before all of it, the cheapest step:** the phone and the web send the sound or the picture to the television (Google Cast, AirPlay). It needs no television application, but Google Cast's library in the web page contacts Google: ☐ to weigh against «no trackers».
 
 ## 4. When
 
-After the web is released and the Android application has its first features. Suggested order: Android TV, then Samsung and LG, then Apple TV. Each store has its own account, review and rules (☐ to read, with their costs, on the day).
+After the web is released. Order: Google TV, then Samsung and LG, then Apple TV. ☐ Whether the phone and the television share one entry and one application id in Google Play. Each store has its own account, review and rules (☐ to read, with their costs, on the day).
 
-## 5. Questions for the author
+## 5. Question for the author
 
-1. Which television is at home, its make and year? It is the first one tried.
-2. The first version: only recitation, radio, prayer times and adhkar, as in §2?
-3. The repository `tajweed-tv` when its turn comes, as in §3?
+The first version: only recitation, radio, prayer times and adhkar, as in §2?

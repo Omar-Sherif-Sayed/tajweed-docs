@@ -1,8 +1,8 @@
 # An explanation under every hadith — the plan (2026-12-31)
 
-**Status: ⏸ waiting for the author's yes; nothing is built and no table is made** ([session](../sessions/2026-12-31-remembrance-explanations.md)). His idea: as every ayah has its tafsir, every hadith has its explanation by a scholar.
+**Status: ◐ his yes on 2026-12-31. Steps 1 and 2 are built ([session](../sessions/2026-12-31-hadith-explanations.md)): HadeethEnc's explanations, «فتح الباري» and «المنهاج». Steps 3 and 4 are left.** His idea: as every ayah has its tafsir, every hadith has its explanation by a scholar.
 
-## 1. Today
+## 1. Before it
 
 - HadeethEnc: 2,776 hadiths in Arabic, each with a short explanation, and in up to 21 languages; 1,930 of them are told from al-Bukhari or Muslim. They are in the encyclopedia's own section only: the pages of the six books do not show them.
 - «جامع العلوم والحكم» explains fifty hadiths, in the library.
@@ -32,7 +32,7 @@ The fit is an automatic comparison of the first words after a number with the ha
 
 Under a hadith, a closed button «الشرح», as the tafsir is under an ayah, with the book and its author. A number whose text does not fit its hadith is not shown until it is corrected. A hadith without an explanation says nothing rather than borrowing another's. The books are long (the middle length in «فتح الباري» is 2,000 letters, the longest 72,500): the first lines are shown, then «المزيد».
 
-## 4. The tables it needs (his yes first)
+## 4. The tables it needs (✔ his yes, 2026-12-31; migration 1.25.0)
 
 | Table | Columns |
 | --- | --- |

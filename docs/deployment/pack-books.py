@@ -17,7 +17,8 @@ import sys
 
 WORKSPACE = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", ".."))
 CODE = os.path.join(WORKSPACE, "tajweed-backend", "src", "main", "java", "io", "github", "omarsherifsayed", "tajweed", "business")
-READERS = ("dua/scheduler/PrivateBookImport.java", "hadith/scheduler/HadithBookImport.java")
+READERS = ("dua/scheduler/PrivateBookImport.java", "hadith/scheduler/HadithBookImport.java",
+           "hadith/scheduler/HadithCommentaryImport.java")
 PRIVATE = os.path.normpath(os.path.join(WORKSPACE, "..", "ai-agent-workspace", "Tajweed"))
 SOURCE = os.path.join(PRIVATE, "books-openiti")
 TARGET = os.path.join(PRIVATE, "private-books")

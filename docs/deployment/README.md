@@ -49,7 +49,7 @@ chmod +x *.sh
 ```
 
 From the author's computer, three things that are never on GitHub because of their owners' terms, straight to the server. The first
-line gathers the private books (only the files the backend names, each checked by its SHA-256: 42 books, 39 MB, on 2026-12-31):
+line gathers the private books (only the files the backend names, each checked by its SHA-256: 47 books, 81 MB, on 2026-12-31):
 
 ```powershell
 python -I tajweed-docs\docs\deployment\pack-books.py

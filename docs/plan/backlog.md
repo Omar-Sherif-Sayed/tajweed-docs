@@ -55,7 +55,7 @@ The milestones are the phases of the plan. «Web» stands for the backend and th
 | 11 | QuranicAudio and Islamic Network as second audio sources ([comparison](../data-sources/second-audio-sources-2026-12-14.md)) | P1-D4 | 2 |
 | 12 | His reading of `design-3-meanings.md` | P0-16 | 3 |
 | 13 | The lessons beside the dictionary ([what was found](../data-sources/dictionary-lessons-hosting-2026-12-25.md)) · the voice of the screen reader ([plan](read-aloud-plan.md) §8) | — | 3 |
-| 14 | [An explanation under every hadith](hadith-explanations-plan.md): the three tables · a subject «الرؤيا» ([why](../sessions/2026-12-31-remembrance-explanations.md)) · what the first version of [the television](tv-plan.md) holds | P7-B3, P1-B12, TV-01 | 2 |
+| 14 | A subject «الرؤيا» ([why](../sessions/2026-12-31-remembrance-explanations.md)) · what the first version of [the television](tv-plan.md) holds | P1-B12, TV-01 | 2 |
 
 ---
 
@@ -173,7 +173,7 @@ al-Tabarani and «الطب النبوي» (2026-12-26 – 29) · the misbaha (20
 | --- | --- | --- | --- |
 | P7-B2 | Dorar: the rulings, and with it F49 and F50 | 2 | ⏸ Dorar's key (asked 2026-11-20) |
 | P7-D1 | Musnad Ahmad whole, Ibn Khuzayma, al-Hakim: not whole in sunnah.com's API ([plan](many-books-plan.md) §1) | 3 | ☐ |
-| P7-B3 | An explanation under every hadith of the six books ([plan](hadith-explanations-plan.md)) | 2 | ⏸ his yes to three tables; measured 2026-12-31 |
+| P7-B3 | An explanation under every hadith of the six books ([plan](hadith-explanations-plan.md)) | 2 | ◐ al-Bukhari 96%, Muslim 86%, and HadeethEnc's in all of them ✔ 2026-12-31 ([session](../sessions/2026-12-31-hadith-explanations.md)); ☐ at-Tirmidhi, Abu Dawud, Ibn Majah, an-Nasa'i, then a second one beside each |
 | P7-A, P7-I | The phones | 2 · 3 | ☐ |
 
 **Done on the backend and the web:** HadeethEnc (2026-11-26) · sunnah.com's collections (2026-12-07, the six books whole 2026-12-26) · al-Muwatta

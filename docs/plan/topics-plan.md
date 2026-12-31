@@ -74,6 +74,9 @@ Checked: all 59 stations open and hold texts, nothing moves sideways at 320 px, 
 - **The number in a key** (2026-12-31, [session](../sessions/2026-12-31-tashrih-human-medicine.md)): for «سنن الدارمي» and the «الموطأ» the second number is `hadith_section.number_in_book`,
   not `position`. Six keys had it wrong; every key of the two books is compared by the title of its chapter.
 
+- **An ayah without a mark** (2026-12-31, [session](../sessions/2026-12-31-jami-ulum-heart.md)): the openings of al-Bukhari's chapters quote ayahs that the source does not mark, so nothing
+  finds them. They are searched for by letters in every chapter of a new subject and listed in the station's `quoted`.
+
 ## 6. Every subject the sources can cover (74 in 11 groups)
 
 The number is that of the texts found by the names of the chapters and subjects, **raw, before any review**
@@ -93,7 +96,7 @@ The number is that of the texts found by the names of the chapters and subjects,
 | السيرة والتاريخ | السيرة النبوية 1905 · الهجرة والغزوات 645 · الشمائل 60 · الصحابة 898 · آل البيت وأمهات المؤمنين 195 · مكة والمدينة والأقصى 440 |
 | العلم والحياة | العلم 541 · الطب والرقية 298 · الأيام والشهور المباركة 172 · الدعوة والنصيحة 116 |
 
-✔ Added 2026-12-31: «خلق الإنسان» and «الطب والمرض» ([session](../sessions/2026-12-31-tashrih-human-medicine.md)).
+✔ Added 2026-12-31: «خلق الإنسان» and «الطب والمرض» ([session](../sessions/2026-12-31-tashrih-human-medicine.md)); «الإخلاص والنية», «التوبة والاستغفار», «الزهد والدنيا» and «حسن الخلق» ([session](../sessions/2026-12-31-jami-ulum-heart.md)).
 
 **Thin today, waiting for books:** التوكل واليقين, محبة الله ورسوله, الجار, الكسب والرزق.
 

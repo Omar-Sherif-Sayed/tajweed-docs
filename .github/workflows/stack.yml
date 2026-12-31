@@ -91,6 +91,10 @@ jobs:
           [ "$(cd docs/deployment/stack && docker compose exec -T backend cat /private-books/probe.txt)" = book ] || fail 'the folder of the private books'
           [ "$(curl -s -o /dev/null -w '%{http_code}' "$API/actuator/health")" = 404 ] || fail 'the health check is public'
           curl -sI "$SITE/ar" | grep -qi '^x-content-type-options: nosniff' || fail 'the security headers'
+          curl -s -D - -o /dev/null "$SITE/ar" | grep -qi "^content-security-policy: .*script-src 'self' 'sha256-.*connect-src 'self' $API" || fail 'the policy of the scripts'
+          [ "$(curl -s -o /dev/null -w '%{http_code}' "$SITE/ar/quran/999")" = 404 ] || fail 'a page that does not exist'
+          curl -sf "$SITE/robots.txt" | grep -q "^Sitemap: $SITE/sitemap.xml" || fail 'robots.txt'
+          curl -sf "$SITE/sitemap.xml" | grep -q "<loc>$SITE/ar/quran/114</loc>" || fail 'sitemap.xml'
           curl -sf -H "Origin: $SITE" -D - -o /dev/null "$API/v1/surahs" | grep -qi "^access-control-allow-origin: $SITE" || fail 'CORS'
           for port in 5432 8080 4000; do ! nc -z 127.0.0.1 $port || fail "port $port is open to the outside"; done
 

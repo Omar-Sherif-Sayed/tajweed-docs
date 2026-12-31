@@ -4,6 +4,8 @@
 online.** ☐ To settle first, by the author: a trial of the web now, or one complete first release (his decision of
 2026-11-20, [`release-and-risks.md`](../plan/release-and-risks.md) §15).
 
+**Who keeps it going without the author, and what it costs for years:** [the continuity plan](continuity-plan.md) (`RT-10`).
+
 ## 1. What runs on the server
 
 One small server with Docker, and four containers ([`stack/compose.yaml`](stack/compose.yaml)). Only Caddy can be reached from outside.

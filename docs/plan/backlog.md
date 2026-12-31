@@ -43,7 +43,7 @@ The milestones are the phases of the plan. «Web» stands for the backend and th
 | # | What | Task | Priority |
 | --- | --- | --- | --- |
 | 1 | A trial of the web online now, or one complete release | RT-01 | 1 |
-| 2 | The domain and the server: which, and the payment | RT-01, RT-02 | 1 |
+| 2 | The domain and the server: which, and the payment · the two people, the GitHub organisation, the light copy: [the seven decisions](../deployment/continuity-plan.md#8-the-authors-decisions) | RT-01, RT-02, RT-10 | 1 |
 | 3 | A student of knowledge to read the religious content before the public release (`AGENTS.md` §6.6) | RT-12 | 1 |
 | 4 | The rights still open: the tashkeel of the dictionary (R13), a question to the author of the Quranic roots (R14) | RT-11 | 1 |
 | 5 | His look at the last screens of Design 7 (group 10C), the seek bar, the mushaf's size and the dictionary | P0-11, P1 | 1 |
@@ -66,7 +66,12 @@ The milestones are the phases of the plan. «Web» stands for the backend and th
 | RT-02 | The domain | 1 | ⏸ the author |
 | RT-03 | The stack tested and its images published, then the first deployment | 1 | ◐ the whole server tried with the real texts ✔ 2026-12-31 ([record](../sessions/2026-12-31-server-fixes.md)); ☐ the images published; ⏸ RT-01, RT-02 |
 | RT-04 | The privacy policy and the sources pages on the domain | 1 | ◐ both pages are on the web; ⏸ the host's name and the date in the policy |
-| RT-10 | The product goes on without the author: who holds the keys, payment for years, copies in several places, a guide for whoever continues | 1 | ◐ the first findings given to the author 2026-12-30; ☐ the detailed plan with its costs, his decisions |
+| RT-10 | The product goes on without the author: who holds the keys, payment for years, copies in several places, a guide for whoever continues | 1 | ◐ [the plan and its costs](../deployment/continuity-plan.md) ✔ 2026-12-31; ⏸ his decisions (its §8) |
+| RT-15 | The server looks after itself: limits on the logs (without them they fill the disk), automatic updates, an encrypted copy outside the server | 1 | ☐ needs nothing; his yes to begin |
+| RT-16 | The GitHub organisation with two owners, before the first images are published | 1 | ⏸ the author |
+| RT-17 | One switch that removes the Quran Foundation's content everywhere if the access ends (backend) | 2 | ☐ his yes |
+| RT-18 | The light copy of the Quran text on GitHub's free pages: the study | 2 | ⏸ the author |
+| RT-19 | The guide for whoever continues, the empty private sheet, the rehearsal by the second person | 1 | ☐ after the server is up |
 | RT-11 | The rights that must be closed before the public release: R13, R14, `arabic_seraj` (a question to IslamHouse) | 1 | ⏸ the author |
 | RT-12 | A student of knowledge reads the religious content | 1 | ⏸ the author finds him |
 | RT-13 | Someone is told when the site stops (a free uptime service) | 1 | ☐ needs the domain |

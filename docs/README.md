@@ -16,7 +16,7 @@ Rule: no loose files — every document is in `docs/<kind>/` and listed here.
 | [`design/`](design/) | [`README.md`](design/README.md), `tokens.json`, HTML prototypes (`prototypes/`), later screenshots and the link to the Figma file. | HTML reviews — [design 1](design/prototypes/round-1.html), [design 2](design/prototypes/round-2.html), [design 3](design/prototypes/round-3.html); elements in [`design/elements/`](design/elements/) · [design 6 for review](design/prototypes/round-6.html) ([what changed](design/design-6.md)) · [design 7 for review](design/prototypes/round-7.html) |
 | [`handoff/`](handoff/) | [Working agreement and task handoff](handoff/README.md) | [Board](handoff/copy/BOARD.md) |
 | [`memory/`](memory/) | A copy of the agent's memory (the author's rule, 2026-11-20): refreshed by `sync_memory.py` and committed with every commit; private facts removed. | [README](memory/README.md) |
-| `deployment/` | Step-by-step guides: hosting, domain, Google Play, App Store. | release track |
+| [`deployment/`](deployment/README.md) | Step-by-step guides: hosting, domain, Google Play, App Store. [`continuity-plan.md`](deployment/continuity-plan.md) — the product goes on without its author: seven layers, costs, decisions (2026-12-31). | release track |
 | `quality/` | Checklists used across the applications (acceptance runs, iPhone test sessions on the Mac). | from phase 1; [`p1-q1-web-2026-11-29.md`](quality/p1-q1-web-2026-11-29.md) — phase 1 acceptance on the web |
 
 ## Session records — how to write one

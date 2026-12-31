@@ -232,7 +232,7 @@ interface at once. Prototypes: phone 1 of each design (`docs/design/prototypes/r
 
 | Code | Language | Script, direction | Interface font (☐ licence read before use) | Published translation of the meanings — QuranEnc, read 2026-11-18 |
 | --- | --- | --- | --- | --- |
-| ar | العربية — Arabic | Arabic, RTL | IBM Plex Sans Arabic / Noto Kufi Arabic | — (the Quran itself) |
+| ar | العربية — Arabic | Arabic, RTL | Noto Naskh Arabic; the books in Amiri (R25) | — (the Quran itself) |
 | en | English | Latin, LTR | Inter | ☐ several on QuranEnc (e.g. Saheeh International) |
 | ru | Русский — Russian | Cyrillic, LTR | Inter | ☐ Rowwad Translation Center; Abu Adel |
 | es | Español — Spanish | Latin, LTR | Inter | ✔ Muhammad Isa García; Noor International Center |

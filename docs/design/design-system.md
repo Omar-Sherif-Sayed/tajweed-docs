@@ -16,8 +16,8 @@ Section numbers are those of the parent [`AGENTS.md`](../../AGENTS.md), where th
   colour, warm gold as the accent, parchment cream for the reading surface, and deep navy for the night theme.
   The Quran text has one colour (§8.1). Prayer screen backgrounds: Fajr
   indigo-to-rose dawn, Dhuhr clear sky blue, Asr warm amber, Maghrib orange-to-violet sunset, Isha deep navy with stars.
-- **Typography (open licences):** a Quran font matched to the chosen Quran text (§7.2); Arabic interface font IBM Plex
-  Sans Arabic; English interface font Inter.
+- **Typography (open licences):** a Quran font matched to the chosen Quran text (§7.2); Arabic interface font Noto
+  Naskh Arabic, the headings and the books in Amiri (the author, 2026-12-31, R25); English interface font Inter.
 - **Figma:** possible in two ways — through the author's Chrome session, or through the Figma connector (it mostly
   reads designs). Recommendation: first build the screens as interactive HTML prototypes (real Arabic text, real RTL,
   fast to review and change), agree on colours and layout, then produce the Figma file from the agreed design — §18 Q8.

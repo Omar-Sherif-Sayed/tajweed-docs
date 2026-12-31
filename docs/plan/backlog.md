@@ -214,7 +214,7 @@ and al-Darimi (2026-12-27) · the virtues in several books (2026-12-08 – 29).
 | P10-W3 | F33: an ayah shared as a picture | 3 | ⏸ the font's permission (letter 01c) |
 | P10-W12 | The screen read aloud ([plan](read-aloud-plan.md)) | 3 | ⏸ the voice |
 | P10-A9, P10-I9 | F43 widgets, F44 watch, F45 car | 3 | ☐ |
-| P10-W13 | The fonts of the web outside the Quran | 2 | ◐ task 13 of the board: a second prototype by ChatGPT, reviewed by Claude, then his choice |
+| P10-W13 | The fonts of the web outside the Quran | 2 | ✔ 2026-12-31: his choice «نسخ المطابع», Amiri and Noto Naskh Arabic ([session](../sessions/2026-12-31-letters.md)) |
 | TV-01 | The application on televisions ([plan](tv-plan.md)) | 3 | ◐ the repository is made; no code; ⏸ his word on the first version |
 | P10-A, P10-I | The phones: everything above | 2 · 3 | ☐ |
 

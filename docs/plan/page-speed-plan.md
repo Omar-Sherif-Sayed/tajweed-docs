@@ -1,7 +1,7 @@
 # The pages when many visitors come at once (`RT-20`) — measured, and a plan
 
-2026-12-31, Claude, «review and production». The author: «تمام أبدأ قياس سرعة الصفحات». **Nothing is changed yet**: what follows was
-tried in a copy apart. The work waits for his yes.
+2026-12-31, Claude, «review and production». The author: «تمام أبدأ قياس سرعة الصفحات». What follows was tried
+in a copy apart. **Steps 1, 2 and 4 are done** the same day, with his yes ([record](../sessions/2026-12-31-ready-pages.md)); step 3 waits.
 
 ## What was measured
 

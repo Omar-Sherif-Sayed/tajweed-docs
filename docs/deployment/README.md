@@ -19,7 +19,8 @@ One small server with Docker, and four containers ([`stack/compose.yaml`](stack/
 
 **Recommended: 4 GB of memory, 2 processors, 40 GB of disk, Ubuntu 26.04.** Tried on 2026-12-31 with the real texts: 40 visitors at once, and the
 nightly copy while others browse, took 1.3 GB at most in all the containers. ⚠ The limit is the processor, not the memory: about **3 new pages a second**
-([what was measured](../sessions/2026-12-31-self-running-server.md), `RT-20`). The recitations are not stored: they play
+([what was measured](../sessions/2026-12-31-self-running-server.md)); a page opened in the last ten minutes is kept ready
+since, and is hardly any work ([record](../sessions/2026-12-31-ready-pages.md)). The recitations are not stored: they play
 from their sources. Prices and offers: [the findings of 2026-12-25](../data-sources/dictionary-lessons-hosting-2026-12-25.md), §3.
 
 ## 2. What only the author can do

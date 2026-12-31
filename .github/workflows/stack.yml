@@ -95,6 +95,9 @@ jobs:
           [ "$(curl -s -o /dev/null -w '%{http_code}' "$SITE/ar/quran/999")" = 404 ] || fail 'a page that does not exist'
           curl -sf "$SITE/robots.txt" | grep -q "^Sitemap: $SITE/sitemap.xml" || fail 'robots.txt'
           curl -sf "$SITE/sitemap.xml" | grep -q "<loc>$SITE/ar/quran/114</loc>" || fail 'sitemap.xml'
+          age() { curl -s -D - -o /dev/null "$SITE$1" | grep -i '^age:'; }
+          age /ar/quran/1 > /dev/null || fail 'a page is not kept ready'
+          ! age '/ar/hadith?q=x' || fail 'the words of a visitor are kept'
           curl -sf -H "Origin: $SITE" -D - -o /dev/null "$API/v1/surahs" | grep -qi "^access-control-allow-origin: $SITE" || fail 'CORS'
           for port in 5432 8080 4000; do ! nc -z 127.0.0.1 $port || fail "port $port is open to the outside"; done
 

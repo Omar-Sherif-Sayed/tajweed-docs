@@ -63,7 +63,7 @@ switch yet that removes the Quran Foundation's content everywhere in one step (`
 **Is 4 GB enough?** What was measured says yes: with nobody visiting the backend holds 650 MB, the web 64, Caddy 15; PostgreSQL's 1.4 GB is almost all
 the system's cache of files, given back when it is asked for (its own memory, read on 2026-12-31: about 0.2 GB). So about 1 GB of 4 is really held.
 ✔ Proved the same day with the real texts: 1.3 GB at most, with 40 visitors at once, and with the nightly copy while others browse ([record](../sessions/2026-12-31-self-running-server.md)). The processor is
-the limit, about 3 new pages a second; the web is one process, so more processors alone would not change that much (`RT-20`).
+the limit, about 3 new pages a second; the web is one process, so more processors alone would not change that much. Since the same day a page is kept ready for ten minutes and given to everyone ([record](../sessions/2026-12-31-ready-pages.md)), so this holds only for a page nobody opened lately.
 
 **Oracle's free server, in its own words:** «unlimited period of time», yet an account left idle for 30 days or more may be suspended or ended; no support; no prepaid
 card ([FAQ](https://www.oracle.com/cloud/free/faq/)). A server that looks idle for 7 days (processor, network **and** memory all under 20%) may be taken back; and there may be no room to create one. In June 2026 the free

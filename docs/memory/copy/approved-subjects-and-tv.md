@@ -5,7 +5,7 @@ metadata:
   type: project
 ---
 
-On 2026-12-31 he approved eight subjects I proposed for «أبواب العلم». All are built (2027-01-01), zakat, the hajj, food, sleep and travel each a subject of its own. The next subjects need a new proposal, or his standing word to add what fits. «الرؤيا» (dreams, from the books of hadith) still waits for his word. The chapters on nabidh stand in no subject, since he wants nothing that may encourage wine.
+On 2026-12-31 he approved eight subjects I proposed for «أبواب العلم». All are built (2027-01-01), zakat, the hajj, food, sleep and travel each a subject of its own. He then said «كمّل» to new subjects beginning with purity; purity, Friday and the Eids, and night prayer followed the same day (his standing word: add what fits, without waiting). Read a new subject's hadiths against its titles, not the titles alone. «الرؤيا» (dreams, from the books of hadith) still waits for his word. The chapters on nabidh stand in no subject, since he wants nothing that may encourage wine.
 
 Televisions: he asked for a new repository `tajweed-tv`; it is on GitHub since 2026-12-31 (made in his signed-in Chrome: I can create repositories, never hand that to him). His own television is a TCL of about 2024 on Google's Android, so Google TV comes first. What the first version holds still waits for his word; no code before it.
 

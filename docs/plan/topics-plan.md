@@ -29,7 +29,7 @@ another meaning, and some collections repeat others.
 - **Where the scholars differ** (added with prayer, 2026-12-29), the chapters of every view are listed: look for the titles «من رأى», «من كره»,
   «الرخصة في», «ترك ذلك» in every book before a subject is finished. A list with one side only would say which is right.
 - **The ayahs' marks are checked** (added with the heavens, 2026-12-29): sunnah.com's numbers are sometimes wrong. `tools/check-topic-marks.py` of
-  the backend is run after every new subject, and what it finds goes into `marks` of `topics.json`.
+  the backend is run after every new subject, and what it finds goes into `marks` of `topics.json`. With `--twins` it lists the marks whose words stand in another ayah too; these are read by eye ([session](../sessions/2027-01-01-purity-friday-night.md)).
 - **Quran:** the ayahs the scholars quote in the chapters of the subject, and a second shelf from the tafsir
   (§7; no usable printed index was found). Places of a word are shown apart, called what they are: places of the word.
 - **Order inside a subject:** Quran · hadith · the Caliphs · the other Companions · their followers · the scholars by year of death.

@@ -109,7 +109,7 @@ weak packages of the web ([record](../sessions/2026-12-31-server-fixes.md)).
 | Task | What | Priority | Status |
 | --- | --- | --- | --- |
 | P1-Q1 | Eight checks by hand ([the web's](../quality/p1-q1-web-2026-11-29.md)) | 1 | ◐ 1, 3, 6, 8 ✔; 2 ⏸ the author; ☐ 4 (the network off for two minutes) and 5 (a source blocked) by hand; 7 is Android's |
-| P1-B11 | F34: «أسباب النزول», beside the meanings of the words | 2 | ✔ 2027-01-02: al-Suyuti and al-Wahidi, 914 ayahs ([session](../sessions/2027-01-02-subjects-causes-books.md)) |
+| P1-B11 | F34: «أسباب النزول», beside the meanings of the words | 2 | ✔ 2027-01-02: al-Suyuti and al-Wahidi, 912 ayahs; six reports hidden (R27) ([session](../sessions/2027-01-02-subjects-causes-books.md)) |
 | P1-W12 | F28: listening offline | 2 | ⏸ the permission of each source |
 | P1-D3 | The common spellings of the surahs' names, from a named source | 3 | ☐ |
 | P1-B9 | The seek bar for EveryAyah's files too | 3 | ☐ |

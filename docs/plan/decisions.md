@@ -62,6 +62,7 @@ explicit yes** (it is public); R3 (permanent) and R10 (public) need the author's
 | R24 | Do disputed or harsh passages enter a subject of «أبواب العلم»? | ✔ **The author, 2026-12-31: no.** The penalties, greeting non-Muslims and the like stay inside their books, which stay whole; a subject takes one only if a context needs it later. [The session](../sessions/2026-12-31-remembrance-explanations.md). The first exception, by his word the same day: the chapters on insulting the Companions, a station of «حفظ اللسان» ([session](../sessions/2026-12-31-hadith-explanations.md)). |
 | R25 | The letters outside the Quran | ✔ **The author, 2026-12-31:** headings and books in Amiri, the interface in Noto Naskh Arabic; the ayahs keep their font. [The session](../sessions/2026-12-31-letters.md). |
 | R26 | The domain | ✔ **The author, 2027-01-01: `tajweedforall.org`**, and `tajweedforall.com` leading to it: easy to read, to remember and to write. Both bought for one year at Cloudflare; the product keeps its name |
+| R27 | Which reports are not shown beside an ayah in «أسباب النزول»? | ✔ **The author, 2027-01-02: six stay hidden** — «موافق على رأيك»: the gharaniq (22:52, 17:73), Talha and the mothers of the believers (33:53), the parents of the Prophet ﷺ (2:119, 9:113), Adam and «عبد الحارث» (7:189), Tha'laba ibn Hatib (9:75), and the shirt (17:29). Each was explained to him with what the scholars say. They stay in the two books, whole as printed, and in the tafsirs |
 
 ### 18.3 Original questions (2026-11-16, kept for reference)
 

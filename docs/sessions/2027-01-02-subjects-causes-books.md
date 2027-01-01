@@ -31,10 +31,10 @@ In the sheet of an ayah, a button opens what two books say, each apart, with the
 | al-Wahidi (d. 468) «أسباب نزول القرآن» | `ASBAB_WAHIDI` | Whole: 86 chapters, 1,499 texts |
 | al-Suyuti (d. 911) «لباب النقول في أسباب النزول» | `LUBAB_SUYUTI` | Whole: 103 chapters, 993 texts |
 
-- 914 ayahs have a cause: 732 from al-Suyuti, 599 from al-Wahidi. The list (`revelation-causes.json`) holds places only, no text.
+- 912 ayahs have a cause: 730 from al-Suyuti, 598 from al-Wahidi. The list (`revelation-causes.json`) holds places only, no text.
 - Al-Suyuti comes first beside the ayah: he says how strong a narration is, and al-Wahidi often does not.
 - About 150 slips of al-Suyuti's print were corrected by Ibn Kathir, al-Tabari and Ibn Hisham, each written in the file.
-- **Held back from beside the ayah until the author decides**; they stay in the books, as printed: the story of the gharaniq (22:52, 17:73), what is told of Talha (33:53), the parents of the Prophet ﷺ (2:119, 9:113), Adam and the name «عبد الحارث» (7:189), Tha'laba ibn Hatib in al-Wahidi (9:75), and a report without a chain (17:29).
+- **Hidden beside the ayah, the author's decision (R27)**; they stay in the books, as printed: the story of the gharaniq (22:52, 17:73), what is told of Talha (33:53), the parents of the Prophet ﷺ (2:119, 9:113), Adam and the name «عبد الحارث» (7:189), Tha'laba ibn Hatib (9:75), in both books, and a report without a chain (17:29).
 
 ## The books
 
@@ -52,7 +52,7 @@ In the sheet of an ayah, a button opens what two books say, each apart, with the
 ## Checks
 
 - Backend: 145 unit and 99 integration tests pass. In the long run one unit test on the sound of a recording failed, while the web's tests ran beside it on the same machine; the whole unit run passes again on a quiet machine. Nothing of this change touches it.
-- «أسباب النزول»: each of the 914 ayahs of the list was asked through the API; the answer holds the texts of the list and none of those held back. The editor's own numbers in al-Wahidi's book were compared with the places found: 444 compared, two differ (2:232, 2:240), and there the place found is the right one.
+- «أسباب النزول»: each ayah of the list was asked through the API; the answer holds the texts of the list and none of those hidden. The editor's own numbers in al-Wahidi's book were compared with the places found: 444 compared, two differ (2:232, 2:240), and there the place found is the right one.
 - «مدارج السالكين» and «شعب الإيمان»: the written book was compared with the downloaded file letter by letter, by a script that does not read the builder. Every difference is a chapter's name, a reference, or a correction that the file writes down.
 - Web: types, lint, 239 unit tests, 133 page tests. The thirteen subjects, the causes under 2:158 and the three books were opened; eight pages were looked at, one in Japanese.
 - Not proved: no student of knowledge has read the subjects, the causes or the books. «مدارج السالكين», «شعب الإيمان» and the new lives were compared with other printings, **not read from their first word to their last**; the two books of causes were.

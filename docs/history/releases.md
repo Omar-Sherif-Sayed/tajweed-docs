@@ -64,6 +64,7 @@ database means another structure, and a copy made since then does not fit the co
 
 | In | Change | Backend | Web | Database |
 | --- | --- | --- | --- | --- |
+| backend | Six reports are not shown beside an ayah: the last of them, in al-Suyuti's book, is hidden too | **[`1cb29f2`](https://github.com/tajweedforall/tajweed-backend/commit/1cb29f23b03bb340856e229d3277fa2945d4cf34)** | [`7ec6ba3`](https://github.com/tajweedforall/tajweed-frontend/commit/7ec6ba329b752659e13b386693654b8971fc42f1) | 1.12.0 |
 | web | «مدارج السالكين» and «شعب الإيمان» are in the library, and the Companions' page leads to Ibn Hajar's lives | [`9167a69`](https://github.com/tajweedforall/tajweed-backend/commit/9167a690b0e80c4e2f4f201dcd8112254eaf6a2a) | **[`7ec6ba3`](https://github.com/tajweedforall/tajweed-frontend/commit/7ec6ba329b752659e13b386693654b8971fc42f1)** | 1.12.0 |
 | backend | Two large books, and the people of Badr in Ibn Hajar's lives | **[`9167a69`](https://github.com/tajweedforall/tajweed-backend/commit/9167a690b0e80c4e2f4f201dcd8112254eaf6a2a)** | [`fc15915`](https://github.com/tajweedforall/tajweed-frontend/commit/fc15915c0c26681c55ce6f28245151386a794b23) | 1.12.0 |
 | web | Why an ayah was revealed stands under it, each book apart; the two books are on a shelf of the library | [`ccb4d8c`](https://github.com/tajweedforall/tajweed-backend/commit/ccb4d8ccfb3436480ed1103a5cd02eb0b2ae861c) | **[`fc15915`](https://github.com/tajweedforall/tajweed-frontend/commit/fc15915c0c26681c55ce6f28245151386a794b23)** | 1.12.0 |

@@ -64,6 +64,7 @@ database means another structure, and a copy made since then does not fit the co
 
 | In | Change | Backend | Web | Database |
 | --- | --- | --- | --- | --- |
+| backend | The lists of hadith, subjects and books count once for all their lines: three to five times faster (RT-20) | **[`1199993`](https://github.com/tajweedforall/tajweed-backend/commit/119999373121fd6b9b4a263da871ddac0f3f97a0)** | [`c282ecd`](https://github.com/tajweedforall/tajweed-frontend/commit/c282ecd9d34c7c2c9dc9ec3491e14270abca0132) | 1.12.0 |
 | backend | The links point to the organisation tajweedforall (RT-16) | **[`6d92a75`](https://github.com/tajweedforall/tajweed-backend/commit/6d92a7515fa864ef50ed5f07af6249615408a5e3)** | [`c282ecd`](https://github.com/tajweedforall/tajweed-frontend/commit/c282ecd9d34c7c2c9dc9ec3491e14270abca0132) | 1.12.0 |
 | web | The links and the report of a mistake point to the organisation tajweedforall (RT-16) | [`92851b4`](https://github.com/tajweedforall/tajweed-backend/commit/92851b4ba8a38fea103821746ef436298aaaa2f7) | **[`c282ecd`](https://github.com/tajweedforall/tajweed-frontend/commit/c282ecd9d34c7c2c9dc9ec3491e14270abca0132)** | 1.12.0 |
 | backend | The books' tables are named after what they hold, /v1/books, and one last squash of Flyway: 34 migrations are 19 (RT-21, A1, A2) | **[`92851b4`](https://github.com/tajweedforall/tajweed-backend/commit/92851b4ba8a38fea103821746ef436298aaaa2f7)** | [`c46b211`](https://github.com/tajweedforall/tajweed-frontend/commit/c46b2114437019a37c3bcfa00da3a06d5806b29a) | 1.12.0 |

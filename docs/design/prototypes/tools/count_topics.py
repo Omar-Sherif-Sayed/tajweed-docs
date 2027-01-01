@@ -14,7 +14,7 @@ bk=q("select json_agg(x) from (select col.name c, trim(bt.name) t, array_agg(h.p
 ch=q("""select json_agg(x) from (
  select 's' k, col.name c, ct.chapter_title t, (select array_agg(h.pk_id) from sunnah_hadith h where h.chapter_id=c.pk_id) h from sunnah_chapter c join sunnah_book b on b.pk_id=c.book_id join sunnah_collection col on col.pk_id=b.collection_id join sunnah_chapter_text ct on ct.chapter_id=c.pk_id and ct.language='ar' where col.name in ('bukhari','muslim','nasai','abudawud','tirmidhi','ibnmajah','adab','riyadussalihin')
  union all select 'o', b.code, c.title, (select array_agg(i.pk_id) from hadith_item i where i.chapter_id=c.pk_id) from hadith_chapter c join hadith_section s on s.pk_id=c.section_id join hadith_book b on b.pk_id=s.book_id
- union all select 'd', b.code, c.title, (select array_agg(i.pk_id) from dua_item i where i.chapter_id=c.pk_id) from dua_chapter c join dua_book b on b.pk_id=c.book_id) x""")
+ union all select 'd', b.code, c.title, (select array_agg(i.pk_id) from book_item i where i.chapter_id=c.pk_id) from book_chapter c join book b on b.pk_id=c.book_id) x""")
 n=lambda t: re.sub('[أإآٱ]','ا',re.sub('<[^>]*>|[\u064B-\u0652\u0670\u0640\u200f\u200e]','',t or '')).strip()
 he={n(x['t']):set(x['h']) for x in he}; B={}
 for x in bk: B[(x['c'],n(x['t']))]=set(x['h'])

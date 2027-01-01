@@ -1,7 +1,7 @@
 # The books' tables named after what they hold, and one last squash of Flyway (A1, A2 of [the review](review-2026-12-31.md))
 
-2027-01-01, Claude, «review and production». **Nothing is changed yet: it waits for the author's yes.** It is done once, before the first deployment and
-before the phones use the API, while the other session stands still. No text, no row, no design and no page's address changes.
+2027-01-01, Claude, «review and production». **✔ Done the same day, with his yes ([record](../sessions/2027-01-01-book-tables.md)).** It was done once, before the first deployment and
+before the phones use the API, while the other session stands still. No text, no row, no design and no page's address changed.
 
 ## 1. The tables (backend, PostgreSQL)
 

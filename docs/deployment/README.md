@@ -60,6 +60,9 @@ scp -r "tajweed-frontend\public\qf-fonts" user@SERVER:/srv/tajweed/
 scp "..\ai-agent-workspace\Tajweed\db-backups\tajweed-<newest>.dump" user@SERVER:/srv/tajweed/
 ```
 
+⚠ The copy must be one made after 2027-01-01 05:00: the earlier ones hold the old names of the tables
+([record](../sessions/2027-01-01-book-tables.md)). A new one is made on the day, when the author says.
+
 Then the copy goes into the empty database and everything starts:
 
 ```bash

@@ -39,7 +39,7 @@ The ayahs quoted in a story or an event are not stored again: they are read from
   (the author, 2026-12-30, [R20](decisions.md)).
 - ✔ The import, the endpoints and their tests; the pages and the guide in the 22 languages; the five parts on the home and in «كل الأقسام».
 - ✔ «تاريخ الخلفاء» for the caliphates (2026-12-30, [session](../sessions/2026-12-30-tarikh-khulafa.md)): 68 of its chapters in seven lives.
-- ☐ «الإصابة» for the other names, a book of biographies for the scholars.
+- ◐ «الإصابة»: 448 of the people of Badr ([2027-01-02](../sessions/2027-01-02-subjects-causes-books.md)); ☐ the other names, a book of biographies for the scholars.
 - ☐ **The scholars of the other sciences (the author, 2026-12-30, twice in one evening): Ibn Sina, al-Khwarizmi, al-Idrisi «وغيرهم كتير … عاوز سيرهم
   بكتبهم ماتنساهمش»** — their lives with their books, in the scholars' part (F51). Medicine, mathematics, astronomy, geography, optics, chemistry, language.
   ✔ **[The lives of 35 of them](../sessions/2026-12-30-sciences-scholars.md)** (2026-12-30; 33 since [the review](../sessions/2026-12-30-sunni-only-review.md)), their own books: ✔ [the first two](../sessions/2026-12-30-khwarizmi-idrisi.md), ☐ [the others](sciences-scholars-plan.md). How, by the same rules:

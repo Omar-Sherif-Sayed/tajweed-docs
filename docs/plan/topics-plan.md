@@ -106,6 +106,8 @@ The number is that of the texts found by the names of the chapters and subjects,
 
 ✔ Added 2027-01-01, fourth time: «التوحيد», «الإيمان والإسلام», «القضاء والقدر», «الاعتصام بالكتاب والسنة», «الملائكة», «الجن والشياطين», «الأنبياء», «القبر والبرزخ», «أشراط الساعة والفتن» ([session](../sessions/2027-01-01-faith-isaba.md)).
 
+✔ Added 2027-01-02: «الأيمان والنذور», «الميراث والوصية», «القضاء والشهادة», «الإجارة والشركة», «الهبة والوقف», «المظالم واللقطة», «الخوف والرجاء والتوكل», «الجار والصحبة», «المرأة», «الدعوة», «الأيام والشهور», «الشمس والقمر والمطر», «الحيوان والطير» ([session](../sessions/2027-01-02-subjects-causes-books.md)).
+
 **Thin today, waiting for books:** التوكل واليقين, محبة الله ورسوله, الجار, الكسب والرزق.
 
 **Left for a qualified reviewer** (AGENTS §6.6, §8.11): the penalties, war and rule, the sects, the disputes between the Companions.

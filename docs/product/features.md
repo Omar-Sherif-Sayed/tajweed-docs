@@ -62,7 +62,7 @@ too long for a store title, the store shows "Tajweed" with the rest as the subti
 | F31 | Khatma and wird | Split the Quran over a chosen number of days; today's portion and the progress; no reminder. |
 | F32 | Personal notes | A private note on any ayah, on the device only. |
 | F33 | Share an ayah | An ayah as an image or text, from the shipped text with its reference (⏸ the font's permission for images). |
-| F34 | Word meanings and asbab al-nuzul | In the ayah actions, only from named books with their rights (§8.13). ✔ Word meanings 2026-12-26 ([plan](../plan/ayah-short-meaning-plan.md)); asbab al-nuzul waits for its book. |
+| F34 | Word meanings and asbab al-nuzul | In the ayah actions, only from named books with their rights (§8.13). ✔ Word meanings 2026-12-26 ([plan](../plan/ayah-short-meaning-plan.md)); ✔ Asbab al-nuzul 2027-01-02: al-Suyuti and al-Wahidi ([session](../sessions/2027-01-02-subjects-causes-books.md)). |
 | F35 | Calendar of Islamic days | Ramadan, the two Eids, the day of Arafah, Ashura, the white days, Mondays and Thursdays — each with its authentic hadith; no reminder. |
 | F36 | The last third of the night | Calculated from Maghrib and Fajr, shown on the prayer screen. |
 | F37 | Prayer and fasting tracker | Private, on the device only. |

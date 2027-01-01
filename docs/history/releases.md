@@ -60,10 +60,21 @@ database means another structure, and a copy made since then does not fit the co
 
 <!-- changes: written by build_releases.py -->
 
+### 2027-01-02
+
+| In | Change | Backend | Web | Database |
+| --- | --- | --- | --- | --- |
+| web | «مدارج السالكين» and «شعب الإيمان» are in the library, and the Companions' page leads to Ibn Hajar's lives | [`9167a69`](https://github.com/tajweedforall/tajweed-backend/commit/9167a690b0e80c4e2f4f201dcd8112254eaf6a2a) | **[`7ec6ba3`](https://github.com/tajweedforall/tajweed-frontend/commit/7ec6ba329b752659e13b386693654b8971fc42f1)** | 1.12.0 |
+| backend | Two large books, and the people of Badr in Ibn Hajar's lives | **[`9167a69`](https://github.com/tajweedforall/tajweed-backend/commit/9167a690b0e80c4e2f4f201dcd8112254eaf6a2a)** | [`fc15915`](https://github.com/tajweedforall/tajweed-frontend/commit/fc15915c0c26681c55ce6f28245151386a794b23) | 1.12.0 |
+| web | Why an ayah was revealed stands under it, each book apart; the two books are on a shelf of the library | [`ccb4d8c`](https://github.com/tajweedforall/tajweed-backend/commit/ccb4d8ccfb3436480ed1103a5cd02eb0b2ae861c) | **[`fc15915`](https://github.com/tajweedforall/tajweed-frontend/commit/fc15915c0c26681c55ce6f28245151386a794b23)** | 1.12.0 |
+| backend | Why an ayah was revealed: the causes of revelation of al-Suyuti and al-Wahidi beside each ayah | **[`ccb4d8c`](https://github.com/tajweedforall/tajweed-backend/commit/ccb4d8ccfb3436480ed1103a5cd02eb0b2ae861c)** | [`fe5350a`](https://github.com/tajweedforall/tajweed-frontend/commit/fe5350ac1ba73e03916e5fd35658300a11b201bf) | 1.12.0 |
+
 ### 2027-01-01
 
 | In | Change | Backend | Web | Database |
 | --- | --- | --- | --- | --- |
+| web | The names of thirteen subjects in 22 languages, sixty-two in all | [`9d0d1a1`](https://github.com/tajweedforall/tajweed-backend/commit/9d0d1a1735960d6b5b20444d213ed983ae613202) | **[`fe5350a`](https://github.com/tajweedforall/tajweed-frontend/commit/fe5350ac1ba73e03916e5fd35658300a11b201bf)** | 1.12.0 |
+| backend | Thirteen subjects, sixty-two in all: oaths, inheritance, judging, hire, gifts, rights, trust in Allah, neighbours, women, calling to Allah, days and months, the sun and the rain, animals | **[`9d0d1a1`](https://github.com/tajweedforall/tajweed-backend/commit/9d0d1a1735960d6b5b20444d213ed983ae613202)** | [`119f54d`](https://github.com/tajweedforall/tajweed-frontend/commit/119f54dbff757804f0bbacb1e505edae042841f5) | 1.12.0 |
 | web | The names of nine subjects and of the group of faith in 22 languages; «الاعتقاد» and «الإصابة» in the library | [`cb3cd03`](https://github.com/tajweedforall/tajweed-backend/commit/cb3cd030a1e1e3b225114271391cf21a90dea25c) | **[`119f54d`](https://github.com/tajweedforall/tajweed-frontend/commit/119f54dbff757804f0bbacb1e505edae042841f5)** | 1.12.0 |
 | backend | Nine subjects, forty-nine in all: faith, the prophets, the grave and the signs of the Hour; al-Bayhaqi's «الاعتقاد» and 75 lives of «الإصابة», each joined to its Companion | **[`cb3cd03`](https://github.com/tajweedforall/tajweed-backend/commit/cb3cd030a1e1e3b225114271391cf21a90dea25c)** | [`cfe2c0b`](https://github.com/tajweedforall/tajweed-frontend/commit/cfe2c0b41d990200a8597d9236dde93239de0188) | 1.12.0 |
 | web | The first five repairs of the design review: the ayah's sheet keeps the keyboard, «Mountains» marks a found word, no code in a hadith's title, «try again» on every page, the location's message only after a refusal; axe looks at every page (RT-23) | [`e7d92a5`](https://github.com/tajweedforall/tajweed-backend/commit/e7d92a56e3614796ab2bc3729fad0ad382193ba4) | **[`cfe2c0b`](https://github.com/tajweedforall/tajweed-frontend/commit/cfe2c0b41d990200a8597d9236dde93239de0188)** | 1.12.0 |

@@ -102,6 +102,8 @@ The number is that of the texts found by the names of the chapters and subjects,
 
 ✔ Added 2027-01-01 as well: «الطهارة والوضوء», «الجمعة والعيدان», «قيام الليل والوتر» ([session](../sessions/2027-01-01-purity-friday-night.md)); «اللباس والزينة», «الزواج والأسرة», «الطلاق والعدة», «العتق وحقوق المملوك» ([session](../sessions/2027-01-01-clothing-family.md)).
 
+✔ Added 2027-01-01, third time: «الأولاد وتربيتهم», «البيوع», «الربا والديون» ([session](../sessions/2027-01-01-children-sales-debts.md)).
+
 **Thin today, waiting for books:** التوكل واليقين, محبة الله ورسوله, الجار, الكسب والرزق.
 
 **Left for a qualified reviewer** (AGENTS §6.6, §8.11): the penalties, war and rule, the sects, the disputes between the Companions.

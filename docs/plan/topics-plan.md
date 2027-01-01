@@ -104,6 +104,8 @@ The number is that of the texts found by the names of the chapters and subjects,
 
 ✔ Added 2027-01-01, third time: «الأولاد وتربيتهم», «البيوع», «الربا والديون» ([session](../sessions/2027-01-01-children-sales-debts.md)).
 
+✔ Added 2027-01-01, fourth time: «التوحيد», «الإيمان والإسلام», «القضاء والقدر», «الاعتصام بالكتاب والسنة», «الملائكة», «الجن والشياطين», «الأنبياء», «القبر والبرزخ», «أشراط الساعة والفتن» ([session](../sessions/2027-01-01-faith-isaba.md)).
+
 **Thin today, waiting for books:** التوكل واليقين, محبة الله ورسوله, الجار, الكسب والرزق.
 
 **Left for a qualified reviewer** (AGENTS §6.6, §8.11): the penalties, war and rule, the sects, the disputes between the Companions.

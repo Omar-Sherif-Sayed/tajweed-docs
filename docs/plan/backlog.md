@@ -185,7 +185,7 @@ and al-Darimi (2026-12-27) · the virtues in several books (2026-12-08 – 29).
 | Task | What | Priority | Status |
 | --- | --- | --- | --- |
 | P8-D1 | The next books, [batch by batch](many-books-plan.md) (§6): C the ayahs and the heart, then E the large ones | 2 | ◐ A, B ✔; ☐ C, E |
-| P1-B12 | F54 «أبواب العلم»: the other subjects ([plan](topics-plan.md)) | 2 | ◐ forty subjects ✔: the eight approved ([session](../sessions/2027-01-01-second-commentaries-subjects.md)), then purity, Friday and the Eids, night prayer ([session](../sessions/2027-01-01-purity-friday-night.md)), then clothing, marriage, divorce and freeing slaves ([session](../sessions/2027-01-01-clothing-family.md)), then children, sales, usury and debts ([session](../sessions/2027-01-01-children-sales-debts.md)); ☐ the others |
+| P1-B12 | F54 «أبواب العلم»: the other subjects ([plan](topics-plan.md)) | 2 | ◐ forty-nine subjects ✔: the eight approved ([session](../sessions/2027-01-01-second-commentaries-subjects.md)), then purity, Friday and the Eids, night prayer ([session](../sessions/2027-01-01-purity-friday-night.md)), then clothing, marriage, divorce and freeing slaves ([session](../sessions/2027-01-01-clothing-family.md)), then children, sales, usury and debts ([session](../sessions/2027-01-01-children-sales-debts.md)), then faith, the prophets, the grave and the signs of the Hour ([session](../sessions/2027-01-01-faith-isaba.md)); ☐ the others |
 | P8-D2 | Two books the author wants: «دلائل الخيرات» (the names of the Prophet ﷺ) and al-Qahtani's ([note](../data-sources/books-requested-2026-12-26.md)) | 3 | ◐ al-Qahtani's duas and ruqyah ✔; ☐ «دلائل الخيرات» |
 | P8-A, P8-I | The phones | 2 · 3 | ☐ |
 
@@ -198,7 +198,7 @@ and al-Darimi (2026-12-27) · the virtues in several books (2026-12-08 – 29).
 | --- | --- | --- | --- |
 | P9-D5 | F51: the scholars of the other sciences with their books ([plan](sciences-scholars-plan.md)) | 2 | ◐ the lives, four books and 84 entries of «معجم البلدان» ✔ (cleaned, no more for now); ⏸ «التيسير» [waits for a scanned copy](../sessions/2026-12-31-taysir-read.md); ☐ **next: the large books**, each read first for its author's sect, wine and indecent words (R22, R23) |
 | Task 12 | al-Nasa'i's «المناقب» | 2 | ⏸ when the author says, by [the six points of the review](../handoff/copy/tasks/task-12-review.md) |
-| P9-D3 | «الإصابة» for the Companions (R12: all of them) | 2 | ☐ batch E |
+| P9-D3 | «الإصابة» for the Companions (R12: all of them) | 2 | ◐ the 73 names shown have their lives (2027-01-01, [session](../sessions/2027-01-01-faith-isaba.md)); ☐ the other Companions |
 | P9-Q1 | A sample of each book compared with its printed edition | 1 | ☐ |
 | P9-A, P9-I | The phones | 2 · 3 | ☐ |
 

@@ -83,6 +83,7 @@ jobs:
         run: |
           fail() { echo "::error::$1"; exit 1; }
           curl -sf "$API/v1/surahs" | jq -e '.data | length == 114' || fail 'the 114 surahs'
+          curl -sf "$API/v1/books" | jq -e '.data.books | length == 3' || fail 'the three books every copy holds'
           curl -sf "$SITE/ar/quran/1" > page.html || fail 'the page of al-Fatihah'
           grep -q 'lang="ar"' page.html || fail 'the page is not Arabic'
           grep -q 'ٱلْحَمْدُ' page.html || fail 'the ayahs are not in the page the server renders'

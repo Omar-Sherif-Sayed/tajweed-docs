@@ -138,7 +138,7 @@ accept · the recovery codes tried · the dates of §2 read again · the sheet r
 | 2 | GitHub: an organisation with two owners, or only a successor | **The organisation, before the first images are published**: the images carry the owner's name in their address, so a later move means changing them. The old links are [redirected](https://docs.github.com/en/repositories/creating-and-managing-repositories/transferring-a-repository). The application's id does not change |
 | 3 | The server | The trial on Oracle's free server; the release on **OVH VPS-1** (4 GB, about 55 USD a year) (the trial under 4 GB passed); VPS-2 only if visitors need it |
 | 4 | How many years are put in afterwards | 5 years (about 273 USD on VPS-1), then one more every year, so that five always remain |
-| 5 | The domain's name and ending | One name for 10 years; `.org` tells people that it is not a business, and costs almost the same. If a visitor might type `.com` by habit, both can be taken: 12 USD more a year |
+| 5 | The domain's name and ending | ✔ **Settled 2027-01-01: `tajweedforall.org` and `.com`**, one year at Cloudflare, renewed alone each year (until 2028-01-01). After the release: the `.org` up to ten years |
 | 6 | The light copy | Yes, studied first |
 | 7 | The iPhone's 99 USD a year for ever | Decided when its phase comes; not needed for the web |
 

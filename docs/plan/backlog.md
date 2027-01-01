@@ -64,7 +64,7 @@ The milestones are the phases of the plan. «Web» stands for the backend and th
 | Task | What | Priority | Status |
 | --- | --- | --- | --- |
 | RT-01 | Hosting | 1 | ◐ [the files and the guide](../deployment/README.md) ✔ 2026-12-26; ⏸ the author: the decision and the server |
-| RT-02 | The domain | 1 | ⏸ the author |
+| RT-02 | The domain: **`tajweedforall.org`**, with `tajweedforall.com` leading to it | 1 | ◐ both bought by the author ✔ 2027-01-01 (Cloudflare, until 2028-01-01); ☐ the addresses to the server, and the `.com` and `www` sent to the `.org` (Caddy), with RT-01; ☐ more years, up to ten, after the release |
 | RT-03 | The stack tested and its images published, then the first deployment | 1 | ◐ the whole server tried with the real texts ✔ 2026-12-31 ([record](../sessions/2026-12-31-server-fixes.md)); ☐ the images published; ⏸ RT-01, RT-02 |
 | RT-04 | The privacy policy and the sources pages on the domain | 1 | ◐ both pages are on the web; ⏸ the host's name and the date in the policy |
 | RT-10 | The product goes on without the author: who holds the keys, payment for years, copies in several places, a guide for whoever continues | 1 | ◐ [the plan and its costs](../deployment/continuity-plan.md) ✔ 2026-12-31; ⏸ his decisions (its §8) |

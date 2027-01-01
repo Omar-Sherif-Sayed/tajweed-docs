@@ -25,8 +25,9 @@ from their sources. Prices and offers: [the findings of 2026-12-25](../data-sour
 
 ## 2. What only the author can do
 
-1. Buy the domain, and rent the server (an account and a payment are his own).
-2. Add two **A** records at the domain's seller, to the server's IPv4 address: the domain itself, and `api.`.
+1. ✔ The domain: `tajweedforall.org` and `tajweedforall.com`, at Cloudflare (2027-01-01). Left: rent the server (an account and a payment are his own).
+2. Add two **A** records at the domain's seller, to the server's IPv4 address: the domain itself, and `api.` (at Cloudflare «DNS only», so that Caddy gets its certificates and sees the
+   visitors' addresses).
    ⚠ **No AAAA record (IPv6)**: Docker would then hide the visitors' addresses, and the limit of requests would count them as one.
 3. Choose the database's password and write the keys on the server, in `.env` only — never in a repository or a chat.
 

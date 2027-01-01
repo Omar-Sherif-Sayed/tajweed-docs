@@ -13,7 +13,7 @@ Section numbers are those of the parent [`AGENTS.md`](../../AGENTS.md), where th
 | # | Topic | Decision / status |
 | --- | --- | --- |
 | Q1 | Name | ✔ **تجويد - القرآن الكريم وعلومه**, short «تجويد» / "Tajweed" (accepted 2026-11-17; ☐ English wording and store check, §2). |
-| Q2 | GitHub | ✔ Public repositories; only the author writes. ✔ Account `Omar-Sherif-Sayed` (2026-11-17). ☐ Creation, push and code licence — R1. |
+| Q2 | GitHub | ✔ Public repositories; only the author writes. ✔ Account `Omar-Sherif-Sayed` (2026-11-17); since 2027-01-01 the organisation `tajweedforall`. ☐ Creation, push and code licence — R1. |
 | Q3 | Fifth repository `tajweed-docs` | ✔ Yes (2026-11-17): the workspace folder itself (§3) — since 2026-11-26 its own folder `tajweed-docs/` beside the other four. Local commit done; GitHub in P0-03. |
 | Q4 | Commits and notes | ✔ The agent commits as Omar Sherif (§1). ☐ Push — R1. ✔ Session records in `docs/sessions/`; raw transcripts stay private in `ai-agent-workspace\Tajweed\` (§3). |
 | Q5 | UI library | ✔ Angular 22 + Angular Material 22 + Tailwind CSS (§4.2). |

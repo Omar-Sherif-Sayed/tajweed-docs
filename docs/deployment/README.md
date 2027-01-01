@@ -34,7 +34,7 @@ from their sources. Prices and offers: [the findings of 2026-12-25](../data-sour
 ## 3. The images
 
 GitHub → `tajweed-docs` → Actions → **stack** → «Run workflow», with `publish` ticked and `api_host` = `api.<the domain>`. It
-builds both images, tests the whole stack, and only then publishes them to `ghcr.io/omar-sherif-sayed/…`, as `latest` and
+builds both images, tests the whole stack, and only then publishes them to `ghcr.io/tajweedforall/…`, as `latest` and
 with the day's tag. The web's image carries the backend's address inside its files: another domain needs another run.
 
 The first time, GitHub keeps the two packages private. Either make them public (they hold only what the public repositories

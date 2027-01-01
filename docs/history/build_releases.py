@@ -21,7 +21,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 DOCS = os.path.normpath(os.path.join(HERE, "..", ".."))
 WORKSPACE = os.path.dirname(DOCS)
 PAGE = os.path.join(HERE, "releases.md")
-GITHUB = "https://github.com/Omar-Sherif-Sayed/"
+GITHUB = "https://github.com/tajweedforall/"
 
 # name in the tables -> (repository on GitHub, folder on this computer)
 REPOSITORIES = {

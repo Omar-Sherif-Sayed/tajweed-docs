@@ -17,7 +17,7 @@ C:\Programming\WorkSpaces\Tajweed - The Noble Quran and Its Sciences\     a plai
   AGENTS.md              for ChatGPT (Codex), which reads the AGENTS.md of the folder it opens: points to
                          tajweed-docs/AGENTS.md and its §1.1 (not in any repository — recreate it if lost)
   .claude\              the workspace's agent settings (launch.json: the design prototypes' local server)
-  tajweed-docs\         the documentation repository  -> github.com/Omar-Sherif-Sayed/tajweed-docs
+  tajweed-docs\         the documentation repository  -> github.com/tajweedforall/tajweed-docs
     AGENTS.md            this file (parent)            README.md      for human readers
     docs\
     README.md            index of all documents
@@ -29,11 +29,11 @@ C:\Programming\WorkSpaces\Tajweed - The Noble Quran and Its Sciences\     a plai
     deployment\          hosting and store guides (release track)
     quality\             acceptance runs, iPhone test sessions
     legal\               the privacy policy (release track)
-  tajweed-backend\       Spring Boot REST API            -> github.com/Omar-Sherif-Sayed/tajweed-backend
-  tajweed-frontend\      Angular web application         -> github.com/Omar-Sherif-Sayed/tajweed-frontend
-  tajweed-android\       Android application             -> github.com/Omar-Sherif-Sayed/tajweed-android
-  tajweed-ios\           iPhone application              -> github.com/Omar-Sherif-Sayed/tajweed-ios
-  tajweed-tv\            Television application            -> github.com/Omar-Sherif-Sayed/tajweed-tv
+  tajweed-backend\       Spring Boot REST API            -> github.com/tajweedforall/tajweed-backend
+  tajweed-frontend\      Angular web application         -> github.com/tajweedforall/tajweed-frontend
+  tajweed-android\       Android application             -> github.com/tajweedforall/tajweed-android
+  tajweed-ios\           iPhone application              -> github.com/tajweedforall/tajweed-ios
+  tajweed-tv\            Television application            -> github.com/tajweedforall/tajweed-tv
 ```
 
 | Repository | Holds | Does not hold |

@@ -37,7 +37,7 @@
 عمر شريف
 مطوّر تطبيق «تجويد»
 https://www.linkedin.com/in/omarsherif21/
-https://github.com/Omar-Sherif-Sayed/tajweed-docs
+https://github.com/tajweedforall/tajweed-docs
 
 ---
 
@@ -56,4 +56,4 @@ With thanks,
 Omar Sherif
 Developer of "Tajweed"
 https://www.linkedin.com/in/omarsherif21/
-https://github.com/Omar-Sherif-Sayed/tajweed-docs
+https://github.com/tajweedforall/tajweed-docs

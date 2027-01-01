@@ -85,6 +85,7 @@ they cannot be undone or are public:
 
 ### P0-03 GitHub repositories ✔ (2026-11-17)
 
+- **Since 2027-01-01 the repositories are in the organisation `tajweedforall`** (RT-16). What follows is the record of 2026-11-17.
 - Account: `Omar-Sherif-Sayed` (read from the author's Chrome session on 2026-11-17; no `tajweed-*` repository
   existed there). The repositories are created in that Chrome session (the Claude in Chrome extension must be
   connected).

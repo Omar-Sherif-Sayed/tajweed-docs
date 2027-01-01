@@ -22,7 +22,7 @@ the permission letters, the designs and the session records. It holds no applica
 | `tajweed-ios` | iPhone application (Swift, SwiftUI) |
 | `tajweed-tv` | Television application (Google TV first); no code yet |
 
-All five repositories are at <https://github.com/Omar-Sherif-Sayed>. The four application repositories hold no code
+All six repositories are at <https://github.com/tajweedforall>. The four application repositories hold no code
 yet.
 
 ## Where to read

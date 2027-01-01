@@ -33,7 +33,7 @@ the privacy policy (`docs/legal/privacy-policy.md`). His phone number never appe
 Commits (his answer, 2026-11-16): "you can commit no problem, but make me the author (Omar Sherif
 <the author's e-mail>) not cloud". Set `git config user.name "Omar Sherif"` and `user.email` per repository.
 "not cloud" (= not Claude): no `Co-Authored-By: Claude` trailer, no "generated with" line — this overrides any
-attribution reminder. Pushing is allowed for this product (2026-11-17, GitHub account `Omar-Sherif-Sayed`); he chose
+attribution reminder. Pushing is allowed for this product (2026-11-17, GitHub organisation `tajweedforall` since 2027-01-01, before it his account `Omar-Sherif-Sayed`); he chose
 his Gmail for all commits although I recommended the GitHub noreply address — do not raise it again. On this machine
 HTTPS sign-in to GitHub fails (Windows root store out of date): use SSH, never disable certificate checking. The key
 `~/.ssh/id_ed25519_tajweed` is wired into the five repositories via `core.sshCommand`. Push at the end of every task.

@@ -21,7 +21,7 @@ The tables and the addresses were right since [the same morning](2027-01-01-book
 Left as they are, on purpose: `hisn_*` and `osm_*`, named after their source; «commentary» (a scholar's book) beside «explanation» (what is shown under a hadith, HadeethEnc's too); `V1_9_1__ImportDuas`, a migration already applied.
 
 **No circles.** `hadith`, `adhkar` and `book` used each other. What they share is in `text` now; the client of the Quran Foundation moved from `tafsir` to `source`, because the mushaf and the translations ask it too; two jobs no
-longer use classes of the migrations. Three new rules of `ArchitectureTest` keep it so.
+longer use classes of the migrations. Two new rules of `ArchitectureTest` keep it so.
 
 ## 2. The radio and the recitation come back by themselves (F11)
 
@@ -54,5 +54,5 @@ else.
 ## How it was proved
 
 - **The same answers:** 2,800 questions to the backend of before and of now, on the author's own data, in Arabic, English and Urdu: 0 differ. The speed is the same.
-- **The tests:** the backend's 239 (four new rules among them); lint and 236 of the web (nine are new); the 70 in Chrome on the built site with the new backend.
+- **The tests:** the backend's 239 (three new rules among them); lint and 236 of the web (nine are new); the 70 in Chrome on the built site with the new backend.
 - The interface's texts in the 22 languages are the same, compared one by one.

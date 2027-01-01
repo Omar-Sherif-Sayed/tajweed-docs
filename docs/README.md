@@ -37,6 +37,7 @@ What the long rows above do not name.
 | [`plan/names-of-allah-plan.md`](plan/names-of-allah-plan.md) | The Names of Allah |
 | [`plan/hadith-explanations-plan.md`](plan/hadith-explanations-plan.md) | An explanation under every hadith |
 | [`design/design-session.md`](design/design-session.md) | The session «design»: its work, rules and tools |
+| [`design/design-review-2027-01.md`](design/design-review-2027-01.md) | The review of every page of the web: 27 findings, measured, with what was repaired |
 | [`design/design-system.md`](design/design-system.md) | The design system and the history of the designs |
 | [`design/design-2-meanings.md`](design/design-2-meanings.md) · [`design-3-meanings.md`](design/design-3-meanings.md) | Why each colour and drawing of designs 2 and 3 was chosen |
 | [`design/design-6-paintings.md`](design/design-6-paintings.md) | The brief of the paintings |

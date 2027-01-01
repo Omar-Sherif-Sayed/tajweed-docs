@@ -80,7 +80,7 @@ The milestones are the phases of the plan. «Web» stands for the backend and th
 | RT-13 | Someone is told when the site stops (a free uptime service), and when a nightly copy or an update fails | 1 | ☐ needs the domain |
 | RT-14 | The day's work before a release: QuranEnc's translations refreshed (IslamHouse's condition), the checks of the guide | 1 | ☐ at every release |
 | RT-22 | [The review of the code](review-2026-12-31.md), parts B and C: what is better but not urgent, and the documents | 2 | ◐ B3, the five pages that said nothing when an answer did not come ✔ 2027-01-01 ([record](../sessions/2027-01-01-load-errors.md)); B1, B2, C1 – C3: one name for one thing, no circles, the SQL in one place, shorter guides ✔ the same day ([record](../sessions/2027-01-01-one-name-and-radio.md)); B4 – B7 ☐ when each part is next touched |
-| RT-23 | The review of the design, page by page, before going online, by the session «design» ([its guide](../design/design-session.md)) | 1 | ☐ the author opens the session |
+| RT-23 | The review of the design, page by page, before going online, by the session «design» ([its guide](../design/design-session.md)) | 1 | ◐ [reviewed](../design/design-review-2027-01.md) ✔ 2027-01-01, 27 findings; 1, 3, 4, 6, 10 repaired ([record](../sessions/2027-01-01-design-first-five.md)); ⏸ the author chooses among the others |
 | RT-05 | Google Play: the account, 12 testers for 14 days, the declarations | 2 | ☐ after Android |
 | RT-06 | App Store: the programme, TestFlight, the review | 3 | ☐ after iPhone; needs a Mac |
 | RT-07 | The store pages in the languages | 2 | ☐ |

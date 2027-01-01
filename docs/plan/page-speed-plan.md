@@ -1,7 +1,7 @@
 # The pages when many visitors come at once (`RT-20`) — measured, and a plan
 
 2026-12-31, Claude, «review and production». The author: «تمام أبدأ قياس سرعة الصفحات». What follows was tried
-in a copy apart. **Steps 1, 2 and 4 are done** the same day, with his yes ([record](../sessions/2026-12-31-ready-pages.md)); step 3 on 2027-01-01 ([record](../sessions/2027-01-01-three-lists.md)). **Step 5 waits for him.**
+in a copy apart. **Steps 1, 2 and 4 are done** the same day, with his yes ([record](../sessions/2026-12-31-ready-pages.md)); step 3 on 2027-01-01 ([record](../sessions/2027-01-01-three-lists.md)). Step 5 the same day ([record](../sessions/2027-01-01-lighter-pages.md)).
 
 ## What was measured
 
@@ -36,7 +36,7 @@ gave about 3 pages a second before. It is measured again there, or within the sa
 | 2 | The ready copies, with the rules below | web: `src/server/page-store.ts` (new), `server.ts` |
 | 3 | The three slow lists of the backend: find why, then repair | backend: hadith, topics, duas; after agreeing with the other session, which works there |
 | 4 | Tests of each rule; the same measure within the server's limits, before and after | web, `stack.yml` |
-| 5 | Proposed 2027-01-01: a page asks for the books of its own section only (`GET /v1/books?kind=DUA`), not for the index of all 46. The page of the duas weighs 918 KB, about 750 KB of it the other sections' books | backend: one optional question; web: six pages |
+| 5 | Added 2027-01-01: a page asks for the books of its own section only (`GET /v1/books?kind=DUA`), not for the index of all 46. The page of the duas weighs 918 KB, about 750 KB of it the other sections' books | backend: one optional question; web: six pages |
 
 No table, no text and no design changes.
 

@@ -79,7 +79,7 @@ The milestones are the phases of the plan. «Web» stands for the backend and th
 | RT-12 | A student of knowledge reads the religious content | 1 | ⏸ the author finds him |
 | RT-13 | Someone is told when the site stops (a free uptime service), and when a nightly copy or an update fails | 1 | ☐ needs the domain |
 | RT-14 | The day's work before a release: QuranEnc's translations refreshed (IslamHouse's condition), the checks of the guide | 1 | ☐ at every release |
-| RT-22 | [The review of the code](review-2026-12-31.md), parts B and C: what is better but not urgent, and the documents | 2 | ☐ his yes |
+| RT-22 | [The review of the code](review-2026-12-31.md), parts B and C: what is better but not urgent, and the documents | 2 | ◐ B3, the five pages that said nothing when an answer did not come ✔ 2027-01-01 ([record](../sessions/2027-01-01-load-errors.md)); the rest ☐ his yes |
 | RT-05 | Google Play: the account, 12 testers for 14 days, the declarations | 2 | ☐ after Android |
 | RT-06 | App Store: the programme, TestFlight, the review | 3 | ☐ after iPhone; needs a Mac |
 | RT-07 | The store pages in the languages | 2 | ☐ |

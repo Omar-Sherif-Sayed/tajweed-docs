@@ -64,6 +64,7 @@ database means another structure, and a copy made since then does not fit the co
 
 | In | Change | Backend | Web | Database |
 | --- | --- | --- | --- | --- |
+| web | Five pages say when an answer did not come, with «try again»: home, memorisation, blessed days, kids, notes (RT-22, B3) | [`6f67d01`](https://github.com/tajweedforall/tajweed-backend/commit/6f67d01469ce1eaa57e3f12071243d5f2c48c340) | **[`604109d`](https://github.com/tajweedforall/tajweed-frontend/commit/604109dd194c6c3dbb64d44a5ce0fb5c5f60c153)** | 1.12.0 |
 | web | Each section of books asks for its own books only: its page travels about three to six times lighter (RT-20) | [`6f67d01`](https://github.com/tajweedforall/tajweed-backend/commit/6f67d01469ce1eaa57e3f12071243d5f2c48c340) | **[`8e7a0cf`](https://github.com/tajweedforall/tajweed-frontend/commit/8e7a0cfb16bd2e23e6af6904885fa6c2ecff0837)** | 1.12.0 |
 | backend | The books of one section alone: GET /v1/books?kind=DUA (RT-20) | **[`6f67d01`](https://github.com/tajweedforall/tajweed-backend/commit/6f67d01469ce1eaa57e3f12071243d5f2c48c340)** | [`c282ecd`](https://github.com/tajweedforall/tajweed-frontend/commit/c282ecd9d34c7c2c9dc9ec3491e14270abca0132) | 1.12.0 |
 | backend | The lists of hadith, subjects and books count once for all their lines: three to five times faster (RT-20) | **[`1199993`](https://github.com/tajweedforall/tajweed-backend/commit/119999373121fd6b9b4a263da871ddac0f3f97a0)** | [`c282ecd`](https://github.com/tajweedforall/tajweed-frontend/commit/c282ecd9d34c7c2c9dc9ec3491e14270abca0132) | 1.12.0 |

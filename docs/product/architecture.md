@@ -50,8 +50,8 @@ that concerns more than one application is written here.
 
 - **`tajweed-docs` is the fifth repository** (decided 2026-11-17, the author asked for a repository for the plan, the
   designs and everything that is not part of a running application). Until 2026-11-26 it was the workspace folder
-  itself, with the four application repositories cloned inside it; **since 2026-11-26 (the author) the five
-  repositories sit side by side in the workspace folder**, each in its own folder. The workspace folder's `CLAUDE.md`
+  itself, with the four application repositories cloned inside it; **since 2026-11-26 (the author) the
+  repositories (six since 2026-12-31, with `tajweed-tv`) sit side by side in the workspace folder**, each in its own folder. The workspace folder's `CLAUDE.md`
   (one line, `@tajweed-docs/AGENTS.md`) makes every agent that opens the workspace read this file. In this repository's
   documents, a path such as `tajweed-backend/docs/…` is relative to the workspace folder. The folder is named
   `Tajweed - The Noble Quran and Its Sciences` (the author's choice, 2026-11-17). ⚠ The name contains spaces: every
@@ -208,13 +208,13 @@ docs/                api/ (OpenAPI), data-sources/, permissions/, deployment/, q
 | `radio` | stations, streams, health checks |
 | `prayer` | calculation-method metadata, muezzins, adhan audio sources |
 | `adhkar` | categories, adhkar, counts, references |
-| `dua` | duas from the Quran (ayah references) and from the Sunnah (verbatim, collection, number, grade), occasions (F23) |
+| `book` | every book of duas, adhkar, ruqyah, virtues, the Names and knowledge; the duas are from the Quran (ayah references) and from the Sunnah (verbatim, collection, number, grade), occasions (F23) |
 | `hadith` | collections, books, chapters, hadiths, grades, reference links; virtues linked to a surah, an ayah or a subject (F29) |
 | `library` | books, volumes, chapters, pages |
 | `prophet` | prophets, their ayah references, hadiths, story chapters with book / volume / page (F20) |
 | `companion` | Companions, groups (the ten, Mothers of the Believers, Badr), hadiths of virtues, life chapters (F21) |
 | `caliph` | the four caliphates, events by year, links to `companion` (F22) |
-| `study` | word meanings and asbab al-nuzul per ayah, with their books (F34) |
+| `meaning` | word meanings and asbab al-nuzul per ayah, with their books (F34) |
 | `worship` | the calendar of Islamic days with their hadiths (F35), ruqyah (F38), the Names of Allah with their evidence and explanations by book (F39), the names of the Prophet ﷺ with source, meaning and grade note (F48) |
 | `guide` | the wudu, prayer, Hajj and Umrah guides and the kids lessons (F40, F41), the Zakat rules and their fatwa source (F42) |
 | `dorar` | the client of Dorar's API (all seven encyclopedias): key from the environment, 24-hour cache, 60-per-minute limiter, attribution and link fields kept — the rules of §8.14 (F49, F50 and the Dorar parts of other features) |

@@ -3,7 +3,8 @@
 | | |
 | --- | --- |
 | **To** | فضيلة الشيخ الدكتور أيمن رشدي سويد |
-| **Address** | ☐ **to find**: pages that list his books give his account on X (`x.com/swaid_dr`) and his Facebook page (`facebook.com/Dr.Aymansouid`); neither was verified by us. His publishers: مكتبة ابن الجزري («التجويد المصور») and دار الغوثاني للدراسات القرآنية, Istanbul (`gwthani.com`) |
+| **Address** | The site of «التجويد المصور» gives an address to write to, at the end of [its policies](https://www.tajweedbook.com/ar/policies) (read 2027-01-02). His accounts as pages that list his books give them, not verified by us: `x.com/swaid_dr`, `facebook.com/Dr.Aymansouid`. `gwthani.com`, the old address of دار الغوثاني, is for sale now: not to be used |
+| **The rights, as printed** | «التجويد المصور» and «أطلس التجويد»: kept. His edition of the Jazariyya: free to every Muslim in the 4th print (1427), kept in the 5th (1430). [The pages read](../../sessions/2027-01-02-tajweed-books.md) |
 | **Why** | **F6 tajweed**: the author (2027-01-02) wants his books in the section, beside «التجويد الميسر». They are sold, and no page read says they may be copied: they enter with his written permission only |
 | **Before sending** | The author fills in the field in square brackets, and confirms the address |
 | **Status** | ☐ written 2027-01-02, ready to send |

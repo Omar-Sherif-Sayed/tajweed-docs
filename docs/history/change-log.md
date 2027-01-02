@@ -151,6 +151,7 @@ Section numbers are those of the parent [`AGENTS.md`](../../AGENTS.md), where th
 | 2026-12-24 | 101st update (ChatGPT) · [Task 08](../sessions/2026-12-24-design-7-web.md) brings Design 7 to the web layout, home and grouped directory. The next prayer and countdown use one local timetable, including tomorrow’s Fajr. |
 | 2027-01-01 | 203rd update: the domain is the author's: `tajweedforall.org`, with the `.com` leading to it (`RT-02`, [R26](../plan/decisions.md)). |
 | 2027-01-01 | 207th update (the author: «لو مش هايأثر ممكن تبدأ»): [each section of books asks for its own books only](../sessions/2027-01-01-lighter-pages.md): its page travels about three to six times lighter, and shows the same (`RT-20`, step 5). |
+| 2027-01-02 | 218th update (the author agrees to the first five repairs of the design): [a smaller ✕, and the two places left without «try again»](../sessions/2027-01-01-design-first-five.md). |
 | 2027-01-02 | 217th update: [what the exhibitions of Madinah showed](../plan/madina-exhibitions-plan.md), a proposal to discuss; 101 hadith numbers of their panels checked in our books. |
 | 2027-01-02 | 216th update (the author: «سيبه بره الأبواب»): [the hadith «أبي وأباك في النار» stays out of the subjects](../plan/decisions.md) (R28). |
 | 2027-01-02 | 215th update (the author: «موافق على رأيك أنها تختفي»): [six reports stay hidden beside the ayahs](../plan/decisions.md) (R27), now from both books; «أسباب النزول» stands under 912 ayahs. |

@@ -32,3 +32,12 @@ said its label without what is chosen («القارئ», now «القارئ: م�
   it passes. They found a fault in this work before it was published: when the font of a printed page came after the sheet was opened, its words were drawn anew and the focus had no ayah to go back to. The mushaf now gives it back itself.
 - **Seen**, in `design-review\pictures\after-1\`: the sheet at 390 and 1440, its list open, the title, «try again», the two messages of the mushaf, «Mountains» by day and night, the form before and after a refusal.
 - **Once not explained**: an earlier run of the tests had «503» for the page 604 several times, on the development server. Both copies, the old and the new, answer 503 while the backend refuses or is pressed; a new start gave 200 every time.
+
+## The day after (2027-01-02)
+
+The author saw the five and agreed («موافق عليهم»), with one wish: a smaller closing mark.
+
+- **The ✕ of every window** is 14 px instead of 24, in a button of 44, as large as a finger needs. The focus starts at the title, so no ring and no tooltip stand around the ✕ when a window opens from the keyboard.
+- **Two places finding 6 had missed**: the search of the dictionary still said «لم يُعثر على شيء» when the server did not answer, and the mosques said their own sentence without a button. Both have «حاول مرة أخرى» now; the mosques
+  keep their sentence.
+- Proved by lint, the 239 unit tests, six paths in Chrome and axe on the sheet; seen at 390 px by touch and by keyboard, with the windows of the reciters and of the languages.

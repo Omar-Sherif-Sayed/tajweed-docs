@@ -51,13 +51,13 @@ Proposed: al-Husary's teaching recitation first, and the two مرتل beside it,
 
 | Book | Author, died | Why | Copy |
 | --- | --- | --- | --- |
-| المقدمة الجزرية ⏸ | ابن الجزري 833 | The poem the lessons quote. 120 of 137 half-verses compared: the same letters | one in the corpus |
+| المقدمة الجزرية ✔ | ابن الجزري 833 | The poem the lessons quote. 120 of 137 half-verses compared: the same letters | one in the corpus |
 | تحفة الأطفال ✔ | الجمزوري 1208 | The beginner's poem, quoted by the lessons too | two |
 | التحديد في الإتقان والتجويد ✔ | أبو عمرو الداني 444 | The oldest whole book on the subject that we can hold | one |
 | التمهيد في علم التجويد ✔ | ابن الجزري 833 | The book before his poem | one |
 | المكتفى في الوقف والابتدا ✔ | أبو عمرو الداني 444 | Where to stop, surah by surah: beside the reader rather than the lessons | one |
 
-✔ **Four are in the library since 2027-01-02**, read whole and compared with the printed books; the Jazariyya waits ([record](../sessions/2027-01-02-tajweed-books.md)).
+✔ **The five are in the library since 2027-01-02**, read whole and compared with the printed books; the Jazariyya from the 4th print of Dr Suwaid's edition, R39 ([record](../sessions/2027-01-02-tajweed-books.md)).
 
 Not proposed without a letter, their authors being of our time: «هداية القاري» (المرصفي), «غاية المريد» (عطية قابل نصر). «الرعاية» of Makki is not in the corpus: to look for. Each book is read whole before it enters, and a second copy is looked for.
 

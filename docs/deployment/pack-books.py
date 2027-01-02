@@ -17,23 +17,33 @@ import sys
 
 WORKSPACE = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", ".."))
 CODE = os.path.join(WORKSPACE, "tajweed-backend", "src", "main", "java", "io", "github", "omarsherifsayed", "tajweed", "business")
-READERS = ("dua/scheduler/PrivateBookImport.java", "hadith/scheduler/HadithBookImport.java",
-           "hadith/scheduler/HadithCommentaryImport.java")
+NAMED = re.compile(r'"([\w-]+\.json)"\s*,\s*"([0-9a-f]{64})"')
 PRIVATE = os.path.normpath(os.path.join(WORKSPACE, "..", "ai-agent-workspace", "Tajweed"))
 SOURCE = os.path.join(PRIVATE, "books-openiti")
 TARGET = os.path.join(PRIVATE, "private-books")
 
 
+def readers():
+    """The classes of the backend that name a file with its SHA-256, wherever they stand: a class may move to another module."""
+    for folder, _, names in os.walk(CODE):
+        for name in sorted(names):
+            if name.endswith(".java"):
+                with io.open(os.path.join(folder, name), encoding="utf-8") as f:
+                    code = f.read()
+                if NAMED.search(code):
+                    yield name, code
+
+
 def named_files():
     """The files the backend names, each with its SHA-256; stops when a name stands without a checksum."""
     files = {}
-    for reader in READERS:
-        with io.open(os.path.join(CODE, reader), encoding="utf-8") as f:
-            code = f.read()
-        found = re.findall(r'"([\w-]+\.json)"\s*,\s*"([0-9a-f]{64})"', code)
-        if not found or len(found) != len(re.findall(r'\.json"', code)):
+    for reader, code in readers():
+        found = NAMED.findall(code)
+        if len(found) != len(re.findall(r'\.json"', code)):
             sys.exit("the books of %s could not be read: this script needs a change" % reader)
         files.update(found)
+    if not files:
+        sys.exit("no private book is named in %s: this script needs a change" % CODE)
     return files
 
 

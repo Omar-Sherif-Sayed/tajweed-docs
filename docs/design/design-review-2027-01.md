@@ -70,4 +70,4 @@ change the colours of a page already open, so a painting in them is still the da
 
 ## The order proposed
 
-First 1, 3, 4, 6 and 10: small, and they change no look (✔ 2027-01-01). Then 5, 9, 12, 13, 14 and 16. Then 7, 8, 11 and 20, which change what is seen: a picture of before and after first. 2 and 18 wait for the author.
+First 1, 3, 4, 6 and 10: small, and they change no look (✔ 2027-01-01). Then 5, 9, 12, 13, 14 and 16. Then 7, 8, 11 and 20, which change what is seen: a picture of before and after first. 2 and 18 wait for the author. ✔ 2027-01-02: all are done but 18, which waits for his two facts; 2 was closed by R30 and 26 refused ([the last record](../sessions/2027-01-02-design-third-group.md)).

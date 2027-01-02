@@ -13,15 +13,15 @@ Web `7f0a728`, four commits; 161 page tests and 268 unit tests passed, GitHub's 
 | 24 | The blessed days as the Hijri year has them, those that come back after them, and above the list the nearest day, or days when they fall together, and the nearest yearly one (**his idea**). On the 14th and 15th of the month, in the last ten nights and in the ten of Dhul-Hijjah the page says «today»; before, it jumped to the next time |
 | 27 | The tracker names the month; a surah is named once in the Urdu, Persian and Pashto index; «التكرار × ٣» is said once in the memorisation |
 
-## Asked by him with his approval, built, waiting for his yes
+## Asked by him with that approval, and on the site after «قبل وبعد 8» («موافق», the same day)
 
 - **21, the number of an ayah as on the mushaf**, everywhere outside the printed pages, also after one ayah alone: the subjects, the search, the index, the dictionary, «معاني الكلمات» and «لماذا هذا التصميم» had none. One component, `tj-ayah-number`.
   The ring is our own drawing after the one our mushaf shows. It is a part of the line and not a box: Chrome may break a line before a box, and the number stood alone under its ayah. A part of an ayah that stops before its end has no number.
 - **The six of Shawwal** (from its second day; Muslim 1164, in HadeethEnc's chapter 524) and **the days of cupping**, the 17th, 19th and 21st (Abu Dawud 3861, graded hasan by al-Albani at sunnah.com). The hadiths that name weekdays for cupping are graded weak there, and are left out.
 
-## For his decision
+## Left out, for now
 
-**The birthday of the Prophet ﷺ** is not in the list. What we hold: he was born on a Monday (Muslim 1162, on fasting it), and Ibn Ishaq's words in «سيرة ابن هشام» that it was the twelfth of Rabi al-Awwal. Nothing found in our books of hadith gives the yearly day a virtue or an act of worship.
+**The birthday of the Prophet ﷺ** is not in the list. What we hold: he was born on a Monday (Muslim 1162, on fasting it), and Ibn Ishaq's words in «سيرة ابن هشام» that it was the twelfth of Rabi al-Awwal. Nothing found in our books of hadith gives the yearly day a virtue or an act of worship. He was told so, with the offer to show it with these two sources only; he has not asked for it.
 
 ## ChatGPT
 

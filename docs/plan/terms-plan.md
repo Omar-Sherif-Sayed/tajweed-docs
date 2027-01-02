@@ -1,6 +1,6 @@
 # The encyclopedia of terms: the plan
 
-Written by Claude on 2027-01-02. **Nothing is built or published.** A private sample of 448 terms: `ai-agent-workspace\Tajweed\prototypes\terms.html`.
+Written by Claude on 2027-01-02. **Nothing is built or published.** A private sample of the terms that stand in four of the six books that stay (§3): `ai-agent-workspace\Tajweed\prototypes\terms.html`.
 
 ## 1. What we hold
 The eight dictionaries of terms in the dictionary (F52) have 19,777 entries. Gathered by their heads they are **12,876 terms**; 3,021 stand in two books or more, 936 in four or more, 448 in five or more.
@@ -32,7 +32,11 @@ The authors are Sunnis and the books are known works of reference: R22 was kept 
 
 **What is recommended**
 1. «كشاف» and «دستور العلماء» leave the dictionary now, both whole. Nothing is lost: their files stay in the private folder, and the other fifty dictionaries explain the language.
-2. The 41 entries of the three others are read one by one and shown to him; those like the above are hidden.
+2. The 41 entries of the three others were read one by one, 2027-01-02. **26 say the same things and are to be hidden**, each whole, since words are not cut from a book of this kind (R23):
+   «التعريفات» (8): الحضرات الخمس الإلهية · الروح الأعظم · الشجرة · ظل الإله · فرق الوصف · فرق الجمع · الفيض المقدس · لسان الحق.
+   «التوقيف» (15): الإلهية · الألف · الأوتاد · البيت الحرام · الحضانة · حقيقة الأسماء · الروح الحيواني · الشجرة · الفتح المطلق · فرق الجمع · الفيض المقدس · لسان الحق · المرء · مرآة الحضرتين · واسطة الفيض.
+   «الكليات» (3): الاستطراد · الإيجاد · الفيض.
+   The other 15 are plain definitions, eight of them of the words of the Sufis. **Not proved:** they were found by the words of that school; an entry that says the same in other words was not found this way.
 3. The encyclopedia is made of the six that stay, and **begins with the terms of fiqh, hadith and language**.
 4. A student of knowledge reads the list before the release.
 

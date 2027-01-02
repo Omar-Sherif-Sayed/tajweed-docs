@@ -53,6 +53,7 @@ What the long rows above do not name.
 | [`design/design-6-paintings.md`](design/design-6-paintings.md) | The brief of the paintings |
 | [`data-sources/sources.md`](data-sources/sources.md) | The sources, reciters, muezzins and rights |
 | [`data-sources/books-requested-2026-12-26.md`](data-sources/books-requested-2026-12-26.md) | Two books the author wants, and the dictionary's next steps |
+| [`data-sources/books-compared-2027-01-02.md`](data-sources/books-compared-2027-01-02.md) | The books of four scholars of al-Azhar and of the author's pictures, compared with ours |
 
 ## Session records — how to write one
 

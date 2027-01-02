@@ -76,6 +76,7 @@ explicit yes** (it is public); R3 (permanent) and R10 (public) need the author's
 | R38 | The two dictionaries, the five books, the rights of Dr Suwaid's books? | ✔ **The author, 2027-01-02: «خلي الكتابين»**; «ابدأ في ال 5 كتب» — [four are in the library](../sessions/2027-01-02-tajweed-books.md). ✔ The Jazariyya: R39 |
 | R39 | The Jazariyya: from the 4th print of Dr Suwaid's edition, printed as free to every Muslim? | ✔ **The author, 2027-01-02: «خدها من الرابعة»** — [in the library](../sessions/2027-01-02-tajweed-books.md), his name and the print under it, and the letter to him says so. Nothing else of his enters before his permission |
 | R40 | What is asked of the Egyptian Quran Radio? | **The author, 2027-01-02:** also «كل شيء يخص الشيخ الشعراوي», Muhammad Sayyid Tantawi, Ahmad Omar Hashem and the Grand Imam Ahmad al-Tayyeb, and the recitations of every reciter, those we have too. In [the letter](../permissions/letters/14-maspero-adhan.md). ⏸ Nothing of it enters before a written permission |
+| R41 | The four scholars of al-Azhar among ours, and what is missing of the books in his pictures? | **The author, 2027-01-02.** ✔ The two who were missing are added; [the comparison](../data-sources/books-compared-2027-01-02.md). ⏸ Which of the free ones to add: «الفوائد» and the three short books of al-Layth are proposed first |
 
 ### 18.3 Original questions (2026-11-16, kept for reference)
 

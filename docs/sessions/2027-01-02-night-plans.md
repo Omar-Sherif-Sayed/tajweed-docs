@@ -5,7 +5,7 @@ The author agreed to the order of [the answer to the product review](../plan/pro
 | Work | State |
 | --- | --- |
 | «التجويد الميسر» | Read whole, compared with its print and made into a file of ours: 101,791 letters and signs equal, 943 passages from our own Quran text. [The plan](../plan/tajweed-plan.md) and a private sample that plays. **Not built: his yes first** |
-| The encyclopedia of terms | The eight dictionaries measured: 12,876 terms, 3,021 in two books or more. [The plan](../plan/terms-plan.md), a private sample of 448. ⚠ One entry of «دستور العلماء» is for him to decide |
+| The encyclopedia of terms | The eight dictionaries measured: 12,876 terms, 3,021 in two books or more. [The plan](../plan/terms-plan.md), a private sample of 448. ⚠ **Two books of the dictionary carry what is against the belief of أهل السنة («كشاف», «دستور العلماء»): the plan says where, and he decides** |
 | The tree of the scholars | Task 14 of ChatGPT, approved: 111 sentences, 29 certain pairs, 34 scholars of 169. [The plan](../plan/scholars-tree-plan.md) begins with the readers of the Quran and names the new table |
 | The atlas | [The plan](../plan/atlas-plan.md): the places of the seerah first |
 | ChatGPT | Written to in its own conversation with `codex queue`, which leaves a message without touching what its application holds; it answered in twenty minutes |

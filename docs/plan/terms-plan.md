@@ -19,21 +19,24 @@ The eight dictionaries of terms in the dictionary (F52) have 19,777 entries. Gat
 ## 2. What it adds
 In the dictionary one reads one book after the other. Here **one term is one page**: how each scholar defined it, by the years they died. Search, an index by letter, and how many books hold each term. No word of ours, and **no change of the database**: the gathering is made in memory when the backend starts, as the search of the books is.
 
-## 3. ⚠ What must be decided first
-These are books of their sciences, kalam, philosophy and Sufism among them:
+## 3. ⚠ What must be decided first: two of the books, in the dictionary **today**
+Read in the entries themselves, 2027-01-02. The site is not online, so no visitor has seen them.
 
-- «دستور العلماء», under «الوجود», explains **«وحدة الوجود» as the meaning held by «المحققين»**; «كشاف» names it twice, under «الوجود» and «الشخص», as one of two suppositions. **That entry can be opened in our dictionary today.**
-- The Sufis are named in 289 entries, 194 of them in «كشاف»; «واجب الوجود» in 39; the philosophers in 88.
+| Book | What stands in it |
+| --- | --- |
+| **كشاف اصطلاحات الفنون** | It quotes the book «الإنسان الكامل» in tens of its entries, those of الصلاة, الصوم, الزكاة and الحج among them. Under **«الثنوية»** it carries from it that those who worshipped light and darkness «عبدوا الله سبحانه من حيث نفسه»; under «الألوهية» and «التوراة», that what is created is where the Creator appears. 85 entries hold the words of that school |
+| **دستور العلماء** | Under **«الوجود»**, 17,000 letters long, «وحدة الوجود» is the meaning «عند المحققين», and the Creator is «الساري في الجميع»; 13 entries |
+| التوقيف · التعريفات · الكليات | 23, 9 and 9 entries hold such words. Many only define a word of the Sufis, as «التعريفات» does; each is to be read |
 
-A visitor of the dictionary looks for a word. An encyclopedia puts such a definition before everyone. Choosing what is sound in belief is a scholar's work, not ours.
+The authors are Sunnis and the books are known works of reference: R22 was kept when they entered. But these sentences are against the belief of أهل السنة والجماعة on Allah and His oneness, and an application that says it is for them cannot carry them without a word; and a word of ours beside them is not allowed (R15).
 
-| Way | For | Against |
-| --- | --- | --- |
-| **A. Begin with fiqh, hadith and language only** (recommended) | clear of the matter; the most useful to people | a choice by chapter and by list, which he sees before it is built |
-| B. All of it | whole | puts the above forward with no scholar's reading |
-| C. Wait for a student of knowledge | the safest | no date |
+**What is recommended**
+1. «كشاف» and «دستور العلماء» leave the dictionary now, both whole. Nothing is lost: their files stay in the private folder, and the other fifty dictionaries explain the language.
+2. The 41 entries of the three others are read one by one and shown to him; those like the above are hidden.
+3. The encyclopedia is made of the six that stay, and **begins with the terms of fiqh, hadith and language**.
+4. A student of knowledge reads the list before the release.
 
-And for the dictionary as it is now: to hide the entry «الوجود» of «دستور العلماء», or the book whole, or leave it. **Recommended: hide the entry tomorrow, and have the two large books read for the others.**
+Not recommended: to hide entries one by one in «كشاف». They are woven into hundreds of pages, and a search for words does not find them all.
 
 ## 4. The steps after his yes
-1. The list of the terms of way A, read one by one, shown to him. 2. The gathering in the backend, with its tests. 3. The two pages in 22 languages, shown before and after. 4. A link from a word of the dictionary to its term.
+1. The list of the terms of fiqh, hadith and language, read one by one, shown to him. 2. The gathering in the backend, with its tests. 3. The two pages in 22 languages, shown before and after. 4. A link from a word of the dictionary to its term.

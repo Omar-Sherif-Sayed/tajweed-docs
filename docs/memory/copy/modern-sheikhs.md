@@ -12,3 +12,5 @@ On 2026-12-31 the author asked to add modern sheikhs: Muhammad Sayyid Tantawi an
 **How to apply:** take no text of theirs before a written permission; the letters are drafted by me and sent by him. Details in docs/sessions/2026-12-31-kabair-greeting.md. See [[established-hadiths-only]] and [[many-books]].
 
 The same day he asked whether the sheikhs' own copies allow free copying: the scans read carry no such permission, and silence is not one. Details in docs/sessions/2026-12-31-recitation-search.md.
+
+On 2027-01-02 he asked that the letter to the Egyptian Quran Radio (letter 14) also ask for everything of al-Sha'rawi, Tantawi and Ahmad Omar Hashem, and for all the reciters' recitations, even those we have (R40). The radio's e-mail `<the author's e-mail>` is dead; the way is its official Facebook page. An address printed on an official page is no proof that it receives mail: say so before he sends.

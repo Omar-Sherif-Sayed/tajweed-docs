@@ -55,8 +55,8 @@ switch yet that removes the Quran Foundation's content everywhere in one step (`
 | Choice | A year, with the domain | What it means |
 | --- | --- | --- |
 | **Oracle Cloud, Always Free** | 12 USD | 2 ARM processors, 12 GB, 200 GB ([page](https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier_topic-Always_Free_Resources.htm)). «Unlimited period of time», but **not a promise for life**: see below |
-| **OVH VPS-1** (recommended for the release) | **67 USD** | 2 processors, **4 GB**, 40 GB, weekly copy: 5.35 USD a month, 4.54 with 12 months ([page](https://www.ovhcloud.com/en/vps/)); it grows to VPS-2 when needed |
-| OVH VPS-2 | 114 USD | 4 processors, 8 GB, 75 GB |
+| **OVH VPS-1** | **67 USD** | 2 processors, **4 GB**, 40 GB, weekly copy: 5.35 USD a month, 4.54 with 12 months ([page](https://www.ovhcloud.com/en/vps/)); it grows to VPS-2 when needed |
+| **OVH VPS-2** (✔ chosen by the author, 2027-01-02) | **114 USD** | 4 processors, 8 GB, 75 GB |
 | IONOS, 4 GB | 180 USD | 14 USD a month ([page](https://www.ionos.com/servers/vps)) |
 | AWS Lightsail, 4 GB | 300 USD | 24 USD a month; 8 GB is 44 ([page](https://aws.amazon.com/lightsail/pricing/)). AWS is free for **6 months** only, with up to 200 USD of credit ([page](https://aws.amazon.com/free/free-tier-faqs/)) |
 
@@ -148,8 +148,8 @@ accept · the recovery codes tried · the dates of §2 read again · the sheet r
 | --- | --- | --- |
 | 1 | The two people | The most important of all, and his alone. The plan starts without them, but it is not a continuity plan until they accept |
 | 2 | GitHub: an organisation with two owners, or only a successor | ✔ **Settled 2027-01-01: the organisation `tajweedforall`**, and the six repositories are in it; the second owner is still to come. **The organisation, before the first images are published**: the images carry the owner's name in their address, so a later move means changing them. The old links are [redirected](https://docs.github.com/en/repositories/creating-and-managing-repositories/transferring-a-repository). The application's id does not change |
-| 3 | The server | ✔ **Settled 2027-01-02 («موافق علي OVH»): OVH**, for the trial and the release. Proposed: VPS-1 (4 GB, tried), month by month first; then 12 months, about 55 USD. VPS-2 only if visitors need it: the data and the address stay ([how](README.md#the-order-at-ovh)) |
-| 4 | How many years are put in afterwards | 5 years (about 273 USD on VPS-1), then one more every year, so that five always remain |
+| 3 | The server | ✔ **Settled 2027-01-02 («موافق علي OVH»): OVH**, for the trial and the release. **VPS-2** («عايز VPS-2»: 4 processors, 8 GB, 75 GB); proposed: month by month for the trial (10 USD), then 12 months at once, 102 USD ([the order](README.md#the-order-at-ovh)) |
+| 4 | How many years are put in afterwards | 5 years (510 USD on VPS-2, at the price of 2027-01-02), then one more every year, so that five always remain |
 | 5 | The domain's name and ending | ✔ **Settled 2027-01-01: `tajweedforall.org` and `.com`**, one year at Cloudflare, renewed alone each year (until 2028-01-01). After the release: the `.org` up to ten years |
 | 6 | The light copy | Yes, studied first |
 | 7 | The iPhone's 99 USD a year for ever | Decided when its phase comes; not needed for the web |

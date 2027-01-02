@@ -34,16 +34,18 @@ from their sources. Prices and offers: [the findings of 2026-12-25](../data-sour
 
 ### The order at OVH
 
-| At the order | What to choose (OVH: his decision, 2027-01-02; the rest: proposed to him) |
+| At the order | What to choose (OVH and VPS-2: his decisions, 2027-01-02; the rest: proposed to him) |
 | --- | --- |
-| Model | **VPS-1**: 2 processors, 4 GB, 40 GB |
-| Commitment | none, one month: 5.35 USD; 12 months (4.54 a month, paid at once) after the trial |
+| Model | **VPS-2**: 4 processors, 8 GB, 75 GB |
+| Commitment | none, one month: 10 USD; 12 months (8.50 a month, 102 paid at once) after the trial |
 | Place | **Milan**. OVH's catalogue has one price for its eleven ordinary places. ⚠ Not a «Local Zone»: dearer, and without the protection from floods of requests. ⚠ The place cannot be changed afterwards ([FAQ](https://docs.ovhcloud.com/en/guides/bare-metal-cloud/virtual-private-servers/vps-faq)) |
 | System | **Ubuntu 26.04**, the plain one |
 | Extras | none: the weekly copy is included, and ours leaves every night |
 
-**To VPS-2 later** ([OVH's guide](https://docs.ovhcloud.com/en/guides/bare-metal-cloud/virtual-private-servers/upgrade-resources)): from the control panel, the data and the address stay, about ten minutes of stop, the difference paid for the days
-left of the month. ⚠ There is no way back to a smaller one. The processors and the memory are used at once; the larger disk only after the partition is enlarged by hand, which can wait: 40 GB are enough.
+**A larger one later** ([OVH's guide](https://docs.ovhcloud.com/en/guides/bare-metal-cloud/virtual-private-servers/upgrade-resources)): from the control panel, the data and the address stay, about ten minutes of stop, the difference paid for the days
+left of the month. ⚠ There is no way back to a smaller one, VPS-1 included: that is a new server and a move.
+
+**With 8 GB**, the two memory lines at the end of `.env.example` are opened: the whole database (1.5 GB) then fits in memory. ☐ Measured on the first day; the trial of 2026-12-31 was within 4 GB.
 
 ### The closed trial
 
@@ -115,7 +117,7 @@ over days. **The firewall:** open 22, 80 and 443 only (443 also over UDP).
 `systemctl --failed` names a job that failed. ⚠ Nobody is told of it yet: `RT-13`.
 
 **The store outside** (the author opens it, an account of his own): a bucket at Cloudflare R2 or Backblaze B2, 10 GB free at each, and a key for that bucket only; the four
-lines at the end of [`.env.example`](stack/.env.example). ⚠ **`RESTIC_PASSWORD` opens the copies, and nothing else does**: it goes on the private sheet too. The keys of `.env` are not in the copy.
+lines under «The encrypted copy» of [`.env.example`](stack/.env.example). ⚠ **`RESTIC_PASSWORD` opens the copies, and nothing else does**: it goes on the private sheet too. The keys of `.env` are not in the copy.
 
 **When the server is lost:** a new one as in §4, with the same four lines in `.env`; then `./offsite.sh fetch`, and the command it prints.
 

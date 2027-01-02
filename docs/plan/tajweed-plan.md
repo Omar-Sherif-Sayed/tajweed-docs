@@ -26,22 +26,38 @@ Written by Claude on 2027-01-02. **Nothing of it is built or published: it waits
 One page of what we have, with no new religious text: the letters → a short surah heard ayah by ayah, **with a silence as long as the ayah to repeat it**, once, three or five times → the first lesson on the letters. It opens from «التجويد», from the recitation and from «الأطفال».
 
 ## 4. What the author decides
-1. **The table of the letters' qualities.** In the row of ج the book gives «الإذلاق», in the file and in print. Its own text says otherwise twice: the letters of الإذلاق are «فِرَّ مِنْ لُبّ», and every other letter is مصمت. Recommended: leave the table out until the Complex corrects it; all it holds is in the text before it. Not: correct it ourselves, or show it wrong.
+1. **The table of the letters' qualities.** In the row of ج the book gives «الإذلاق», in the file and in print. Its own text says otherwise twice: the letters of الإذلاق are «فِرَّ مِنْ لُبّ», and every other letter is مصمت. Recommended: leave the table out until the Complex corrects it; all it holds is in the text before it. Not: correct it ourselves, or show it wrong. (Asked about by the author on 2027-01-02, and explained.)
 2. **The times of the words** need a table of the database:
    `ayah_word_timing` — `pk_id`, `recitation_id` (→ recitation), `surah_id`, `ayah_number`, `word`, `start_ms`, `end_ms`, `created_at`, `updated_at`; unique on the recitation, the surah, the ayah and the word; 77,000 rows or so. Without it each example plays its whole ayah.
 3. **The look**, from the sample.
 4. Whether the whole book also stands in the library.
 
-## 5. Beside it: no section on one book (R17)
-Found in the corpus we use, and proposed for the library and for «اقرأ أيضًا» under a lesson, after the first pages are built:
+## 5. Three reciters, and the books beside it (the author, 2027-01-02)
+**Two reciters more.** He asked for al-Minshawi and Abdul Basit beside al-Husary. The Quran Foundation times every word of both, in the recitation (مرتل) and the melodious one (مجود); its files are EveryAyah's own, equal in size where compared.
 
-| Book | Author, died | Why |
-| --- | --- | --- |
-| المقدمة الجزرية | ابن الجزري 833 | The poem the lessons quote. Its verses in the Complex's book were compared with the corpus's copy: 120 of 137 half-verses the same letters, 15 the small differences known between copies, two lines of another author |
-| التحديد في الإتقان والتجويد | أبو عمرو الداني 444 | The oldest whole book on the subject that we can hold |
-| التمهيد في علم التجويد | ابن الجزري 833 | The book before his poem |
+| Recitation | Ayahs whose every word has its own time, in order |
+| --- | ---: |
+| al-Husary, teaching (المصحف المعلم) | 6,187 of 6,236 (99.2 %) |
+| al-Minshawi, مرتل | 6,178 (99.1 %) |
+| Abdul Basit, مرتل | 6,183 (99.2 %) |
+| al-Minshawi, مجود | 5,685 (91 %) |
+| Abdul Basit, مجود | 5,575 (89 %) |
 
-One copy of each is in the corpus; a second is looked for, and each is read whole before it enters.
+Proposed: al-Husary's teaching recitation first, and the two مرتل beside it, chosen by the visitor. The same table holds the three (`recitation_id`); about 232,000 rows. Two recitations of EveryAyah are added to the reciters: the مرتل of both, ayah by ayah.
+
+**The books of Dr Ayman Suwaid.** «التجويد المصور», «أبحاث تجويدية», «البيان لحكم قراءة القرآن الكريم بالألحان» and others are his own, in print and sold (مكتبة ابن الجزري, دار الغوثاني): **they enter with his written permission only**, as the books of the two sheikhs. [A letter to him](../permissions/letters/22-ayman-suwaid.md) is written and waits for the author to send it. Until then: his recitation is among our reciters already, and can be one of the voices of the lessons, whole ayahs.
+
+**The books proposed beside «التجويد الميسر»**, all by scholars long dead, so no permission is needed for their words:
+
+| Book | Author, died | Why | Copy |
+| --- | --- | --- | --- |
+| المقدمة الجزرية | ابن الجزري 833 | The poem the lessons quote. 120 of 137 half-verses compared: the same letters | one in the corpus |
+| تحفة الأطفال | الجمزوري 1208 | The beginner's poem, quoted by the lessons too | two |
+| التحديد في الإتقان والتجويد | أبو عمرو الداني 444 | The oldest whole book on the subject that we can hold | one |
+| التمهيد في علم التجويد | ابن الجزري 833 | The book before his poem | one |
+| المكتفى في الوقف والابتدا | أبو عمرو الداني 444 | Where to stop, surah by surah: beside the reader rather than the lessons | one |
+
+Not proposed without a letter, their authors being of our time: «هداية القاري» (المرصفي), «غاية المريد» (عطية قابل نصر). «الرعاية» of Makki is not in the corpus: to look for. Each book is read whole before it enters, and a second copy is looked for.
 
 ## 6. The steps after his yes
 | # | Step | Checked by |

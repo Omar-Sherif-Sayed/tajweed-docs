@@ -1,6 +1,6 @@
 # The encyclopedia of terms: the plan
 
-Written by Claude on 2027-01-02. **Nothing is built or published.** A private sample of the terms that stand in four of the six books that stay (§3): `ai-agent-workspace\Tajweed\prototypes\terms.html`.
+Written by Claude on 2027-01-02. ✔ **Approved by the author the same day for all the sciences together, and built** (§4). ⏸ Two books wait for his decision (§3).
 
 ## 1. What we hold
 The eight dictionaries of terms in the dictionary (F52) have 19,777 entries. Gathered by their heads they are **12,876 terms**; 3,021 stand in two books or more, 936 in four or more, 448 in five or more.
@@ -19,28 +19,27 @@ The eight dictionaries of terms in the dictionary (F52) have 19,777 entries. Gat
 ## 2. What it adds
 In the dictionary one reads one book after the other. Here **one term is one page**: how each scholar defined it, by the years they died. Search, an index by letter, and how many books hold each term. No word of ours, and **no change of the database**: the gathering is made in memory when the backend starts, as the search of the books is.
 
-## 3. ⚠ What must be decided first: two of the books, in the dictionary **today**
-Read in the entries themselves, 2027-01-02. The site is not online, so no visitor has seen them.
+## 3. ⚠ Two books of the dictionary: still to be decided by the author
+He asked on 2027-01-02 for every problem in the two before anything is taken out: their use may be greater than the harm. They were searched with many more words than the night before, and a private page of the sentences was given to him (`for-the-author\2027-01-02-dictionaries\`).
 
-| Book | What stands in it |
-| --- | --- |
-| **كشاف اصطلاحات الفنون** | It quotes the book «الإنسان الكامل» in tens of its entries, those of الصلاة, الصوم, الزكاة and الحج among them. Under **«الثنوية»** it carries from it that those who worshipped light and darkness «عبدوا الله سبحانه من حيث نفسه»; under «الألوهية» and «التوراة», that what is created is where the Creator appears. 85 entries hold the words of that school |
-| **دستور العلماء** | Under **«الوجود»**, 17,000 letters long, «وحدة الوجود» is the meaning «عند المحققين», and the Creator is «الساري في الجميع»; 13 entries |
-| التوقيف · التعريفات · الكليات | 23, 9 and 9 entries hold such words. Many only define a word of the Sufis, as «التعريفات» does; each is to be read |
+| | دستور العلماء | كشاف الاصطلاحات |
+| --- | --- | --- |
+| Entries | 2,823 | 3,216 |
+| With a problem | 46 found (1.6 %) | 129 found (4 %) |
+| What it is | Many kinds: «وحدة الوجود» as the truth, men who run the creation, a passage on Maryam that may not be said of her, astrology and talismans told as useful, reports without a source | Nearly one kind: at the end of an entry, «وعند الصوفية …» from «الإنسان الكامل» and the commentaries of «الفصوص», each with its source named |
+| In Persian, all or most of it | 6 | **544** |
 
-The authors are Sunnis and the books are known works of reference: R22 was kept when they entered. But these sentences are against the belief of أهل السنة والجماعة on Allah and His oneness, and an application that says it is for them cannot carry them without a word; and a word of ours beside them is not allowed (R15).
+**Terms that no other book of ours defines: 2,488 in the two together.**
 
-**What is recommended**
-1. «كشاف» and «دستور العلماء» leave the dictionary now, both whole. Nothing is lost: their files stay in the private folder, and the other fifty dictionaries explain the language.
-2. The 41 entries of the three others were read one by one, 2027-01-02. **26 say the same things and are to be hidden**, each whole, since words are not cut from a book of this kind (R23):
-   «التعريفات» (8): الحضرات الخمس الإلهية · الروح الأعظم · الشجرة · ظل الإله · فرق الوصف · فرق الجمع · الفيض المقدس · لسان الحق.
-   «التوقيف» (15): الإلهية · الألف · الأوتاد · البيت الحرام · الحضانة · حقيقة الأسماء · الروح الحيواني · الشجرة · الفتح المطلق · فرق الجمع · الفيض المقدس · لسان الحق · المرء · مرآة الحضرتين · واسطة الفيض.
-   «الكليات» (3): الاستطراد · الإيجاد · الفيض.
-   The other 15 are plain definitions, eight of them of the words of the Sufis. **Not proved:** they were found by the words of that school; an entry that says the same in other words was not found this way.
-3. The encyclopedia is made of the six that stay, and **begins with the terms of fiqh, hadith and language**.
-4. A student of knowledge reads the list before the release.
+**What is recommended now** (the first advice, both out, was wrong for «كشاف»)
+1. **«كشاف» stays**, and its passages of this kind are hidden behind the words of R23, once the 129 entries are read whole. The rule R23 covers books of science only: this extends it to the dictionaries of terms, and needs his word. The 544 entries in Persian are not shown: a reader of Arabic cannot use them and they were not checked.
+2. **«دستور العلماء» is hidden whole until it is read whole**, entry by entry, then returns without what is hidden. Every new search found a new kind in it, so a search is no proof.
+3. The same passages in «التعريفات», «التوقيف» and «الكليات»: **213 entries, not 26 as first written**. The first count looked for a few words only. They are out of the encyclopedia already (§4) and still in the dictionary: to hide there too, with his word.
 
-Not recommended: to hide entries one by one in «كشاف». They are woven into hundreds of pages, and a search for words does not find them all.
+**Not proved:** the words that were searched find what they name; an entry that says the same in other words is found only by reading.
 
-## 4. The steps after his yes
-1. The list of the terms of fiqh, hadith and language, read one by one, shown to him. 2. The gathering in the backend, with its tests. 3. The two pages in 22 languages, shown before and after. 4. A link from a word of the dictionary to its term.
+## 4. Built, 2027-01-02
+`GET /v1/terms` and the pages `/terms`, `/terms/{term}`: **5,127 terms of all the sciences**, from «التعريفات», «التوقيف» and «الكليات», with «طلبة الطلبة» and «المطلع» beside them; 1,875 stand in two books or more. Gathered in memory, no change of the database. The 213 entries are in no list, no search and no page. «المغرب» is not in it: its heads are roots. A term leads to its entry in each book and to a search of the whole dictionary. The two books of §3 join it by one line of `terms.json` when he decides.
+
+## 5. Left
+1. His word on §3. 2. A link from a word of the dictionary to its term. 3. A student of knowledge reads the list before the release.

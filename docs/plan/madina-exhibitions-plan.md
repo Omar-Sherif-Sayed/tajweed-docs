@@ -1,6 +1,6 @@
-# What the exhibitions of Madinah showed — a proposal (2027-01-02)
+# What the exhibitions of Madinah showed, and the plan (2027-01-02)
 
-**☐ Not approved: to discuss with the author. Nothing is built.** The full plan, with the place of each part, is [below](#the-full-plan-where-each-part-goes-2027-01-02--waits-for-the-authors-yes). He visited Madinah in May 2026 and asked what its exhibitions can add to the
+**✔ Approved by the author 2027-01-02 («موافق وابدأ كله»). Parts A – F are built the same day ([session](../sessions/2027-01-02-prophet-madinah.md)); G, the sayings of the Companions, waits for the book he chooses.** The full plan is [below](#the-full-plan-where-each-part-goes-2027-01-02--approved). He visited Madinah in May 2026 and asked what its exhibitions can add to the
 application. His 825 photos were sorted and the panels read; they stay private and never reach a repository. His fifteen videos (32 minutes) were watched
 the same day, a picture every two seconds; the two films without written words were turned into text by a program on this computer, since deleted.
 
@@ -47,7 +47,7 @@ The films act the prophets' times with people: no picture of them is taken (§8.
 Not proposed: the cards of the prophets (no source; our stories are longer and sourced), modern poems, the museum's pictures and models.
 The sayings of the Companions, which he also asked for, were on no panel: they need a book of their own, chosen with him.
 
-## The full plan: where each part goes (2027-01-02, ☐ waits for the author's yes)
+## The full plan: where each part goes (2027-01-02, ✔ approved)
 
 **In short: no new section on the home page.** Each part is built once, in the place the application already has for its kind, and the other pages open
 it by a link. Two reasons: «أبواب العلم» has a group named «السيرة والتاريخ» that holds one subject only, the lands; and a path of stations, the chapters

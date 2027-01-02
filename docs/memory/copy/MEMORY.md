@@ -15,5 +15,5 @@
 - [Approved subjects and the TV](approved-subjects-and-tv.md) — the eight approved subjects are built, «الرؤيا» waits for his word, tajweed-tv on GitHub with Google TV first, penalties stay out of the subjects, search icon without a word
 - [One name for one thing](one-name-for-one-thing.md) — the same word for a subject in the database, the backend and the web; rename the day it serves a second subject
 - [The design session](design-session.md) — a third session «design» owns the look; guide in docs/design/design-session.md, review RT-23; each change shown before and after, pushed after his yes
-- [Madina photos](madina-photos-request.md) — 876 photos on his Drive to study for new sections (Companions, battles, mothers of the believers); discuss before building
+- [Madina photos](madina-photos-request.md) — the plan from his photos is approved and built (2027-01-02); left: a book for the sayings of the Companions, chosen with him
 - [Rights closed, one address](rights-and-one-address.md) — no letters for the tashkeel or the Quranic roots (R13, R14); `.org` is the address, `.com` leads to it

@@ -1,7 +1,8 @@
 # The review of the design, page by page (`RT-23`, 2027-01-01)
 
 Written by the session «design» from [its guide](design-session.md), §3. The review changed nothing in the web; the author chooses by number.
-**Repaired the same day, with his yes: 1, 3, 4, 6, 10** ([record](../sessions/2027-01-01-design-first-five.md)). The others wait for his word; what stands below is the web as it was.
+**Repaired, with his yes: 1, 3, 4, 6, 10** ([record](../sessions/2027-01-01-design-first-five.md)) and **5, 9, 12, 13, 14, 16** with the hidden words of «Mountains» ([record](../sessions/2027-01-02-design-first-group.md)).
+**26 is refused** (2027-01-02): About is not to be shortened; what is new may be added to it. Since that day he sees each change before and after, and says yes, before it is pushed. What stands below is the web as it was.
 The pictures and the measures are in the private folder `ai-agent-workspace\Tajweed\design-review\`, never in a repository: `مراجعة-التصميم.html` is this list in Arabic with its pictures, `pictures/`
 holds them all, `data/` the measures, `tools/` the scripts. A picture named below is under `pictures/`.
 

@@ -7,7 +7,7 @@ The author (2026-12-07): «عاوزين في الحسبان نزود للقرا�
 
 The owner of most of these recordings is **the Egyptian Quran Radio** (إذاعة القرآن الكريم من القاهرة, part of the
 National Media Authority, Maspero). Its official site holds them, with all rights reserved. **Letter 14**, rewritten
-on 2026-12-07 with the address found the same day (`quran@maspero.eg`), asks the radio for them. Nothing is added
+on 2026-12-07 with the address found the same day (`quran@maspero.eg`), asks the radio for them. (Sent 2027-01-02 and returned: the address does not exist any more; the way now is the radio's Facebook page.) Nothing is added
 before the radio answers.
 
 ## 2. The radio's official site, `misrquran.gov.eg` (read 2026-12-07)

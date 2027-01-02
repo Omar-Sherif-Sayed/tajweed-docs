@@ -1,6 +1,6 @@
 # The tajweed section (F6) and the adults' entry: the plan
 
-Written by Claude on 2027-01-02. **Nothing of it is built or published: it waits for the author's yes.** A private sample can be opened: `ai-agent-workspace\Tajweed\prototypes\tajweed.html`.
+Written by Claude on 2027-01-02. ✔ The five books beside it (§5) were approved the same day (R36); the four points of §4 wait for the author. **Nothing of it is built or published.** A private sample can be opened: `ai-agent-workspace\Tajweed\prototypes\tajweed.html`.
 
 ## 1. The book, read whole
 «التجويد الميسر», King Fahd Complex, 4th edition 1442 - 2020, under the permission of R31. Every line was read, from «فضل القرآن الكريم» to its last, with its 81 notes.

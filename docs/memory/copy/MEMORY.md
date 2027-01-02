@@ -17,4 +17,4 @@
 - [The design session](design-session.md) — a third session «design» owns the look; guide in docs/design/design-session.md, review RT-23; each change shown before and after, pushed after his yes
 - [Madina photos](madina-photos-request.md) — the plan from his photos is approved and built (2027-01-02); left: a book for the sayings of the Companions, chosen with him
 - [Rights closed, one address](rights-and-one-address.md) — no letters for the tashkeel, the Quranic roots or IslamHouse (R13, R14, R34); `.org` is the address, `.com` leads to it
-- [The agreed order and four plans](tajweed-order-and-plans.md) — R33, R35; terms and scholars' tree built; tajweed waits for his yes to its books; two dictionaries: list every problem, hiding before removing
+- [The agreed order and the plans](tajweed-order-and-plans.md) — R33, R35, R36; terms, tree and the two dictionaries done; five tajweed books approved, its table and look wait; hiding before removing

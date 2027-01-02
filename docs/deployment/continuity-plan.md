@@ -95,6 +95,14 @@ pages: whether a paid account keeps an idle free server from being taken back. T
 database takes 1.4 GB, a nightly copy 0.5 GB and seven are kept. ☐ To ask OVH in writing before a large deposit: what becomes of the
 account and its balance when its holder dies, and whether a renewal of 12 months is taken from the prepaid account with no card on file.
 
+**What OVH promises on the price** (read 2027-01-02, for his question: does a month's price stay, and can years be paid?):
+
+- **Month by month, the price is not fixed:** OVH may change it after an e-mail of 30 days, and he may leave without a penalty. The clause names services «without a Commitment Period»; under a commitment it may still rise for power,
+  electronic components or other companies' products ([General Terms](https://www.ovhcloud.com/en/terms-and-conditions/contracts/), 11.2, version of 2025-01-17).
+- **From a month to a year:** from the control panel, if the range allows it; it begins at the next renewal ([guide](https://docs.ovhcloud.com/en/guides/account-and-service-management/managing-billing-payments-and-services/manage-commitments)). ☐ Seen in his own panel after the order.
+- **More than a year:** OVH's price list gives VPS-2 6 or 12 months at most. Further years: money in the prepaid account, which pays each renewal at the price of its day; taking it back needs their support.
+- **Leaving:** up to 24 hours before the month ends. A year paid is not given back.
+
 ### Everything, in USD at today's prices, on the server of 8 GB (on 4 GB: 55 and 545 in the first line)
 
 | | The first year | 10 years |

@@ -39,6 +39,7 @@ on a website is not the same as free to copy into an application (§7.5).
 | The Names of Allah books | F39 | B | ⏸ **Letters sent by the author on 2026-11-20** to the Ibn Uthaymeen Foundation and Sheikh al-Badr (his site's form confirmed it) — waiting for the answer. ☐ Ibn Uthaymeen «القواعد المثلى» (his foundation), al-Sa'di's explanation (its edition), al-Badr. ◐ **2026-12-26: al-Qahtani's needs no letter** — the Sheikh's own notice, as for Hisn al-Muslim, read again on page 3 of the one-volume edition of his site (1436H); this book's own PDF has no rights page; built the same day ([plan](../plan/names-of-allah-plan.md)). |
 | The names of the Prophet ﷺ — classical lists | F48 | B | ☐ al-Suyuti, Ibn al-Qayyim, al-Jazuli «دلائل الخيرات» ([the author's wish](../data-sources/books-requested-2026-12-26.md)) and others: the edition's rights. |
 | Muezzin recordings | F9 | B | ☐ Origin and permission for each recording (§7.4). |
+| Dr Ayman Suwaid — his books | F6 | B | ⏸ **Letter sent by the author 2027-01-02** ([22](letters/22-ayman-suwaid.md)). In use before an answer: the Jazariyya only, from the 4th print of his edition, whose imprint permits it (R39). |
 | Radio streams | F7 | A per station | ☐ Only streams the broadcaster publishes openly (§8.4); the station's page recorded. |
 | OpenStreetMap | F46 | A | ☐ ODbL: attribution and share-alike — read before F46 is built. |
 

@@ -41,6 +41,6 @@ The author, asked whether to take it from the 4th print of Dr Suwaid's edition: 
 - **109 verses in 16 chapters**, and every tenth verse falls where the print numbers it. Against two other copies no word is missing; the words that differ are this edition's known readings.
 - **Kept as printed:** the vowels, the two vowels on one letter, the punctuation, the square brackets round the chapters' titles and round verses 107 and 109, which others added.
 - **Not kept:** the editor's thirteen notes, as in every book here; the closing line he added; the red colour of the words of the Quran. The ornate brackets round one word, «الله», are quotation marks.
-- **Named under the book:** his edition, the print, its year, and what its imprint permits. [The letter to him](../permissions/letters/22-ayman-suwaid.md) says that it was taken, and that it is changed or removed if he wishes.
+- **Named under the book:** his edition, the print, its year, and what its imprint permits. [The letter to him](../permissions/letters/22-ayman-suwaid.md) says that it was taken, and that it is changed or removed if he wishes; the author sent it the same day.
 
 **Checked:** the unit tests of the web, its page tests and every check and test of the backend. **Not proved:** a comparison with the manuscripts; and the scans were read by a machine, each correction looked at by me.

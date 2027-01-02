@@ -7,7 +7,7 @@
 | **The rights, as printed** | «التجويد المصور» and «أطلس التجويد»: kept. His edition of the Jazariyya: free to every Muslim in the 4th print (1427), **which is in the library since 2027-01-02** (R39), kept in the 5th (1430). [The pages read](../../sessions/2027-01-02-tajweed-books.md) |
 | **Why** | **F6 tajweed**: the author (2027-01-02) wants his books in the section, beside «التجويد الميسر». They are sold, and no page read says they may be copied: they enter with his written permission only |
 | **Before sending** | The author fills in the field in square brackets, and confirms the address |
-| **Status** | ☐ written 2027-01-02, ready to send |
+| **Status** | ⏸ **sent by the author by e-mail 2027-01-02**, to the address of the book's site above — waiting for the answer |
 
 ---
 

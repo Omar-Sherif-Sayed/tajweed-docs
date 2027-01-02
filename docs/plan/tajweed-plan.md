@@ -45,7 +45,7 @@ One page of what we have, with no new religious text: the letters → a short su
 
 Proposed: al-Husary's teaching recitation first, and the two مرتل beside it, chosen by the visitor. The same table holds the three (`recitation_id`); about 232,000 rows. Both مرتل are among our recitations already, with a file for each ayah (1 and 10).
 
-**The books of Dr Ayman Suwaid.** «التجويد المصور», «أبحاث تجويدية», «البيان لحكم قراءة القرآن الكريم بالألحان» and others are his own, in print and sold (مكتبة ابن الجزري, دار الغوثاني): **they enter with his written permission only**, as the books of the two sheikhs. [A letter to him](../permissions/letters/22-ayman-suwaid.md) is written and waits for the author to send it. Until then: his recitation is among our reciters already, and can be one of the voices of the lessons, whole ayahs.
+**The books of Dr Ayman Suwaid.** «التجويد المصور», «أبحاث تجويدية», «البيان لحكم قراءة القرآن الكريم بالألحان» and others are his own, in print and sold (مكتبة ابن الجزري, دار الغوثاني): **they enter with his written permission only**, as the books of the two sheikhs. [A letter to him](../permissions/letters/22-ayman-suwaid.md) was sent by the author on 2027-01-02. Until an answer: his recitation is among our reciters already, and can be one of the voices of the lessons, whole ayahs.
 
 **The books proposed beside «التجويد الميسر»**, all by scholars long dead, so no permission is needed for their words:
 

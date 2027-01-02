@@ -19,9 +19,36 @@
 	}
 }
 
+# Who may come in, by ACCESS of `.env`: «open» for everyone, «closed» for the trial, before the public release.
+(site-open) {
+}
+(api-open) {
+}
+# Closed: the site asks for a name and a password, and no search engine keeps a page of it.
+(site-closed) {
+	header X-Robots-Tag "noindex, nofollow"
+	basic_auth {
+		{$TRIAL_USER} {$TRIAL_PASSWORD_HASH}
+	}
+}
+# A browser never sends the site's password to the API, which is another address: the API then answers only what the site's own
+# pages ask for, and the web's server. It turns away a passer-by and a search engine, not someone who pretends to be a page.
+(api-closed) {
+	header X-Robots-Tag "noindex, nofollow"
+	@stranger {
+		not header Origin {$SITE_SCHEME}://{$SITE_HOST}
+		not remote_ip private_ranges
+	}
+	respond @stranger 403
+}
+
 {$SITE_SCHEME}://{$SITE_HOST} {
 	import common
-	reverse_proxy web:4000
+	import site-{$ACCESS}
+	reverse_proxy web:4000 {
+		# The trial's password is for this door only.
+		header_up -Authorization
+	}
 }
 
 # The other names of the site lead to the one above, to the same page. One name only: what a visitor keeps (notes, khatma,
@@ -35,6 +62,8 @@
 	import common
 	# The public API only; the health check stays inside.
 	handle /v1/* {
+		# Inside this block: beside it, Caddy would answer with this block first and never ask who is there.
+		import api-{$ACCESS}
 		reverse_proxy backend:8080
 	}
 	handle {

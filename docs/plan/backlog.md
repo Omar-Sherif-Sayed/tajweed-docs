@@ -42,8 +42,8 @@ The milestones are the phases of the plan. «Web» stands for the backend and th
 
 | # | What | Task | Priority |
 | --- | --- | --- | --- |
-| 1 | A trial of the web online now, or one complete release | RT-01 | 1 |
-| 2 | The domain and the server: which, and the payment · the two people, the GitHub organisation, the light copy: [the seven decisions](../deployment/continuity-plan.md#8-the-authors-decisions) | RT-01, RT-02, RT-10 | 1 |
+| 1 | He orders the server at OVH ([what to choose](../deployment/README.md#the-order-at-ovh)): a closed trial first | RT-01 | 1 |
+| 2 | The two people, the GitHub organisation, the light copy: [the seven decisions](../deployment/continuity-plan.md#8-the-authors-decisions) | RT-01, RT-02, RT-10 | 1 |
 | 3 | A student of knowledge to read the religious content before the public release (`AGENTS.md` §6.6) | RT-12 | 1 |
 | 4 | The question to IslamHouse on `arabic_seraj` (the dictionary's tashkeel and the Quranic roots: ✔ closed by him 2027-01-02, R13, R14) | RT-11 | 1 |
 | 5 | His look at the last screens of Design 7 (group 10C), the seek bar, the mushaf's size and the dictionary | P0-11, P1 | 1 |
@@ -63,7 +63,7 @@ The milestones are the phases of the plan. «Web» stands for the backend and th
 
 | Task | What | Priority | Status |
 | --- | --- | --- | --- |
-| RT-01 | Hosting | 1 | ◐ [the files and the guide](../deployment/README.md) ✔ 2026-12-26; ⏸ the author: the decision and the server |
+| RT-01 | Hosting | 1 | ◐ [the files and the guide](../deployment/README.md) ✔ 2026-12-26; OVH ✔ 2027-01-02, a closed trial first (its password is built); ⏸ the author: the order |
 | RT-02 | The domain: **`tajweedforall.org`**, with `tajweedforall.com` leading to it | 1 | ◐ both bought by the author ✔ 2027-01-01 (Cloudflare, until 2028-01-01); ✔ the `.com` and `www` lead to the `.org` (Caddy, 2027-01-02); ☐ the addresses to the server, with RT-01; ☐ more years, up to ten, after the release |
 | RT-03 | The stack tested and its images published, then the first deployment | 1 | ◐ the whole server tried with the real texts ✔ 2026-12-31 ([record](../sessions/2026-12-31-server-fixes.md)); ☐ the images published; ⏸ RT-01, RT-02 |
 | RT-04 | The privacy policy and the sources pages on the domain | 1 | ◐ both pages are on the web; ⏸ the host's name and the date in the policy |

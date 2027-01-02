@@ -32,6 +32,30 @@ from their sources. Prices and offers: [the findings of 2026-12-25](../data-sour
    The `.com` and every `www` only send the visitor to the same page of the `.org`: `OTHER_ADDRESSES` in `.env`.
 3. Choose the database's password and write the keys on the server, in `.env` only — never in a repository or a chat.
 
+### The order at OVH
+
+| At the order | What to choose (OVH: his decision, 2027-01-02; the rest: proposed to him) |
+| --- | --- |
+| Model | **VPS-1**: 2 processors, 4 GB, 40 GB |
+| Commitment | none, one month: 5.35 USD; 12 months (4.54 a month, paid at once) after the trial |
+| Place | **Milan**. OVH's catalogue has one price for its eleven ordinary places. ⚠ Not a «Local Zone»: dearer, and without the protection from floods of requests. ⚠ The place cannot be changed afterwards ([FAQ](https://docs.ovhcloud.com/en/guides/bare-metal-cloud/virtual-private-servers/vps-faq)) |
+| System | **Ubuntu 26.04**, the plain one |
+| Extras | none: the weekly copy is included, and ours leaves every night |
+
+**To VPS-2 later** ([OVH's guide](https://docs.ovhcloud.com/en/guides/bare-metal-cloud/virtual-private-servers/upgrade-resources)): from the control panel, the data and the address stay, about ten minutes of stop, the difference paid for the days
+left of the month. ⚠ There is no way back to a smaller one. The processors and the memory are used at once; the larger disk only after the partition is enlarged by hand, which can wait: 40 GB are enough.
+
+### The closed trial
+
+`ACCESS=closed` in `.env`: the site asks for a name and a password, no search engine keeps it, and the API answers only the site's own pages. ⚠ The last one turns away a passer-by, not someone who pretends to be a page:
+the API's address is not given to anybody. The password is typed on the server, hidden, and only its print goes in `.env`, between single quotes:
+
+```bash
+docker run --rm -it caddy:2 caddy hash-password
+```
+
+Without a print a closed site does not start. On the day of the release: `ACCESS=open`, then `docker compose up -d --wait`.
+
 ## 3. The images
 
 GitHub → `tajweed-docs` → Actions → **stack** → «Run workflow», with `publish` ticked and `api_host` = `api.<the domain>`. It
@@ -108,7 +132,7 @@ lines at the end of [`.env.example`](stack/.env.example). ⚠ **`RESTIC_PASSWORD
 
 The images build; the four containers start healthy; the 114 surahs come from the API; the page of al-Fatihah arrives in Arabic
 with its ayahs, rendered by the server; the fonts' folder is served and the books' folder can be read; the health check and the ports of the database, the
-backend and the web are closed to the outside; the security headers and CORS; the other addresses lead to the same page of the site; **each visitor has their own limit of requests,
+backend and the web are closed to the outside; the security headers and CORS; the other addresses lead to the same page of the site; a closed trial opens with its password only; **each visitor has their own limit of requests,
 also for the pages the server renders**; a copy is made, refused over a full database, put back, and put into an empty one; **an encrypted copy leaves, the store cannot read it, a failed one is not
 kept, and the whole site comes back from it alone**; the jobs of §5 run on a real Ubuntu; a bad update goes back; the site returns after Docker restarts.
 

@@ -9,4 +9,7 @@
 | The 10 GB | Cloudflare R2, a store of files and not a server, free with any account: for the encrypted nightly copy |
 | Oracle, paid | Its official list of prices, in [the continuity plan](../deployment/continuity-plan.md) §4: 0 inside the free allowance, about 272 USD a year for a server like OVH's of 55 |
 
-**Left:** his word on the server (`RT-01`); the password of the closed trial; the images (`RT-03`).
+**Then** («تمام موافق علي OVH»: VPS-1 and a larger one later, or VPS-2 at once?): VPS-1, since OVH lets it grow and never shrink; what to choose at the order is in [the guide](../deployment/README.md) §2.
+The closed trial is built: a password at the site's door, and an API that answers only the site's pages. The first attempt left the API open to everyone; a trial with a visitor from outside showed it, it was repaired, and GitHub now tries both modes.
+
+**Left:** the order (`RT-01`, the author), the images (`RT-03`), the first day.

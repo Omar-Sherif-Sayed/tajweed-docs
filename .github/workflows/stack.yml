@@ -60,6 +60,7 @@ jobs:
           SITE_HOST=tajweed.test
           API_HOST=api.tajweed.test
           OTHER_ADDRESSES="http://other.test http://www.other.test"
+          ACCESS=open
           BACKEND_IMAGE=tajweed-backend:test
           WEB_IMAGE=tajweed-frontend:test
           DB_PASSWORD=$(openssl rand -hex 32)
@@ -105,6 +106,30 @@ jobs:
             [ "$(curl -s -o /dev/null -w '%{http_code} %{redirect_url}' "http://$name/ar/hadith?q=x")" = "301 $SITE/ar/hadith?q=x" ] || fail "$name does not lead to the site"
           done
           for port in 5432 8080 4000; do ! nc -z 127.0.0.1 $port || fail "port $port is open to the outside"; done
+
+      - name: The closed trial lets in who has the password, and nobody else
+        working-directory: docs/deployment/stack
+        run: |
+          fail() { echo "::error::$1"; exit 1; }
+          code() { curl -s -o /dev/null -w '%{http_code}' "$@"; }
+          cp .env open.env
+          word=$(openssl rand -hex 12)
+          sed -i 's/^ACCESS=open$/ACCESS=closed/' .env
+          docker compose up -d --wait --wait-timeout 60 caddy && fail 'a closed site without a password started'
+          printf "TRIAL_USER=tajweed\nTRIAL_PASSWORD_HASH='%s'\n" "$(docker run --rm caddy:2 caddy hash-password --plaintext "$word")" >> .env
+          docker compose up -d --wait
+          [ "$(code "$SITE/ar/quran/1")" = 401 ] || fail 'the closed site lets a stranger in'
+          [ "$(code -u tajweed:wrong "$SITE/ar/quran/1")" = 401 ] || fail 'a wrong password is taken'
+          curl -sf -u "tajweed:$word" "$SITE/ar/quran/1" | grep -q 'ٱلْحَمْدُ' || fail 'the closed site does not open with its password'
+          curl -s -u "tajweed:$word" -D - -o /dev/null "$SITE/ar" | grep -qi '^x-robots-tag: noindex' || fail 'a search engine may keep the trial'
+          # a visitor from outside: this computer gets a second address, a public one, and knocks with it
+          sudo ip addr add 203.0.113.50/32 dev lo
+          outside() { code --interface 203.0.113.50 --resolve "api.tajweed.test:80:$(hostname -I | cut -d' ' -f1)" "$@" "$API/v1/surahs"; }
+          [ "$(outside)" = 403 ] || fail 'the API of the closed trial answers a stranger'
+          [ "$(outside -H "Origin: $SITE")" = 200 ] || fail 'the API of the closed trial does not answer the pages of the site'
+          mv open.env .env
+          docker compose up -d --wait
+          [ "$(code "$SITE/ar/quran/1") $(outside)" = '200 200' ] || fail 'the site does not open again'
 
       - name: Each visitor has their own limit, also for the pages the server renders
         run: |

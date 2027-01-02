@@ -148,7 +148,7 @@ accept · the recovery codes tried · the dates of §2 read again · the sheet r
 | --- | --- | --- |
 | 1 | The two people | The most important of all, and his alone. The plan starts without them, but it is not a continuity plan until they accept |
 | 2 | GitHub: an organisation with two owners, or only a successor | ✔ **Settled 2027-01-01: the organisation `tajweedforall`**, and the six repositories are in it; the second owner is still to come. **The organisation, before the first images are published**: the images carry the owner's name in their address, so a later move means changing them. The old links are [redirected](https://docs.github.com/en/repositories/creating-and-managing-repositories/transferring-a-repository). The application's id does not change |
-| 3 | The server | Proposed 2027-01-02: the trial and the release both on **OVH VPS-1**, month by month first, so that nothing is moved twice (4 GB, about 55 USD a year) (the trial under 4 GB passed); VPS-2 only if visitors need it |
+| 3 | The server | ✔ **Settled 2027-01-02 («موافق علي OVH»): OVH**, for the trial and the release. Proposed: VPS-1 (4 GB, tried), month by month first; then 12 months, about 55 USD. VPS-2 only if visitors need it: the data and the address stay ([how](README.md#the-order-at-ovh)) |
 | 4 | How many years are put in afterwards | 5 years (about 273 USD on VPS-1), then one more every year, so that five always remain |
 | 5 | The domain's name and ending | ✔ **Settled 2027-01-01: `tajweedforall.org` and `.com`**, one year at Cloudflare, renewed alone each year (until 2028-01-01). After the release: the `.org` up to ten years |
 | 6 | The light copy | Yes, studied first |

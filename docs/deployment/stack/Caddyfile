@@ -28,7 +28,8 @@
 (site-closed) {
 	header X-Robots-Tag "noindex, nofollow"
 	basic_auth {
-		{$TRIAL_USER} {$TRIAL_PASSWORD_HASH}
+		# In quotes: a name or a print left empty stops Caddy at its start, instead of vanishing from this line.
+		"{$TRIAL_USER}" "{$TRIAL_PASSWORD_HASH}"
 	}
 }
 # A browser never sends the site's password to the API, which is another address: the API then answers only what the site's own

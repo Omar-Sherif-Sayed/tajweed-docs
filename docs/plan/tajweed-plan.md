@@ -32,7 +32,18 @@ One page of what we have, with no new religious text: the letters → a short su
 3. **The look**, from the sample.
 4. Whether the whole book also stands in the library.
 
-## 5. The steps after his yes
+## 5. Beside it: no section on one book (R17)
+Found in the corpus we use, and proposed for the library and for «اقرأ أيضًا» under a lesson, after the first pages are built:
+
+| Book | Author, died | Why |
+| --- | --- | --- |
+| المقدمة الجزرية | ابن الجزري 833 | The poem the lessons quote. Its verses in the Complex's book were compared with the corpus's copy: 120 of 137 half-verses the same letters, 15 the small differences known between copies, two lines of another author |
+| التحديد في الإتقان والتجويد | أبو عمرو الداني 444 | The oldest whole book on the subject that we can hold |
+| التمهيد في علم التجويد | ابن الجزري 833 | The book before his poem |
+
+One copy of each is in the corpus; a second is looked for, and each is read whole before it enters.
+
+## 6. The steps after his yes
 | # | Step | Checked by |
 | --- | --- | --- |
 | 1 | The book in the tables of books, no change of theirs (`PrivateBookImport`) | the counts, the checksum, every passage |

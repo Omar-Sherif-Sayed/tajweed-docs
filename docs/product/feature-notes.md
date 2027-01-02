@@ -16,7 +16,8 @@ have seven lines between two panels, the surah name and order above, the ayah co
 page number occupy the outer margins. Both basmalas have the same size. The first is numbered, the second
 a heading. At night the tablets keep the full accent, and the three markers and their rosettes are lifted
 on these two pages. A pending or failed QCF request keeps the Tanzil lines and plain surah title visible.
-Page 3 resumes the standard frame.
+From page 3 on, the border is the same, narrower, with the juz, the surah and the page's number in tabs on its line
+(2027-01-02, [record](../sessions/2027-01-02-mushaf-pages.md)).
 
 **Reader (F2) — decision (author, 2026-11-17): a standard mushaf. One text colour, complete tashkeel, no coloured
 words.**

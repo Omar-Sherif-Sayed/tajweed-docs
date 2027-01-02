@@ -152,6 +152,7 @@ Section numbers are those of the parent [`AGENTS.md`](../../AGENTS.md), where th
 | 2027-01-01 | 203rd update: the domain is the author's: `tajweedforall.org`, with the `.com` leading to it (`RT-02`, [R26](../plan/decisions.md)). |
 | 2027-01-01 | 207th update (the author: «لو مش هايأثر ممكن تبدأ»): [each section of books asks for its own books only](../sessions/2027-01-01-lighter-pages.md): its page travels about three to six times lighter, and shows the same (`RT-20`, step 5). |
 | 2027-01-02 | (ChatGPT) [Independent review of the six repositories](../sessions/2027-01-02-product-review.md) and [proposed plans](../plan/product-review-2027-01-02.md) for Claude and the author (RT-24). |
+| 2027-01-02 | 244th update (the author: «موافق علي قبل وبعد 9»): [the mushaf's pages after the first two have the border of pages 1 and 2, its tabs on the line, and the number of an ayah has the shape of his own mushaf](../sessions/2027-01-02-mushaf-pages.md) (`RT-23`, task 15). |
 | 2027-01-02 | 243rd update: [the letter to the Quran Radio](../permissions/letters/14-maspero-adhan.md) asks also for the lessons of four scholars of al-Azhar and for every reciter; R40. |
 | 2027-01-02 | 242nd update: [the letter to the Quran Radio](../permissions/letters/14-maspero-adhan.md) came back, its address is closed; a short message for its Facebook page. |
 | 2027-01-02 | 241st update: the author sent [the letter to Dr Ayman Suwaid](../permissions/letters/22-ayman-suwaid.md). |

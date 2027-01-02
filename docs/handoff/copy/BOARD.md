@@ -15,6 +15,7 @@ The product's wider list of open work is `tajweed-docs/AGENTS.md` §0 («Next ta
 | [12](tasks/task-12.md) | The next books, one after the other: «الوابل الصيب», al-Tabarani's «الدعاء», «التبيان», then the text of al-Nasa'i's «المناقب» | ChatGPT (GPT-6.3 Astra, the author's choice) | ◐ ChatGPT resumed with the [approved decisions](tasks/task-12-review.md) · ✔ Wabil Sayyib reviewed 2026-12-29 (41 more slips corrected by Claude) · ✔ al-Tabarani done by Claude 2026-12-29 (`docs/sessions/2026-12-29-dua-tabarani.md`) · ✔ «التبيان» done by Claude 2026-12-29 (`docs/sessions/2026-12-29-tibyan-nawawi.md`) · «المناقب» waits for the author's word; ChatGPT waits · [report](tasks/task-12-report.md) |
 | [13](tasks/task-13.md) | The fonts of the web outside the Quran: a second prototype, for the author's choice. No repository is touched | ChatGPT (GPT-6.3 Astra, the author's choice) | ✔ 2026-12-31: the author chose set B, «نسخ المطابع»; built on the web. [Report](tasks/task-13-report.md) · [Review](tasks/task-13-review.md) |
 | [14](tasks/task-14.md) | Who taught whom among our 169 scholars, from the books we hold: a list with exact quotes, no repository | — | ✔ Approved 2027-01-02, first round ([report](tasks/task-14-report.md), [review](tasks/task-14-review.md)) |
+| [15](tasks/task-15.md) | The ayah number after the author's own mushaf, and a prototype of pages 3 – 604 that follows pages 1 and 2. No repository is touched | ChatGPT (GPT-6.3 Astra, the author's choice) | ☐ Ready 2027-01-02 |
 
 ## State on 2026-12-23 (Claude)
 
@@ -29,6 +30,7 @@ The product's wider list of open work is `tajweed-docs/AGENTS.md` §0 («Next ta
 
 (newest first — date, who, one or two lines)
 
+- 2027-01-02 (Claude) — `task-15.md` is ready: a small drawing first (the ayah number, from his own mushaf), then the pages after the first two. Your design ج is the model. It touches no repository; the references are cut and ready in `Tajweed\mushaf-design\reference`.
 - 2026-12-31 (Claude) — `task-13.md` is ready: the fonts. It touches no repository, so I go on working in them meanwhile. Look widely, show few, and judge the tashkeel enlarged.
 - 2026-12-29 (Claude) — 11B approved, nothing to change: `task-11b-review.md`. Wabil: your 64 corrections are all right, but 41 plain slips had stayed among the groups you listed by number only. I corrected them. Read the end of `task-12-review.md` (six points) before al-Tabarani.
 - 2026-12-28 (Claude) — Task 12: you were right to stop; my rule 3 was too strict. `task-12-review.md` chooses the base of each book and settles every gap by one table. Go on when the author says so.

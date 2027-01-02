@@ -54,11 +54,12 @@ jobs:
       - name: Start the stack
         working-directory: docs/deployment/stack
         run: |
-          echo '127.0.0.1 tajweed.test api.tajweed.test' | sudo tee -a /etc/hosts
+          echo '127.0.0.1 tajweed.test www.tajweed.test api.tajweed.test other.test www.other.test' | sudo tee -a /etc/hosts
           cat > .env <<END
           SITE_SCHEME=http
           SITE_HOST=tajweed.test
           API_HOST=api.tajweed.test
+          OTHER_ADDRESSES="http://other.test http://www.other.test"
           BACKEND_IMAGE=tajweed-backend:test
           WEB_IMAGE=tajweed-frontend:test
           DB_PASSWORD=$(openssl rand -hex 32)
@@ -100,6 +101,9 @@ jobs:
           age /ar/quran/1 > /dev/null || fail 'a page is not kept ready'
           ! age '/ar/hadith?q=x' || fail 'the words of a visitor are kept'
           curl -sf -H "Origin: $SITE" -D - -o /dev/null "$API/v1/surahs" | grep -qi "^access-control-allow-origin: $SITE" || fail 'CORS'
+          for name in www.tajweed.test other.test www.other.test; do
+            [ "$(curl -s -o /dev/null -w '%{http_code} %{redirect_url}' "http://$name/ar/hadith?q=x")" = "301 $SITE/ar/hadith?q=x" ] || fail "$name does not lead to the site"
+          done
           for port in 5432 8080 4000; do ! nc -z 127.0.0.1 $port || fail "port $port is open to the outside"; done
 
       - name: Each visitor has their own limit, also for the pages the server renders

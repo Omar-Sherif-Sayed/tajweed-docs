@@ -16,3 +16,4 @@
 - [One name for one thing](one-name-for-one-thing.md) — the same word for a subject in the database, the backend and the web; rename the day it serves a second subject
 - [The design session](design-session.md) — a third session «design» owns the look; guide in docs/design/design-session.md, review RT-23
 - [Madina photos](madina-photos-request.md) — 876 photos on his Drive to study for new sections (Companions, battles, mothers of the believers); discuss before building
+- [Rights closed, one address](rights-and-one-address.md) — no letters for the tashkeel or the Quranic roots (R13, R14); `.org` is the address, `.com` leads to it

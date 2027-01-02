@@ -24,6 +24,13 @@
 	reverse_proxy web:4000
 }
 
+# The other names of the site lead to the one above, to the same page. One name only: what a visitor keeps (notes, khatma,
+# settings) stays on their device under the name they came by, and a search engine must not see two copies of the site.
+{$SITE_SCHEME}://www.{$SITE_HOST} {$OTHER_ADDRESSES} {
+	import common
+	redir {$SITE_SCHEME}://{$SITE_HOST}{uri} permanent
+}
+
 {$SITE_SCHEME}://{$API_HOST} {
 	import common
 	# The public API only; the health check stays inside.

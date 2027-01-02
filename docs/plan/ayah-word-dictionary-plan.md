@@ -31,7 +31,7 @@ version 0.4, unchanged. Its page asks for an e-mail address; three public copies
 - Its GPL concerns the file and what is made from it. The file never enters our repositories; the server reads it once, as with the dictionary's books, after its SHA-256.
 - 99% leaves about 500 words with a root that may be wrong. So a root is a **way into the dictionary, never a statement about the ayah**: the page says «الجذور بحسب
   المدونة القرآنية، وقد يكون في بعضها خطأ», with the link and «report a mistake». A root that is not in the dictionary, or that no reviewer can place, opens nothing.
-- ☐ A question to its author (Kais Dukes) about using the roots alone, in a table, before the public release.
+- ✔ No question to its author (Kais Dukes): the author's decision, 2027-01-02 (R14). The terms above hold: the source named with its link, its notice kept, its file unchanged.
 
 ## 4. How it is built
 

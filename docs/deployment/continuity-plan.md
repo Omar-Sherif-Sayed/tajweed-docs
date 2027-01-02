@@ -70,6 +70,18 @@ card ([FAQ](https://www.oracle.com/cloud/free/faq/)). A server that looks idle f
 server was cut by half, from 4 processors and 24 GB, without an announcement ([InfoQ](https://www.infoq.com/news/2026/07/oracle-cloud-free-tier-limits/)). **So: good for the trial; not as
 the only home of a product that must stay when nobody watches it.** The base images we build on exist for ARM; ☐ our own two are not built for it yet.
 
+**Oracle when it is paid** (asked by the author, 2027-01-02; [Oracle's own price list](https://apexapps.oracle.com/pls/apex/cetools/api/v1/products/?currencyCode=USD), of 2026-12-10; a month of 730 hours, before tax):
+
+| What | A month | A year |
+| --- | --- | --- |
+| A paid account that stays inside the free allowance (2 ARM processors, 12 GB, 200 GB) | 0 | 0 |
+| A server like VPS-1, outside the allowance: E4, 1 OCPU (2 threads), 4 GB, its disk inside the free 200 GB | 22.6 | 272 |
+| The same with 8 GB | 27.0 | 324 |
+| OVH VPS-1, for comparison | 4.54 – 5.35 | 54.5 – 64.2 |
+
+The bill follows the use and has no ceiling: a budget only sends a warning, looked at once a day ([page](https://docs.oracle.com/en-us/iaas/Content/Billing/Concepts/budgetsoverview.htm)). ☐ Not found in Oracle's
+pages: whether a paid account keeps an idle free server from being taken back. The price list gives twice the free ARM allowance of the documents (3,000 hours of processor, not 1,500): the smaller number is used here.
+
 ### The server: 8 GB of memory, the size of our guide
 
 | Host | Plan | Price read 2026-12-31 | Can years be paid ahead? |
@@ -136,7 +148,7 @@ accept · the recovery codes tried · the dates of §2 read again · the sheet r
 | --- | --- | --- |
 | 1 | The two people | The most important of all, and his alone. The plan starts without them, but it is not a continuity plan until they accept |
 | 2 | GitHub: an organisation with two owners, or only a successor | ✔ **Settled 2027-01-01: the organisation `tajweedforall`**, and the six repositories are in it; the second owner is still to come. **The organisation, before the first images are published**: the images carry the owner's name in their address, so a later move means changing them. The old links are [redirected](https://docs.github.com/en/repositories/creating-and-managing-repositories/transferring-a-repository). The application's id does not change |
-| 3 | The server | The trial on Oracle's free server; the release on **OVH VPS-1** (4 GB, about 55 USD a year) (the trial under 4 GB passed); VPS-2 only if visitors need it |
+| 3 | The server | Proposed 2027-01-02: the trial and the release both on **OVH VPS-1**, month by month first, so that nothing is moved twice (4 GB, about 55 USD a year) (the trial under 4 GB passed); VPS-2 only if visitors need it |
 | 4 | How many years are put in afterwards | 5 years (about 273 USD on VPS-1), then one more every year, so that five always remain |
 | 5 | The domain's name and ending | ✔ **Settled 2027-01-01: `tajweedforall.org` and `.com`**, one year at Cloudflare, renewed alone each year (until 2028-01-01). After the release: the `.org` up to ten years |
 | 6 | The light copy | Yes, studied first |

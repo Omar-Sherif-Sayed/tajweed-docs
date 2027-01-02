@@ -24,7 +24,7 @@
    must be settled first. **✔ Settled the same day: not these two, but two books that name the ayah — [the plan](../plan/ayah-short-meaning-plan.md).**
 2. **To review:** four books without a second copy to compare (مجمع الغرائب, الكليات, دستور العلماء, الغريب المصنف) and the difference in مشارق الأنوار; the inferred roots, 119,988 of
    256,051 entries.
-3. **Before the public release:** the rights of the tashkeel; a reviewer's note for the books of terms; the question to the author of the Quranic Arabic Corpus.
+3. **Before the public release:** a reviewer's note for the books of terms. (The tashkeel and the Quranic Arabic Corpus: closed by the author, 2027-01-02, R13, R14.)
 
 ## The same Sheikh's other books (found 2026-12-26 on [his official site](https://binwahaf.com/ar/book/))
 

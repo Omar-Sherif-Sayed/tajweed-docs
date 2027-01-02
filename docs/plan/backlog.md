@@ -45,7 +45,7 @@ The milestones are the phases of the plan. «Web» stands for the backend and th
 | 1 | A trial of the web online now, or one complete release | RT-01 | 1 |
 | 2 | The domain and the server: which, and the payment · the two people, the GitHub organisation, the light copy: [the seven decisions](../deployment/continuity-plan.md#8-the-authors-decisions) | RT-01, RT-02, RT-10 | 1 |
 | 3 | A student of knowledge to read the religious content before the public release (`AGENTS.md` §6.6) | RT-12 | 1 |
-| 4 | The rights still open: the tashkeel of the dictionary (R13), a question to the author of the Quranic roots (R14) | RT-11 | 1 |
+| 4 | The question to IslamHouse on `arabic_seraj` (the dictionary's tashkeel and the Quranic roots: ✔ closed by him 2027-01-02, R13, R14) | RT-11 | 1 |
 | 5 | His look at the last screens of Design 7 (group 10C), the seek bar, the mushaf's size and the dictionary | P0-11, P1 | 1 |
 | 6 | Pages 1, 604, 5, 263 and 545 compared with his printed mushaf | P1-Q1 | 1 |
 | 7 | Letters written and not sent: 07b mp3quran, 14 the Cairo radio, 15 Azure, 20 Islamic Network, 21 IslamHouse | P0-13 | 2 |
@@ -64,7 +64,7 @@ The milestones are the phases of the plan. «Web» stands for the backend and th
 | Task | What | Priority | Status |
 | --- | --- | --- | --- |
 | RT-01 | Hosting | 1 | ◐ [the files and the guide](../deployment/README.md) ✔ 2026-12-26; ⏸ the author: the decision and the server |
-| RT-02 | The domain: **`tajweedforall.org`**, with `tajweedforall.com` leading to it | 1 | ◐ both bought by the author ✔ 2027-01-01 (Cloudflare, until 2028-01-01); ☐ the addresses to the server, and the `.com` and `www` sent to the `.org` (Caddy), with RT-01; ☐ more years, up to ten, after the release |
+| RT-02 | The domain: **`tajweedforall.org`**, with `tajweedforall.com` leading to it | 1 | ◐ both bought by the author ✔ 2027-01-01 (Cloudflare, until 2028-01-01); ✔ the `.com` and `www` lead to the `.org` (Caddy, 2027-01-02); ☐ the addresses to the server, with RT-01; ☐ more years, up to ten, after the release |
 | RT-03 | The stack tested and its images published, then the first deployment | 1 | ◐ the whole server tried with the real texts ✔ 2026-12-31 ([record](../sessions/2026-12-31-server-fixes.md)); ☐ the images published; ⏸ RT-01, RT-02 |
 | RT-04 | The privacy policy and the sources pages on the domain | 1 | ◐ both pages are on the web; ⏸ the host's name and the date in the policy |
 | RT-10 | The product goes on without the author: who holds the keys, payment for years, copies in several places, a guide for whoever continues | 1 | ◐ [the plan and its costs](../deployment/continuity-plan.md) ✔ 2026-12-31; ⏸ his decisions (its §8) |
@@ -75,7 +75,7 @@ The milestones are the phases of the plan. «Web» stands for the backend and th
 | RT-17 | One switch that removes the Quran Foundation's content everywhere if the access ends (backend) | 2 | ☐ his yes |
 | RT-18 | The light copy of the Quran text on GitHub's free pages: the study | 2 | ⏸ the author |
 | RT-19 | The guide for whoever continues, the empty private sheet, the rehearsal by the second person | 1 | ☐ after the server is up |
-| RT-11 | The rights that must be closed before the public release: R13, R14, `arabic_seraj` (a question to IslamHouse) | 1 | ⏸ the author |
+| RT-11 | The rights that must be closed before the public release: `arabic_seraj` (a question to IslamHouse) | 1 | ◐ R13 and R14 ✔ 2027-01-02, the author asks nobody; ⏸ `arabic_seraj` |
 | RT-12 | A student of knowledge reads the religious content | 1 | ⏸ the author finds him |
 | RT-13 | Someone is told when the site stops (a free uptime service), and when a nightly copy or an update fails | 1 | ☐ needs the domain |
 | RT-14 | The day's work before a release: QuranEnc's translations refreshed (IslamHouse's condition), the checks of the guide | 1 | ☐ at every release |

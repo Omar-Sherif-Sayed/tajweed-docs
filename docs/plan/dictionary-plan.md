@@ -141,4 +141,4 @@ background: about five minutes, about 620 MB in the database; books already ther
 1. **The tables and the plan.** 2. **The eight books**, or others among the [53](https://github.com/samt-qa/khizanat-almaajim/blob/main/docs/SOURCES.md).
 3. ⚠ **The tashkeel.** The project says the tashkeel and page numbers of a modern edition belong to its editor or publisher, and gives no
    right to them; our rule §6.8 does not use a source whose rights are unclear. A dictionary without tashkeel loses much of its use. Proposed:
-   build it with the tashkeel on his machine, and settle this (a letter, or an old printing) **before it is public**.
+   build it with the tashkeel on his machine, and settle this (a letter, or an old printing) **before it is public**. ✔ 2027-01-02: he asks for no permission (R13).

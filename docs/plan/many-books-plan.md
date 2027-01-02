@@ -34,8 +34,8 @@ Legend: **✔** done · **◐** partly · **☐** waits for the author's yes · 
 ## 3. Rights
 
 The books are centuries old. The editor's introduction, notes and tashkeel may not be free: only the author's own text is taken,
-without the editor's notes, into the database only, never to GitHub — as with the dictionaries (decision R13, still open
-for the public release). OpenITI 2025.1.9 is CC BY-NC-SA 4.0 (read
+without the editor's notes, into the database only, never to GitHub — as with the dictionaries (decision R13, closed by
+the author on 2027-01-02). OpenITI 2025.1.9 is CC BY-NC-SA 4.0 (read
 2026-12-26): it is named under every page of the two books, with what was left out; the application is free and sells nothing.
 
 ## 4. How a book is added

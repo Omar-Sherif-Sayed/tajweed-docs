@@ -26,9 +26,10 @@ from their sources. Prices and offers: [the findings of 2026-12-25](../data-sour
 ## 2. What only the author can do
 
 1. ✔ The domain: `tajweedforall.org` and `tajweedforall.com`, at Cloudflare (2027-01-01). Left: rent the server (an account and a payment are his own).
-2. Add two **A** records at the domain's seller, to the server's IPv4 address: the domain itself, and `api.` (at Cloudflare «DNS only», so that Caddy gets its certificates and sees the
+2. Add five **A** records at the domain's seller, to the server's IPv4 address: `tajweedforall.org`, its `api.` and its `www.`, `tajweedforall.com` and its `www.` (at Cloudflare «DNS only», so that Caddy gets its certificates and sees the
    visitors' addresses).
    ⚠ **No AAAA record (IPv6)**: Docker would then hide the visitors' addresses, and the limit of requests would count them as one.
+   The `.com` and every `www` only send the visitor to the same page of the `.org`: `OTHER_ADDRESSES` in `.env`.
 3. Choose the database's password and write the keys on the server, in `.env` only — never in a repository or a chat.
 
 ## 3. The images
@@ -107,7 +108,7 @@ lines at the end of [`.env.example`](stack/.env.example). ⚠ **`RESTIC_PASSWORD
 
 The images build; the four containers start healthy; the 114 surahs come from the API; the page of al-Fatihah arrives in Arabic
 with its ayahs, rendered by the server; the fonts' folder is served and the books' folder can be read; the health check and the ports of the database, the
-backend and the web are closed to the outside; the security headers and CORS; **each visitor has their own limit of requests,
+backend and the web are closed to the outside; the security headers and CORS; the other addresses lead to the same page of the site; **each visitor has their own limit of requests,
 also for the pages the server renders**; a copy is made, refused over a full database, put back, and put into an empty one; **an encrypted copy leaves, the store cannot read it, a failed one is not
 kept, and the whole site comes back from it alone**; the jobs of §5 run on a real Ubuntu; a bad update goes back; the site returns after Docker restarts.
 
@@ -115,5 +116,5 @@ Not checked before the real day: the certificates (they need the domain), the sy
 
 ## 7. ☐ Before the public release, not the trial
 
-A student of knowledge reads the religious content (`AGENTS.md` §6.6) · the rights still open: the dictionary's tashkeel (R13), the
-Quranic roots (R14) · the privacy page's address · who is told when the server stops (a free uptime service).
+A student of knowledge reads the religious content (`AGENTS.md` §6.6) · the
+question to IslamHouse (`RT-11`) · the privacy page's address · who is told when the server stops (a free uptime service).

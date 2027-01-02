@@ -142,5 +142,4 @@ Not checked before the real day: the certificates (they need the domain), the sy
 
 ## 7. ☐ Before the public release, not the trial
 
-A student of knowledge reads the religious content (`AGENTS.md` §6.6) · the
-question to IslamHouse (`RT-11`) · the privacy page's address · who is told when the server stops (a free uptime service).
+A student of knowledge reads the religious content (`AGENTS.md` §6.6) · the privacy page's address · who is told when the server stops (a free uptime service).

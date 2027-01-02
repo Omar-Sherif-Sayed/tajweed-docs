@@ -37,7 +37,7 @@ Only words found in one ayah of the whole Quran are safe (1,254 and 1,092 of the
 - **QuranEnc:** ✔ its owner's written answers of [2026-12-05](../permissions/answers/02-islamhouse-2026-12-05.md) (its content is free to use, with its source named, unchanged and free of charge) and
   [2026-12-15](../permissions/answers/18-islamhouse-2026-12-15.md) (copies in our database; from its API directly). Its page asks for the publisher, the source and **the version's number**.
   The text stays in the database, never in GitHub.
-- ☐ The answers speak of translations and tafsirs and do not name this Arabic work, and its page does not name the book's author. One question to them, before the public release: is it covered, and who is named?
+- ✔ The author, 2027-01-02: not asked again ([R34](decisions.md)); their permission is for their content, and this work is on QuranEnc. Its page names no author: the book, QuranEnc and the version are named.
 - **ابن قتيبة:** the text is old; the tashkeel of the edition is the open point of [the whole dictionary](dictionary-plan.md), §5.
 - **A qualified reviewer before the public release** (§6.6, §6.10), first for the words on the attributes of Allah: the books word them differently. At 20:5 the first says «ارتفع، وعلا على العرش، استواء يليق
   بجلاله وعظمته»; ابن قتيبة quotes «علا», then others' «استقر». We show each book's words with its name, and choose nothing between them.

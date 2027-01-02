@@ -45,10 +45,9 @@ The milestones are the phases of the plan. «Web» stands for the backend and th
 | 1 | He orders the server at OVH ([what to choose](../deployment/README.md#the-order-at-ovh)): a closed trial first | RT-01 | 1 |
 | 2 | The two people, the GitHub organisation, the light copy: [the seven decisions](../deployment/continuity-plan.md#8-the-authors-decisions) | RT-01, RT-02, RT-10 | 1 |
 | 3 | A student of knowledge to read the religious content before the public release (`AGENTS.md` §6.6) | RT-12 | 1 |
-| 4 | The question to IslamHouse on `arabic_seraj` (the dictionary's tashkeel and the Quranic roots: ✔ closed by him 2027-01-02, R13, R14) | RT-11 | 1 |
 | 5 | His look at the last screens of Design 7 (group 10C), the seek bar, the mushaf's size and the dictionary | P0-11, P1 | 1 |
 | 6 | Pages 1, 604, 5, 263 and 545 compared with his printed mushaf | P1-Q1 | 1 |
-| 7 | Letters written and not sent: 07b mp3quran, 14 the Cairo radio, 15 Azure, 20 Islamic Network, 21 IslamHouse | P0-13 | 2 |
+| 7 | Letters written and not sent: 07b mp3quran, 14 the Cairo radio, 15 Azure, 20 Islamic Network (21 IslamHouse: not sent, R34) | P0-13 | 2 |
 | 8 | He listens to [the recordings that look wrong](../data-sources/recordings-to-check-2026-12-26.md) | P1-D4 | 2 |
 | 9 | Korean's empty surahs 14 – 35: a note on each ayah (as built), or shown only where translated | LANG-03 | 2 |
 | 10 | His yes to [the Android plan](android-plan.md), with its questions | P0-09 | 2 |
@@ -75,7 +74,7 @@ The milestones are the phases of the plan. «Web» stands for the backend and th
 | RT-17 | One switch that removes the Quran Foundation's content everywhere if the access ends (backend) | 2 | ☐ his yes |
 | RT-18 | The light copy of the Quran text on GitHub's free pages: the study | 2 | ⏸ the author |
 | RT-19 | The guide for whoever continues, the empty private sheet, the rehearsal by the second person | 1 | ☐ after the server is up |
-| RT-11 | The rights that must be closed before the public release: `arabic_seraj` (a question to IslamHouse) | 1 | ◐ R13 and R14 ✔ 2027-01-02, the author asks nobody; ⏸ `arabic_seraj` |
+| RT-11 | The rights that must be closed before the public release | 1 | ✔ 2027-01-02, by the author: R13, R14, and R34 (`arabic_seraj`: IslamHouse's permission covers its content) |
 | RT-12 | A student of knowledge reads the religious content | 1 | ⏸ the author finds him |
 | RT-13 | Someone is told when the site stops (a free uptime service), and when a nightly copy or an update fails | 1 | ☐ needs the domain |
 | RT-14 | The day's work before a release: QuranEnc's translations refreshed (IslamHouse's condition), the checks of the guide | 1 | ☐ at every release |
@@ -226,5 +225,5 @@ and al-Darimi (2026-12-27) · the virtues in several books (2026-12-08 – 29).
 
 | Task | What | Priority | Status |
 | --- | --- | --- | --- |
-| LANG-03 | The translation of the meanings in each language | 2 | ◐ on the web with its source; ⏸ Malay (48:10, letter 21) · Korean's empty surahs (§2, 9) |
+| LANG-03 | The translation of the meanings in each language | 2 | ◐ on the web with its source; Malay stays the Arabic with a note (48:10; no letter, R34) · Korean's empty surahs (§2, 9) |
 | LANG-01, 02, 04 | The interface in 22 languages, the fonts and directions | 2 | ◐ complete on the web; mistakes are corrected from users' reports; ☐ the phones, the store pages |

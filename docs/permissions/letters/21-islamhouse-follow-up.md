@@ -5,7 +5,7 @@
 | **To** | فريق IslamHouse.com — جمعية خدمة المحتوى الإسلامي باللغات |
 | **Address** | **Reply** in the same thread as their answer of 2026-12-15 (Re: «Tajweed» سؤال عن مشروعك, admin@islamhouse.com) |
 | **Why** | Their answer (`../answers/18-islamhouse-2026-12-15.md`) and the agent's checks of the same day and of 2026-12-18 (`../../plan/translations-quranenc-plan.md` §2) |
-| **Status** | ☐ written 2026-12-18 (the author's yes), ready to send |
+| **Status** | — not sent: the author, 2027-01-02, asks them nothing more ([R34](../../plan/decisions.md)) |
 
 ---
 

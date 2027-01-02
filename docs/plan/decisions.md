@@ -63,6 +63,7 @@ explicit yes** (it is public); R3 (permanent) and R10 (public) need the author's
 | R25 | The letters outside the Quran | ✔ **The author, 2026-12-31:** headings and books in Amiri, the interface in Noto Naskh Arabic; the ayahs keep their font. [The session](../sessions/2026-12-31-letters.md). |
 | R26 | The domain | ✔ **The author, 2027-01-01: `tajweedforall.org`**, and `tajweedforall.com` leading to it: easy to read, to remember and to write. Both bought for one year at Cloudflare; the product keeps its name |
 | R27 | Which reports are not shown beside an ayah in «أسباب النزول»? | ✔ **The author, 2027-01-02: six stay hidden** — «موافق على رأيك»: the gharaniq (22:52, 17:73), Talha and the mothers of the believers (33:53), the parents of the Prophet ﷺ (2:119, 9:113), Adam and «عبد الحارث» (7:189), Tha'laba ibn Hatib (9:75), and the shirt (17:29). Each was explained to him with what the scholars say. They stay in the two books, whole as printed, and in the tafsirs |
+| R28 | The hadith «إن أبي وأباك في النار» (Muslim 203, Abu Dawud 4718): in a subject of «أبواب العلم» or not? | ✔ **The author, 2027-01-02: it stays out of the subjects** — «سيبه بره الأبواب». It stays in the two books of hadith, as printed |
 
 ### 18.3 Original questions (2026-11-16, kept for reference)
 

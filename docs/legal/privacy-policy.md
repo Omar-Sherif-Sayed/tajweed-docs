@@ -29,15 +29,15 @@
 **ملف تعريف ارتباط (كوكي) واحد للموقع:** يحفظ في متصفحك اللغة والمظهر اللذين اخترتهما، ليفتح الموقع بهما في
 زيارتك التالية. لا يُستخدم للتتبّع ولا للإعلانات، ولا يُرسل إلا إلى خادم موقعنا.
 
-**موقعك:** يُستخدم لحساب مواقيت الصلاة واتجاه القبلة والمساجد القريبة **على جهازك**، ولا يُرسل إلى خادمنا أبدًا.
-ويمكنك بدلًا من ذلك اختيار مدينة بيدك.
+**موقعك:** يُستخدم لحساب مواقيت الصلاة واتجاه القبلة **على جهازك**، ولا يُرسل مكانك إلى خادمنا أبدًا. وفي «المساجد
+القريبة» يطلب التطبيق من خادمنا مساجد المربعات المحيطة بك (نحو ١١٠ كم)، لا مكانك نفسه، وتُحسب المسافات على جهازك.
 
 ### ٣. ما يصل إلى خادمنا
 
 يطلب التطبيق المحتوى (نص المصحف، والتفاسير، والأحاديث، وقوائم القرّاء والإذاعات) من خادمنا. وككل اتصال بالإنترنت
 يصل إلى الخادم عنوان IP لجهازك ونوع المتصفح أو التطبيق؛ نستخدم العنوان فقط في الذاكرة لمنع الإفراط في الطلبات
-(حدّ لعدد الطلبات في الدقيقة)، **ولا نحفظه في السجلات**، ولا نربطه بأي شخص. لا يُرسل التطبيق إلى خادمنا أي بيانات
-عنك.
+(حدّ لعدد الطلبات في الدقيقة)، **ولا نحفظه في السجلات**، ولا نربطه بأي شخص. ولا يُرسل التطبيق إلى خادمنا أي بيانات
+أخرى عنك.
 
 الخادم مستضاف لدى: ☐ (شركة الاستضافة، تُحدَّد في `RT-01`) — وهي المعالج الوحيد للبيانات نيابةً عنّا.
 
@@ -101,15 +101,16 @@ never sent to us. You can save them to a file and move them to another device yo
 **One cookie on the website:** it keeps the language and the appearance you chose in your browser, so the site opens
 with them on your next visit. It is not used for tracking or advertising, and is sent only to our own web server.
 
-**Your location** is used to calculate the prayer times, the Qibla and the nearby mosques **on your device**, and is
-never sent to our server. You can choose a city by hand instead.
+**Your location** is used to calculate the prayer times and the Qibla **on your device**; your place is never sent to our
+server. For «Nearby mosques» the application asks our server for the mosques of the squares around you (about 110 km),
+not for your place itself, and the distances are measured on your device.
 
 ### 3. What reaches our server
 
 The application asks our server for content (the Quran text, tafsirs, hadiths, the lists of reciters and radio
 stations). Like every connection on the internet, the server receives your device's IP address and the type of browser
 or application; we use the address only in memory to limit excessive requests (a limit per minute), **we do not keep
-it in our logs**, and we link it to no one. The application sends no data about you to our server.
+it in our logs**, and we link it to no one. The application sends no other data about you to our server.
 
 Our server is hosted by: ☐ (the hosting company, chosen in `RT-01`) — the only party that processes data on our
 behalf.

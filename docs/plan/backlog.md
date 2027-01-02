@@ -30,7 +30,7 @@ The milestones are the phases of the plan. «Web» stands for the backend and th
 | [2 · Prayer](#6-phase-2--prayer) | ◐ | ☐ | ☐ | the adhan (recordings), five countries |
 | [3 · Radio](#7-phase-3--radio) | ◐ | ☐ | ☐ | national stations |
 | [4 · Understanding](#8-phase-4--understanding) | ✔ | ☐ | ☐ | — |
-| [5 · Tajweed](#9-phase-5--tajweed) | ⏸ | ☐ | ☐ | all of it: a source that permits, or a reviewer |
+| [5 · Tajweed](#9-phase-5--tajweed) | ◐ | ☐ | ☐ | the plan of «التجويد الميسر» |
 | [6 · Adhkar and duas](#10-phase-6--adhkar-and-duas) | ✔ | ☐ | ☐ | — |
 | [7 · Hadith](#11-phase-7--hadith) | ◐ | ☐ | ☐ | Dorar (its key), three collections |
 | [8 · Books and subjects](#12-phase-8--books-and-subjects) | ◐ | ☐ | ☐ | the next books, the other subjects |
@@ -130,7 +130,7 @@ of the words and the guide, P1-B11 (2026-12-26) · the opening pages, 11B (2026-
 | P2-D1 | The official method of each country ([list](../data-sources/prayer-methods.md)) | 2 | ◐ ten countries ✔; ☐ Jordan, Morocco, Bahrain, Libya, Kuwait (their timetables could not be read), and high cities |
 | P2-D3 | Muezzins' recordings with a known origin and permission | 2 | ⏸ letter 14, and others |
 | P2-W3 | F9: the adhan on the web | 2 | ⏸ P2-D3 |
-| P2-D2 | A search for a city, for who does not share the location | 3 | ☐ the source and licence of the list |
+| P2-D2 | A search for a city, for who does not share the location | 3 | ✖ refused by the author, 2027-01-02 (R30) |
 | P2-Q1 | The times compared for ten cities and four dates with the official ones | 1 | ☐ |
 | P2-A, P2-I | The phones: times, adhan, Qibla, Hijri date | 2 · 3 | ☐ |
 
@@ -157,7 +157,7 @@ of the words and the guide, P1-B11 (2026-12-26) · the opening pages, 11B (2026-
 
 | Task | What | Priority | Status |
 | --- | --- | --- | --- |
-| P5-D1 … D4, P5-B1, P5-W1 | The lessons: the classical texts, the rules, the examples | 2 | ⏸ «التجويد الميسر» (letter 01d), or a qualified reviewer (`AGENTS.md` §6.10) |
+| P5-D1 … D4, P5-B1, P5-W1 | The lessons: the classical texts, the rules, the examples | 2 | ◐ «التجويد الميسر» may be used (R31) and is downloaded, 2027-01-02; ☐ read whole, its plan and the look of its pages, then the author's yes |
 | P5-A, P5-I | The phones | 3 | ☐ |
 
 ## 10. Phase 6 — Adhkar and duas

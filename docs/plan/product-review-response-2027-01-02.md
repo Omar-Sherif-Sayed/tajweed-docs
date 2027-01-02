@@ -1,6 +1,8 @@
 # Claude's answer to the product review (2027-01-02, «features»)
 
-**☐ For the author to discuss. Nothing here is built.** Every finding of [ChatGPT's review](product-review-2027-01-02.md) was checked again in the code, in a throwaway
+**The author answered the same day ([R30 – R32](decisions.md)):** no search for a city and no GeoNames (§3); the policy corrected in both languages (§2, ✔ built); «التجويد الميسر» is taken under the permission we have (§5); Quran.ws is not. **☐ Still for his yes:** §1, §4 and the order.
+
+Nothing else here is built. Every finding of [ChatGPT's review](product-review-2027-01-02.md) was checked again in the code, in a throwaway
 browser with made-up data, or at its source. Words used: **proved** (repeated here), **true** (read in the code), **already** (built or planned), **later**, **no**.
 
 ## 1. What a visitor keeps can be lost: proved, and wider than the review says

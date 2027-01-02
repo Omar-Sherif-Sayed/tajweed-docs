@@ -35,6 +35,7 @@ What the long rows above do not name.
 | [Product review](plan/product-review-2027-01-02.md) | Scope, findings and questions for Claude and the author (ChatGPT) |
 | [Reading experience](plan/reading-experience-2027-01-02.md) | Design 7, RT-23, type and page-by-page notes |
 | [Claude's answer to the review](plan/product-review-response-2027-01-02.md) | What was proved, what exists already, the order and the owners (Claude) |
+| [The tajweed section](plan/tajweed-plan.md) · [the terms](plan/terms-plan.md) · [the tree of the scholars](plan/scholars-tree-plan.md) · [the atlas](plan/atlas-plan.md) | Four plans of 2027-01-02 that wait for the author's yes |
 | [Engineering review](plan/engineering-review-2027-01-02.md) | Local restore, location, search and release checks |
 | [Learning tajweed](plan/tajweed-learning-plan.md) | Teacher recordings, sources and review requirements for F6 |
 | [Proposed roadmap](plan/product-roadmap-2027-01-02.md) | Priorities, candidate sections and coordination |

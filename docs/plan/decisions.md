@@ -68,6 +68,7 @@ explicit yes** (it is public); R3 (permanent) and R10 (public) need the author's
 | R30 | A city chosen instead of the location (`P2-D2`), with GeoNames? | ✔ **The author, 2027-01-02: no.** We hold no list of the world's cities, and GeoNames is not used. The privacy policy no longer promises it, and says what the mosques ask for: the squares around the visitor |
 | R31 | «التجويد الميسر» of the King Fahd Complex: ask again? | ✔ **The author, 2027-01-02: no more letters for it.** The [permission of 2026-11-26](../permissions/answers/01b-king-fahd-complex-2026-11-26.md) covers what stands on the Complex's site, and the book stands there now. The text is not changed, and the source is named. The Quran Foundation's material is used too, within its terms |
 | R32 | Quran.ws for the tajweed marks? | ✔ **The author's measure, 2027-01-02:** taken only if it adds something and is wholly right. It adds marks for heavy and light letters and the degrees of the qalqalah; but 29 of its 201 rules wait for a review and 11 are disputed: not used |
+| R33 | The order of the work after the product review? | ✔ **The author, 2027-01-02: agreed.** What a visitor keeps, first ("review and production") · the tajweed book read whole and **its plan shown before it is built** · the encyclopedia of terms · the shortcuts on the home ("design") · the tree of the scholars, then the atlas, each by a plan he approves first. Nothing of the look is pushed before he sees it |
 
 ### 18.3 Original questions (2026-11-16, kept for reference)
 

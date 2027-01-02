@@ -1,6 +1,6 @@
 # Claude's answer to the product review (2027-01-02, «features»)
 
-**The author answered the same day ([R30 – R32](decisions.md)):** no search for a city and no GeoNames (§3); the policy corrected in both languages (§2, ✔ built); «التجويد الميسر» is taken under the permission we have (§5); Quran.ws is not. **☐ Still for his yes:** §1, §4 and the order.
+**The author answered the same day ([R30 – R32](decisions.md)):** no search for a city and no GeoNames (§3); the policy corrected in both languages (§2, ✔ built); «التجويد الميسر» is taken under the permission we have (§5); Quran.ws is not. ✔ **Then §1, §4 and the order** (R33). Four plans came of it: [tajweed](tajweed-plan.md), [terms](terms-plan.md), [the tree of the scholars](scholars-tree-plan.md), [the atlas](atlas-plan.md).
 
 Nothing else here is built. Every finding of [ChatGPT's review](product-review-2027-01-02.md) was checked again in the code, in a throwaway
 browser with made-up data, or at its source. Words used: **proved** (repeated here), **true** (read in the code), **already** (built or planned), **later**, **no**.

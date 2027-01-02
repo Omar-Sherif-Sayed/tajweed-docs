@@ -81,7 +81,7 @@ The milestones are the phases of the plan. «Web» stands for the backend and th
 | RT-14 | The day's work before a release: QuranEnc's translations refreshed (IslamHouse's condition), the checks of the guide | 1 | ☐ at every release |
 | RT-22 | [The review of the code](review-2026-12-31.md), parts B and C: what is better but not urgent, and the documents | 2 | ◐ B3, the five pages that said nothing when an answer did not come ✔ 2027-01-01 ([record](../sessions/2027-01-01-load-errors.md)); B1, B2, C1 – C3: one name for one thing, no circles, the SQL in one place, shorter guides ✔ the same day ([record](../sessions/2027-01-01-one-name-and-radio.md)); B4 – B7 ☐ when each part is next touched |
 | RT-23 | The review of the design, page by page, before going online, by the session «design» ([its guide](../design/design-session.md)) | 1 | ◐ [reviewed](../design/design-review-2027-01.md) ✔ 2027-01-01, 27 findings; 1, 3, 4, 6, 10 ([record](../sessions/2027-01-01-design-first-five.md)) and 5, 9, 12, 13, 14, 16 ([record](../sessions/2027-01-02-design-first-group.md)) repaired; 26 refused; ⏸ the others, each shown before and after |
-| RT-24 | [Independent product review](product-review-2027-01-02.md) (ChatGPT) | 1 | ✔ [Findings recorded](../sessions/2027-01-02-product-review.md) 2027-01-02 · ⏸ Claude and the author to triage the [proposals](product-roadmap-2027-01-02.md), starting with [restore safety](engineering-review-2027-01-02.md). [Claude's answer](product-review-response-2027-01-02.md) ✔ 2027-01-02: what is true, what is there already, the order and the owners; ⏸ the author's five decisions. Implementation awaits approval. |
+| RT-24 | [Independent product review](product-review-2027-01-02.md) (ChatGPT) | 1 | ✔ [Findings recorded](../sessions/2027-01-02-product-review.md) 2027-01-02 · ⏸ Claude and the author to triage the [proposals](product-roadmap-2027-01-02.md), starting with [restore safety](engineering-review-2027-01-02.md). [Claude's answer](product-review-response-2027-01-02.md) ✔ 2027-01-02: what is true, what is there already, the order and the owners; ✔ the author agreed to it and to the order (R30 – R33); ◐ what a visitor keeps and the lighter search, by "review and production"; ⏸ the plans of the [terms](terms-plan.md), the [tree of the scholars](scholars-tree-plan.md) and the [atlas](atlas-plan.md) wait for his yes. |
 | RT-05 | Google Play: the account, 12 testers for 14 days, the declarations | 2 | ☐ after Android |
 | RT-06 | App Store: the programme, TestFlight, the review | 3 | ☐ after iPhone; needs a Mac |
 | RT-07 | The store pages in the languages | 2 | ☐ |
@@ -157,7 +157,7 @@ of the words and the guide, P1-B11 (2026-12-26) · the opening pages, 11B (2026-
 
 | Task | What | Priority | Status |
 | --- | --- | --- | --- |
-| P5-D1 … D4, P5-B1, P5-W1 | The lessons: the classical texts, the rules, the examples | 2 | ◐ «التجويد الميسر» may be used (R31) and is downloaded, 2027-01-02; ☐ read whole, its plan and the look of its pages, then the author's yes |
+| P5-D1 … D4, P5-B1, P5-W1 | The lessons: the classical texts, the rules, the examples | 2 | ◐ «التجويد الميسر» may be used (R31) and is downloaded, 2027-01-02; ✔ read whole, compared with its print and ready as a file of ours; [the plan](tajweed-plan.md) and a private sample ✔; ⏸ the author's yes |
 | P5-A, P5-I | The phones | 3 | ☐ |
 
 ## 10. Phase 6 — Adhkar and duas

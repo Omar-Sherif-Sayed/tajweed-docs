@@ -10,7 +10,7 @@ Nothing of this is on the site. The branch `about-reading` (on the author's comp
 | 11 | «ابدأ» is always in sight on the first launch |
 | 19 | The times come first when the place is kept; «غيّر المكان» under them opens the form |
 | 25 | «ابدأ القراءة» until there is a place to go on from |
-| 15 | No tint when the backend names no word. The cause stays the backend's: 11 of the first 20 results of some searches name none |
+| 15 | No tint when the backend names no word. The cause stays the backend's: 40 of the 184 first results of ten searches name none, 20 of 20 in the worst |
 | 7 | The edge of a button or a field: muted at 72 % over the page, 3.2 : 1 or more by calculation in the 58 looks. A chosen row has a frame |
 | 20 | What is chosen: dark on a button, a frame on a row or a picture. No button under 44 px was found on the 26 pages measured |
 

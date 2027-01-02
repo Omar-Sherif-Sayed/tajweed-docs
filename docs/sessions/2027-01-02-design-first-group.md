@@ -20,3 +20,9 @@ Findings 5, 9, 12, 13, 14 and 16 of [the review](../design/design-review-2027-01
 - Lint, 242 unit tests (three new), and 137 in Chrome on the built site (four new): 136 passed; axe ran out of time once on a heavy page, and passed the four times it was repeated, in six seconds each.
 - Measured again: the 72 pages with letters at 200 %, fifteen pages in the 22 languages, and where a finger still presses (1,306 controls; those left under 44 are the links in lines of sources, and the four dots of a painting, which have buttons below it).
 - Seen: `design-review\pictures\g1\`, before and after.
+
+## After the push: one Escape (the same day)
+
+The check on GitHub failed for the two pushes of this day (79e40a4, f8d0476): the sheet of an ayah stayed open after Escape. Not the test's fault: the tooltip «إغلاق» of the ✕ took the first Escape for itself, and only the second
+closed the window; on this computer it happened in 4 of 18 tries. The ✕ of a window has no tooltip now (its name is still read aloud), 18 of 18 close, and a test presses Escape from the ✕ itself. **Learnt:** the result of GitHub is read
+after every push, before the next one.

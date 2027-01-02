@@ -64,6 +64,7 @@ database means another structure, and a copy made since then does not fit the co
 
 | In | Change | Backend | Web | Database |
 | --- | --- | --- | --- | --- |
+| backend | When each word of an ayah is recited, in three recitations: ayah_word_timing (V1_14_0), through the Quran Foundation's Content Sync (R37) | **[`1a7323d`](https://github.com/tajweedforall/tajweed-backend/commit/1a7323db591382da7a83707f85cb9daaa115e990)** | [`dce7c46`](https://github.com/tajweedforall/tajweed-frontend/commit/dce7c4628bd90ae1ad2c861cda1bf408e608f91b) | 1.14.0 |
 | web | The page test of the terms with the two new books | [`0e13abe`](https://github.com/tajweedforall/tajweed-backend/commit/0e13abe8bbc5ecf5362836efbc37d27f163293db) | **[`dce7c46`](https://github.com/tajweedforall/tajweed-frontend/commit/dce7c4628bd90ae1ad2c861cda1bf408e608f91b)** | 1.13.0 |
 | backend | The encyclopedia of terms has «كشاف اصطلاحات الفنون» and «دستور العلماء», read whole: 6,959 terms of seven books (R36) | **[`0e13abe`](https://github.com/tajweedforall/tajweed-backend/commit/0e13abe8bbc5ecf5362836efbc37d27f163293db)** | [`189a460`](https://github.com/tajweedforall/tajweed-frontend/commit/189a460717e7468456d9116c7f80fc72622cb2f7) | 1.13.0 |
 | web | A page test for the phrase in the dictionary | [`e972350`](https://github.com/tajweedforall/tajweed-backend/commit/e972350674ee1f089f6f67ddf2d48f54245188e7) | **[`189a460`](https://github.com/tajweedforall/tajweed-frontend/commit/189a460717e7468456d9116c7f80fc72622cb2f7)** | 1.13.0 |

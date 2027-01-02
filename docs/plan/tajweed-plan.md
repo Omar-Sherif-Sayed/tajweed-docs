@@ -27,7 +27,7 @@ One page of what we have, with no new religious text: the letters → a short su
 
 ## 4. What the author decides
 1. **The table of the letters' qualities.** In the row of ج the book gives «الإذلاق», in the file and in print. Its own text says otherwise twice: the letters of الإذلاق are «فِرَّ مِنْ لُبّ», and every other letter is مصمت. Recommended: leave the table out until the Complex corrects it; all it holds is in the text before it. Not: correct it ourselves, or show it wrong. (Asked about by the author on 2027-01-02, and explained.)
-2. **The times of the words** need a table of the database:
+2. ✔ **Approved and filled, 2027-01-02** ([record](../sessions/2027-01-02-word-times.md)): 229,278 rows for the three recitations. **The times of the words** need a table of the database:
    `ayah_word_timing` — `pk_id`, `recitation_id` (→ recitation), `surah_id`, `ayah_number`, `word`, `start_ms`, `end_ms`, `created_at`, `updated_at`; unique on the recitation, the surah, the ayah and the word; 77,000 rows or so. Without it each example plays its whole ayah.
 3. **The look**, from the sample.
 4. Whether the whole book also stands in the library.
@@ -43,7 +43,7 @@ One page of what we have, with no new religious text: the letters → a short su
 | al-Minshawi, مجود | 5,685 (91 %) |
 | Abdul Basit, مجود | 5,575 (89 %) |
 
-Proposed: al-Husary's teaching recitation first, and the two مرتل beside it, chosen by the visitor. The same table holds the three (`recitation_id`); about 232,000 rows. Two recitations of EveryAyah are added to the reciters: the مرتل of both, ayah by ayah.
+Proposed: al-Husary's teaching recitation first, and the two مرتل beside it, chosen by the visitor. The same table holds the three (`recitation_id`); about 232,000 rows. Both مرتل are among our recitations already, with a file for each ayah (1 and 10).
 
 **The books of Dr Ayman Suwaid.** «التجويد المصور», «أبحاث تجويدية», «البيان لحكم قراءة القرآن الكريم بالألحان» and others are his own, in print and sold (مكتبة ابن الجزري, دار الغوثاني): **they enter with his written permission only**, as the books of the two sheikhs. [A letter to him](../permissions/letters/22-ayman-suwaid.md) is written and waits for the author to send it. Until then: his recitation is among our reciters already, and can be one of the voices of the lessons, whole ayahs.
 
@@ -63,7 +63,7 @@ Not proposed without a letter, their authors being of our time: «هداية ا�
 | # | Step | Checked by |
 | --- | --- | --- |
 | 1 | The book in the tables of books, no change of theirs (`PrivateBookImport`) | the counts, the checksum, every passage |
-| 2 | The word timings, from the Content API within its terms (a sync every 7 days) | as many words as our text in each ayah; he listens to twenty |
+| 2 | ✔ The word timings, through Content Sync, their only permitted way for a kept copy (2027-01-02); he has not listened yet | as many words as our text in each ayah; he listens to twenty |
 | 3 | The pages, 22 languages for the interface; the lessons stay Arabic, as the other books do | unit and page tests, phone and desktop |
 | 4 | The adults' entry | the same |
 | 5 | A teacher with an ijazah reads and listens before the public release (§6.6) | his signature |

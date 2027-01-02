@@ -156,7 +156,7 @@ of the words and the guide, P1-B11 (2026-12-26) · the opening pages, 11B (2026-
 
 | Task | What | Priority | Status |
 | --- | --- | --- | --- |
-| P5-D1 … D4, P5-B1, P5-W1 | The lessons: the classical texts, the rules, the examples | 2 | ◐ «التجويد الميسر» may be used (R31) and is downloaded, 2027-01-02; ✔ read whole, compared with its print and ready as a file of ours; [the plan](tajweed-plan.md) and a private sample ✔; two reciters more and the books beside it in the plan (R35); ✔ the five books approved (R36); ☐ the books, read whole and compared; ⏸ his yes to the table of [the plan](tajweed-plan.md) §4, then the code |
+| P5-D1 … D4, P5-B1, P5-W1 | The lessons: the classical texts, the rules, the examples | 2 | ◐ «التجويد الميسر» may be used (R31) and is downloaded, 2027-01-02; ✔ read whole, compared with its print and ready as a file of ours; [the plan](tajweed-plan.md) and a private sample ✔; two reciters more and the books beside it in the plan (R35); ✔ the five books approved (R36); ☐ the books, read whole and compared; ✔ [the times of the words](../sessions/2027-01-02-word-times.md) in the database, three recitations (R37); ⏸ the look and the letters' table ([the plan](tajweed-plan.md) §4), then the pages |
 | P5-A, P5-I | The phones | 3 | ☐ |
 
 ## 10. Phase 6 — Adhkar and duas

@@ -18,7 +18,8 @@ Written by Claude on 2027-01-02. **Nothing is built.**
 5. The borders of the states of today are not drawn: coasts, and the names of the places.
 
 ## 4. How it is made
-The coasts from Natural Earth (public domain), drawn into one light file of our own: no map service, so no one is told where the visitor looks. **No change of the database**: the places are one reviewed file, as the subjects are. ☐ To verify on the official pages before use: the licences of Natural Earth, OpenStreetMap and Wikidata.
+The coasts from Natural Earth (public domain), drawn into one light file of our own: no map service, so no one is told where the visitor looks. **No change of the database**: the places are one reviewed file, as the subjects are. ✔ Read on the official pages, 2027-01-02: [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/) is in the public domain and asks for no permission; the data of [Wikidata](https://www.wikidata.org/wiki/Wikidata:Licensing) are CC0.
+OpenStreetMap asks to be named and to share alike what is derived from it, so the spots are taken from Wikidata, and OpenStreetMap is only looked at to compare.
 
 ## 5. What the author decides
-1. Yes to the seerah first. 2. The printed atlas to compare with: «أطلس السيرة النبوية» of Shawqi Abu Khalil is the known one; ☐ his scholarly standing and its rights to be looked at first, since we compare with it and copy nothing. 3. The look, from a sample made after his yes.
+1. Yes to the seerah first. 2. The printed atlases to compare with, both named for this subject by [Islam Q&A](https://islamqa.info/ar/answers/605766): «الأطلس التاريخي لسيرة الرسول ﷺ» of Sami al-Maghluth (Obeikan, 2001) and «أطلس السيرة النبوية» of Shawqi Abu Khalil (died 2010, taught at the college of Sharia of Damascus). We compare with them and copy nothing. 3. The look, from a sample made after his yes.

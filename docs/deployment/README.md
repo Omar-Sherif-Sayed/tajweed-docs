@@ -34,6 +34,9 @@ from their sources. Prices and offers: [the findings of 2026-12-25](../data-sour
 
 ### The order at OVH
 
+**2027-01-02, evening:** ✔ the author's account at OVH is ready. ⏸ **No VPS of any size can be ordered anywhere at OVH:** the page says «No VPS is available at the moment», and its
+[public stock list](https://ca.api.ovh.com/v1/vps/order/rule/datacenter?ovhSubsidiary=WE&planCode=vps-2027-model2) says `out-of-stock` for the eleven places. No reason or date was found. If it lasts for days: another company with the same size, compared first; the files run on any Ubuntu server.
+
 | At the order | What to choose (OVH and VPS-2: his decisions, 2027-01-02; the rest: proposed to him) |
 | --- | --- |
 | Model | **VPS-2**: 4 processors, 8 GB, 75 GB |

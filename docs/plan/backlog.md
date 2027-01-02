@@ -62,7 +62,7 @@ The milestones are the phases of the plan. «Web» stands for the backend and th
 
 | Task | What | Priority | Status |
 | --- | --- | --- | --- |
-| RT-01 | Hosting | 1 | ◐ [the files and the guide](../deployment/README.md) ✔ 2026-12-26; OVH ✔ 2027-01-02, a closed trial first (its password is built); ⏸ the author: the order |
+| RT-01 | Hosting | 1 | ◐ [the files and the guide](../deployment/README.md) ✔ 2026-12-26; OVH ✔ 2027-01-02, a closed trial first (its password is built); the account ✔ 2027-01-02; ⏸ OVH has no VPS to sell since that evening ([the state](../deployment/README.md#the-order-at-ovh)), then the author orders |
 | RT-02 | The domain: **`tajweedforall.org`**, with `tajweedforall.com` leading to it | 1 | ◐ both bought by the author ✔ 2027-01-01 (Cloudflare, until 2028-01-01); ✔ the `.com` and `www` lead to the `.org` (Caddy, 2027-01-02); ☐ the addresses to the server, with RT-01; ☐ more years, up to ten, after the release |
 | RT-03 | The stack tested and its images published, then the first deployment | 1 | ◐ the whole server tried with the real texts ✔ 2026-12-31 ([record](../sessions/2026-12-31-server-fixes.md)); ☐ the images published; ⏸ RT-01, RT-02 |
 | RT-04 | The privacy policy and the sources pages on the domain | 1 | ◐ both pages are on the web; ⏸ the host's name and the date in the policy |
